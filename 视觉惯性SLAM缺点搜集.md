@@ -65,6 +65,11 @@ VSLAM 仍然面临着光照条件、高动态环境、快速运动、强烈旋�
 这品20年哈工大  基于视觉与惯性传感器融合的SLAM系统研究   硕士论文，一个是弄了线特征，一个是加快了后端的优化速度。
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/015649_54ce61b4_8668676.png "屏幕截图.png")
 
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/020038_190ea979_8668676.png "屏幕截图.png")
+
+又是一篇点线特征硕士论文，2020年北京交通大学
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/020749_12ca3abc_8668676.png "屏幕截图.png")
+
 
 光照条件
 高动态环境  语义SLAM
