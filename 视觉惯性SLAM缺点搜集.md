@@ -39,6 +39,10 @@ VSLAM 仍然面临着光照条件、高动态环境、快速运动、强烈旋�
 大尺度，光照变化，弱纹理  轻量化
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/012844_5b64205a_8668676.png "屏幕截图.png")
 
+还专门有一篇硕士论文是研究点线特征的视觉惯性里程计
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/013106_6bd26d0f_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/013225_c3760f27_8668676.png "屏幕截图.png")
+
 
 光照条件
 高动态环境  语义SLAM
