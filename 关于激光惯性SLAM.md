@@ -9,6 +9,8 @@ LI应该就是lidar IMU
 
 LVI那就是雷达视觉IMU
 
+所以TBUS那些应该早有人做了，而且业内有成熟的方案。
+
 https://mp.weixin.qq.com/s/j3CTqdT5uVueUesO9XV_Hg
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1112/093319_e8554e47_8668676.png "屏幕截图.png")
 
