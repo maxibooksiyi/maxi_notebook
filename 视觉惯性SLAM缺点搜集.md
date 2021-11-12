@@ -49,6 +49,9 @@ VSLAM 仍然面临着光照条件、高动态环境、快速运动、强烈旋�
 又发现一篇点线特征的，知网搜 视觉 惯性，出来的结果里有不少点线特征的。
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/013619_863be792_8668676.png "屏幕截图.png")
 
+又是一篇点线
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/013752_5fff626b_8668676.png "屏幕截图.png")
+
 
 光照条件
 高动态环境  语义SLAM
