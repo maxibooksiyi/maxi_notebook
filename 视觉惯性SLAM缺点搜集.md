@@ -31,6 +31,9 @@ VSLAM 仍然面临着光照条件、高动态环境、快速运动、强烈旋�
 这个也是线特征
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/012106_c8705770_8668676.png "屏幕截图.png")
 
+这个是在移动端
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/012359_da9da38e_8668676.png "屏幕截图.png")
+
 
 光照条件
 高动态环境  语义SLAM
