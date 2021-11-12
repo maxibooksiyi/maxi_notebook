@@ -59,6 +59,9 @@ VSLAM 仍然面临着光照条件、高动态环境、快速运动、强烈旋�
 这也是一篇线特征，针对弱纹理下。看来现在VIO很重要一个方向就是弱纹理下的VIO。
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/014402_8485edf7_8668676.png "屏幕截图.png")
 
+又是一篇点线特征的
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/014846_d891cf46_8668676.png "屏幕截图.png")
+
 
 光照条件
 高动态环境  语义SLAM
