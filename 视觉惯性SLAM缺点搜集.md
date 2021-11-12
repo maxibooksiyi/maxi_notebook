@@ -22,3 +22,12 @@ VSLAM 仍然面临着光照条件、高动态环境、快速运动、强烈旋�
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/010218_867a1c86_8668676.png "屏幕截图.png")
 
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/010523_bd3db5d4_8668676.png "屏幕截图.png")
+
+
+
+光照条件
+高动态环境  语义SLAM
+快速运动
+强烈旋转  融合磁力计
+低纹理环境（特征点少）
+室外空旷地区   融合GPS
