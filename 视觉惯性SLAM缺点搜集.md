@@ -23,6 +23,10 @@ VSLAM 仍然面临着光照条件、高动态环境、快速运动、强烈旋�
 
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/010523_bd3db5d4_8668676.png "屏幕截图.png")
 
+这又有个依赖线特征的
+对光照不敏感，特征点少的环境，也能依赖线特征
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/011224_5f37d21f_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/011313_6220220e_8668676.png "屏幕截图.png")
 
 
 光照条件
