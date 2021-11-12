@@ -36,7 +36,7 @@ VSLAM 仍然面临着光照条件、高动态环境、快速运动、强烈旋�
 
 弱纹理下的VIO
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/012626_7ddf314c_8668676.png "屏幕截图.png")
-
+大尺度，光照变化，弱纹理  轻量化
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/012844_5b64205a_8668676.png "屏幕截图.png")
 
 
