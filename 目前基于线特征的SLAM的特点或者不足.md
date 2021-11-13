@@ -4,3 +4,8 @@
 
 LSD 存在线过分割
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/182118_e65cb6ea_8668676.png "屏幕截图.png")
+
+词袋模型我看到多次了
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/183011_c3d56a8b_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/183122_a6ef8eae_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/183059_eaf7203c_8668676.png "屏幕截图.png")
