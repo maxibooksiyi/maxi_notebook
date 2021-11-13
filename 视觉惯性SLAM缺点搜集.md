@@ -90,6 +90,9 @@ VSLAM 仍然面临着光照条件、高动态环境、快速运动、强烈旋�
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/141817_ebe101f9_8668676.png "屏幕截图.png")
 
 
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/181906_41526e88_8668676.png "屏幕截图.png")
+
+
 光照条件  调整照片亮度（上面有个论文这么做了  基于视觉惯性里程计的SLAM系统研究 ）
 高动态环境  语义SLAM
 快速运动 图像模糊 事件相机
