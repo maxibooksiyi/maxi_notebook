@@ -1,6 +1,6 @@
 研究内容我看了下，研究内容需要写得详细具体，就是那些微信公众号里面说的。
-
-
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1114/095309_31c97cb7_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1114/095318_126de71e_8668676.png "屏幕截图.png")
 
 我觉得可以参考这个
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/184313_4557ccac_8668676.png "屏幕截图.png")
