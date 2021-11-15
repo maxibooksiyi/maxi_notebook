@@ -7,3 +7,6 @@ vins-fusion的前端也就是里程计原理是什么样的
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1115/204630_9070fdd0_8668676.png "屏幕截图.png")
 
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1115/204638_8901b76a_8668676.png "屏幕截图.png")
+
+
+实际无人机上跑vins-fusion应该不单单用到了里程计，我感觉后端优化应该是有的，虽然没开回环检测。
