@@ -15,3 +15,6 @@ vins-fusion的前端也就是里程计原理是什么样的
 
 看了下《视觉SLAM十四讲》，不管EKF还是图优化都输属于后端，不是前段，前段也就是视觉里程计没有这些东西。所以我觉得你论文单单写视觉里程计是不够的吧？
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1115/211748_0a8f58ab_8668676.png "屏幕截图.png")
+
+https://mp.weixin.qq.com/s/2IP1ykQZELdBUAfwLiZFVw
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1115/212514_65844f3b_8668676.png "屏幕截图.png")
