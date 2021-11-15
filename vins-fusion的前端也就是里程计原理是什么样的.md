@@ -20,3 +20,6 @@ vins-fusion的前端也就是里程计原理是什么样的
 
 https://mp.weixin.qq.com/s/2IP1ykQZELdBUAfwLiZFVw
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1115/212514_65844f3b_8668676.png "屏幕截图.png")
+
+
+或者他们有的人口中的里程计是前端+后端，没有建图和回环检测，可能是这个意思，单单的前端我认为是不够的。按照 视觉SLAM十四讲 的说法，里程计就是单单地指前端。
