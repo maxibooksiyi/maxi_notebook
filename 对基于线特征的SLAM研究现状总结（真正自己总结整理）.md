@@ -35,3 +35,6 @@
 
 这里也是说了常用的线段提取算法就是LSD
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/092206_e1eb5d74_8668676.png "屏幕截图.png")
+
+可以看到基本就是LSD，然后一些论文就是对LSD做改进。
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/101217_75287f5c_8668676.png "屏幕截图.png")
