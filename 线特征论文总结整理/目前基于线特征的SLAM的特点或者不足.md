@@ -56,3 +56,7 @@ https://zhuanlan.zhihu.com/p/41316938
 
 
 我觉得这种分析方法或许是可以的，就是我最开始是搜集论文，看视觉惯性SLAM的缺点不足，最后发现很多是用线特征，我再进一步搜集论文，看线特征SLAM的论文，发现很多是改进原有的线特征提取算法LSD。
+
+这个也是对LSD做了改进
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/141018_7393ca0f_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/141134_3ef8d875_8668676.png "屏幕截图.png")
