@@ -12,3 +12,9 @@
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/084348_144c7317_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/084312_0ab314f7_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/084332_4bd070de_8668676.png "屏幕截图.png")
+
+这篇论文对线特征SLAM总结得也非常多和详细
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/084924_9c61fb4d_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/084752_b5b1d23f_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/084908_eab7f3ec_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/084951_9c203e3b_8668676.png "屏幕截图.png")
