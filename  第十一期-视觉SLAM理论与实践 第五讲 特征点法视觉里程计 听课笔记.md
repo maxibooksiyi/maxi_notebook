@@ -40,3 +40,6 @@ ORB满足旋转不变性，平移不变性，尺度不变性没有。  SIFT特�
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/230159_c11ee69b_8668676.png "屏幕截图.png")
 
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/231825_d2984658_8668676.png "屏幕截图.png")
+
+单目初始化的时候相当于是2D-2D，初始化完，有了尺度信息，后面是3D-2D的，
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/232841_50a5c8ef_8668676.png "屏幕截图.png")
