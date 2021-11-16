@@ -15,4 +15,7 @@ ORB的描述子是二进制的  01010101这样的
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/205044_6b26daf5_8668676.png "屏幕截图.png")
 
 ORB算法其实非常非常地简单
+FAST的优势在于它提角点的速度非常非常地快，所以它叫FAST   缺点是特征点容易扎堆。
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/205750_fe439fb8_8668676.png "屏幕截图.png")
+确实很多还是听高翔讲要清晰一些。
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/210354_c999da4a_8668676.png "屏幕截图.png")
