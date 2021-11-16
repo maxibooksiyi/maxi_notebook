@@ -43,3 +43,5 @@ ORB满足旋转不变性，平移不变性，尺度不变性没有。  SIFT特�
 
 单目初始化的时候相当于是2D-2D，初始化完，有了尺度信息，后面是3D-2D的，也就是PnP。后面都会依靠初始化的这个尺度信息（所以看来初始化是比较重要的？）
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/232841_50a5c8ef_8668676.png "屏幕截图.png")
+
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/234620_240c3ccd_8668676.png "屏幕截图.png")
