@@ -21,7 +21,14 @@
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/140229_818ff4b1_8668676.png "屏幕截图.png")
 
 
-我之前也看到硕士论文里面写了ORB点特征+LSD线特征。
+我之前也看到硕士论文里面写了ORB点特征+LSD线特征。所以基本是前端都是两种特征进行提取
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/144333_6020ab96_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/145151_ca567d49_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/145352_e46e0c28_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/145841_5e5ac3e8_8668676.png "屏幕截图.png")
+
+一些系统框图
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/145922_c7b1d8a8_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/145933_dc50ead4_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/145943_ecad8414_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/145953_1911ad60_8668676.png "屏幕截图.png")
