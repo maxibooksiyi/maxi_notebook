@@ -1,3 +1,5 @@
+提取线特征  很多是用的 LSD方法
+
 主要现有的工作就是PL-SVO 和PL-SLAM  
 
 基于平面特征的KDP-SLAM
