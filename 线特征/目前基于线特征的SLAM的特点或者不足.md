@@ -40,6 +40,7 @@ https://zhuanlan.zhihu.com/p/41316938
 这里也是说用LSD没法保证实时性
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/092004_6d1a0c3b_8668676.png "屏幕截图.png")
 
+可以看到一些论文就是对LSD做改进
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/095416_18285f8d_8668676.png "屏幕截图.png")
 
 
