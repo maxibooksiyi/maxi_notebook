@@ -32,3 +32,6 @@
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/090342_5f1f7436_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/090358_5098a906_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/090709_bcfa82b8_8668676.png "屏幕截图.png")
+
+这里也是说了常用的线段提取算法就是LSD
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/092206_e1eb5d74_8668676.png "屏幕截图.png")
