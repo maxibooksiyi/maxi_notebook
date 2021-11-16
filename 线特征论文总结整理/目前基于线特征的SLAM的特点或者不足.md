@@ -53,3 +53,6 @@ https://zhuanlan.zhihu.com/p/41316938
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/102213_8c484597_8668676.png "屏幕截图.png")
 很好地表述了LSD问题
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/102339_9a853657_8668676.png "屏幕截图.png")
+
+
+我觉得这种分析方法或许是可以的，就是我最开始是搜集论文，看视觉惯性SLAM的缺点不足，最后发现很多是用线特征，我再进一步搜集论文，看线特征SLAM的论文，发现很多是改进原有的线特征提取算法LSD。
