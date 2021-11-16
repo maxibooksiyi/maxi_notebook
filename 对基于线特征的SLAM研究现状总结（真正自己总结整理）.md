@@ -1,4 +1,4 @@
-提取线特征  很多是用的 LSD方法
+提取线特征  很多是用的 LSD方法 ，后面也看到一篇论文说 LSD是目前最为优秀的线段提取算法之一。
 
 主要现有的工作就是PL-SVO 和PL-SLAM  
 
@@ -18,3 +18,6 @@
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/084752_b5b1d23f_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/084908_eab7f3ec_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/084951_9c203e3b_8668676.png "屏幕截图.png")
+
+这里说了 目前最为优秀的线段提取算法之一的 LSD 算法以及线特征的 LBD 描述子
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/085603_276326f3_8668676.png "屏幕截图.png")
