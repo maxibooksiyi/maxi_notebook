@@ -16,3 +16,6 @@
 
 贺一家是在vins-mono基础上融入线特征提出PL-VIO
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/102541_9332bccd_8668676.png "屏幕截图.png")
+
+这个是在vins-fusion和PL-VIO上改，PL-VIO就是贺一家在vins-mono基础上融入线特征
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/140229_818ff4b1_8668676.png "屏幕截图.png")
