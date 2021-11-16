@@ -70,3 +70,6 @@ https://zhuanlan.zhihu.com/p/41316938
 
 这个也是改进了线特征提取算法，和上面那篇武汉理工的硕士论文一样都用到了EDLine,可以弄清楚一下这个。
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/142522_5a6c0a81_8668676.png "屏幕截图.png")
+
+这里也说到LBD计算量比较大
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/145604_0aede598_8668676.png "屏幕截图.png")
