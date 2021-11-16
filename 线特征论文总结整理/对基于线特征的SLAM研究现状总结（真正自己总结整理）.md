@@ -38,3 +38,7 @@
 
 可以看到基本就是LSD，然后一些论文就是对LSD做改进。
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/101217_75287f5c_8668676.png "屏幕截图.png")
+
+
+这里也说了上述工作无一例外都采用LSD作为线特征提取的工具
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/103617_774525cd_8668676.png "屏幕截图.png")
