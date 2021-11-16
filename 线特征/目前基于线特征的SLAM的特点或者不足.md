@@ -33,3 +33,6 @@ LSD 存在线过分割
 这个PL-SLAM虽然精度和鲁棒性有着显著提升，但是实时性反而没有了保证（loop closure中点线特征描述子都使用了。），具体我还没有跑过代码，没有亲身感受，只是从作者给的数据得知的。
 https://zhuanlan.zhihu.com/p/41316938
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/082510_767460a7_8668676.png "屏幕截图.png")
+
+这里也说了线特征的引入会增加系统负担
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/084624_a17d1d29_8668676.png "屏幕截图.png")
