@@ -27,3 +27,9 @@ LSD 存在线过分割
 
 这个说得不错，也说明了我对线特征 语义SLAM的理解是对的。
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1113/192941_27145ebc_8668676.png "屏幕截图.png")
+
+
+该文提出的PL-SLAM是在ORB-SLAM的框架基础之上，添加了一些与线特征有关的模块，从而构建了一套单目SLAM系统。
+这个PL-SLAM虽然精度和鲁棒性有着显著提升，但是实时性反而没有了保证（loop closure中点线特征描述子都使用了。），具体我还没有跑过代码，没有亲身感受，只是从作者给的数据得知的。
+https://zhuanlan.zhihu.com/p/41316938
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/082510_767460a7_8668676.png "屏幕截图.png")
