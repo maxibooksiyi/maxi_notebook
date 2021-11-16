@@ -61,5 +61,12 @@ https://zhuanlan.zhihu.com/p/41316938
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/141018_7393ca0f_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/141134_3ef8d875_8668676.png "屏幕截图.png")
 
+
+
+现有的线特征提取方法包括霍夫变换、LSD(Line Segment Detector)线段检测器、EDlines(Edge Drawing)[56]线段检测器等。EDlines 算法具有精度高、速度快等优点，更适合于对实时性要求较高的无人机平台。这篇也说到了 EDlines
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/142936_160a452c_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/142927_ed48e3d8_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/142957_f82c6725_8668676.png "屏幕截图.png")
+
 这个也是改进了线特征提取算法，和上面那篇武汉理工的硕士论文一样都用到了EDLine,可以弄清楚一下这个。
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/142522_5a6c0a81_8668676.png "屏幕截图.png")
