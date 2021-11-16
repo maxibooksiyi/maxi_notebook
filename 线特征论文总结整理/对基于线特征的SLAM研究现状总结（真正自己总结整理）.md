@@ -43,6 +43,8 @@
 这里也说了上述工作无一例外都采用LSD作为线特征提取的工具
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/103617_774525cd_8668676.png "屏幕截图.png")
 
+
+现有的线特征提取方法包括霍夫变换、LSD(Line Segment Detector)线段检测器、EDlines(Edge Drawing)[56]线段检测器等。EDlines 算法具有精度高、速度快等优点，更适合于对实时性要求较高的无人机平台。
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/142936_160a452c_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/142927_ed48e3d8_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/142957_f82c6725_8668676.png "屏幕截图.png")
