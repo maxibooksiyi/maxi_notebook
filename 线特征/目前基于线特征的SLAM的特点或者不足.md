@@ -51,3 +51,5 @@ https://zhuanlan.zhihu.com/p/41316938
 
 这个也是改进线特征提取算法
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/102213_8c484597_8668676.png "屏幕截图.png")
+很好地表述了LSD问题
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/102339_9a853657_8668676.png "屏幕截图.png")
