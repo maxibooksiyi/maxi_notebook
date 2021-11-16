@@ -8,3 +8,11 @@
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/154428_ce3ef967_8668676.png "屏幕截图.png")
 
 描述子是用来判断这几个点是不是同一个点的。
+
+SIFT会用128个浮点数去存放描述子。
+ORB的描述子是二进制的  01010101这样的
+
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/205044_6b26daf5_8668676.png "屏幕截图.png")
+
+ORB算法其实非常非常地简单
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/205750_fe439fb8_8668676.png "屏幕截图.png")
