@@ -28,7 +28,7 @@
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/145841_5e5ac3e8_8668676.png "屏幕截图.png")
 
 一些系统框图
-![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/145922_c7b1d8a8_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/150732_d66f1769_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/145933_dc50ead4_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/145943_ecad8414_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/145953_1911ad60_8668676.png "屏幕截图.png")
