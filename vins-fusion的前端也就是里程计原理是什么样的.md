@@ -30,3 +30,6 @@ https://mp.weixin.qq.com/s/2IP1ykQZELdBUAfwLiZFVw
 
 确实滑动窗口优化属于后端
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1117/124807_4006c9ed_8668676.png "屏幕截图.png")
+
+这里也可以看出，前端就只有特征提取和匹配，所以前端分为直接法和特征点法，滑动窗口优化是后端。
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1117/181148_311b2be9_8668676.png "屏幕截图.png")
