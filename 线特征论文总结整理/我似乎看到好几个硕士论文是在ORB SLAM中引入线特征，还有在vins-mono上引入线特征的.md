@@ -35,5 +35,6 @@ PL-SLAM的框图就是这样  https://zhuanlan.zhihu.com/p/41316938
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/145933_dc50ead4_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/145943_ecad8414_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/145953_1911ad60_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1117/173509_a717d4b5_8668676.png "屏幕截图.png")
 PL-SLAM的框图就是这样  https://zhuanlan.zhihu.com/p/41316938
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1116/153845_309ac0d0_8668676.png "屏幕截图.png")
