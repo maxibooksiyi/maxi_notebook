@@ -76,3 +76,6 @@ https://zhuanlan.zhihu.com/p/41316938
 
 这里也系统总结了LSD的优点和缺点
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1117/130317_f67e82f9_8668676.png "屏幕截图.png")
+
+这里也说LSD提取的线容易断裂。
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1117/172814_24151e9d_8668676.png "屏幕截图.png")
