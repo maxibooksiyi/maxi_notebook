@@ -26,3 +26,7 @@ https://mp.weixin.qq.com/s/2IP1ykQZELdBUAfwLiZFVw
 
 前端的PnP求解可能会用到非线性优化，拍自《视觉SLAM十四讲》P180
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1115/225231_ede72b1f_8668676.png "屏幕截图.png")
+
+
+确实滑动窗口优化属于后端
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1117/124807_4006c9ed_8668676.png "屏幕截图.png")
