@@ -6,3 +6,6 @@
 
 这个是做2D激光雷达和RGB的融合，我觉得可以参考参考
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1118/103705_c1afcc7a_8668676.png "屏幕截图.png")
+
+这个也是做的2D激光雷达和视觉的融合
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1118/104631_bcc47b7a_8668676.png "屏幕截图.png")
