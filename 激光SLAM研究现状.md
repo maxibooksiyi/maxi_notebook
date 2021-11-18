@@ -1,6 +1,8 @@
 激光SLAM研究现状
 基本可以看到2D激光SLAM的顶峰就是cartergrapher
 
+然后我看那些视觉激光SLAM融合的论文写研究现状的时候一般都是写视觉SLAM和激光SLAM，没有写视觉 激光SLAM 融合的现状。所以我就也先不写了。
+
 
 
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1118/171434_cf8e1493_8668676.png "屏幕截图.png")
