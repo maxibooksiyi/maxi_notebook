@@ -73,6 +73,8 @@
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1118/152929_0a2b9fb6_8668676.png "屏幕截图.png")
 这个也有用EKF融合视觉和激光的位姿信息
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1118/153700_410e4ef2_8668676.png "屏幕截图.png")
+这个也用EKF融合了视觉里程计和激光雷达里程计
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1118/154207_89e7258d_8668676.png "屏幕截图.png")
 
 
 
