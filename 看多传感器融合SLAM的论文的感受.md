@@ -12,6 +12,9 @@
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1118/105127_10a7eca6_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1118/104631_bcc47b7a_8668676.png "屏幕截图.png")
 
+这个也是和2D激光雷达融合
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1118/105712_f59ba858_8668676.png "屏幕截图.png")
+
 或者你可以学学这个啊，视觉和激光是松耦合，这样也是可以做得出结果的对不对！！！！！至少肯定做得出来啊！！！！这样就不是太难了。我也觉得两个松耦合挺好的啊。
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1118/105340_d841c701_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1118/105538_bc7228c2_8668676.png "屏幕截图.png")
