@@ -1,5 +1,5 @@
 激光SLAM研究现状
-基本可以看到2D激光SLAM的顶峰就是cartergrapher
+基本可以看到2D激光SLAM的顶峰就是cartergrapher，后来看到 Cartographer：同时支持 2D、3D 激光点云的图优化 SLAM   那简直就无敌了！！！！！！
 
 然后我看那些视觉激光SLAM融合的论文写研究现状的时候一般都是写视觉SLAM和激光SLAM，没有写视觉 激光SLAM 融合的现状。所以我就也先不写了。
 
