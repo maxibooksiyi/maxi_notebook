@@ -86,3 +86,7 @@
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1118/151706_8610293c_8668676.png "屏幕截图.png")
 我看不少都是拿VIO做定位，拿激光雷达做建图
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1118/152156_eaa249e5_8668676.png "屏幕截图.png")
+
+
+有的是借助双目扫到2D激光雷达扫不到的障碍物，我至少看到两篇论文这么弄的
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1119/085143_381d483a_8668676.png "屏幕截图.png")
