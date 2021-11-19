@@ -102,3 +102,6 @@
 激光雷达输出的位姿频率似乎只有10hz，我已经两次看到了
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1119/090405_21b3106c_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1119/100608_cdecc6af_8668676.png "屏幕截图.png")
+
+
+而且我发现他们一般是把激光雷达和深度相机做融合，他们说的视觉和我说的视觉有点区别，我的指视觉SLAM，他们指的是深度，RGBD这样的。
