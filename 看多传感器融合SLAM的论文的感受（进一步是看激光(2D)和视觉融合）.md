@@ -77,6 +77,7 @@
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1118/154207_89e7258d_8668676.png "屏幕截图.png")
 这里说现阶段大多数的视觉和激光融合的SLAM都是松耦合的
 ![输入图片说明](https://images.gitee.com/uploads/images/2021/1118/163801_bff7244d_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2021/1119/101333_f3c82d6e_8668676.png "屏幕截图.png")
 
 
 
