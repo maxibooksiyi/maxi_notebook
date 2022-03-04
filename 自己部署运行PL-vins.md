@@ -17,3 +17,8 @@ https://gitee.com/maxibooksiyi/PL-VINS/blob/master/feature_tracker/CMakeLists.tx
 
 我居然一次性编译成了！！！！看来我对cmaklists里面oepncv路径的理解没错。
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0304/224452_e9e53c93_8668676.png "屏幕截图.png")
+
+
+可以运行但是我没有下bag包。
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0304/224948_408b4bac_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0304/225016_8ddc369e_8668676.png "屏幕截图.png")
