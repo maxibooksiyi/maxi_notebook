@@ -89,3 +89,6 @@ ${OpenCV_LIBS}
 可以运行但是我没有下bag包。
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0304/224948_408b4bac_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0304/225016_8ddc369e_8668676.png "屏幕截图.png")
+
+
+看来在装了vins fusion的环境下装PL-vins应该比较快，很多需要的依赖都应该有了。
