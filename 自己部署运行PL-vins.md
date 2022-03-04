@@ -10,3 +10,10 @@ https://gitee.com/maxibooksiyi/PL-VINS/blob/master/feature_tracker/CMakeLists.tx
 
 这里也说了是三个
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0304/223454_4e72fd63_8668676.png "屏幕截图.png")
+
+
+因为我的Ubuntu自带opencv3.2.0，默认找到的opencv就是3.2.0，所以我把那个cmaklist里面opencv的路径注释掉了，没必要专门找。
+另外两个改下home及工作空间路径名称就可以了。
+
+我居然一次性编译成了！！！！看来我对cmaklists里面oepncv路径的理解没错。
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0304/224452_e9e53c93_8668676.png "屏幕截图.png")
