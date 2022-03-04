@@ -1,5 +1,7 @@
 我之前应该装过engin  opencv我看别人说3.2以上也可以 3.3.1是可以的。（这篇博客里面有说 https://blog.csdn.net/weixin_42705114/article/details/110875114?spm=1001.2014.3001.5501 )
 
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0305/001033_4769e65c_8668676.png "屏幕截图.png")
+
 我发现我自己笔记本的Ubuntu的opencv就是3.2.0的
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0304/221834_36ff907d_8668676.png "屏幕截图.png")
 
