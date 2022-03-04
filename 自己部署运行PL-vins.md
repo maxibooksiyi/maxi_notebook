@@ -1,1 +1,1 @@
-我之前应该装过engin  opencv我看别人说3.2以上也可以 3.3.1是可以的。
+我之前应该装过engin  opencv我看别人说3.2以上也可以 3.3.1是可以的。（这篇博客里面有说 https://blog.csdn.net/weixin_42705114/article/details/110875114?spm=1001.2014.3001.5501 )
