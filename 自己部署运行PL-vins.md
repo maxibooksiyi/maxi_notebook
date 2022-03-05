@@ -144,3 +144,7 @@ https://gitee.com/maxibooksiyi/PL-VINS/blob/master/vins_estimator/launch/euroc_f
 
 
 这个开始晃也是有技巧的，晃完需要放回桌面这个时候才有位姿数据输出，你不放回桌面一直在那晃也是不行的。
+
+
+我想跑一下那个带有回环的，报错。
+![](https://images.gitee.com/uploads/images/2022/0305/213326_f0f6e4c9_8668676.png "屏幕截图.png")
