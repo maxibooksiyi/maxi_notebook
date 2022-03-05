@@ -122,7 +122,7 @@ https://gitee.com/maxibooksiyi/PL-VINS/blob/master/vins_estimator/launch/euroc_f
 
 
 
-初步跑了下似乎效果还不错
+初步跑了下似乎效果还不错，定位还是挺准的。
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0305/205818_8834f8a0_8668676.png "屏幕截图.png")
 
 
