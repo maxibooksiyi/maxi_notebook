@@ -148,3 +148,11 @@ https://gitee.com/maxibooksiyi/PL-VINS/blob/master/vins_estimator/launch/euroc_f
 
 我想跑一下那个带有回环的，报错。
 ![](https://images.gitee.com/uploads/images/2022/0305/213326_f0f6e4c9_8668676.png "屏幕截图.png")
+
+
+用D435i跑PLVINS的命令
+
+```
+roslaunch realsense2_camera rs_camera_vins.launch
+roslaunch plvins_estimator euroc_fix_extrinsic_maxi_d435i.launch
+```
