@@ -133,4 +133,6 @@ https://gitee.com/maxibooksiyi/PL-VINS/blob/master/vins_estimator/launch/euroc_f
 
 
 这回算是相对完整跑完了一回，拐弯的时候我特地拐大一点，不急。没有中途卡死，起点和终点没有重合是因为确实不是在一个位置。
+
+从这可以看到，回来的时候其实重得没有那么好，有点像单纯跑双目的时候。
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0305/211729_d9bbc6b7_8668676.png "屏幕截图.png")
