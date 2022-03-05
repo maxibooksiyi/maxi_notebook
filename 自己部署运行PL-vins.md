@@ -119,3 +119,8 @@ https://gitee.com/maxibooksiyi/PL-VINS/blob/master/vins_estimator/launch/euroc_f
 
 确实换成vins-mono的配置文件就好了，而且要先把D435i移动几下才会有位姿数据发出，rviz也才有显示
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0305/205251_60aae693_8668676.png "屏幕截图.png")
+
+
+
+初步跑了下似乎效果还不错
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0305/205818_8834f8a0_8668676.png "屏幕截图.png")
