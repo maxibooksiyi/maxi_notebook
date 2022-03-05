@@ -117,7 +117,7 @@ https://gitee.com/maxibooksiyi/PL-VINS/blob/master/vins_estimator/launch/euroc_f
 似乎不能直接套vins-fusion的配置文件，因为它是基于单目IMU的,应该是用vins mono的配置文件。
 
 
-确实换成vins-mono的配置文件就好了，而且要先把D435i移动几下才会有位姿数据发出，rviz也才有显示
+确实换成vins-mono的配置文件就好了（我用的之前电子科大的vins mono的yaml文件），而且要先把D435i移动几下才会有位姿数据发出，rviz也才有显示
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0305/205251_60aae693_8668676.png "屏幕截图.png")
 
 
@@ -129,6 +129,4 @@ https://gitee.com/maxibooksiyi/PL-VINS/blob/master/vins_estimator/launch/euroc_f
 不知道最后为什么卡死了。
 
 
-![输入图片说明](https://images.gitee.com/uploads/images/2022/0305/210546_5dfac323_8668676.png "屏幕截图.png")
-
-两次都是我准备180度转弯的时候它就卡住不动了不知道为什么。
+每次都是我在比较大的转弯的时候它就会卡死或者挂掉。
