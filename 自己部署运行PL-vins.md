@@ -128,5 +128,5 @@ https://gitee.com/maxibooksiyi/PL-VINS/blob/master/vins_estimator/launch/euroc_f
 
 不知道最后为什么卡死了。
 
-
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0305/211052_b0c28edd_8668676.png "屏幕截图.png")
 每次都是我在比较大的转弯的时候它就会卡死或者挂掉。
