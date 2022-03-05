@@ -141,3 +141,6 @@ https://gitee.com/maxibooksiyi/PL-VINS/blob/master/vins_estimator/launch/euroc_f
 
 发出的位姿话题频率是10hz。
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0305/212249_08c032d7_8668676.png "屏幕截图.png")
+
+
+这个开始晃也是有技巧的，晃完需要放回桌面这个时候才有位姿数据输出，你不放回桌面一直在那晃也是不行的。
