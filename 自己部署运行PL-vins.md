@@ -127,3 +127,6 @@ https://gitee.com/maxibooksiyi/PL-VINS/blob/master/vins_estimator/launch/euroc_f
 
 
 不知道最后为什么卡死了。
+
+
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0305/210546_5dfac323_8668676.png "屏幕截图.png")
