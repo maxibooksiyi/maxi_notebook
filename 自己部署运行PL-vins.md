@@ -106,3 +106,9 @@ rosbag play YOUR_PATH_TO_DATASET/MH_05_difficult.bag
 加载的config文件，还是config文件夹下的。
 https://gitee.com/maxibooksiyi/PL-VINS/blob/master/vins_estimator/launch/euroc_fix_extrinsic.launch
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0305/083138_fc5d0709_8668676.png "屏幕截图.png")
+
+
+
+
+开始试着用D435i跑
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0305/203807_1d05ef75_8668676.png "屏幕截图.png")
