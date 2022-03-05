@@ -136,3 +136,8 @@ https://gitee.com/maxibooksiyi/PL-VINS/blob/master/vins_estimator/launch/euroc_f
 
 从这可以看到，回来的时候其实重得没有那么好，有点像单纯跑双目的时候。不过我是不是可以把回环打开？
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0305/211729_d9bbc6b7_8668676.png "屏幕截图.png")
+
+
+
+发出的位姿话题频率是10hz。
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0305/212249_08c032d7_8668676.png "屏幕截图.png")
