@@ -89,6 +89,13 @@ ${OpenCV_LIBS}
 
 
 可以运行但是我没有下bag包。
+运行命令是
+
+```
+roslaunch plvins_estimator euroc_fix_extrinsic.launch
+rosbag play YOUR_PATH_TO_DATASET/MH_05_difficult.bag
+```
+
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0304/224948_408b4bac_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0304/225016_8ddc369e_8668676.png "屏幕截图.png")
 
