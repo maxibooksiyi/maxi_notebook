@@ -112,3 +112,6 @@ https://gitee.com/maxibooksiyi/PL-VINS/blob/master/vins_estimator/launch/euroc_f
 
 开始试着用D435i跑
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0305/203807_1d05ef75_8668676.png "屏幕截图.png")
+
+
+似乎不能直接套vins-fusion的配置文件，因为它是基于单目IMU的,应该是用vins mono的配置文件。
