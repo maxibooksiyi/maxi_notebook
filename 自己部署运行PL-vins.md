@@ -101,3 +101,8 @@ rosbag play YOUR_PATH_TO_DATASET/MH_05_difficult.bag
 
 
 看来在装了vins fusion的环境下装PL-vins应该比较快，很多需要的依赖都应该有了。
+
+
+加载的config文件，还是config文件夹下的。
+https://gitee.com/maxibooksiyi/PL-VINS/blob/master/vins_estimator/launch/euroc_fix_extrinsic.launch
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0305/083138_fc5d0709_8668676.png "屏幕截图.png")
