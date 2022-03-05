@@ -130,3 +130,5 @@ https://gitee.com/maxibooksiyi/PL-VINS/blob/master/vins_estimator/launch/euroc_f
 
 
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0305/210546_5dfac323_8668676.png "屏幕截图.png")
+
+两次都是我准备180度转弯的时候它就卡住不动了不知道为什么。
