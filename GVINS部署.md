@@ -10,4 +10,5 @@ git clone到工作空间然后catkin_make
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0307/220032_81e04a76_8668676.png "屏幕截图.png")
 
 我把gnss_comm功能包和GVINS功能包放在同一个工作空间下编译，于是就百分之百编译完了，不用先编译gnss_comm再编译GVINS
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0307/220617_d70a95bc_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0307/220317_bf76a277_8668676.png "屏幕截图.png")
