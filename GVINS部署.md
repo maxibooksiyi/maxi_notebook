@@ -1,4 +1,4 @@
-我在之前部署了vins-fusion的ubuntu上（也就意味着有engin ceres opencv）部署下GVINS
+我在之前部署了vins-fusion的ubuntu上（也就意味着有Eigen ceres opencv）部署下GVINS
 
 git clone到工作空间然后catkin_make
 
