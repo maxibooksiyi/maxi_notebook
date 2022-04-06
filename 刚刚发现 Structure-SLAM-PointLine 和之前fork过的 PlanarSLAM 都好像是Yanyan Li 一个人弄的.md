@@ -14,3 +14,6 @@ https://github.com/yanyan-li
 发现在 Structure-SLAM-PointLine 的readme里面就提到了 PlanarSLAM 
 https://github.com/yanyan-li/Structure-SLAM-PointLine
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0406/102845_536f9495_8668676.png "屏幕截图.png")
+
+之前fork的SLAM-BOOK好像也是他写的！！！！！看看里面是否有PL-SLAM相关的？
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0406/105110_fc3400ab_8668676.png "屏幕截图.png")
