@@ -17,3 +17,6 @@ https://github.com/yanyan-li/Structure-SLAM-PointLine
 
 之前fork的SLAM-BOOK好像也是他写的！！！！！看看里面是否有PL-SLAM相关的？
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0406/105110_fc3400ab_8668676.png "屏幕截图.png")
+
+https://gitee.com/maxibooksiyi/SLAM-BOOK/blob/master/SLAM%E4%B8%AD%E7%9A%84%E5%87%A0%E4%BD%95%E4%B8%8E%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95.pdf
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0406/105658_1e20d116_8668676.png "屏幕截图.png")
