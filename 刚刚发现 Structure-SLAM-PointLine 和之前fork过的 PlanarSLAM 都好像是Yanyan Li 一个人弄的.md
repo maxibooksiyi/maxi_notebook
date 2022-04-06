@@ -5,6 +5,7 @@ https://github.com/yanyan-li/Structure-SLAM-PointLine
 
 https://gitee.com/maxibooksiyi/PlanarSLAM
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0406/101926_ba6a5351_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0406/102135_945f8d44_8668676.png "屏幕截图.png")
 
 https://github.com/yanyan-li
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0406/101821_e743cbb6_8668676.png "屏幕截图.png")
