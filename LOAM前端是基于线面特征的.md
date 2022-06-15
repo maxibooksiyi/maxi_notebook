@@ -14,3 +14,4 @@ LOAM属于比较古老的激光雷达算法了。。。
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0615/230425_f52f0b54_8668676.png "屏幕截图.png")
 
 线面特征感觉是视觉SLAM和激光SLAM结合的一个点啊。
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0615/231500_48e97f02_8668676.png "屏幕截图.png")
