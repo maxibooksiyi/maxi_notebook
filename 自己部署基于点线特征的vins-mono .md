@@ -129,3 +129,6 @@ http://robotics.ethz.ch/~asl-datasets/ijrr_euroc_mav_dataset/machine_hall/MH_01_
 
 计算残差的时候失败了
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/205851_b523e25b_8668676.png "屏幕截图.png")
+
+跑仿真数据集的时候，偶尔会有，但是没有我跑D435i那么频繁
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/210046_725f470b_8668676.png "屏幕截图.png")
