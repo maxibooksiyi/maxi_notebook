@@ -149,3 +149,36 @@ http://robotics.ethz.ch/~asl-datasets/ijrr_euroc_mav_dataset/machine_hall/MH_01_
 
 
 算了，我暂时放弃这个了。
+
+保存记录下我自己建的
+
+maxi_d435i_line.launch
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/214414_c8716b97_8668676.png "屏幕截图.png")
+```
+<launch>
+    <arg name="config_path" default = "$(find line_feature_tracker)/../config/realsense_maxi/realsense_color_config.yaml" />
+	<arg name="vins_path" default = "$(find line_feature_tracker)/../config/../" />
+
+    <node name="line_feature_tracker" pkg="line_feature_tracker" type="line_feature_tracker" output="log">
+        <param name="config_file" type="string" value="$(arg config_path)" />
+        <param name="vins_folder" type="string" value="$(arg vins_path)" />
+    </node>
+
+    <node name="line_vins_estimator" pkg="line_vins_estimator" type="line_vins_estimator" output="log">
+       <param name="config_file" type="string" value="$(arg config_path)" />
+       <param name="vins_folder" type="string" value="$(arg vins_path)" />
+    </node>
+
+    <node name="pose_graph" pkg="pose_graph" type="pose_graph" output="screen">
+        <param name="config_file" type="string" value="$(arg config_path)" />
+        <param name="visualization_shift_x" type="int" value="0" />
+        <param name="visualization_shift_y" type="int" value="0" />
+        <param name="skip_cnt" type="int" value="0" />
+        <param name="skip_dis" type="double" value="0" />
+    </node>
+
+    <node name="rvizvisualisation" pkg="rviz" type="rviz" output="log" args="-d $(find line_vins_estimator)/../config/vins_rviz_config.rviz" />
+
+
+</launch>
+```
