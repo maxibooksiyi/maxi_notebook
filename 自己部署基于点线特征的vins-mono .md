@@ -19,3 +19,6 @@ https://www.guyuehome.com/15473
 
 但是我看最开头的报错居然是我添加的代码
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/150357_956e71eb_8668676.png "屏幕截图.png")
+
+我这回改成这样，再编译编译完了，我之所以保留namespace cv是因为看到添加这个编译进度还是往前了的，说明有用，虽然using std::vector;这句有报错，那我就把这句注释掉，保留namespace cv，同时加上 https://www.guyuehome.com/15473 这里的方法，因为这里的一些报错和我出现的报错几乎一样
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/150618_594a1be6_8668676.png "屏幕截图.png")
