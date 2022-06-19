@@ -105,3 +105,5 @@ roslaunch line_vins_estimator maxi_d435i_line.launch
 
 那我下一下EuRoC 数据集跑一下看看
 https://projects.asl.ethz.ch/datasets/doku.php?id=kmavvisualinertialdatasets
+
+http://robotics.ethz.ch/~asl-datasets/ijrr_euroc_mav_dataset/machine_hall/MH_01_easy/MH_01_easy.bag
