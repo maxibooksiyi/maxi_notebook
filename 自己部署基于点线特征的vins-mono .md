@@ -27,4 +27,6 @@ https://www.guyuehome.com/15473
 https://gitee.com/maxibooksiyi/VINS-Mono-Optimization/tree/master
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/152645_16cdb05d_8668676.png "屏幕截图.png")
 
+benchmark_publisher似乎是vins-mono内部自己的功能包
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/154429_427855fe_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/152742_c0741776_8668676.png "屏幕截图.png")
