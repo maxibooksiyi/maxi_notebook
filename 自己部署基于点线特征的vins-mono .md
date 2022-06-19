@@ -78,3 +78,6 @@ maxi@maxi:~$ sudo ln -s /usr/lib/x86_64-linux-gnu/libopencv_core.so.3.2 /usr/lib
 需要先晃动一下相机完成初始化
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/161607_23ac5a37_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/161648_e3ea0d2f_8668676.png "屏幕截图.png")
+
+但是每次轨迹都很快飘了
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/162221_80964fc7_8668676.png "屏幕截图.png")
