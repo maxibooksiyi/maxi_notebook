@@ -49,3 +49,8 @@ https://www.cnblogs.com/wangylblog/p/15946780.html
 
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/161403_566507ad_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/161347_38e60253_8668676.png "屏幕截图.png")
+再把这个解决掉，再运行就跑起来了
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/161726_e420b9f4_8668676.png "屏幕截图.png")
+
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/161607_23ac5a37_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/161648_e3ea0d2f_8668676.png "屏幕截图.png")
