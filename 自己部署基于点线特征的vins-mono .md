@@ -113,3 +113,7 @@ http://robotics.ethz.ch/~asl-datasets/ijrr_euroc_mav_dataset/machine_hall/MH_01_
 
 我把蓝色的灯打开再下就很快了
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/190502_6bb2f9df_8668676.png "屏幕截图.png")
+
+
+确实跑了下数据集是OK的
+[图片上传中…(image-IV5XiXTnVklCW1Q3vFYL)]
