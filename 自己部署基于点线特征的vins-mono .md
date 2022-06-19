@@ -107,3 +107,5 @@ roslaunch line_vins_estimator maxi_d435i_line.launch
 https://projects.asl.ethz.ch/datasets/doku.php?id=kmavvisualinertialdatasets
 
 http://robotics.ethz.ch/~asl-datasets/ijrr_euroc_mav_dataset/machine_hall/MH_01_easy/MH_01_easy.bag
+
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/183125_c68053b0_8668676.png "屏幕截图.png")
