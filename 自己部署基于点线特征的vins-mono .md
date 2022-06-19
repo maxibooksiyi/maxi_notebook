@@ -92,3 +92,5 @@ roslaunch line_vins_estimator maxi_d435i_line.launch
 
 我看了下D435i彩色摄像头的内参，感觉差得没有那么大呀。那为什么飘得这么厉害，没有初始化好么
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/162839_ec5f425f_8668676.png "屏幕截图.png")
+
+在公司发的笔记本上跑感觉有明显的延时，确实可能加上线特征后，计算量会大不少。
