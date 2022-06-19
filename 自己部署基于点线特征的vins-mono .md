@@ -79,7 +79,7 @@ maxi@maxi:~$ sudo ln -s /usr/lib/x86_64-linux-gnu/libopencv_core.so.3.2 /usr/lib
 ```
 sudo rm -rf /usr/lib/x86_64-linux-gnu/libopencv_imgproc.so.3.3
 ```
-
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/165254_baeb82ab_8668676.png "屏幕截图.png")
 
 
 ```
