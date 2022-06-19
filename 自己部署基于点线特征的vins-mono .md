@@ -132,3 +132,6 @@ http://robotics.ethz.ch/~asl-datasets/ijrr_euroc_mav_dataset/machine_hall/MH_01_
 
 跑仿真数据集的时候，偶尔有两次，但是没有我跑D435i那么频繁，每秒很多次
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/210046_725f470b_8668676.png "屏幕截图.png")
+
+正常情况下终端只打印这些
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/210156_1c7e7ce7_8668676.png "屏幕截图.png")
