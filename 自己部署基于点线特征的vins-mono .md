@@ -101,3 +101,7 @@ roslaunch line_vins_estimator maxi_d435i_line.launch
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/162839_ec5f425f_8668676.png "屏幕截图.png")
 
 在公司发的笔记本上跑感觉有明显的延时，至少一秒以上，确实可能加上线特征后，计算量会大不少。
+
+
+那我下一下EuRoC 数据集跑一下看看
+https://projects.asl.ethz.ch/datasets/doku.php?id=kmavvisualinertialdatasets
