@@ -123,3 +123,6 @@ http://robotics.ethz.ch/~asl-datasets/ijrr_euroc_mav_dataset/machine_hall/MH_01_
 跑数据集时候的节点图
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/204636_9d38d1d8_8668676.png "屏幕截图.png")
 但是总感觉不对劲，肯定什么地方没有弄好。数据集跑的通但是真实D435i跑得不好
+
+好好分析一下终端的提示
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/205756_442ce0e0_8668676.png "屏幕截图.png")
