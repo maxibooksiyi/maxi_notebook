@@ -90,5 +90,5 @@ roslaunch line_vins_estimator maxi_d435i_line.launch
 这是节点图
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/162538_46c42e6b_8668676.png "屏幕截图.png")
 
-我看了下D435i彩色摄像头的内参，感觉差得没有那么大呀。
+我看了下D435i彩色摄像头的内参，感觉差得没有那么大呀。那为什么飘得这么厉害，没有初始化好么
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/162839_ec5f425f_8668676.png "屏幕截图.png")
