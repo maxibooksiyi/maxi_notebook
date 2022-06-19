@@ -81,3 +81,6 @@ maxi@maxi:~$ sudo ln -s /usr/lib/x86_64-linux-gnu/libopencv_core.so.3.2 /usr/lib
 
 但是每次轨迹都很快飘了
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/162221_80964fc7_8668676.png "屏幕截图.png")
+
+这是节点图
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/162538_46c42e6b_8668676.png "屏幕截图.png")
