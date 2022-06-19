@@ -75,6 +75,13 @@ maxi@maxi:~$ sudo ln -s /usr/lib/x86_64-linux-gnu/libopencv_core.so.3.2 /usr/lib
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/161726_e420b9f4_8668676.png "屏幕截图.png")
 
 
+我再用这个命令删除上面多建的一个软链接，参考：https://blog.csdn.net/bi_hu_man_wu/article/details/78163889   https://blog.csdn.net/keeplearning365/article/details/108633193
+```
+sudo rm -rf /usr/lib/x86_64-linux-gnu/libopencv_imgproc.so.3.3
+```
+
+
+
 ```
 roslaunch realsense2_camera rs_camera.launch
 roslaunch line_vins_estimator maxi_d435i_line.launch
