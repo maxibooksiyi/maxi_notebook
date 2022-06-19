@@ -156,3 +156,10 @@ https://gitee.com/maxibooksiyi/PL-VINS/blob/master/vins_estimator/launch/euroc_f
 roslaunch realsense2_camera rs_camera_vins.launch
 roslaunch plvins_estimator euroc_fix_extrinsic_maxi_d435i.launch
 ```
+
+
+
+20220619
+之前在跑这个PLVINS的时候，在转弯比较大的时候会挂掉或者卡死，可能是这个原因
+https://blog.csdn.net/weixin_44580210/article/details/98661696
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0619/140425_ffd61c7c_8668676.png "屏幕截图.png")
