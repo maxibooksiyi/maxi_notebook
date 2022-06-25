@@ -27,3 +27,10 @@ roslaunch plvio_estimator euroc_fix_extrinsic.launch
 搜了下是有人在D435i上跑成PL-VIO的
 https://blog.csdn.net/weixin_48135525/article/details/117571805
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0625/190133_bc655cc4_8668676.png "屏幕截图.png")
+
+
+初步跑成了基于D435i的 PL-VIO ，之前没跑成是因为参考错了launch文件，应该参考euroc_fix_extrinsic.launch，而不是euroc_fix_offline.launch ，导致启动的时候说订阅不到imu和image话题
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0625/210327_73514ec4_8668676.png "屏幕截图.png")
+
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0625/210523_eff5a705_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0625/210532_4ea88a05_8668676.png "屏幕截图.png")
