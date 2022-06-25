@@ -14,6 +14,10 @@ rosrun topic_tools throttle messages /camera/imu 200.0 /imu0
 rosrun topic_tools throttle messages /camera/color/image_raw 30 /cam0/image_raw
 ```
 
+```
+roslaunch plvio_estimator euroc_fix_extrinsic.launch
+```
+
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0625/184336_a7477a1a_8668676.png "屏幕截图.png")
 
 跑了作者自己提供的bag包
