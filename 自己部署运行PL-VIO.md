@@ -19,3 +19,7 @@ rosrun topic_tools throttle messages /camera/color/image_raw 30 /cam0/image_raw
 跑了作者自己提供的bag包
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0625/185949_0e9b0d34_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0625/185749_26ac157b_8668676.png "屏幕截图.png")
+
+搜了下是有人在D435i上跑成PL-VIO的
+https://blog.csdn.net/weixin_48135525/article/details/117571805
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0625/190133_bc655cc4_8668676.png "屏幕截图.png")
