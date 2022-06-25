@@ -1,0 +1,7 @@
+我在我公司发的笔记本的Ubuntu18.04上部署，这个Ubuntu上之前已经装过vins-fusion了
+所以我直接跳到这步运行，一次性编译通过
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0625/174740_2d8698ad_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0625/174700_3d8611db_8668676.png "屏幕截图.png")
+
+这个也跑起来了
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0625/175147_ac63a5e5_8668676.png "屏幕截图.png")
