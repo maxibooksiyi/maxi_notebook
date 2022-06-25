@@ -291,3 +291,7 @@ maxi@maxi:~$
 整个走的过程中，线特征确实是非常明显的
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0625/215817_8d845179_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0625/215827_7fef3930_8668676.png "屏幕截图.png")
+
+注意不需要像这篇博文说的要移动vins-mono里面两个文件夹到PL-VIO里面
+https://blog.csdn.net/weixin_48135525/article/details/117571805
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0625/223414_5d1de825_8668676.png "屏幕截图.png")
