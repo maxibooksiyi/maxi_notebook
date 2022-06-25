@@ -295,3 +295,6 @@ maxi@maxi:~$
 注意不需要像这篇博文说的要移动vins-mono里面两个文件夹到PL-VIO里面
 https://blog.csdn.net/weixin_48135525/article/details/117571805
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0625/223414_5d1de825_8668676.png "屏幕截图.png")
+
+
+现在能明白为什么说PL-VINS是第一个能实时运行的PL vslam系统，PL-VINS应该相比于PL-VIO优化了线检测部分。
