@@ -4,3 +4,5 @@ https://gitee.com/maxibooksiyi/VINS-Course/tree/master
 
 
 所以你真正从代码公式层面吃透vins-mono，去看从零手写VIO课程应该是可以的
+
+其实之前自己大体清楚了vins-mono或者vins-fusion的代码架构之后再看这个代码应该很快就清晰基本架构情况，什么代码讲哪方面的。
