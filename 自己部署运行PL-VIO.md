@@ -287,3 +287,7 @@ maxi@maxi:~$ rostopic list
 /vins_estimator/pose_graph
 maxi@maxi:~$ 
 ```
+
+整个走的过程中，线特征确实是非常明显的
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0625/215817_8d845179_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0625/215827_7fef3930_8668676.png "屏幕截图.png")
