@@ -37,3 +37,8 @@ https://blog.csdn.net/weixin_48135525/article/details/117571805
 
 是可以不飘的
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0625/210732_03d47d71_8668676.png "屏幕截图.png")
+
+我刚才真的拿着D435i走了一圈，效果还可以！！！！
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0625/211426_eba603a7_8668676.png "屏幕截图.png")
+放回到原点后偏的也还好
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0625/211526_31626e9b_8668676.png "屏幕截图.png")
