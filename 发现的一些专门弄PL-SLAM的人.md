@@ -1,4 +1,5 @@
 yanyanli（大佬）
+弄了好几个PL-SLAM，甚至专门写了一本PL-SLAM方面的书
 https://github.com/yanyan-li
 
 
