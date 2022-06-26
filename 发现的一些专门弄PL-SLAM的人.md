@@ -8,6 +8,11 @@ https://github.com/yanyan-li
 PL-SVO PL-VIO PL-VINS PLP-VIO
 
 
+stvo-pl也是PL-SLAM 同作者的工作
+https://github.com/rubengooj?tab=repositories
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0626/221446_40bc87a6_8668676.png "屏幕截图.png")
+
+
 https://zhuanlan.zhihu.com/p/153489555
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0626/211938_f82836ee_8668676.png "屏幕截图.png")
 
