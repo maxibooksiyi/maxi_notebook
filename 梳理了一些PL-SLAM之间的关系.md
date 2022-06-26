@@ -12,3 +12,5 @@
 
 20220627 目前以这个图为准
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0627/002310_6d422729_8668676.png "屏幕截图.png")
+此图对应pdf文件已经上传百度网盘，里面一些网址可以复制
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0627/002756_3a989ef2_8668676.png "屏幕截图.png")
