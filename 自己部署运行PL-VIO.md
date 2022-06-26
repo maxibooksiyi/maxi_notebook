@@ -298,3 +298,6 @@ https://blog.csdn.net/weixin_48135525/article/details/117571805
 
 
 现在能明白为什么说PL-VINS是第一个能实时运行的PL vslam系统，PL-VINS应该相比于PL-VIO优化了线检测部分。
+
+
+PL-VIO相比于PL-VINS，至少有一点，就是转弯的时候不会像PL-VINS那样很容易节点挂掉了，PL-VIO不会，当然PL-VIO实时性不如PL-VINS。
