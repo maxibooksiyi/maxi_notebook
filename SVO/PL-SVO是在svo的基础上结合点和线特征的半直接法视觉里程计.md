@@ -17,3 +17,7 @@ https://yongqi.blog.csdn.net/article/details/105190562?spm=1001.2101.3001.6650.5
 
 https://zhuanlan.zhihu.com/p/157900327
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0626/121443_c9a84989_8668676.png "屏幕截图.png")
+
+
+注意PL-SVO不是贺一家写的，是Gomez-Ojeda写的，开源
+https://github.com/rubengooj/pl-svo
