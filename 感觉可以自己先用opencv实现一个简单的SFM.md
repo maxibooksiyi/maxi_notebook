@@ -21,3 +21,6 @@ https://gitee.com/li_xi_yu/mono-vo/tree/master
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/181347_a9e1834b_8668676.png "屏幕截图.png")
 就这么点代码，基于opencv实现的
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/181456_584cb376_8668676.png "屏幕截图.png")
+知道的人还不少，它的演示视频有人搬到B站上https://www.bilibili.com/video/BV13T4y1v7gw?spm_id_from=333.337.search-card.all.click
+https://github.com/avisingh599/mono-vo
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/193944_ef232347_8668676.png "屏幕截图.png")
