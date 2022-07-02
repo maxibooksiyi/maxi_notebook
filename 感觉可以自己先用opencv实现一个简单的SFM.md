@@ -4,6 +4,8 @@ https://www.bilibili.com/read/cv16626869
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/180605_f571c7f8_8668676.png "屏幕截图.png")
 
 自己用opencv实现简单的深度图
+https://blog.csdn.net/m0_60720377/article/details/121356261
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/180842_4c958cb5_8668676.png "屏幕截图.png")
 
 
 还有对吧，有没有基础简单的基于opencv的双目SLAM呢，对吧。效果差点没有关系i，有个基础demo都可以，哪怕没后段优化。
