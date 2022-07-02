@@ -33,6 +33,10 @@ https://gitee.com/maxibooksiyi/monoVO-python
 readme里面说
 Search "cv2.findEssentialMat", "cv2.recoverPose" etc. in github, you'll find more python projects on slam / visual odometry / 3d reconstruction
 
+findEssentialMat可能是得到本质矩阵，作为recoverPose的输入参数。
+recoverPose是得到两幅图像之间的相对位姿，也就是旋转和平移矩阵。
+
+
 似乎主要是用cv2.recoverPose这个函数实现的，看来真的可以用一些opencv函数快速实现
 https://blog.csdn.net/u011341856/article/details/104116263
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/200656_bc71d6ec_8668676.png "屏幕截图.png")
