@@ -81,3 +81,7 @@ https://mp.weixin.qq.com/s/iMu_MCDW8LUE6qVbGXLBYA
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/203812_e3234501_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/203752_a52dc5a8_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/204957_df2a9591_8668676.png "屏幕截图.png")
+
+
+
+这么来看VSLAM可以分解为  opencv的多视图几何+ 非线性优化 。
