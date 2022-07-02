@@ -49,7 +49,7 @@ https://mp.weixin.qq.com/s/oCYSd5pE_H_3zZYnWeUWZw
 https://www.zhihu.com/question/33558601?sort=created
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/014109_e1791036_8668676.png "屏幕截图.png")
 
-怪不得看到vins-mono在舒适化的SFM的时候用到了cv::solvePnP函数
+怪不得看到vins-mono在舒适化的SFM的时候用到了cv::solvePnP函数，这里用到了cv::solvePnP函数，在用opencv估计相机位姿的时候。话说我做二维码定位的时候是不是也是的。
 http://cn.voidcc.com/question/p-otukfjvy-ut.html
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/014338_7ba9a228_8668676.png "屏幕截图.png")
 
