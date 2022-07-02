@@ -53,6 +53,10 @@ https://www.zhihu.com/question/33558601?sort=created
 http://cn.voidcc.com/question/p-otukfjvy-ut.html
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/014338_7ba9a228_8668676.png "屏幕截图.png")
 
+原来《视觉SLAM十四讲》里面就是这么讲的！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！
+https://www.freesion.com/article/179091504/
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/014849_18ddd896_8668676.png "屏幕截图.png")
+
 
 似乎主要是用cv2.recoverPose这个函数实现的，看来真的可以用一些opencv函数快速实现
 https://blog.csdn.net/u011341856/article/details/104116263
