@@ -45,6 +45,10 @@ recoverPose是得到两幅图像之间的相对位姿，也就是旋转和平移
 https://mp.weixin.qq.com/s/oCYSd5pE_H_3zZYnWeUWZw
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/013501_6885312b_8668676.png "屏幕截图.png")
 
+看来这样是用opencv去计算两幅图像之间相对位姿的通用做法
+https://www.zhihu.com/question/33558601?sort=created
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/014109_e1791036_8668676.png "屏幕截图.png")
+
 
 似乎主要是用cv2.recoverPose这个函数实现的，看来真的可以用一些opencv函数快速实现
 https://blog.csdn.net/u011341856/article/details/104116263
