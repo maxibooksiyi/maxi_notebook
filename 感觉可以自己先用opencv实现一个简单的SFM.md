@@ -84,4 +84,4 @@ https://mp.weixin.qq.com/s/iMu_MCDW8LUE6qVbGXLBYA
 
 
 
-这么来看VSLAM可以分解为  opencv的多视图几何+ 非线性优化 。
+这么来看VSLAM可以分解为  opencv的多视图几何+ 非线性优化 。分解为传统的基础问题。
