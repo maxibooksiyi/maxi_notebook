@@ -30,6 +30,13 @@ https://github.com/avisingh599/mono-vo
 https://gitee.com/maxibooksiyi/monoVO-python
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/194932_d3c55a34_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/195002_ace01dc9_8668676.png "屏幕截图.png")
+readme里面说
+Search "cv2.findEssentialMat", "cv2.recoverPose" etc. in github, you'll find more python projects on slam / visual odometry / 3d reconstruction
+
+似乎主要是用cv2.recoverPose这个函数实现的，看来真的可以用一些opencv函数快速实现
+https://blog.csdn.net/u011341856/article/details/104116263
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/200656_bc71d6ec_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/200801_249cdd1e_8668676.png "屏幕截图.png")
 
 
 能自己写就比较灵活自如了，就像T265定点不用vision_to_mavros
