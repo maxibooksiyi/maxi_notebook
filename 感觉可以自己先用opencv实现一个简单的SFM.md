@@ -8,6 +8,9 @@ https://blog.csdn.net/m0_60720377/article/details/121356261
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/180842_4c958cb5_8668676.png "屏幕截图.png")
 
 
-还有对吧，有没有基础简单的基于opencv的双目SLAM呢，对吧。效果差点没有关系i，有个基础demo都可以，哪怕没后端优化。
+还有对吧，有没有基础简单的基于opencv的双目SLAM呢，对吧。效果差点没有关系i，有个基础demo都可以，哪怕没后端优化。我希望有个一两百行代码实现的这么一个
 https://download.csdn.net/download/weixin_42682754/27437205
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/180932_fff371aa_8668676.png "屏幕截图.png")
+
+https://blog.csdn.net/heyijia0327/article/details/61682150
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/181217_4072da48_8668676.png "屏幕截图.png")
