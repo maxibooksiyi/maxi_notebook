@@ -41,6 +41,10 @@ Search "cv2.findEssentialMat", "cv2.recoverPose" etc. in github, you'll find mor
 findEssentialMat可能是得到本质矩阵，作为recoverPose的输入参数。
 recoverPose是得到两幅图像之间的相对位姿，也就是旋转和平移矩阵。
 
+这里也看到基于本质矩阵来计算RT
+https://mp.weixin.qq.com/s/oCYSd5pE_H_3zZYnWeUWZw
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/013501_6885312b_8668676.png "屏幕截图.png")
+
 
 似乎主要是用cv2.recoverPose这个函数实现的，看来真的可以用一些opencv函数快速实现
 https://blog.csdn.net/u011341856/article/details/104116263
@@ -55,6 +59,11 @@ https://gitee.com/maxibooksiyi/ros_mono_vo
 
 
 能自己写就比较灵活自如了，就像T265定点不用vision_to_mavros
+
+
+这里也说vins-mono前端很多直接用的opencv函数
+https://mp.weixin.qq.com/s/iMu_MCDW8LUE6qVbGXLBYA
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/013600_584e6e6c_8668676.png "屏幕截图.png")
 
 《学习OpenCV3》
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/203812_e3234501_8668676.png "屏幕截图.png")
