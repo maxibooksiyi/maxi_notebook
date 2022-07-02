@@ -3,6 +3,9 @@ https://blog.csdn.net/weeeeeida/article/details/101758334
 https://www.bilibili.com/read/cv16626869
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/180605_f571c7f8_8668676.png "屏幕截图.png")
 
+vins初始化里面的SFM就是用的cv::solvePnP函数
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/214354_c13950ef_8668676.png "屏幕截图.png")
+
 自己用opencv实现简单的深度图
 https://blog.csdn.net/m0_60720377/article/details/121356261
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/180842_4c958cb5_8668676.png "屏幕截图.png")
@@ -45,6 +48,10 @@ https://blog.csdn.net/u011341856/article/details/104116263
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/200801_249cdd1e_8668676.png "屏幕截图.png")
 mono-vo里面也是的
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/211630_74c4eb66_8668676.png "屏幕截图.png")
+
+还真有ROS版本的mono-vo，那这样我可以比较方便用在真实摄像头上了
+https://gitee.com/maxibooksiyi/ros_mono_vo
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/213430_d740eca2_8668676.png "屏幕截图.png")
 
 
 能自己写就比较灵活自如了，就像T265定点不用vision_to_mavros
