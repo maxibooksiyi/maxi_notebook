@@ -43,6 +43,8 @@ recoverPose是得到两幅图像之间的相对位姿，也就是旋转和平移
 https://blog.csdn.net/u011341856/article/details/104116263
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/200656_bc71d6ec_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/200801_249cdd1e_8668676.png "屏幕截图.png")
+mono-vo里面也是的
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/211630_74c4eb66_8668676.png "屏幕截图.png")
 
 
 能自己写就比较灵活自如了，就像T265定点不用vision_to_mavros
