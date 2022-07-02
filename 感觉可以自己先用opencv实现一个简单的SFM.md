@@ -30,3 +30,6 @@ https://github.com/avisingh599/mono-vo
 https://gitee.com/maxibooksiyi/monoVO-python
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/194932_d3c55a34_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/195002_ace01dc9_8668676.png "屏幕截图.png")
+
+
+能自己写就比较灵活自如了，就像T265定点不用vision_to_mavros
