@@ -24,3 +24,8 @@ https://gitee.com/li_xi_yu/mono-vo/tree/master
 知道的人还不少，它的演示视频有人搬到B站上https://www.bilibili.com/video/BV13T4y1v7gw?spm_id_from=333.337.search-card.all.click
 https://github.com/avisingh599/mono-vo
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/193944_ef232347_8668676.png "屏幕截图.png")
+
+
+https://gitee.com/maxibooksiyi/monoVO-python
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/194932_d3c55a34_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0702/195002_ace01dc9_8668676.png "屏幕截图.png")
