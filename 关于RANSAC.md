@@ -1,0 +1,2 @@
+关于RANSAC，这个见过很多次了，还没有完全弄明白其含义
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/173034_d6318962_8668676.png "屏幕截图.png")
