@@ -4,6 +4,9 @@
 
 前端里的三种 2D-2D 2D-3D 3D-3D   里面的3D-3D就只有RGBD可以用了对吧。之前你的还没有很好理解为什么会有RGBDSLAM
 
+
+ORBSLAM也支持RGBD，佩服佩服。
+
 拍自《视觉SLAM十四讲》P199
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/211101_7c3a4f32_8668676.png "屏幕截图.png")
 
