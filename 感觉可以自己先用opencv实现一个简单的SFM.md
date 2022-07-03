@@ -97,3 +97,6 @@ https://gitee.com/maxibooksiyi/VINS-Mono-Learning/blob/master/feature_tracker/sr
 
 从这看，前端是建立的视觉的重投影误差约束还有IMU的约束，弄出这些给后端进行优化。
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/105311_d614a7b8_8668676.png "屏幕截图.png")
+
+我在vins-mono里面搜solvePnP函数
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/120556_51732dfb_8668676.png "屏幕截图.png")
