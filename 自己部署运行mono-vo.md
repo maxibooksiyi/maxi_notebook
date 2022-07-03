@@ -31,6 +31,7 @@ http://cn.voidcc.com/question/p-mjlgmjyi-bmt.html
 
 
 
+我干脆换了个仓库代码跑
 https://gitee.com/maxibooksiyi/ros_mono_vo-1
 编译出现过的两个报错，都依次解决了
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/195058_30bd0ebe_8668676.png "屏幕截图.png")
