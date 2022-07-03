@@ -1,4 +1,6 @@
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/211403_0f6c5e37_8668676.png "屏幕截图.png")
+最开始是从这里受到启发，想着自己基于opencv来弄，拍自盐粒的《SLAM中的几何与学习方法》
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/211425_b0c34d23_8668676.png "屏幕截图.png")
 
 
 
