@@ -103,4 +103,4 @@ https://gitee.com/maxibooksiyi/VINS-Mono-Learning/blob/master/feature_tracker/sr
 
 vins的前端似乎只跟踪了特征点，没有计算出位姿的
 
-我感觉做过3D视觉或者做过SFM的再来做SLAM会比较轻松
+我感觉做过3D视觉或者做过SFM的再来做SLAM会比较轻松，前端几乎是一样的。
