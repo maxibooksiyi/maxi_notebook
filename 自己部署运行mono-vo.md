@@ -11,6 +11,6 @@
 没跑起来似乎
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/185712_4ef1da62_8668676.png "屏幕截图.png")
 
-发现这个报错我是遇到过的，一般是opencv打开图片或者文件的路径不对。
+发现这个报错我是遇到过的，一般是opencv打开图片或者文件的路径不对。上次遇到好像是自己跑KCF的时候对吧。
 https://blog.csdn.net/jieyan_lu/article/details/67633417
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/190105_e535c615_8668676.png "屏幕截图.png")
