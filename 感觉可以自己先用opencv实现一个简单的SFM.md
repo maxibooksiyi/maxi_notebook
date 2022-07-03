@@ -126,3 +126,7 @@ https://hermit.blog.csdn.net/article/details/104469152?spm=1001.2101.3001.6661.1
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/160117_25984dfc_8668676.png "屏幕截图.png")
 
 现在明白为什么又有三角化又有pnp了，现在很多东西可以打通和理解了。明白了这些之后，你再去弄线特征，也才知道该怎么弄
+
+
+前端基本就可以理解为，直接基于图像确定各个图的位姿的。原理就是依靠多视图几何那套来的。
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/214421_6b5f891a_8668676.png "屏幕截图.png")
