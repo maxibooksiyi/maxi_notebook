@@ -32,6 +32,9 @@ http://cn.voidcc.com/question/p-mjlgmjyi-bmt.html
 
 
 https://gitee.com/maxibooksiyi/ros_mono_vo-1
+编译出现过的两个报错，都依次解决了
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/195058_30bd0ebe_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/195136_b194ea97_8668676.png "屏幕截图.png")
 
 http://wiki.ros.org/jade/Migration
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/194323_17715869_8668676.png "屏幕截图.png")
