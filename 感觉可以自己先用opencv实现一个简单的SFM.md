@@ -100,3 +100,5 @@ https://gitee.com/maxibooksiyi/VINS-Mono-Learning/blob/master/feature_tracker/sr
 
 我在vins-mono里面搜solvePnP函数
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/120556_51732dfb_8668676.png "屏幕截图.png")
+
+vins的前端似乎只跟踪了特征点，没有计算出位姿的
