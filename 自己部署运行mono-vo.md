@@ -44,3 +44,7 @@ http://wiki.ros.org/jade/Migration
 
 这个确实跑起来了，虽然效果一般。
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/194729_a0dab07c_8668676.png "屏幕截图.png")
+
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/200122_41884495_8668676.png "屏幕截图.png")
+
+总体而言效果欠佳，但是这么简短的代码跑成这样也可以了，目前至少有一个可以跑通的demo了，可以进一步改进优化。现在才能感受到vins-mono的牛逼了对吧。
