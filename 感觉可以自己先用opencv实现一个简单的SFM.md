@@ -104,3 +104,4 @@ https://gitee.com/maxibooksiyi/VINS-Mono-Learning/blob/master/feature_tracker/sr
 vins的前端似乎只跟踪了特征点，没有计算出位姿的
 
 我感觉做过3D视觉或者做过SFM的再来做SLAM会比较轻松，前端几乎是一样的。
+而且你发现3D视觉重建也是有BA的，是不是可以认为SLAM是从3D视觉重建里面发展出来的。体系也是继承而来。
