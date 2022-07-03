@@ -129,4 +129,5 @@ https://hermit.blog.csdn.net/article/details/104469152?spm=1001.2101.3001.6661.1
 
 
 前端基本就可以理解为，直接基于图像确定各个图的位姿的。原理就是依靠多视图几何那套来的。
+下面拍自《视觉SLAM十四讲》P354
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/214421_6b5f891a_8668676.png "屏幕截图.png")
