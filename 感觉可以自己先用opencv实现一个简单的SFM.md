@@ -115,4 +115,4 @@ vins-mono后面每帧图像进来后，计算位姿应该是在三角化这里
 https://blog.csdn.net/potxxx/article/details/86760267
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/152822_59616a0b_8668676.png "屏幕截图.png")
 
-现在明白为什么又有三角化又有pnp了
+现在明白为什么又有三角化又有pnp了，现在很多东西可以打通和理解了。
