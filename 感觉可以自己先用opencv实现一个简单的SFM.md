@@ -101,7 +101,7 @@ https://gitee.com/maxibooksiyi/VINS-Mono-Learning/blob/master/feature_tracker/sr
 我在vins-mono里面搜solvePnP函数
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/120556_51732dfb_8668676.png "屏幕截图.png")
 
-vins的前端似乎只跟踪了特征点，没有计算出位姿的
+vins的前端似乎只跟踪了特征点，没有计算出位姿的（看崔华坤的pdf还有vins-mono代码解析课程）
 
 我感觉做过3D视觉或者做过SFM的再来做SLAM会比较轻松，前端几乎是一样的。
 而且你发现3D视觉重建也是有BA的，是不是可以认为SLAM是从3D视觉重建里面发展出来的。体系也是继承而来。
@@ -114,3 +114,5 @@ vins-mono后面每帧图像进来后，计算位姿应该是在三角化这里
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/152531_9d020cbe_8668676.png "屏幕截图.png")
 https://blog.csdn.net/potxxx/article/details/86760267
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/152822_59616a0b_8668676.png "屏幕截图.png")
+
+现在明白为什么又有三角化又有pnp了
