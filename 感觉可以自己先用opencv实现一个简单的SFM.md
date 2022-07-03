@@ -93,3 +93,7 @@ vins-mono前端用的特征点的光流跟踪，应该也是用的opencv的API
 似乎vins前端就做了个光流跟踪特征点？都没有计算两帧图像之间的相对位姿？
 https://gitee.com/maxibooksiyi/VINS-Mono-Learning/blob/master/feature_tracker/src/feature_tracker.cpp
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/103919_1ef07350_8668676.png "屏幕截图.png")
+
+
+从这看，前端是建立的视觉的重投影误差约束还有IMU的约束，弄出这些给后端进行优化。
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/105311_d614a7b8_8668676.png "屏幕截图.png")
