@@ -117,4 +117,4 @@ https://blog.csdn.net/potxxx/article/details/86760267
 https://hermit.blog.csdn.net/article/details/104469152?spm=1001.2101.3001.6661.1&utm_medium=distribute.pc_relevant_t0.none-task-blog-2%7Edefault%7ECTRLIST%7Edefault-1-104469152-blog-86760267.pc_relevant_aa&depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-2%7Edefault%7ECTRLIST%7Edefault-1-104469152-blog-86760267.pc_relevant_aa&utm_relevant_index=1
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/160117_25984dfc_8668676.png "屏幕截图.png")
 
-现在明白为什么又有三角化又有pnp了，现在很多东西可以打通和理解了。
+现在明白为什么又有三角化又有pnp了，现在很多东西可以打通和理解了。明白了这些之后，你再去弄线特征，也才知道该怎么弄
