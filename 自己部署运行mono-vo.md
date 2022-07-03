@@ -28,3 +28,11 @@ http://cn.voidcc.com/question/p-mjlgmjyi-bmt.html
 
 注释掉窗口显示的那两句之后出现这样的报错
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/192801_d4fc0901_8668676.png "屏幕截图.png")
+
+
+
+https://gitee.com/maxibooksiyi/ros_mono_vo-1
+
+http://wiki.ros.org/jade/Migration
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/194323_17715869_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/194257_4968764d_8668676.png "屏幕截图.png")
