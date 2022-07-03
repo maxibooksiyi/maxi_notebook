@@ -96,7 +96,7 @@ https://mp.weixin.qq.com/s/iMu_MCDW8LUE6qVbGXLBYA
 vins-mono前端用的特征点的光流跟踪，应该也是用的opencv的API
 
 
-似乎vins前端就做了个光流跟踪特征点？都没有计算两帧图像之间的相对位姿？
+似乎vins前端就做了个光流跟踪特征点？都没有计算两帧图像之间的相对位姿？（不，后来看是有的！前端好歹是里程计啊）
 https://gitee.com/maxibooksiyi/VINS-Mono-Learning/blob/master/feature_tracker/src/feature_tracker.cpp
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/103919_1ef07350_8668676.png "屏幕截图.png")
 
