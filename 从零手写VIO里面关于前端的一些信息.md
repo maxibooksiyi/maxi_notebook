@@ -1,0 +1,10 @@
+从零手写VIO里面关于前端的一些信息
+
+可以看出前端肯定是要估计相机位姿的，而且初始化完了就是跟踪，还要提取关键帧送到后端去优化。
+
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0706/233449_701cd8c6_8668676.png "屏幕截图.png")
+
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0706/233458_157af2f4_8668676.png "屏幕截图.png")
+
+
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0706/233436_c1a45eda_8668676.png "屏幕截图.png")
