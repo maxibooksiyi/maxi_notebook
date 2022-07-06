@@ -14,3 +14,7 @@
 
 这里说根据光流结果计算图像位姿？
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0706/233754_b8d68216_8668676.png "屏幕截图.png")
+
+
+从这看光流跟踪的特征点，最后开始靠对极几何 pnp 或者ICP来估计相机位姿了
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0706/234321_484f5f1d_8668676.png "屏幕截图.png")
