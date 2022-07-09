@@ -29,3 +29,6 @@
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0709/121246_d9711478_8668676.png "屏幕截图.png")
 这里也说了一个良好的初始值对优化问题十分重要！！！！！！！！前端就是通过ICP PNP之类的算法给后端提供优化初始值的！！！！！
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0709/172121_ef26de4a_8668676.png "屏幕截图.png")
+
+这里也说了做后端BA的话，这些值是已知的。
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0709/220455_68644203_8668676.png "屏幕截图.png")
