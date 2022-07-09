@@ -13,5 +13,5 @@ https://blog.csdn.net/weixin_40107913/article/details/110952625
 
 拍自《计算机视觉中的多视图几何》P225
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0709/111933_8b75a63d_8668676.png "屏幕截图.png")
-
+拍自《计算机视觉中的多视图几何》P311
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0709/150942_82597f70_8668676.png "屏幕截图.png")
