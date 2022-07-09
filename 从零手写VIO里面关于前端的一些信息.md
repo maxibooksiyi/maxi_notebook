@@ -20,3 +20,6 @@
 
 从这看光流跟踪的特征点，最后开始靠对极几何 pnp 或者ICP来估计相机位姿了
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0706/234321_484f5f1d_8668676.png "屏幕截图.png")
+
+从零手写VIO课程视频这里说  这里说完成初始化后，再来一帧图像是pnp
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0709/110714_5b591d94_8668676.png "屏幕截图.png")
