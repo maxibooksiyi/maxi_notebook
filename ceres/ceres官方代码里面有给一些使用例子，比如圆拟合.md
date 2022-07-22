@@ -9,3 +9,11 @@ https://github.com/ceres-solver/ceres-solver/tree/master/examples
 example里面还有一个专门的SLAM文件夹
 https://github.com/ceres-solver/ceres-solver/tree/master/examples/slam
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0722/182709_9ab95cf4_8668676.png "屏幕截图.png")
+
+
+微信公众号上搜到的一些ceres的例子原来都是官方文档里面的
+http://ceres-solver.org/nnls_tutorial.html
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0722/221821_6ee45d48_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0722/221727_00f720bd_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0722/221832_e5c8c5db_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0722/221839_82604cfb_8668676.png "屏幕截图.png")
