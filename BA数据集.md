@@ -5,3 +5,6 @@ BAL（Bundle Adjustment in large）数据集（http://grail.cs.washington.edu/pr
 本题不提供代码框架，请独⽴完成。提⽰：
 1. 注意 BAL 的投影模型⽐教材中介绍的多了个负号；
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0723/073021_2d913592_8668676.png "屏幕截图.png")
+
+看来是有数据集自己用来练手跑BA的
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0723/074315_e5459863_8668676.png "屏幕截图.png")
