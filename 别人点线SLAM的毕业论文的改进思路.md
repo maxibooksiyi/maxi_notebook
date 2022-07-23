@@ -10,3 +10,8 @@
 
 用不同的线特征提取算法EDLine，给出的不同的IMU预积分方法。
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/064601_8728dd40_8668676.png "屏幕截图.png")
+
+这个前端改进了LSD，后端改变了优化算法。这个思路和我之前想的很匹配啊。
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/065600_b62b109e_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/065650_5b973642_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/065747_b8538989_8668676.png "屏幕截图.png")
