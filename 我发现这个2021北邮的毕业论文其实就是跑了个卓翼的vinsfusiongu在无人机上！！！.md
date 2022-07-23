@@ -5,3 +5,6 @@
 
 很多可能就是搭起一个系统验证平台？
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/061604_b6c0bb58_8668676.png "屏幕截图.png")
+
+而且和其他算法进行对比的时候可以自己任意选一个算法，那也就意味着我可以不选最好的啊
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/061825_4c1cad76_8668676.png "屏幕截图.png")
