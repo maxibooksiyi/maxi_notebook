@@ -2,3 +2,6 @@
 看来是可以单纯做出一个东西的？没有什么创新性？好像徐老师说也是可以的？
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/060527_eead985a_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/060655_b09da177_8668676.png "屏幕截图.png")
+
+很多可能就是搭起一个系统验证平台？
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/061604_b6c0bb58_8668676.png "屏幕截图.png")
