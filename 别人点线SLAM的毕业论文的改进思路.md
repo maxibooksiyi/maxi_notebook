@@ -18,3 +18,7 @@
 
 对LSD进行改进
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/065859_9122dbbe_8668676.png "屏幕截图.png")
+
+
+这篇说线检测的时候说到LSD和EDlines，是否主要就是这两种线检测算法。
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/070207_57625dab_8668676.png "屏幕截图.png")
