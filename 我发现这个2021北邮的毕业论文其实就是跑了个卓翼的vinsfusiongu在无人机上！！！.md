@@ -14,3 +14,6 @@
 
 这篇感觉也是比较水的
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/065045_07a05dcc_8668676.png "屏幕截图.png")
+
+这也属于一篇比较水的点线特征的毕业论文
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/065351_304f956c_8668676.png "屏幕截图.png")
