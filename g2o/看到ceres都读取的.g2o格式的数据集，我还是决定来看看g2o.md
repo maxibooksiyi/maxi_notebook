@@ -19,3 +19,8 @@ https://blog.csdn.net/YuYunTan/article/details/85303050
 第六章
 P192 pnp的时候用BA
 P359 最后自己写个SLAM
+
+
+高翔最后那个自己写的SLAM 误差和雅可比写在了这里
+https://gitee.com/maxibooksiyi/slambook2/blob/master/ch13/include/myslam/g2o_types.h
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/192019_0fa3987e_8668676.png "屏幕截图.png")
