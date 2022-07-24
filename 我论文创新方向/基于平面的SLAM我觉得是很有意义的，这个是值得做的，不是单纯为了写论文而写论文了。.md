@@ -6,3 +6,5 @@ https://blog.csdn.net/weixin_39774556/article/details/112456241?spm=1001.2101.30
 
 
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/094800_1071e7f8_8668676.png "屏幕截图.png")
+
+按理来说激光SLAM这方面应该很完善了呀。面的话确实，不用深度图，面上特征点很少，你很难去提取。
