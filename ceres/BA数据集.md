@@ -8,3 +8,7 @@ BAL（Bundle Adjustment in large）数据集（http://grail.cs.washington.edu/pr
 
 看来是有数据集自己用来练手跑BA的
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0723/074315_e5459863_8668676.png "屏幕截图.png")
+
+ceres官方文档里面给的BA的代码示例用的也是BAL数据集
+http://ceres-solver.org/nnls_tutorial.html#bundle-adjustment
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/143554_a1daf441_8668676.png "屏幕截图.png")
