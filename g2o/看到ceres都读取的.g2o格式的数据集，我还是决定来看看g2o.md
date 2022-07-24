@@ -31,3 +31,7 @@ https://gitee.com/maxibooksiyi/slambook2/blob/master/ch13/include/myslam/g2o_typ
 
 我真的亲手推了下这里的雅可比，是对得上的。看来当初考研的东西还在。
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/201452_5829eb82_8668676.png "屏幕截图.png")
+
+这里的雅可比计算我也大体对了下，现在再叫你去看vins里面的雅可比推导你也应该有思路有感觉得多了对吧。是可以很严谨地去验证推导出来的。
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/222619_e12a04fa_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/222658_f19521e6_8668676.png "屏幕截图.png")
