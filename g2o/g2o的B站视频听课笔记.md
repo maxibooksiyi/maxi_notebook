@@ -10,3 +10,4 @@
 这里也是说边是误差，怪不得不专门写什么残差项啊，原来在写边的时候就确定好了？
 拍自《视觉SLAM十四讲》P141
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/174420_35db9202_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/174824_67bc3b8d_8668676.png "屏幕截图.png")
