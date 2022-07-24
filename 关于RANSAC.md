@@ -1,5 +1,7 @@
 关于RANSAC，这个见过很多次了，还没有完全弄明白其含义
+没想到ransac都可以和最小二乘相提并论了。
 拍自《视觉SLAM十四讲》P177
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/220759_cf4b0c24_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0703/173034_d6318962_8668676.png "屏幕截图.png")
 
 
