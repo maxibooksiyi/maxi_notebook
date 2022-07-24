@@ -9,3 +9,6 @@ https://gitee.com/maxibooksiyi/g2o/tree/master/g2o/examples
 g2o里面也是要设定的误差函数
 https://blog.csdn.net/YuYunTan/article/details/85303050
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/122114_65d185fd_8668676.png "屏幕截图.png")
+
+
+《视觉SLAM十四讲》里面 g2o在第六讲讲的。
