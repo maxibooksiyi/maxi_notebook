@@ -27,3 +27,7 @@ https://gitee.com/maxibooksiyi/slambook2/blob/master/ch13/include/myslam/g2o_typ
 
 
 由此可以看到，不管是ceres还是g2o，都需要写误差函数，雅可比，虽然雅可比也可以不写。
+
+
+我真的亲手推了下这里的雅可比，是对得上的。看来当初考研的东西还在。
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/201452_5829eb82_8668676.png "屏幕截图.png")
