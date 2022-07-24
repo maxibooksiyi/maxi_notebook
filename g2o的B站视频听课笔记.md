@@ -1,3 +1,5 @@
 
 边就是误差
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/162955_e3b98e21_8668676.png "屏幕截图.png")
+这有个计算误差的函数
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/163117_4840f57e_8668676.png "屏幕截图.png")
