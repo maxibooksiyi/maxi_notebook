@@ -24,3 +24,6 @@ P359 最后自己写个SLAM
 高翔最后那个自己写的SLAM 误差和雅可比写在了这里
 https://gitee.com/maxibooksiyi/slambook2/blob/master/ch13/include/myslam/g2o_types.h
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/192019_0fa3987e_8668676.png "屏幕截图.png")
+
+
+由此可以看到，不管是ceres还是g2o，都需要写误差函数，雅可比，虽然雅可比也可以不写。
