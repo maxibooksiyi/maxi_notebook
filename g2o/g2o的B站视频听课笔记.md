@@ -1,4 +1,6 @@
 
+https://www.bilibili.com/video/BV1XS4y1h7DN/?spm_id_from=333.788&vd_source=7485d91e473ff9c14cdf7554a8a9b6d1
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/223057_fe1d5405_8668676.png "屏幕截图.png")
 边就是误差
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/162955_e3b98e21_8668676.png "屏幕截图.png")
 这有个计算误差的函数
