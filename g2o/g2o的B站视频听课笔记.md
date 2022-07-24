@@ -4,3 +4,5 @@
 这有个计算误差的函数
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/163117_4840f57e_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/164222_a90a4d95_8668676.png "屏幕截图.png")
+设置初值
+![](https://images.gitee.com/uploads/images/2022/0724/172228_a1bc99fe_8668676.png "屏幕截图.png")
