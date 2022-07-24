@@ -1,0 +1,2 @@
+g2o的使用可能关键就这三句，添加顶点，添加边，然后优化
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0724/140836_90dcc61b_8668676.png "屏幕截图.png")
