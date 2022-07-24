@@ -12,3 +12,10 @@ https://blog.csdn.net/YuYunTan/article/details/85303050
 
 
 《视觉SLAM十四讲》里面 g2o在第六讲讲的。
+
+
+
+《视觉SLAM十四讲》里面用到g2o的几处地方
+第六章
+P192 pnp的时候用BA
+P359 最后自己写个SLAM
