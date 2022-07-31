@@ -21,3 +21,8 @@ ceres里面有dogleg要么换成这个试试？
 看来有必要把ceres玩得很烂。
 
 或者换个核函数，也是可以的对吧。
+
+
+g2o的话是可以在这里选择
+拍自《视觉SLAM十四讲》P145
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0731/141910_21606288_8668676.png "屏幕截图.png")
