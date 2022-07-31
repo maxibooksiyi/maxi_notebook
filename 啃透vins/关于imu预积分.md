@@ -20,3 +20,6 @@ https://blog.csdn.net/walking_roll/article/details/119517861
 
 
 计算误差传递是为了计算IMU残差项对应的信息矩阵也就是协方差。也就相当于权重。
+
+
+IMU的残差到底指什么跟什么的差？
