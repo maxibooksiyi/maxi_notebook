@@ -25,3 +25,8 @@ https://blog.csdn.net/walking_roll/article/details/119517861
 IMU的残差到底指什么跟什么的差？
 https://blog.csdn.net/weixin_39578197/article/details/110712642?spm=1001.2101.3001.6650.9&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7Edefault-9-110712642-blog-119517861.pc_relevant_aa&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7Edefault-9-110712642-blog-119517861.pc_relevant_aa&utm_relevant_index=12
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0731/222508_1c13d254_8668676.png "屏幕截图.png")
+
+
+
+这个课里面说是通过这个等式构建的残差项，就是左边减右边，但是我不明白。
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0731/234332_4356ffd1_8668676.png "屏幕截图.png")
