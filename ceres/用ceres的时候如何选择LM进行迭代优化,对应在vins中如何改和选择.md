@@ -17,3 +17,7 @@ https://blog.csdn.net/qq_35590091/article/details/94628887
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0731/135858_bd561a26_8668676.png "屏幕截图.png")
 
 ceres里面有dogleg要么换成这个试试？
+
+看来有必要把ceres玩得很烂。
+
+或者换个核函数，也是可以的对吧。
