@@ -1,0 +1,3 @@
+有个北航博士写了IMU预积分总结和公式推导，也说到了IMU预积分是早就有了的，并不是单纯vins这里才有的。
+https://download.csdn.net/download/qq_25458977/11971170?spm=1001.2101.3001.6661.1&utm_medium=distribute.pc_relevant_t0.none-task-download-2%7Edefault%7ECTRLIST%7EFeaturesSort-1-11971170-blog-107160016.pc_relevant_multi_platform_whitelistv1_exp2&depth_1-utm_source=distribute.pc_relevant_t0.none-task-download-2%7Edefault%7ECTRLIST%7EFeaturesSort-1-11971170-blog-107160016.pc_relevant_multi_platform_whitelistv1_exp2&utm_relevant_index=1
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0731/223431_14915054_8668676.png "屏幕截图.png")
