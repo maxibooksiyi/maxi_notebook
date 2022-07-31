@@ -26,3 +26,8 @@ ceres里面有dogleg要么换成这个试试？
 g2o的话是可以在这里选择
 拍自《视觉SLAM十四讲》P145
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0731/141910_21606288_8668676.png "屏幕截图.png")
+
+
+ceres里面option选择的配置可以看这里，应该是可以在这里选择对应的方法
+http://ceres-solver.org/nnls_solving.html#solver-options
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0731/142218_01ee3f7c_8668676.png "屏幕截图.png")
