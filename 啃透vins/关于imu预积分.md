@@ -63,3 +63,6 @@ https://zhuanlan.zhihu.com/p/148229464
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0805/012124_9439c14c_8668676.png "屏幕截图.png")
 
 估计值-测量值=误差嘛，现在预积分量作为测量值，估计值是哪里来的。
+
+https://blog.csdn.net/hltt3838/article/details/109443231
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0805/012454_02ab700b_8668676.png "屏幕截图.png")
