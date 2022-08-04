@@ -57,7 +57,7 @@ https://zhuanlan.zhihu.com/p/438525032
 https://zhuanlan.zhihu.com/p/148229464
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0805/010717_d3cb92fa_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0805/010741_9a4f2c48_8668676.png "屏幕截图.png")
-确实真的就是左边减右边得到上面那个。
+确实真的就是左边减右边得到上面那个。这么相减感觉有些不对劲啊，不应该是0么？还是说后期会优化那个位姿，导致会变，变了之后就和之前不一样了，就有偏差了。
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0805/011323_7db74702_8668676.png "屏幕截图.png")
 
 估计值-测量值=误差嘛，现在预积分量作为测量值，估计值是哪里来的。
