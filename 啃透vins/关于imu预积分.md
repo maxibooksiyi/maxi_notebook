@@ -42,3 +42,7 @@ https://zhuanlan.zhihu.com/p/148229464
 
 
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0804/235457_4c52f48c_8668676.png "屏幕截图.png")
+
+这里有谈到预积分量和bias的变化量
+https://blog.csdn.net/shyjhyp11/article/details/115403769
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0804/235702_50d9563a_8668676.png "屏幕截图.png")
