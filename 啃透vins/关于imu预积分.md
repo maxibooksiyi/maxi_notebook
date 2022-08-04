@@ -52,3 +52,8 @@ https://zhuanlan.zhihu.com/p/438525032
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0805/004254_c6f0d81e_8668676.png "屏幕截图.png")
 
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0805/004520_0108a955_8668676.png "屏幕截图.png")
+
+对比这两块可以找到些苗头，到底谁减谁。
+https://zhuanlan.zhihu.com/p/148229464
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0805/010717_d3cb92fa_8668676.png "屏幕截图.png")
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0805/010741_9a4f2c48_8668676.png "屏幕截图.png")
