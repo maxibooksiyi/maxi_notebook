@@ -46,3 +46,7 @@ https://zhuanlan.zhihu.com/p/148229464
 这里有谈到预积分量和bias的变化量
 https://blog.csdn.net/shyjhyp11/article/details/115403769
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0804/235702_50d9563a_8668676.png "屏幕截图.png")
+
+IMU的bias似乎也是要去优化的变量
+https://zhuanlan.zhihu.com/p/438525032
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0805/004254_c6f0d81e_8668676.png "屏幕截图.png")
