@@ -30,3 +30,9 @@ https://blog.csdn.net/weixin_39578197/article/details/110712642?spm=1001.2101.30
 
 这个课里面说是通过这个等式构建的残差项，就是左边减右边，但是我不明白。
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0731/234332_4356ffd1_8668676.png "屏幕截图.png")
+
+
+还有没有看明白这个IMU残差到底是怎么减出来的。
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0804/234333_47d280a4_8668676.png "屏幕截图.png")
+https://blog.csdn.net/xiaoma_bk/article/details/124629199
+![输入图片说明](https://images.gitee.com/uploads/images/2022/0804/234402_76daa418_8668676.png "屏幕截图.png")
