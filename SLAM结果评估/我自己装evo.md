@@ -27,3 +27,8 @@ https://blog.csdn.net/qq_38364548/article/details/123669506?spm=1001.2101.3001.6
 ![输入图片说明](https://foruda.gitee.com/images/1659879498415163200/屏幕截图.png "屏幕截图.png")
 也是博文这里有说
 ![输入图片说明](https://foruda.gitee.com/images/1659879576340494577/屏幕截图.png "屏幕截图.png")
+
+跑了下euroc数据集
+![输入图片说明](https://foruda.gitee.com/images/1659880090120508668/屏幕截图.png "屏幕截图.png")
+跑完data文件夹下多了个result.csv
+![输入图片说明](https://foruda.gitee.com/images/1659880104398608170/屏幕截图.png "屏幕截图.png")
