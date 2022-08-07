@@ -67,5 +67,5 @@ evo_ape euroc data.csv result.csv -va --plot
 ![输入图片说明](https://foruda.gitee.com/images/1659886129657789779/屏幕截图.png "屏幕截图.png")
 
 
-sdsssss
+  需要注意的地方，注意一个数据集是两个文件，一个bag包，一个zip文件，真值(groundtruth)的data.csv在zip文件里面。
 ![](https://foruda.gitee.com/images/1659886532137435302/屏幕截图.png "屏幕截图.png")
