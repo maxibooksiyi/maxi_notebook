@@ -22,3 +22,6 @@ https://blog.csdn.net/qq_38364548/article/details/123669506?spm=1001.2101.3001.6
 ![输入图片说明](https://foruda.gitee.com/images/1659879423355013392/屏幕截图.png "屏幕截图.png")
 ![输入图片说明](https://foruda.gitee.com/images/1659879376345108269/屏幕截图.png "屏幕截图.png")
 ![输入图片说明](https://foruda.gitee.com/images/1659879319368887262/屏幕截图.png "屏幕截图.png")
+
+并在这里手动新建了一个data文件夹，data文件夹下面没有再新建文件了
+![输入图片说明](https://foruda.gitee.com/images/1659879498415163200/屏幕截图.png "屏幕截图.png")
