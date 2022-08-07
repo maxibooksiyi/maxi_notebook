@@ -49,9 +49,12 @@ data.csv在这里
 evo_ape tum data.tum result.csv -va --plot
 ![输入图片说明](https://foruda.gitee.com/images/1659880884275864013/屏幕截图.png "屏幕截图.png")
 
-我发现了，我下的data.csv不是我跑的那个数据集的。
+我发现了，我下的data.csv不是我跑的那个数据集的。但是后来发现我的那个数据集里面没有真值的data.csv
 
 ![输入图片说明](https://foruda.gitee.com/images/1659881631885388603/屏幕截图.png "屏幕截图.png")
 
+所以我还是换成MH_01_easy.bag这个数据集，用这个里面提供的真值的data.csv，转为data.tum,再配合vinsfusion生成的result.csv，就可以得到结果了！！！！！！
 现在跑出来了！！！！！！！
+![输入图片说明](https://foruda.gitee.com/images/1659886041922305653/屏幕截图.png "屏幕截图.png")
+![输入图片说明](https://foruda.gitee.com/images/1659886000480188329/屏幕截图.png "屏幕截图.png")
 ![输入图片说明](https://foruda.gitee.com/images/1659885900905915275/屏幕截图.png "屏幕截图.png")
