@@ -10,3 +10,8 @@
 这个也是均方根误差
 ![输入图片说明](https://foruda.gitee.com/images/1659859526852714589/屏幕截图.png "屏幕截图.png")
 ![输入图片说明](https://foruda.gitee.com/images/1659859537992182074/屏幕截图.png "屏幕截图.png")
+
+
+这里可以看到绝对轨迹误差和相对轨迹误差里面包含了均方根误差
+https://blog.csdn.net/weixin_44034287/article/details/119618386
+![输入图片说明](https://foruda.gitee.com/images/1659859691349058860/屏幕截图.png "屏幕截图.png")
