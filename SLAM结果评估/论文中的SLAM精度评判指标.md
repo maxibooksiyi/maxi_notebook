@@ -18,7 +18,7 @@ https://blog.csdn.net/weixin_44034287/article/details/119618386
 
 
 
-
+可以看到他们不光跑一个数据集，还跑多个数据集。
 ![输入图片说明](https://foruda.gitee.com/images/1659861061455905809/屏幕截图.png "屏幕截图.png")
 ![输入图片说明](https://foruda.gitee.com/images/1659861076224032576/屏幕截图.png "屏幕截图.png")
 ![输入图片说明](https://foruda.gitee.com/images/1659861101815917812/屏幕截图.png "屏幕截图.png")
