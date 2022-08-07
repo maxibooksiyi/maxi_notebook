@@ -58,7 +58,7 @@ evo_ape tum data.tum result.csv -va --plot
 ![输入图片说明](https://foruda.gitee.com/images/1659881631885388603/屏幕截图.png "屏幕截图.png")
 
 所以我还是换成MH_01_easy.bag这个数据集，用这个里面提供的真值的data.csv，转为data.tum,再配合vinsfusion生成的result.csv，就可以得到结果了！！！！！！
-还有注意第二个命令里面第二个单次写euroc是因为我们用的euroc数据集，别别人的命令里面是tum就无脑复制过来了,写tum是对应tum数据集。
+还有注意第二个命令里面第二个单次写euroc是因为我这里用的euroc数据集，别别人的命令里面是tum就无脑复制过来了,写tum是对应tum数据集。
 现在跑出来了！！！！！！！
 
 ```
