@@ -50,3 +50,5 @@ evo_ape tum data.tum result.csv -va --plot
 ![输入图片说明](https://foruda.gitee.com/images/1659880884275864013/屏幕截图.png "屏幕截图.png")
 
 我发现了，我下的data.csv不是我跑的那个数据集的。
+
+![输入图片说明](https://foruda.gitee.com/images/1659881631885388603/屏幕截图.png "屏幕截图.png")
