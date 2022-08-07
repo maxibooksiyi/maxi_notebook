@@ -28,6 +28,10 @@ https://blog.csdn.net/qq_38364548/article/details/123669506?spm=1001.2101.3001.6
 也是博文这里有说
 ![输入图片说明](https://foruda.gitee.com/images/1659879576340494577/屏幕截图.png "屏幕截图.png")
 
+这么修改后的vins代码我上传到了gitee上，就是在vins-fusion里面新建了一个for_evo分支
+https://gitee.com/maxibooksiyi/VINS-Fusion/tree/for_evo/
+
+
 跑了下euroc数据集
 
 ```
