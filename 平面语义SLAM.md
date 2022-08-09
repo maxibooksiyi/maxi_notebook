@@ -10,3 +10,7 @@ https://zhuanlan.zhihu.com/p/142733166
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1660057431323739524/屏幕截图.png "屏幕截图.png")
+
+
+在盐粒的书里面，确实是可以通过深度学习的方法来进行点线面特征的提取。
+![输入图片说明](https://foruda.gitee.com/images/1660057710284804154/屏幕截图.png "屏幕截图.png")
