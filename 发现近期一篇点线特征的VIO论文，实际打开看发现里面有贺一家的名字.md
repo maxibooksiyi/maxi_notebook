@@ -42,3 +42,7 @@ https://github.com/why-freedom/PLSL_SLAM
 武汉大学的那个人的github是这个
 https://github.com/xubogithub/Structural-and-Non-structural-line
 ![输入图片说明](https://foruda.gitee.com/images/1660449268359027010/屏幕截图.png "屏幕截图.png")
+
+
+确实它这里的PLS-VIO的PLS是这个意思，和那个双目点线vinsfusion的PLS-VIO不是一个东西。
+![输入图片说明](https://foruda.gitee.com/images/1660451577283300860/屏幕截图.png "屏幕截图.png")
