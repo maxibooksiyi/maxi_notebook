@@ -28,3 +28,6 @@ https://arxiv.org/abs/2105.04064v1
 ![输入图片说明](https://foruda.gitee.com/images/1660447444327893884/屏幕截图.png "屏幕截图.png")
 
 ![输入图片说明](https://foruda.gitee.com/images/1660447478607859939/屏幕截图.png "屏幕截图.png")
+
+确实和PLS-VIO是一个人，xu bo，之前本科的时候应该是在深圳大学，现在可能在武汉大学读研！！！！！！！！！！！！！这样关系就理清楚了！！！！！！！！！！！！！！！！！！
+![输入图片说明](https://foruda.gitee.com/images/1660448395813893166/屏幕截图.png "屏幕截图.png")
