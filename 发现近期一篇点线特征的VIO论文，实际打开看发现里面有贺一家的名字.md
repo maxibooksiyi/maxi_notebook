@@ -5,3 +5,11 @@ https://arxiv.org/abs/2105.04064v1
 ![输入图片说明](https://foruda.gitee.com/images/1660399254718576227/屏幕截图.png "屏幕截图.png")
 
 ![输入图片说明](https://foruda.gitee.com/images/1660399369777905576/屏幕截图.png "屏幕截图.png")
+
+
+
+这里就讲到了结构化线条和非结构化线条
+
+
+结构化线条对应曼哈顿世界
+
