@@ -31,3 +31,6 @@ https://arxiv.org/abs/2105.04064v1
 
 确实和PLS-VIO是一个人，xu bo，之前本科的时候应该是在深圳大学，现在可能在武汉大学读研！！！！！！！！！！！！！这样关系就理清楚了！！！！！！！！！！！！！！！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1660448395813893166/屏幕截图.png "屏幕截图.png")
+
+
+不对啊，似乎这个看到了PLS-VIO和之前看到的PLS-VIO不是一个东西，之前PLS-VIO，是说基于双目的点线vinsfusion，这里的似乎是结合结构线的单目vins-mono。
