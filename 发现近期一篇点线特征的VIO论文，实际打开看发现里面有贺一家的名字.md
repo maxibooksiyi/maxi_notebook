@@ -13,3 +13,6 @@ https://arxiv.org/abs/2105.04064v1
 
 结构化线条对应曼哈顿世界
 
+
+结构化线条灭点
+![输入图片说明](https://foruda.gitee.com/images/1660441986596830529/屏幕截图.png "屏幕截图.png")
