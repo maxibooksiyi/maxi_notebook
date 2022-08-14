@@ -33,7 +33,7 @@ https://arxiv.org/abs/2105.04064v1
 ![输入图片说明](https://foruda.gitee.com/images/1660448395813893166/屏幕截图.png "屏幕截图.png")
 
 
-不对啊，似乎这个看到了PLS-VIO和之前看到的PLS-VIO不是一个东西，之前PLS-VIO，是说基于双目的点线vinsfusion，这里的似乎是结合结构线的单目vins-mono。
+不对啊，似乎这个看到了PLS-VIO和之前看到的PLS-VIO不是一个东西，之前PLS-VIO，是说基于双目的点线vinsfusion，这里的似乎是结合结构线的单目vins-mono。两个都叫PLS-VIO，但是S的含义不同，一个只双目，一个指结构，应该是这样。
 
 
 深圳大学的那个人的github是这个
