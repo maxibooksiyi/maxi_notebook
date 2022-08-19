@@ -8,3 +8,7 @@ https://course.zhidx.com/c/N2U1OTcyMzg4NTM2ZDg1Mjg1MTM=
 需要手机微信登录，还是可以看的
 https://apposcmf8kb5033.pc.xiaoe-tech.com/live_pc/l_62cd3d9ae4b050af239ae80f
 ![输入图片说明](https://foruda.gitee.com/images/1660924632856695909/屏幕截图.png "屏幕截图.png")
+
+李言侧重于室内SLAM，室内SLAM和通用SLAM还是有些区别的。
+
+![输入图片说明](https://foruda.gitee.com/images/1660924990038159134/屏幕截图.png "屏幕截图.png")
