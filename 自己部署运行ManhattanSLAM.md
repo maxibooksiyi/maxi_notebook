@@ -13,3 +13,7 @@ chmod +x build.sh
 ```
 出现找不到 tinyply ，意料之中，之前看别人博客也是有这个问题
 ![输入图片说明](https://foruda.gitee.com/images/1660965939705971463/屏幕截图.png "屏幕截图.png")
+
+![输入图片说明](https://foruda.gitee.com/images/1660966604798702719/屏幕截图.png "屏幕截图.png")
+https://github.com/ddiakopoulos/tinyply
+![输入图片说明](https://foruda.gitee.com/images/1660966648525776080/屏幕截图.png "屏幕截图.png")
