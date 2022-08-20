@@ -42,3 +42,9 @@ sudo make install
 ![输入图片说明](https://foruda.gitee.com/images/1660966918345339347/屏幕截图.png "屏幕截图.png")
 
 然后继续运行./build.sh
+
+![输入图片说明](https://foruda.gitee.com/images/1660967048389074668/屏幕截图.png "屏幕截图.png")
+
+我把build文件夹删了再重新编译
+
+这回编译到一半似乎卡死了
