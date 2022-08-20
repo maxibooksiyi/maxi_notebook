@@ -99,3 +99,7 @@ sudo make install
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1660985779344741057/屏幕截图.png "屏幕截图.png")
+
+参照着改cmakelists
+![输入图片说明](https://foruda.gitee.com/images/1660986009371533187/屏幕截图.png "屏幕截图.png")
+![输入图片说明](https://foruda.gitee.com/images/1660986065392702749/屏幕截图.png "屏幕截图.png")
