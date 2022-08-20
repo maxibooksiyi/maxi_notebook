@@ -1,4 +1,5 @@
 自己部署运行ManhattanSLAM
+在公司发的笔记本的ubuntu18.04上面，这个我已经之前装过ORBSLAM3了
 
 ```
 git clone https://gitee.com/maxibooksiyi/ManhattanSLAM.git
