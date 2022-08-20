@@ -256,5 +256,5 @@ python associate.py /home/maxi/下载/rgbd_dataset_freiburg1_xyz/rgb.txt /home/m
 
 
 ```
-./Example/manhattan_slam Vocabulary/ORBvoc.txt Example/Config.yaml /home/maxi/下载/rgbd_dataset_freiburg1_xyz /home/maxi/下载/associations.txt
+./Example/manhattan_slam Vocabulary/ORBvoc.txt Example/TUM1.yaml /home/maxi/下载/rgbd_dataset_freiburg1_xyz /home/maxi/下载/associations.txt
 ```
