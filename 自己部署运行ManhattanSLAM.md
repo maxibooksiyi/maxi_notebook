@@ -274,3 +274,13 @@ python associate.py /home/maxi/下载/rgbd_dataset_freiburg1_xyz/rgb.txt /home/m
 基本上整个部署按照这篇博客走没什么问题，然后运行把readme细看一下还是可以明白的，是一些基础的TUM数据集的操作。
 自己需要手动装2.3.2版本的tinyply以及v0.5版本的pangolin，以及把manhattanSLAM里cmakelists里面的libtinyply.so的路径改为找得到的路径。
 https://blog.csdn.net/weixin_50508111/article/details/125421143
+
+
+
+我又再下了一个数据集
+![输入图片说明](https://foruda.gitee.com/images/1660988160797613132/屏幕截图.png "屏幕截图.png")
+/home/maxi/下载/rgbd_dataset_freiburg3_structure_notexture_near
+
+```
+python associate.py /home/maxi/下载/rgbd_dataset_freiburg3_structure_notexture_near/rgb.txt /home/maxi/下载/rgbd_dataset_freiburg3_structure_notexture_near/depth.txt > associations.txt
+```
