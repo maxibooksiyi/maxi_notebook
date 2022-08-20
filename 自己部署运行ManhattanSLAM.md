@@ -17,3 +17,8 @@ chmod +x build.sh
 ![输入图片说明](https://foruda.gitee.com/images/1660966604798702719/屏幕截图.png "屏幕截图.png")
 https://github.com/ddiakopoulos/tinyply
 ![输入图片说明](https://foruda.gitee.com/images/1660966648525776080/屏幕截图.png "屏幕截图.png")
+
+
+```
+git clone -b 2.3.2 https://github.com/ddiakopoulos/tinyply
+```
