@@ -77,3 +77,6 @@ https://blog.csdn.net/BigHandsome2020/article/details/123458612
 
 首先卸载之前装的v0.6版本的pangolin,去build文件夹下运行sudo make uninstall即可
 ![输入图片说明](https://foruda.gitee.com/images/1660984563721778890/屏幕截图.png "屏幕截图.png")
+
+如果是已经卸载过的，再去build文件夹运行sudo make uninstall，会提示你一些文件不存在的。
+![输入图片说明](https://foruda.gitee.com/images/1660984637784369414/屏幕截图.png "屏幕截图.png")
