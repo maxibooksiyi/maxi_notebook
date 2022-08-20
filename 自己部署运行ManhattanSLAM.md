@@ -22,3 +22,5 @@ https://github.com/ddiakopoulos/tinyply
 ```
 git clone -b 2.3.2 https://github.com/ddiakopoulos/tinyply
 ```
+cmakelists的第17行改为
+![输入图片说明](https://foruda.gitee.com/images/1660966799919285003/屏幕截图.png "屏幕截图.png")
