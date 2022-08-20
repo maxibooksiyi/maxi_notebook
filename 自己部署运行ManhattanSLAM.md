@@ -74,3 +74,6 @@ https://zhuanlan.zhihu.com/p/494294498
 似乎ORBSLAM3也是可以用pangolin v0.5的
 https://blog.csdn.net/BigHandsome2020/article/details/123458612
 ![输入图片说明](https://foruda.gitee.com/images/1660984413699927692/屏幕截图.png "屏幕截图.png")
+
+首先卸载之前装的v0.6版本的pangolin,去build文件夹下运行sudo make uninstall即可
+![输入图片说明](https://foruda.gitee.com/images/1660984563721778890/屏幕截图.png "屏幕截图.png")
