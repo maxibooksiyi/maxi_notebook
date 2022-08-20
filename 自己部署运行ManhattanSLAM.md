@@ -251,3 +251,10 @@ https://vision.in.tum.de/data/datasets/rgbd-dataset/tools
 ```
 python associate.py /home/maxi/下载/rgbd_dataset_freiburg1_xyz/rgb.txt /home/maxi/下载/rgbd_dataset_freiburg1_xyz/depth.txt > associations.txt
 ```
+上面这个命令运行完，associate.py的同文件夹下会多出一个associations.txt
+![输入图片说明](https://foruda.gitee.com/images/1660986900985889426/屏幕截图.png "屏幕截图.png")
+
+
+```
+./Example/manhattan_slam Vocabulary/ORBvoc.txt Example/Config.yaml /home/maxi/下载/rgbd_dataset_freiburg1_xyz /home/maxi/下载/associations.txt
+```
