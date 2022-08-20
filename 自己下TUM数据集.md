@@ -9,6 +9,7 @@ https://vision.in.tum.de/data/datasets/rgbd-dataset/download
 下个RGBD数据集
 下载速度似乎还可以
 ![输入图片说明](https://foruda.gitee.com/images/1660981369226498426/屏幕截图.png "屏幕截图.png")
+解压可以看到里面有depth.txt和rgb.txt
 ![输入图片说明](https://foruda.gitee.com/images/1660981415183027046/屏幕截图.png "屏幕截图.png")
 
 再看这条命令应该就明白了
