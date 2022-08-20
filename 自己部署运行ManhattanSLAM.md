@@ -70,3 +70,7 @@ https://zhuanlan.zhihu.com/p/494294498
 
 确实，我看了下我之前装ORBSLAM3的记录，pangolin装的v0.6版本的，确实高了，可能需要降为0.5版本的。
 ![输入图片说明](https://foruda.gitee.com/images/1660967947568242737/屏幕截图.png "屏幕截图.png")
+
+似乎ORBSLAM3也是可以用pangolin v0.5的
+https://blog.csdn.net/BigHandsome2020/article/details/123458612
+![输入图片说明](https://foruda.gitee.com/images/1660984413699927692/屏幕截图.png "屏幕截图.png")
