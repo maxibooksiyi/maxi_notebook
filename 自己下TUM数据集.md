@@ -15,3 +15,4 @@ https://vision.in.tum.de/data/datasets/rgbd-dataset/download
 ```
 python associate.py PATH_TO_SEQUENCE/rgb.txt PATH_TO_SEQUENCE/depth.txt > associations.txt
 ```
+![输入图片说明](https://foruda.gitee.com/images/1660981502642178986/屏幕截图.png "屏幕截图.png")
