@@ -6,3 +6,9 @@ https://blog.csdn.net/weixin_50508111/article/details/125428259?spm=1001.2014.30
 或者参考别人怎么把PlanarSLAM改为PlanarSLAM_ros
 https://gitee.com/maxibooksiyi/PlanarSLAM_ros
 ![输入图片说明](https://foruda.gitee.com/images/1660990561572679707/屏幕截图.png "屏幕截图.png")
+
+
+
+```
+catkin_create_pkg ManhattanSLAM roscpp std_msgs cv_bridge message_filters
+```
