@@ -80,3 +80,17 @@ https://blog.csdn.net/BigHandsome2020/article/details/123458612
 
 如果是已经卸载过的，再去build文件夹运行sudo make uninstall，会提示你一些文件不存在的。
 ![输入图片说明](https://foruda.gitee.com/images/1660984637784369414/屏幕截图.png "屏幕截图.png")
+
+```
+git clone -b v0.5 https://gitee.com/maxibooksiyi/Pangolin.git
+cd Pangolin
+mkdir build
+cd build 
+cmake ..
+make
+sudo make install
+```
+
+
+再重新运行./build.sh似乎就剩这个报错了
+![输入图片说明](https://foruda.gitee.com/images/1660985219128446778/屏幕截图.png "屏幕截图.png")
