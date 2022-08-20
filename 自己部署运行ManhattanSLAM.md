@@ -94,3 +94,5 @@ sudo make install
 
 再重新运行./build.sh似乎就剩这个报错了
 ![输入图片说明](https://foruda.gitee.com/images/1660985219128446778/屏幕截图.png "屏幕截图.png")
+
+![输入图片说明](https://foruda.gitee.com/images/1660985328898606980/屏幕截图.png "屏幕截图.png")
