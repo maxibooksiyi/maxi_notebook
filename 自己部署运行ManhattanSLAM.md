@@ -56,3 +56,7 @@ sudo make install
 
 我接着再运行了一遍./build.sh
 ![输入图片说明](https://foruda.gitee.com/images/1660967487481709071/屏幕截图.png "屏幕截图.png")
+
+
+往上翻还是可以找到一些东西的
+![输入图片说明](https://foruda.gitee.com/images/1660967646946395104/屏幕截图.png "屏幕截图.png")
