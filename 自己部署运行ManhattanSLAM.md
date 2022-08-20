@@ -52,3 +52,7 @@ sudo make install
 这都是内存不够报的错。
 ![输入图片说明](https://foruda.gitee.com/images/1660967387661650461/屏幕截图.png "屏幕截图.png")
 ![输入图片说明](https://foruda.gitee.com/images/1660967365603265227/屏幕截图.png "屏幕截图.png")
+
+
+我接着再运行了一遍./build.sh
+![输入图片说明](https://foruda.gitee.com/images/1660967487481709071/屏幕截图.png "屏幕截图.png")
