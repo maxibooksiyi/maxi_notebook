@@ -258,3 +258,8 @@ python associate.py /home/maxi/下载/rgbd_dataset_freiburg1_xyz/rgb.txt /home/m
 ```
 ./Example/manhattan_slam Vocabulary/ORBvoc.txt Example/TUM1.yaml /home/maxi/下载/rgbd_dataset_freiburg1_xyz /home/maxi/下载/associations.txt
 ```
+真的跑起来了，感觉还是挺爽的！！！
+![输入图片说明](https://foruda.gitee.com/images/1660987105747555937/屏幕截图.png "屏幕截图.png")
+
+![输入图片说明](https://foruda.gitee.com/images/1660987165010902146/屏幕截图.png "屏幕截图.png")
+![输入图片说明](https://foruda.gitee.com/images/1660987177911085071/屏幕截图.png "屏幕截图.png")
