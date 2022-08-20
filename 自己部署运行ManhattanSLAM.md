@@ -48,3 +48,7 @@ sudo make install
 我把build文件夹删了再重新编译
 
 这回编译到一半似乎卡死了
+
+这都是内存不够报的错。
+![输入图片说明](https://foruda.gitee.com/images/1660967387661650461/屏幕截图.png "屏幕截图.png")
+![输入图片说明](https://foruda.gitee.com/images/1660967365603265227/屏幕截图.png "屏幕截图.png")
