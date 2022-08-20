@@ -247,7 +247,7 @@ https://vision.in.tum.de/data/datasets/rgbd-dataset/tools
 ![输入图片说明](https://foruda.gitee.com/images/1660986447887265453/屏幕截图.png "屏幕截图.png")
 
 
-
+在associate.py所在文件夹打开终端运行下面命令
 ```
 python associate.py /home/maxi/下载/rgbd_dataset_freiburg1_xyz/rgb.txt /home/maxi/下载/rgbd_dataset_freiburg1_xyz/depth.txt > associations.txt
 ```
@@ -255,6 +255,7 @@ python associate.py /home/maxi/下载/rgbd_dataset_freiburg1_xyz/rgb.txt /home/m
 ![输入图片说明](https://foruda.gitee.com/images/1660986900985889426/屏幕截图.png "屏幕截图.png")
 
 
+在ManhattanSLAM目录下打开终端运行下面命令
 ```
 ./Example/manhattan_slam Vocabulary/ORBvoc.txt Example/TUM1.yaml /home/maxi/下载/rgbd_dataset_freiburg1_xyz /home/maxi/下载/associations.txt
 ```
