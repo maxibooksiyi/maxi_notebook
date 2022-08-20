@@ -3,3 +3,12 @@
 ```
 git clone https://gitee.com/maxibooksiyi/ManhattanSLAM.git
 ```
+接着运行
+
+```
+cd ManhattanSLAM
+chmod +x build.sh
+./build.sh
+```
+出现找不到 tinyply ，意料之中，之前看别人博客也是有这个问题
+![输入图片说明](https://foruda.gitee.com/images/1660965939705971463/屏幕截图.png "屏幕截图.png")
