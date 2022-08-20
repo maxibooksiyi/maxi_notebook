@@ -6,3 +6,5 @@ https://github.com/PeterFWS/Structure-PLP-SLAM
 
 论文是2022年发的
 ![输入图片说明](https://foruda.gitee.com/images/1661019466122244367/屏幕截图.png "屏幕截图.png")
+https://arxiv.org/abs/2207.06058
+![输入图片说明](https://foruda.gitee.com/images/1661019533757081124/屏幕截图.png "屏幕截图.png")
