@@ -13,3 +13,7 @@ https://gitee.com/maxibooksiyi/PlanarSLAM_ros
 catkin_create_pkg ManhattanSLAM roscpp std_msgs cv_bridge message_filters
 ```
 ![输入图片说明](https://foruda.gitee.com/images/1660991291635675360/屏幕截图.png "屏幕截图.png")
+
+似乎照着PlanarSLAM_ros的方法弄不成
+catkin_make编译出来就是这个样子的，没有编译出节点
+![输入图片说明](https://foruda.gitee.com/images/1660994759397309710/屏幕截图.png "屏幕截图.png")
