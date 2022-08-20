@@ -9,6 +9,9 @@ https://blog.csdn.net/weixin_50508111/article/details/125857158?spm=1001.2014.30
 
 ![输入图片说明](https://foruda.gitee.com/images/1660971525287254528/屏幕截图.png "屏幕截图.png")
 
+http://vision.ia.ac.cn/Faculty/yhwu/index_Chinese.html
+![输入图片说明](https://foruda.gitee.com/images/1660974763244989166/屏幕截图.png "屏幕截图.png")
+
 ![输入图片说明](https://foruda.gitee.com/images/1660971544612041067/屏幕截图.png "屏幕截图.png")
 
 ![输入图片说明](https://foruda.gitee.com/images/1660971575600686031/屏幕截图.png "屏幕截图.png")
