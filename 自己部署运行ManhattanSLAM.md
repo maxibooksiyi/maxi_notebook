@@ -267,6 +267,8 @@ python associate.py /home/maxi/下载/rgbd_dataset_freiburg1_xyz/rgb.txt /home/m
 
 这可能也是我第一次跑RGBD SLAM
 
+下TUM数据集可以见这篇博文
+![输入图片说明](https://foruda.gitee.com/images/1660987679376062708/屏幕截图.png "屏幕截图.png")
 
 
 基本上整个部署按照这篇博客走没什么问题，然后运行把readme细看一下还是可以明白的，是一些基础的TUM数据集的操作。
