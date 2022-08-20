@@ -64,3 +64,6 @@ sudo make install
 这似乎是一个常见报错
 https://blog.csdn.net/qq_33950926/article/details/121129028
 ![输入图片说明](https://foruda.gitee.com/images/1660967729872991207/屏幕截图.png "屏幕截图.png")
+都是说是因为pangolin版本高了导致的
+https://zhuanlan.zhihu.com/p/494294498
+![输入图片说明](https://foruda.gitee.com/images/1660967883803035240/屏幕截图.png "屏幕截图.png")
