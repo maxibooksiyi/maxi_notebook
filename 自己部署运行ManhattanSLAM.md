@@ -67,3 +67,6 @@ https://blog.csdn.net/qq_33950926/article/details/121129028
 都是说是因为pangolin版本高了导致的
 https://zhuanlan.zhihu.com/p/494294498
 ![输入图片说明](https://foruda.gitee.com/images/1660967883803035240/屏幕截图.png "屏幕截图.png")
+
+确实，我看了下我之前装ORBSLAM3的记录，pangolin装的v0.6版本的，确实高了，可能需要降为0.5版本的。
+![输入图片说明](https://foruda.gitee.com/images/1660967947568242737/屏幕截图.png "屏幕截图.png")
