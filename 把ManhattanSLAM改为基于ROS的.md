@@ -1,0 +1,3 @@
+把ManhattanSLAM改为基于ROS的，是不是像把ORBSLAM弄成ROS的一样，因为ManhattanSLAM是基于ORBSLAM2的
+https://blog.csdn.net/weixin_50508111/article/details/125428259?spm=1001.2014.3001.5502
+![输入图片说明](https://foruda.gitee.com/images/1660989715372465894/屏幕截图.png "屏幕截图.png")
