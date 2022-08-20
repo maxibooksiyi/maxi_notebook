@@ -12,3 +12,4 @@ https://gitee.com/maxibooksiyi/PlanarSLAM_ros
 ```
 catkin_create_pkg ManhattanSLAM roscpp std_msgs cv_bridge message_filters
 ```
+![输入图片说明](https://foruda.gitee.com/images/1660991291635675360/屏幕截图.png "屏幕截图.png")
