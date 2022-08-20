@@ -289,3 +289,6 @@ python associate.py /home/maxi/下载/rgbd_dataset_freiburg3_structure_notexture
 ```
 ./Example/manhattan_slam Vocabulary/ORBvoc.txt Example/TUM1.yaml /home/maxi/下载/rgbd_dataset_freiburg3_structure_notexture_near /home/maxi/下载/associations.txt
 ```
+这个数据集的环境确实就很6了，很考验了
+![输入图片说明](https://foruda.gitee.com/images/1660988421871323321/屏幕截图.png "屏幕截图.png")
+![输入图片说明](https://foruda.gitee.com/images/1660988413430312771/屏幕截图.png "屏幕截图.png")
