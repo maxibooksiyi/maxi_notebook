@@ -8,3 +8,7 @@
 
 甚至早就有想在无人机上部署SVO了
 ![输入图片说明](https://foruda.gitee.com/images/1661060737820323506/屏幕截图.png "屏幕截图.png")
+
+这里讲清楚了，SVO只是一个里程计，没有后端和回环，当然速度很快，适合部署在计算受限的平台上，无人机上。
+![输入图片说明](https://foruda.gitee.com/images/1661061155989629440/屏幕截图.png "屏幕截图.png")
+![输入图片说明](https://foruda.gitee.com/images/1661061170106496564/屏幕截图.png "屏幕截图.png")
