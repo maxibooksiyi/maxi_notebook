@@ -3,3 +3,6 @@ https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CMFD&dbname=CMFD202201&filen
 
 这是他的摘要
 ![输入图片说明](https://foruda.gitee.com/images/1661076797014292347/屏幕截图.png "屏幕截图.png")
+
+还提出了基于点线特征的回环检测方案
+![输入图片说明](https://foruda.gitee.com/images/1661076834589694795/屏幕截图.png "屏幕截图.png")
