@@ -68,5 +68,7 @@ SLAM是有两个重心的，定位是一个重心，建图是一个重心。 ORB
 
 似乎SVO说到了很多次，似乎和ORBSLAM VINS快并列的这么一个SLAM了。
 贺一家也在SVO上做过优化加入了edge对吧。
+甚至还有pl-svo
+![输入图片说明](https://foruda.gitee.com/images/1661060416949054021/屏幕截图.png "屏幕截图.png")
 
 ORBSLAM相对于vins也好，相对于SVO也好，它能给你一个非常全貌的一个东西，而且它整理得非常非常清楚，它的逻辑非常非常清楚，这么复杂的架构下逻辑又非常非常清楚。入门SLAM可以去读读ORBSLAM的代码。
