@@ -26,3 +26,6 @@ deeplearning和SLAM结合的时候永远需要考虑一个问题，你怎么去�
 ![输入图片说明](https://foruda.gitee.com/images/1661052726844862107/屏幕截图.png "屏幕截图.png")
 
 ![输入图片说明](https://foruda.gitee.com/images/1661053170598986473/屏幕截图.png "屏幕截图.png")
+
+
+只要用到这种深度学习的话你就不能全信他，你得决定哪里可信哪里不可信。
