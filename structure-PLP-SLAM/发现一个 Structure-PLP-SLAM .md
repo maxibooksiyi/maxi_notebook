@@ -14,3 +14,6 @@ https://arxiv.org/abs/2207.06058
 有点像从ORBSLAM改的？毕竟是RGBDSLAM
 ![输入图片说明](https://foruda.gitee.com/images/1661019837253841781/屏幕截图.png "屏幕截图.png")
 ![输入图片说明](https://foruda.gitee.com/images/1661019902020143337/屏幕截图.png "屏幕截图.png")
+
+这里说和ORBSLAM2类似，同时目前不支持ROS和docker
+![输入图片说明](https://foruda.gitee.com/images/1661087278230149278/屏幕截图.png "屏幕截图.png")
