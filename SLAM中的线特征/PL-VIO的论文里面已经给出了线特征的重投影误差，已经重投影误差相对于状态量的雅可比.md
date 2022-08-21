@@ -7,3 +7,5 @@ https://blog.csdn.net/weixin_43421058/article/details/103119283
 ![输入图片说明](https://foruda.gitee.com/images/1661075227890574580/屏幕截图.png "屏幕截图.png")
 ![输入图片说明](https://foruda.gitee.com/images/1661075239338702584/屏幕截图.png "屏幕截图.png")
 ![输入图片说明](https://foruda.gitee.com/images/1661075262224078191/屏幕截图.png "屏幕截图.png")
+
+贺一家的博士论文里面是不是应该也有这方面详细的公式推导
