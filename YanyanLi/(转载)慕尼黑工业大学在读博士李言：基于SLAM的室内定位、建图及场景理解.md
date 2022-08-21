@@ -22,5 +22,5 @@ deeplearning和SLAM结合的时候永远需要考虑一个问题，你怎么去�
 如果没有好的结构就退化成单纯的点线面SLAM，有的话就结合曼哈顿，亚特兰大。
 ![输入图片说明](https://foruda.gitee.com/images/1661051627215322758/屏幕截图.png "屏幕截图.png")
 
-盐粒今年的论文
+盐粒今年的论文，他希望做出一个像ORBSLAM VINS的一个独立开来的indoor SLAM,也想开源
 ![输入图片说明](https://foruda.gitee.com/images/1661052726844862107/屏幕截图.png "屏幕截图.png")
