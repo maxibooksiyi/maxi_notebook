@@ -17,3 +17,7 @@
 从SVO2的官网可以感受到它是专门为无人机设计的，本身也是苏黎世大学弄的
 https://rpg.ifi.uzh.ch/svo_pro.html
 ![输入图片说明](https://foruda.gitee.com/images/1661069882286489830/屏幕截图.png "屏幕截图.png")
+
+SVO可以让无人机以4米每秒的速度飞行
+https://www.bilibili.com/video/BV1Cq4y1W7sv?spm_id_from=333.337.search-card.all.click&vd_source=7485d91e473ff9c14cdf7554a8a9b6d1
+![输入图片说明](https://foruda.gitee.com/images/1661070148958609922/屏幕截图.png "屏幕截图.png")
