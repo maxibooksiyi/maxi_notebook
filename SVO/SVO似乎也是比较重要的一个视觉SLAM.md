@@ -21,3 +21,11 @@ https://rpg.ifi.uzh.ch/svo_pro.html
 SVO可以让无人机以4米每秒的速度飞行
 https://www.bilibili.com/video/BV1Cq4y1W7sv?spm_id_from=333.337.search-card.all.click&vd_source=7485d91e473ff9c14cdf7554a8a9b6d1
 ![输入图片说明](https://foruda.gitee.com/images/1661070148958609922/屏幕截图.png "屏幕截图.png")
+![输入图片说明](https://foruda.gitee.com/images/1661070221019166523/屏幕截图.png "屏幕截图.png")
+
+
+SVO官方github地址
+https://github.com/uzh-rpg/rpg_svo_pro_open
+![输入图片说明](https://foruda.gitee.com/images/1661070331059869453/屏幕截图.png "屏幕截图.png")
+
+![输入图片说明](https://foruda.gitee.com/images/1661070340840715385/屏幕截图.png "屏幕截图.png")
