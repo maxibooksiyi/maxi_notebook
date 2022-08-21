@@ -18,3 +18,6 @@ https://apposcmf8kb5033.pc.xiaoe-tech.com/live_pc/l_62cd3d9ae4b050af239ae80f
 
 deeplearning和SLAM结合的时候永远需要考虑一个问题，你怎么去相信你网络得出的结果。
 ![输入图片说明](https://foruda.gitee.com/images/1661051122299193090/屏幕截图.png "屏幕截图.png")
+![输入图片说明](https://foruda.gitee.com/images/1661051436180396687/屏幕截图.png "屏幕截图.png")
+如果没有好的结构就退化成单纯的点线面SLAM，有的话就结合曼哈顿，亚特兰大。
+![输入图片说明](https://foruda.gitee.com/images/1661051627215322758/屏幕截图.png "屏幕截图.png")
