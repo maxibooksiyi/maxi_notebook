@@ -61,3 +61,6 @@ SLAM是有两个重心的，定位是一个重心，建图是一个重心。 ORB
 盐粒说的侧重建图的应该指这个
 ![输入图片说明](https://foruda.gitee.com/images/1661056977400184498/屏幕截图.png "屏幕截图.png")
 ![输入图片说明](https://foruda.gitee.com/images/1661057001363219106/屏幕截图.png "屏幕截图.png")
+
+盐粒这里做了一个双中心的SLAM
+![输入图片说明](https://foruda.gitee.com/images/1661057092768953220/屏幕截图.png "屏幕截图.png")
