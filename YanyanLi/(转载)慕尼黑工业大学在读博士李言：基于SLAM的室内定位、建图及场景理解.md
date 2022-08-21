@@ -36,3 +36,5 @@ deeplearning和SLAM结合的时候永远需要考虑一个问题，你怎么去�
 这块讲了LM和高斯牛顿的区别
 他在后端优化这里也是有改进的
 ![输入图片说明](https://foruda.gitee.com/images/1661054139028370490/屏幕截图.png "屏幕截图.png")
+
+![输入图片说明](https://foruda.gitee.com/images/1661054375984108863/屏幕截图.png "屏幕截图.png")
