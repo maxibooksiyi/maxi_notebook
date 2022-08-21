@@ -54,3 +54,6 @@ deeplearning和SLAM结合的时候永远需要考虑一个问题，你怎么去�
 ![输入图片说明](https://foruda.gitee.com/images/1661056225305591492/屏幕截图.png "屏幕截图.png")
 
 ![输入图片说明](https://foruda.gitee.com/images/1661056234349570484/屏幕截图.png "屏幕截图.png")
+
+
+SLAM是有两个重心的，定位是一个重心，建图是一个重心。 ORBSLAM VINS SVO ...这些以位姿估计为核心，建图就顺带建个图，基本是机器人也没办法用。以kinect fusion  bundle fusion 等这一大堆fusion的工作他们是以建图为核心，然后顺带把pose做出来了，它不是通过优化重投影误差来得到pose，它是建图建得好的话我的pose就很好。所以这是两个核心。
