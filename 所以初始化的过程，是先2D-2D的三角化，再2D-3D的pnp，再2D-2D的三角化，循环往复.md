@@ -22,3 +22,6 @@ https://blog.csdn.net/tmfighting/article/details/125350294
 看到没有，在进行和IMU对齐的时候有尺度缩放
 https://blog.csdn.net/tmfighting/article/details/125350294
 ![输入图片说明](https://foruda.gitee.com/images/1661187326944222318/屏幕截图.png "屏幕截图.png")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1661187460283623393/屏幕截图.png "屏幕截图.png")
