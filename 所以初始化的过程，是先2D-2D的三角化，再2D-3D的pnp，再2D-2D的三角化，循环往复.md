@@ -24,4 +24,11 @@ https://blog.csdn.net/tmfighting/article/details/125350294
 ![输入图片说明](https://foruda.gitee.com/images/1661187326944222318/屏幕截图.png "屏幕截图.png")
 
 
+这里明确说了，和IMU轨迹对齐的时候明确了VSLAM的尺度。
+https://blog.csdn.net/jdy_lyy/article/details/119258236
 ![输入图片说明](https://foruda.gitee.com/images/1661187460283623393/屏幕截图.png "屏幕截图.png")
+
+
+初始化完成后，有了尺度信息，后面的位姿似乎是可以直接根据Pnp得到了。那时已经知道特征点真实的3D坐标了对吧。确实是可以这样，好像也不优化特征点坐标了，位姿图优化。
+
+现在理解了，为什么初始化的尺度很关键，初始化尺度没有估计好，就直接影响到后面，T265就是有这种毛病的对吧。移动很长距离但是位姿只显示移动了一点距离。
