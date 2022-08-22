@@ -29,3 +29,5 @@ https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CMFD&dbname=CMFD202201&filen
 
 
 你应该可以灵活加入一个残差项，不管是多加一个传感器还是多加一个结构线的残差项，我觉得你需要做到这个层次。
+
+还是得先能够把vins严格推导一遍。
