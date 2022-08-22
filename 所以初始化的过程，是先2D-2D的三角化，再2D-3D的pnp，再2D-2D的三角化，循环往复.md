@@ -17,3 +17,8 @@ https://blog.csdn.net/tmfighting/article/details/125350294
 ![输入图片说明](https://foruda.gitee.com/images/1661186913837066784/屏幕截图.png "屏幕截图.png")
 
 感觉后面跟IMU对齐的时候才能恢复出真实尺度，这可能才是初始化的真正意义。
+
+
+看到没有，在进行和IMU对齐的时候有尺度缩放
+https://blog.csdn.net/tmfighting/article/details/125350294
+![输入图片说明](https://foruda.gitee.com/images/1661187326944222318/屏幕截图.png "屏幕截图.png")
