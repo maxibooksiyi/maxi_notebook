@@ -7,3 +7,9 @@
 单纯的单目没法PNP的
 
 ![输入图片说明](https://foruda.gitee.com/images/1661186310165509681/屏幕截图.png "屏幕截图.png")
+
+
+单目SLAM初始化中的pnp是指相对尺度下的pnp
+![输入图片说明](https://foruda.gitee.com/images/1661186913837066784/屏幕截图.png "屏幕截图.png")
+
+感觉后面跟IMU对齐的时候才能恢复出真实尺度，这可能才是初始化的真正意义。
