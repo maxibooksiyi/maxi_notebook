@@ -22,3 +22,7 @@ https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CMFD&dbname=CMFD202201&filen
 
 这个人的导师正是邹丹平
 ![输入图片说明](https://foruda.gitee.com/images/1661095708051307868/屏幕截图.png "屏幕截图.png")
+
+
+我们回想BA三要素  残雅可比  协方差，把这些确定下来就可以了对吧。
+但是这些真正严格叫你写公式你还真写不出来。这就是后面你需要弄。
