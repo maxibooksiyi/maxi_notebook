@@ -9,6 +9,10 @@
 ![输入图片说明](https://foruda.gitee.com/images/1661186310165509681/屏幕截图.png "屏幕截图.png")
 
 
+https://blog.csdn.net/tmfighting/article/details/125350294
+![输入图片说明](https://foruda.gitee.com/images/1661186981105358701/屏幕截图.png "屏幕截图.png")
+
+
 单目SLAM初始化中的pnp是指相对尺度下的pnp
 ![输入图片说明](https://foruda.gitee.com/images/1661186913837066784/屏幕截图.png "屏幕截图.png")
 
