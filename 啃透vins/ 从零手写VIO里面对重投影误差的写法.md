@@ -20,3 +20,7 @@ https://zhidao.baidu.com/question/149406639.html
 除了之后才代表那个向量箭头
 https://zhuanlan.zhihu.com/p/267993171
 ![输入图片说明](https://foruda.gitee.com/images/1661272081858700797/屏幕截图.png "屏幕截图.png")
+
+这种双竖杠的还不少
+https://zhuanlan.zhihu.com/p/267993171
+![输入图片说明](https://foruda.gitee.com/images/1661272268440197519/屏幕截图.png "屏幕截图.png")
