@@ -30,6 +30,9 @@ https://blog.csdn.net/tmfighting/article/details/125350294
 https://blog.csdn.net/jdy_lyy/article/details/119258236
 ![输入图片说明](https://foruda.gitee.com/images/1661187460283623393/屏幕截图.png "屏幕截图.png")
 
+确实就是在和IMU对齐的时候恢复的单目相机的尺度因子
+![输入图片说明](https://foruda.gitee.com/images/1661219471614243578/屏幕截图.png "屏幕截图.png")
+
 
 初始化完成后，有了尺度信息，后面的位姿似乎是可以直接根据Pnp得到了。那时已经知道特征点真实的3D坐标了对吧。确实是可以这样，好像也不优化特征点坐标了，位姿图优化。
 
