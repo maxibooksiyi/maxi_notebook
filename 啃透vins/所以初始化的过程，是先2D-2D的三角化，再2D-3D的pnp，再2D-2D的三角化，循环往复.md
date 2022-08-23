@@ -49,3 +49,6 @@ https://blog.csdn.net/jdy_lyy/article/details/119258236
 
 
 vins fusion代码里面应该不同的方案对应不同的初始化方案
+
+
+初始化和初始化之后的关系是不是有些像这两个的关系。
