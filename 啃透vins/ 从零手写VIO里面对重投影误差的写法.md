@@ -31,3 +31,5 @@ https://zhuanlan.zhihu.com/p/267993171
 
 vins-mono论文里面这块有专门讲解说明的，论文里面说得也挺细的
 ![输入图片说明](https://foruda.gitee.com/images/1661273576935816732/屏幕截图.png "屏幕截图.png")
+
+![输入图片说明](https://foruda.gitee.com/images/1661273689129722801/屏幕截图.png "屏幕截图.png")
