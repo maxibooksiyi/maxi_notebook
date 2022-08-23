@@ -41,3 +41,7 @@ https://www.cnblogs.com/glxin/p/11990551.html
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1661274410580959194/屏幕截图.png "屏幕截图.png")
+
+似乎就是为了找到标准正交基用的
+https://www.cnblogs.com/glxin/p/11990551.html
+![输入图片说明](https://foruda.gitee.com/images/1661274919121035028/屏幕截图.png "屏幕截图.png")
