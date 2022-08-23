@@ -7,3 +7,9 @@
 
 这里除一下是否就是转为归一化坐标系了？但是解释里面已经说分子是归一化坐标了啊。
 ![输入图片说明](https://foruda.gitee.com/images/1661270609129960149/屏幕截图.png "屏幕截图.png")
+
+https://blog.csdn.net/longjing1113/article/details/8199941
+![输入图片说明](https://foruda.gitee.com/images/1661271417401836731/屏幕截图.png "屏幕截图.png")
+
+https://zhidao.baidu.com/question/149406639.html
+![输入图片说明](https://foruda.gitee.com/images/1661271467558055472/屏幕截图.png "屏幕截图.png")
