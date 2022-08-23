@@ -46,3 +46,6 @@ https://blog.csdn.net/jdy_lyy/article/details/119258236
  1:29:25
 所以还是要好好把一些基础的东西真正弄懂，不光光是知道几个概念。
 
+
+
+vins fusion代码里面应该不同的方案对应不同的初始化方案
