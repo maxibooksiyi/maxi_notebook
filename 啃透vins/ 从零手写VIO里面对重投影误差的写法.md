@@ -33,3 +33,8 @@ vins-mono论文里面这块有专门讲解说明的，论文里面说得也挺�
 ![输入图片说明](https://foruda.gitee.com/images/1661273576935816732/屏幕截图.png "屏幕截图.png")
 
 ![输入图片说明](https://foruda.gitee.com/images/1661273689129722801/屏幕截图.png "屏幕截图.png")
+
+这里或许可以解答我的疑惑
+标准正交基？
+https://www.cnblogs.com/glxin/p/11990551.html
+![输入图片说明](https://foruda.gitee.com/images/1661274215249132139/屏幕截图.png "屏幕截图.png")
