@@ -59,3 +59,7 @@ https://www.bilibili.com/read/cv14123709/
 
 https://blog.csdn.net/YuYunTan/article/details/84134965
 ![输入图片说明](https://foruda.gitee.com/images/1661444191177799083/1d5ac982_8668676.png "屏幕截图")
+
+
+红框这个我感觉是单位化，向量单位化，那么顶点也就在球面上了。
+![输入图片说明](https://foruda.gitee.com/images/1661444400284263097/891720cf_8668676.png "屏幕截图")
