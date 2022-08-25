@@ -82,3 +82,4 @@ vins里面确实就是用的这个MEI相机模型
 确实这一步就是把坐标转换到单位球面。最后乘b1 b2是转换到单位平面上。另一个观测值不用除应该是已经在单位平面上了。
 https://www.zhuanzhi.ai/document/6daac5f781e7397c7c3f496706225326
 ![输入图片说明](https://foruda.gitee.com/images/1661445883534374444/44a9238f_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1661446249107544426/a2cdb544_8668676.png "屏幕截图")
