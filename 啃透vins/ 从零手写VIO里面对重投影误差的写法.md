@@ -55,3 +55,7 @@ https://blog.csdn.net/weixin_37835423/article/details/111084263
 vins-mono论文里面作者自己也这么说
 https://www.bilibili.com/read/cv14123709/
 ![输入图片说明](https://foruda.gitee.com/images/1661442917947580945/cfc98f91_8668676.png "屏幕截图")
+
+
+https://blog.csdn.net/YuYunTan/article/details/84134965
+![输入图片说明](https://foruda.gitee.com/images/1661444191177799083/1d5ac982_8668676.png "屏幕截图")
