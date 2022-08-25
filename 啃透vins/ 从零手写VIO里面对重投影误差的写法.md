@@ -46,7 +46,12 @@ https://www.cnblogs.com/glxin/p/11990551.html
 https://www.cnblogs.com/glxin/p/11990551.html
 ![输入图片说明](https://foruda.gitee.com/images/1661274919121035028/屏幕截图.png "屏幕截图.png")
 
-
+https://www.cnblogs.com/glxin/p/11990551.html
+![输入图片说明](https://foruda.gitee.com/images/1661442956652865995/33f1be42_8668676.png "屏幕截图")
 之所以在定义残差用单位球平面，因为这种方式适合所有摄像头。
 https://blog.csdn.net/weixin_37835423/article/details/111084263
 ![输入图片说明](https://foruda.gitee.com/images/1661442449368593769/4551532e_8668676.png "屏幕截图")
+
+vins-mono论文里面作者自己也这么说
+https://www.bilibili.com/read/cv14123709/
+![输入图片说明](https://foruda.gitee.com/images/1661442917947580945/cfc98f91_8668676.png "屏幕截图")
