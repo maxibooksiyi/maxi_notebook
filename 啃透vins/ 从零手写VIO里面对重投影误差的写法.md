@@ -63,3 +63,8 @@ https://blog.csdn.net/YuYunTan/article/details/84134965
 
 红框这个我感觉是单位化，向量单位化，那么顶点也就在球面上了。
 ![输入图片说明](https://foruda.gitee.com/images/1661444400284263097/891720cf_8668676.png "屏幕截图")
+
+
+似乎就是这个MEI模型
+https://zhuanlan.zhihu.com/p/317673040?ivk_sa=1024320u
+![输入图片说明](https://foruda.gitee.com/images/1661444804013390146/71c6fd2a_8668676.png "屏幕截图")
