@@ -45,3 +45,8 @@ https://www.cnblogs.com/glxin/p/11990551.html
 似乎就是为了找到标准正交基用的
 https://www.cnblogs.com/glxin/p/11990551.html
 ![输入图片说明](https://foruda.gitee.com/images/1661274919121035028/屏幕截图.png "屏幕截图.png")
+
+
+之所以在定义残差用单位球平面，因为这种方式适合所有摄像头。
+https://blog.csdn.net/weixin_37835423/article/details/111084263
+![输入图片说明](https://foruda.gitee.com/images/1661442449368593769/4551532e_8668676.png "屏幕截图")
