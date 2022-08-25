@@ -8,3 +8,5 @@ VINS-Mono-Optimization（https://gitee.com/maxibooksiyi/VINS-Mono-Optimization�
 PL-VIO
 
 ManhattanSLAM（20220820）
+
+FAST_LIO2 (20220825) 基于bag包跑的
