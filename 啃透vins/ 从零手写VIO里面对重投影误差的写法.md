@@ -88,3 +88,7 @@ vins里面确实就是用的这个MEI相机模型
 https://www.zhuanzhi.ai/document/6daac5f781e7397c7c3f496706225326
 ![输入图片说明](https://foruda.gitee.com/images/1661445883534374444/44a9238f_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1661446249107544426/a2cdb544_8668676.png "屏幕截图")
+
+
+这个公式细看还是好理解的，就是乘对应旋转矩阵，加减对应平移矩阵
+![输入图片说明](https://foruda.gitee.com/images/1661528007239795294/0237aecd_8668676.png "屏幕截图")
