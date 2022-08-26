@@ -1,5 +1,6 @@
 
 从零手写VIO里面对重投影误差的写法
+这个看得还是很好理解的
 ![输入图片说明](https://foruda.gitee.com/images/1661270403995994842/屏幕截图.png "屏幕截图.png")
 ![输入图片说明](https://foruda.gitee.com/images/1661270070538369634/屏幕截图.png "屏幕截图.png")
 
