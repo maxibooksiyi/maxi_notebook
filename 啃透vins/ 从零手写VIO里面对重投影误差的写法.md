@@ -95,3 +95,8 @@ https://www.zhuanzhi.ai/document/6daac5f781e7397c7c3f496706225326
 
 这是这个公式的详细推导
 ![输入图片说明](https://foruda.gitee.com/images/1661528918149591253/763e6de8_8668676.png "屏幕截图")
+
+
+需要把坐标系理清楚
+https://blog.csdn.net/weixin_40084095/article/details/125723182
+![输入图片说明](https://foruda.gitee.com/images/1661531717615273557/6c230747_8668676.png "屏幕截图")
