@@ -92,3 +92,6 @@ https://www.zhuanzhi.ai/document/6daac5f781e7397c7c3f496706225326
 
 这个公式细看还是好理解的，就是乘对应旋转矩阵，加减对应平移矩阵
 ![输入图片说明](https://foruda.gitee.com/images/1661528007239795294/0237aecd_8668676.png "屏幕截图")
+
+这是这个公式的详细推导
+![输入图片说明](https://foruda.gitee.com/images/1661528918149591253/763e6de8_8668676.png "屏幕截图")
