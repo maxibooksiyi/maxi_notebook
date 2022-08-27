@@ -71,3 +71,9 @@ https://blog.csdn.net/hltt3838/article/details/109443231
 https://blog.csdn.net/weixin_38358435/article/details/82423511
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0805/013409_55f296b2_8668676.png "屏幕截图.png")
 ![输入图片说明](https://images.gitee.com/uploads/images/2022/0805/013358_a017f621_8668676.png "屏幕截图.png")
+
+
+2022.8.27
+这里又更进一步讲清楚了，如果是单纯的IMU预积分，等号两边是成立的，但是加上重投影误差的约束，等号两边就有偏差了。
+https://cvlife.net/detail/v_61d31875e4b07ecd8e1fc802/3?from=term_61809f630fbb4_kdvntH&type=25&parent_pro_id=
+![输入图片说明](https://foruda.gitee.com/images/1661602624062907823/3791777d_8668676.png "屏幕截图")
