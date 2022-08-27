@@ -111,3 +111,6 @@ https://blog.csdn.net/weixin_40084095/article/details/125723182
 
 这个把旋转和平移拆开后，就看着很熟悉了。
 ![输入图片说明](https://foruda.gitee.com/images/1661573143779627110/f9d14021_8668676.png "屏幕截图")
+
+
+计算机视觉life里面的vins课程把这块讲清楚了！！！！有时候单靠自己在这啃确实还不够。
