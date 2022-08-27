@@ -136,3 +136,5 @@ https://gitee.com/maxibooksiyi/VINS-Mono-noted/blob/master/vins_estimator/src/fa
 
 
 把3D视觉工坊里面的vins的课和计算机视觉life里面vins的课合起来看，可以发现很多点是一样的，这样看着也应该更有感觉。包括视觉重投影的误差公式，求雅可比也都是一样的。
+
+![输入图片说明](https://foruda.gitee.com/images/1661598415854984795/3c9333bb_8668676.png "屏幕截图")
