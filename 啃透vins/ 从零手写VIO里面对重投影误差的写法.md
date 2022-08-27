@@ -103,3 +103,7 @@ https://blog.csdn.net/weixin_40084095/article/details/125723182
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1661532207535476069/6321b66d_8668676.png "屏幕截图")
+
+
+乘四个变化矩阵是这么对应的
+![输入图片说明](https://foruda.gitee.com/images/1661572624665981219/3ed35c56_8668676.png "屏幕截图")
