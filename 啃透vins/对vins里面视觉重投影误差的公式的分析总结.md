@@ -132,3 +132,7 @@ https://gitee.com/maxibooksiyi/VINS-Mono-noted/blob/master/vins_estimator/src/fa
 
 
 还有Vins的代码是可以选择用哪种相机模型的，不一定是那个球形的MEI模型，也可以是平面的针孔相机模型。
+
+
+
+把3D视觉工坊里面的vins的课和计算机视觉life里面vins的课合起来看，可以发现很多点是一样的，这样看着也应该更有感觉。
