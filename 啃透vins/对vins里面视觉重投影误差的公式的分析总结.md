@@ -129,3 +129,6 @@ https://gitee.com/maxibooksiyi/VINS-Mono-noted/blob/master/vins_estimator/src/fa
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1661592002806656246/91ce2d4a_8668676.png "屏幕截图")
+
+
+还有Vins的代码是可以选择用哪种相机模型的，不一定是那个球形的MEI模型，也可以是平面的针孔相机模型。
