@@ -125,3 +125,7 @@ Tbc的逆就是Tcb
 视觉重投影误差已经雅可比矩阵都在这个文件里面了，其实代码还是比较简短的。
 https://gitee.com/maxibooksiyi/VINS-Mono-noted/blob/master/vins_estimator/src/factor/projection_factor.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1661586340584206510/1a960953_8668676.png "屏幕截图")
+
+
+
+![输入图片说明](https://foruda.gitee.com/images/1661592002806656246/91ce2d4a_8668676.png "屏幕截图")
