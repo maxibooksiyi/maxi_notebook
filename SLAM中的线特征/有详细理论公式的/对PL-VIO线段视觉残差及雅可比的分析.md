@@ -11,3 +11,6 @@ https://blog.csdn.net/weixin_43849505/article/details/125855461?spm=1001.2101.30
 盐粒的《SLAM中的几何与学习方法》里面也是有相关说明的，虽然公式没有显示出来，但是从文字里面依旧可以显示出一些的。
 ![输入图片说明](https://foruda.gitee.com/images/1661618888268494039/9bda1098_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1661618929830816027/4baa1471_8668676.png "屏幕截图")
+
+确实优化变量就是这两块
+![输入图片说明](https://foruda.gitee.com/images/1661619523552457537/4c942459_8668676.png "屏幕截图")
