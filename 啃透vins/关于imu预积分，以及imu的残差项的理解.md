@@ -111,4 +111,5 @@ ORBSLAM里面算重投影误差怎么算的，雅可比怎么算的，IMU的残�
 
 
 这里也说清楚了IMU预积分的残差
+根据这里说的，似乎ORBSLAM和vins都是这种操作
 ![输入图片说明](https://foruda.gitee.com/images/1661680036362857062/a5d6c6ca_8668676.png "屏幕截图")
