@@ -11,3 +11,7 @@ https://www.jianshu.com/p/72dfd71e7175
 
 
 如果我改用鱼眼相机的话，是否就要启动这个宏了呢？
+
+在vins-fisheye里面，这个宏定义就没有被注释掉。看来真的是的，如果用了鱼眼相机，这块需要改动。
+https://gitee.com/maxibooksiyi/VINS-Fisheye/blob/master/vins_estimator/src/estimator/parameters.h
+![输入图片说明](https://foruda.gitee.com/images/1661664535686894324/d5e0e321_8668676.png "屏幕截图")
