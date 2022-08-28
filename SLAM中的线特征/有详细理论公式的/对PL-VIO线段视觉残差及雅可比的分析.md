@@ -25,3 +25,8 @@ https://blog.csdn.net/weixin_43849505/article/details/125855461?spm=1001.2101.30
 
 
 其实视觉SLAM十四讲里面BA也是同时优化路标点和相机位姿对吧，这可能是基础SLAM的标配。可能是vins弄复杂了一些。
+
+
+这篇经典的被引用很多的浙大2017的点线SLAM论文里面，点线方面的雅可比也是求的三维点和相机位姿的雅可比。
+![输入图片说明](https://foruda.gitee.com/images/1661668848532599379/8b240e2b_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1661668866875390728/e0b8948e_8668676.png "屏幕截图")
