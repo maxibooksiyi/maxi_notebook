@@ -29,5 +29,6 @@ https://www.jianshu.com/p/2e96e554a1d0
 ![输入图片说明](https://foruda.gitee.com/images/1661691650011918728/306db408_8668676.png "屏幕截图")
 
 
-onlypose的意思是只优化位姿，不优化三维点，它是一个一元边。
+onlypose的意思是只优化位姿，不优化三维点，它是一个一元边。这是否就是高翔在《视觉SLAM十四讲》里面说到的位姿图优化，不优化路标点了
 ![输入图片说明](https://foruda.gitee.com/images/1661695534388267251/bf027786_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1661696157857529177/80ca8d16_8668676.png "屏幕截图")
