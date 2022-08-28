@@ -17,3 +17,8 @@ ORBSLAM3里面有好多种模式，单目，双目，双目IMU，RGBD，对于�
 g2o里面是可以设置雅可比的
 https://www.jianshu.com/p/2e96e554a1d0
 ![输入图片说明](https://foruda.gitee.com/images/1661689887544725375/24fcaa7c_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1661690628671738826/3db96d70_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1661690939257709372/5bc22ab8_8668676.png "屏幕截图")
