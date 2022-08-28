@@ -1,4 +1,4 @@
-vins里面有个宏可以选择相机模型 UNIT_SPHERE_ERROR
+vins里面有个宏可以选择相机模型 UNIT_SPHERE_ERROR，这个宏默认似乎是注释掉的，也就是还是用针孔相机模型。看来代码里的和论文上的不一定完全一样，之前似乎看到也是有一处代码上的和论文上的不一样。
 是使用球面相机还是归一化平面相机
 https://cvlife.net/detail/v_61d3187ee4b05006f9c4b3e6/3?from=term_61809f630fbb4_kdvntH&type=25&parent_pro_id=
 ![输入图片说明](https://foruda.gitee.com/images/1661663716624039943/f7145029_8668676.png "屏幕截图")
