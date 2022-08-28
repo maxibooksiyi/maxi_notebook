@@ -24,3 +24,6 @@ https://www.jianshu.com/p/2e96e554a1d0
 ![输入图片说明](https://foruda.gitee.com/images/1661690939257709372/5bc22ab8_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1661691553682692977/a89d218b_8668676.png "屏幕截图")
+
+但是我搜ORBSLAM3的雅可比推导的时候，就搜不到东西，不知道为什么。
+![输入图片说明](https://foruda.gitee.com/images/1661691650011918728/306db408_8668676.png "屏幕截图")
