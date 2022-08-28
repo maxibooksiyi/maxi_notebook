@@ -13,3 +13,6 @@ vins-fisheye算是一个，我要把vins-fisheye跑起来。
 
 
 在vins上用鱼眼相机是不是都不用改相机模型？都是MEI模型？
+
+https://blog.csdn.net/weixin_45810108/article/details/116917579
+![输入图片说明](https://foruda.gitee.com/images/1661660692396140934/42d7a465_8668676.png "屏幕截图")
