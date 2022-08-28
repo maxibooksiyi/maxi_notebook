@@ -14,3 +14,8 @@ https://blog.csdn.net/weixin_43849505/article/details/125855461?spm=1001.2101.30
 
 确实优化变量就是这两块
 ![输入图片说明](https://foruda.gitee.com/images/1661619523552457537/4c942459_8668676.png "屏幕截图")
+
+
+这篇带有结构线的SLAM论文也是在线特征的重投影误差上只优化了三维空间点坐标和相机位姿，确实这是最基础的，也没必要求麻烦加太多其他优化变量
+![输入图片说明](https://foruda.gitee.com/images/1661668365123345597/7fffdef7_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1661668473575073296/ef479b38_8668676.png "屏幕截图")
