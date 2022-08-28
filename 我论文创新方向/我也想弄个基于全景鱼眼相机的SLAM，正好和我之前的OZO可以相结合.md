@@ -19,3 +19,7 @@ https://blog.csdn.net/weixin_45810108/article/details/116917579
 
 https://www.freesion.com/article/6812232318/
 ![输入图片说明](https://foruda.gitee.com/images/1661660761290033465/fab1084a_8668676.png "屏幕截图")
+
+
+我现在跑Vins还是用的针孔相机模型
+![输入图片说明](https://foruda.gitee.com/images/1661662272874404427/a2759e6e_8668676.png "屏幕截图")
