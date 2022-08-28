@@ -4,3 +4,6 @@
 
 https://mp.weixin.qq.com/s/43Hyk76FH_OYXHWXtjzW9w
 ![输入图片说明](https://foruda.gitee.com/images/1661658458909006382/92c3d1a0_8668676.png "屏幕截图")
+
+
+vins-fisheye算是一个，我要把vins-fisheye跑起来。
