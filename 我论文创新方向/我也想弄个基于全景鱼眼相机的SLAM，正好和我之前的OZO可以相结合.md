@@ -10,3 +10,6 @@ vins-fisheye算是一个，我要把vins-fisheye跑起来。
 
 之前看到牛津大学也弄了
 ![输入图片说明](https://foruda.gitee.com/images/1661658560579039005/0b8573ac_8668676.png "屏幕截图")
+
+
+在vins上用鱼眼相机是不是都不用改相机模型？都是MEI模型？
