@@ -27,3 +27,7 @@ https://www.jianshu.com/p/2e96e554a1d0
 
 但是我搜ORBSLAM3的雅可比推导的时候，就搜不到东西，不知道为什么。
 ![输入图片说明](https://foruda.gitee.com/images/1661691650011918728/306db408_8668676.png "屏幕截图")
+
+
+onlypose的意思是只优化位姿，不优化三维点，它是一个一元边。
+![输入图片说明](https://foruda.gitee.com/images/1661695534388267251/bf027786_8668676.png "屏幕截图")
