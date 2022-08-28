@@ -13,3 +13,7 @@ ORBSLAM3里面有好多种模式，单目，双目，双目IMU，RGBD，对于�
 ![输入图片说明](https://foruda.gitee.com/images/1661689125522642249/1d9961d6_8668676.png "屏幕截图")
 两个作差就是重投影误差了。
 ![输入图片说明](https://foruda.gitee.com/images/1661689248293160750/ed0b83dc_8668676.png "屏幕截图")
+
+g2o里面是可以设置雅可比的
+https://www.jianshu.com/p/2e96e554a1d0
+![输入图片说明](https://foruda.gitee.com/images/1661689887544725375/24fcaa7c_8668676.png "屏幕截图")
