@@ -22,3 +22,6 @@ https://blog.csdn.net/weixin_43849505/article/details/125855461?spm=1001.2101.30
 
 这片2021年地大的点线SLAM论文也是的
 ![输入图片说明](https://foruda.gitee.com/images/1661668554822637122/a6f8c7dc_8668676.png "屏幕截图")
+
+
+其实视觉SLAM十四讲里面BA也是同时优化路标点和相机位姿对吧，这可能是基础SLAM的标配。可能是vins弄复杂了一些。
