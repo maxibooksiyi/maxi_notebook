@@ -1,0 +1,6 @@
+我也想弄个基于全景鱼眼相机的SLAM，正好和我之前的OZO可以相结合
+
+也算是一种回归，也向我之前的工作致意
+
+https://mp.weixin.qq.com/s/43Hyk76FH_OYXHWXtjzW9w
+![输入图片说明](https://foruda.gitee.com/images/1661658458909006382/92c3d1a0_8668676.png "屏幕截图")
