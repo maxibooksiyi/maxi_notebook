@@ -5,3 +5,7 @@
 对于不同的传感器，SLAM 系统在位姿估计和重建中应用的方法也大相径庭。对于依赖相机的（包括 RGB-D）系统，位姿估计可以分为2D − 2D，2D − 3D 和 3D − 3D 几种方式；对于激光雷达，有 scan − scan 和 scan − map 的位姿估计策略；而对于 IMU 和 GPS，则由预积分和差分法等方法进行位姿估计。而重建部分则包括稀疏，半稠密和稠密几种方式。
 截图自《SLAM中的几何与学习方法》
 ![输入图片说明](https://foruda.gitee.com/images/1662172059461455077/7ac71a24_8668676.png "屏幕截图")
+
+
+https://blog.csdn.net/hltt3838/article/details/109155687
+![输入图片说明](https://foruda.gitee.com/images/1662172249275113738/0d75404c_8668676.png "屏幕截图")
