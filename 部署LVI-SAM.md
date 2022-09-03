@@ -7,3 +7,6 @@
 
 
 LVI-SAM既要装gstam也要装ceres，可能是因为，VIO-SAM基于gstam  vins-mono基于ceres。
+
+
+感觉是不是激光SLAM的环境部署起来都比较快啊。
