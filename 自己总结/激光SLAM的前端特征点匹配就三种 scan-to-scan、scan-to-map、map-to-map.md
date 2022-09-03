@@ -12,3 +12,6 @@ https://blog.csdn.net/hltt3838/article/details/109155687
 
 
 可以想想，在走廊的环境，scan_to_map效果就会很差。
+
+
+是不是感觉激光SLAM还要简单一些，前端可能都是通用的。
