@@ -55,3 +55,6 @@ loop fusion的节点和global fusion的节点里面的优化都是用的ceres的
 自动求导对我们编程比较友好，只是实时性会差点。但是loop fusion的节点和global fusion的节点差不多，不需要特别强的实时性。自动求导的话只用定义残差的计算方式就可以了。
 https://cvlife.net/detail/v_6210994ae4b04d7e2fcd795b/3?from=term_61809f630fbb4_kdvntH&type=25&parent_pro_id=
 ![输入图片说明](https://foruda.gitee.com/images/1662216128273492178/9209bea2_8668676.png "屏幕截图")
+
+global fusion里面两个的相对平移做差，就是残差了
+![输入图片说明](https://foruda.gitee.com/images/1662217805349455767/66fffe0e_8668676.png "屏幕截图")
