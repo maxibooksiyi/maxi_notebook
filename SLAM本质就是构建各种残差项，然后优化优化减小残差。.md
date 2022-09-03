@@ -42,3 +42,9 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/global_fusion/src/globalO
 
 
 所以不开回环是可以节省CPU，少点优化计算。
+
+loop fusion的节点和global fusion的节点都会另外再单独发odom话题，不改变原有的/vins_estimator/odometry话题
+https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/global_fusion/src/globalOptNode.cpp
+![输入图片说明](https://foruda.gitee.com/images/1662213972590128303/b056148f_8668676.png "屏幕截图")
+https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/loop_fusion/src/pose_graph_node.cpp
+![输入图片说明](https://foruda.gitee.com/images/1662214020599189937/9952f1ae_8668676.png "屏幕截图")
