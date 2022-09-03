@@ -4,3 +4,6 @@
 
 在我自己笔记本ubuntu上编译到这步就卡死了。
 ![输入图片说明](https://foruda.gitee.com/images/1662185688881259372/4a5c559c_8668676.png "屏幕截图")
+
+
+LVI-SAM既要装gstam也要装ceres，可能是因为，VIO-SAM基于gstam  vins-mono基于ceres。
