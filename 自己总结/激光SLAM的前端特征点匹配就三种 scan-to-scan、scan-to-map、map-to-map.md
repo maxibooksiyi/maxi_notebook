@@ -9,3 +9,6 @@
 
 https://blog.csdn.net/hltt3838/article/details/109155687
 ![输入图片说明](https://foruda.gitee.com/images/1662172249275113738/0d75404c_8668676.png "屏幕截图")
+
+
+可以想想，在走廊的环境，scan_to_map效果就会很差。
