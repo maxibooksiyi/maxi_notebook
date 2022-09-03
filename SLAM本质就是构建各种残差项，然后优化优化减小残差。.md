@@ -48,3 +48,9 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/global_fusion/src/globalO
 ![输入图片说明](https://foruda.gitee.com/images/1662213972590128303/b056148f_8668676.png "屏幕截图")
 https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/loop_fusion/src/pose_graph_node.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1662214020599189937/9952f1ae_8668676.png "屏幕截图")
+
+
+
+loop fusion的节点和global fusion的节点里面的优化都是用的ceres的自动求导，没有用解析求导，意味着不用自己写雅可比了！！！！！！！！！！！！！！！
+https://cvlife.net/detail/v_6210994ae4b04d7e2fcd795b/3?from=term_61809f630fbb4_kdvntH&type=25&parent_pro_id=
+![输入图片说明](https://foruda.gitee.com/images/1662216128273492178/9209bea2_8668676.png "屏幕截图")
