@@ -52,5 +52,6 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/loop_fusion/src/pose_grap
 
 
 loop fusion的节点和global fusion的节点里面的优化都是用的ceres的自动求导，没有用解析求导，意味着不用自己写雅可比了！！！！！！！！！！！！！！！
+自动求导对我们编程比较友好，只是实时性会差点。
 https://cvlife.net/detail/v_6210994ae4b04d7e2fcd795b/3?from=term_61809f630fbb4_kdvntH&type=25&parent_pro_id=
 ![输入图片说明](https://foruda.gitee.com/images/1662216128273492178/9209bea2_8668676.png "屏幕截图")
