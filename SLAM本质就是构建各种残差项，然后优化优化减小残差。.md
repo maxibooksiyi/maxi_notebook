@@ -36,3 +36,6 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/global_fusion/src/globalO
 
 
 明白了这些确实是可以自己写VIO了。主要自己把初始化，前端，后端写出来基本就OK了。
+
+
+所以不开回环是可以节省CPU，少点优化计算。
