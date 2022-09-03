@@ -38,4 +38,7 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/global_fusion/src/globalO
 明白了这些确实是可以自己写VIO了。主要自己把初始化，前端，后端写出来基本就OK了。
 
 
+加载旧有地图应该也是在回环里面，原有后端的位姿应该还在，根据旧有地图的定位应该是有个新的位姿话题的。
+
+
 所以不开回环是可以节省CPU，少点优化计算。
