@@ -74,3 +74,8 @@ ORBSLAM里面搜g2o对应的 .optimize
 
 
 现在再给你一个SLAM，你去看代码就有思路了，知道先去看什么，就像其他的代码先去找main函数。
+
+
+再去看cartographer的代码，就找ceres
+https://blog.csdn.net/YGG12022/article/details/124057077
+![输入图片说明](https://foruda.gitee.com/images/1662292226654419735/4342c9a6_8668676.png "屏幕截图")
