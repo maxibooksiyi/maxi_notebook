@@ -67,3 +67,6 @@ ORBSLAM里面搜g2o对应的 .optimize
 似乎ORBSLAM3把所有的优化代码都放在了Optimizer.cc里面
 有这么多可能对应各种不同的情况。
 ![输入图片说明](https://foruda.gitee.com/images/1662260266983522761/e933cfa7_8668676.png "屏幕截图")
+
+
+我自己也可以写个独立的global fusion节点啊，还有我把vins fusion里面的global fusion节点订阅的odom话题改为T265的，不直接就是T265和GPS的基于优化的融合了么！！！！！
