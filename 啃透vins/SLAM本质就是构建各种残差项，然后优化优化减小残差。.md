@@ -70,3 +70,7 @@ ORBSLAM里面搜g2o对应的 .optimize
 
 
 我自己也可以写个独立的global fusion节点啊，还有我把vins fusion里面的global fusion节点订阅的odom话题改为T265的，不直接就是T265和GPS的基于优化的融合了么！！！！！这也可以作为论文改进的一个方向。
+
+
+
+现在再给你一个SLAM，你去看代码就有思路了，知道先去看什么，就像其他的代码先去找main函数。
