@@ -47,6 +47,9 @@ ceres里面没有专门的协方差项，所以好像是把协方差直接除进
 ceres可以同时优化多个残差项，而且两个残差项之间还有重叠的优化变量？
 
 
+现在也明白为什么说global fusion里面是有两个约束项，实际就是两个残差块啊！！！！！
+![输入图片说明](https://foruda.gitee.com/images/1662283133927235385/210d3015_8668676.png "屏幕截图")
+
 ```
 void Estimator::optimization()
 {
