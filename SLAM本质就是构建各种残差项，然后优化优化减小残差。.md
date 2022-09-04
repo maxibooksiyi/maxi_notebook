@@ -59,3 +59,10 @@ https://cvlife.net/detail/v_6210994ae4b04d7e2fcd795b/3?from=term_61809f630fbb4_k
 
 global fusion里面两个的相对平移做差，就是残差了
 ![输入图片说明](https://foruda.gitee.com/images/1662217805349455767/66fffe0e_8668676.png "屏幕截图")
+
+
+所以后面再看一个SLAM代码的时候，可以先搜它的优化函数。
+
+ORBSLAM里面搜g2o对应的 .optimize
+似乎ORBSLAM3把所有的优化代码都放在了Optimizer.cc里面
+![输入图片说明](https://foruda.gitee.com/images/1662260266983522761/e933cfa7_8668676.png "屏幕截图")
