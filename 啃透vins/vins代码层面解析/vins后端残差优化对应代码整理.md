@@ -49,6 +49,8 @@ https://cloud.tencent.com/developer/article/1759611
 ![输入图片说明](https://foruda.gitee.com/images/1662286404587974434/f5c0f004_8668676.png "屏幕截图")
 https://blog.csdn.net/weixin_43822969/article/details/119109871
 ![输入图片说明](https://foruda.gitee.com/images/1662286748779446700/a5e37b67_8668676.png "屏幕截图")
+这里也有说到多个残差项
+![输入图片说明](https://foruda.gitee.com/images/1662286856565426034/2b5cb9d3_8668676.png "屏幕截图")
 
 
 然后多个残差块可以直接线性叠加？通过多次调用AddResidualBlock( )函数？
