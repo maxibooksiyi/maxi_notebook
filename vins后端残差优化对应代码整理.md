@@ -14,6 +14,9 @@ IMU残差项可以任意加入或者不加入，独立的。用IMU的时候就�
 ![输入图片说明](https://foruda.gitee.com/images/1662274325771745527/c6075747_8668676.png "屏幕截图")
 
 
+公式结合代码来看感觉更好一些。
+
+
 
 ```
 void Estimator::optimization()
