@@ -7,7 +7,7 @@ ORBSLAM3（D435i跑过，但是带IMU的初始化还有些问题）
 VINS-Mono-Optimization（https://gitee.com/maxibooksiyi/VINS-Mono-Optimization）
 PL-VIO
 
-ManhattanSLAM（20220820）
+ManhattanSLAM（20220820）（基于数据包跑过，不是bag包，不基于ros）
 
 FAST_LIO2 (20220825) 基于bag包跑的
 
