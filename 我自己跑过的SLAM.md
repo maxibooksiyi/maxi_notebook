@@ -1,7 +1,7 @@
 vins-fusion（真机跑过在无人机上飞过）
 vins-fusion-gpu（真机跑过在无人机上飞过）
 MSCKF（基于bag包跑的）
-PL-vins
+PL-vins（用D435i成功跑了）
 cartographer（真机跑过在无人机无人车上实现过定位）
 ORBSLAM3（D435i跑过，但是带IMU的初始化还有些问题）
 VINS-Mono-Optimization（https://gitee.com/maxibooksiyi/VINS-Mono-Optimization）
