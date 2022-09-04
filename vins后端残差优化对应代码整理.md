@@ -24,6 +24,7 @@ https://gitee.com/maxibooksiyi/VINS-FUSION-leanrning/blob/master/vins_estimator/
 
 这个里面感觉包含有参数残差雅可比
 ![输入图片说明](https://foruda.gitee.com/images/1662277287255054321/028f3cc6_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1662278097538375278/015b8ae0_8668676.png "屏幕截图")
 
 
 ceres里面没有专门的协方差项，所以好像是把协方差直接除进去了的。global fusion里面是那样 视觉残差也是那样
