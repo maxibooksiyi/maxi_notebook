@@ -41,6 +41,8 @@ ceres里面没有专门的协方差项，所以好像是把协方差直接除进
 ![输入图片说明](https://foruda.gitee.com/images/1662282172623182917/c36a4041_8668676.png "屏幕截图")
 三个的在代码的顺序确实是先加先验项（也就是和边缘化相关的）再加IMU残差项再加视觉残差项。
 ![输入图片说明](https://foruda.gitee.com/images/1662282321854595638/67ecccf7_8668676.png "屏幕截图")
+https://blog.sciencenet.cn/blog-3276147-1023387.html
+![输入图片说明](https://foruda.gitee.com/images/1662283626095957253/cd3306ef_8668676.png "屏幕截图")
 
 
 然后多个残差块可以直接线性叠加？通过多次调用AddResidualBlock( )函数？
