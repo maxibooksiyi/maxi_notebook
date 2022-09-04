@@ -6,3 +6,6 @@
 
 
 vins fusion代码里面似乎是，只有有GPS位姿输入进去才会触发优化。
+
+https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/global_fusion/src/globalOptNode.cpp
+![输入图片说明](https://foruda.gitee.com/images/1662269086051684944/876d7f5a_8668676.png "屏幕截图")
