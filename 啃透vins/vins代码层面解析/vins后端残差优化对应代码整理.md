@@ -60,6 +60,9 @@ https://blog.csdn.net/weixin_43822969/article/details/119109871
 这里也有说到多个残差项，还说到
 问题包含稳健边界约束非线性最小二乘问题 (1)。 要创建最小二乘问题，请使用 Problem::AddResidalBlock() 和 Problem::AddParameterBlock() 方法。
 ![输入图片说明](https://foruda.gitee.com/images/1662286856565426034/2b5cb9d3_8668676.png "屏幕截图")
+输入的残差块的个数最多不超过10个
+https://blog.csdn.net/j_shui/article/details/109018351
+![输入图片说明](https://foruda.gitee.com/images/1662292391311331845/b53bd5bf_8668676.png "屏幕截图")
 
 
 
