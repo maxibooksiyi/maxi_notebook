@@ -23,7 +23,9 @@ https://gitee.com/maxibooksiyi/VINS-FUSION-leanrning/blob/master/vins_estimator/
 ![输入图片说明](https://foruda.gitee.com/images/1662276658405301170/348a684f_8668676.png "屏幕截图")
 
 这个里面感觉包含有参数残差雅可比
+重投影误差的计算也是在这里
 ![输入图片说明](https://foruda.gitee.com/images/1662277287255054321/028f3cc6_8668676.png "屏幕截图")
+结合这里的注释看得更清楚一些，当然下面的代码是vins-mono里面的
 ![输入图片说明](https://foruda.gitee.com/images/1662278097538375278/015b8ae0_8668676.png "屏幕截图")
 
 
