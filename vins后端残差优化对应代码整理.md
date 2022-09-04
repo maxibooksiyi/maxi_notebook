@@ -7,7 +7,7 @@ https://zhuanlan.zhihu.com/p/492125536
 https://blog.csdn.net/weixin_43991178/article/details/100532618
 ![输入图片说明](https://foruda.gitee.com/images/1662273809529485421/57d6af7e_8668676.png "屏幕截图")
 
-残差也就是损失函数通过这个传入
+残差也就是损失函数通过这个传入，优化变量也是这里面传入的。AddResidualBlock( )时其实已经隐式地向Problem传递了优化变量，但在一些情况下，需要用户显示地向Problem传入参数模块（通常出现在需要对优化参数进行重新参数化的情况）。Ceres提供了Problem::AddParameterBlock( )函数用于用户显式传递参数模块：
 ![输入图片说明](https://foruda.gitee.com/images/1662273953687760899/dba0e1eb_8668676.png "屏幕截图")
 
 IMU残差项可以任意加入或者不加入，独立的。用IMU的时候就加，不用的时候就不加。
