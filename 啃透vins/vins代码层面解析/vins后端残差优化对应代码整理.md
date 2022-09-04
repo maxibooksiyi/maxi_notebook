@@ -42,6 +42,14 @@ ceres里面没有专门的协方差项，所以好像是把协方差直接除进
 三个的在代码的顺序确实是先加先验项（也就是和边缘化相关的）再加IMU残差项再加视觉残差项。是不是这种情况的就可以写成多个，还是说其实也可以写成一个式子用一个残差块？
 你看这几个函数，他们的优化变量是共用的，看来是可以这么弄的，那么IMU残差块和视觉残差块里面的优化变量有共同的可以理解了。是可以几个残差块之间相互影响。
 ![输入图片说明](https://foruda.gitee.com/images/1662282321854595638/67ecccf7_8668676.png "屏幕截图")
+
+
+然后多个残差块可以直接线性叠加？通过多次调用AddResidualBlock( )函数？
+ceres可以同时优化多个残差项，而且两个残差项之间还有重叠的优化变量？
+
+可能就像这样，一个大的函数里面由多个小的函数组成，
+http://www.ceres-solver.org/nnls_tutorial.html#powell-s-function
+![输入图片说明](https://foruda.gitee.com/images/1662283456066423929/aa0df33d_8668676.png "屏幕截图")
 https://blog.sciencenet.cn/blog-3276147-1023387.html
 ![输入图片说明](https://foruda.gitee.com/images/1662283626095957253/cd3306ef_8668676.png "屏幕截图")
 这里说优化问题是多个残差块之和，是不是普通的优化问题就是这样的，有多个残差块。也就相当于有多个约束？
@@ -52,13 +60,6 @@ https://blog.csdn.net/weixin_43822969/article/details/119109871
 这里也有说到多个残差项
 ![输入图片说明](https://foruda.gitee.com/images/1662286856565426034/2b5cb9d3_8668676.png "屏幕截图")
 
-
-然后多个残差块可以直接线性叠加？通过多次调用AddResidualBlock( )函数？
-ceres可以同时优化多个残差项，而且两个残差项之间还有重叠的优化变量？
-
-可能就像这样，一个大的函数里面由多个小的函数组成，
-http://www.ceres-solver.org/nnls_tutorial.html#powell-s-function
-![输入图片说明](https://foruda.gitee.com/images/1662283456066423929/aa0df33d_8668676.png "屏幕截图")
 
 
 现在也明白为什么说global fusion里面是有两个约束项，实际就是两个残差块啊！！！！！确实对着代码看很多东西更为清晰。
