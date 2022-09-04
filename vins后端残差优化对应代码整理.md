@@ -38,6 +38,9 @@ ceres里面没有专门的协方差项，所以好像是把协方差直接除进
 可以看出，最关键的还是problem.AddResidualBlock这个函数，残差，雅可比，协方差，优化变量都是通过它传给ceres去算
 
 
+然后多个残差块可以直接线性叠加？通过多次调用AddResidualBlock( )函数？
+
+
 ```
 void Estimator::optimization()
 {
