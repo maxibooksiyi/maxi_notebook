@@ -29,11 +29,13 @@ https://gitee.com/maxibooksiyi/VINS-FUSION-leanrning/blob/master/vins_estimator/
 ![输入图片说明](https://foruda.gitee.com/images/1662278097538375278/015b8ae0_8668676.png "屏幕截图")
 
 
-ceres里面没有专门的协方差项，所以好像是把协方差直接除进去了的。global fusion里面是那样 视觉残差也是那样
+ceres里面没有专门的协方差项，所以好像是把协方差直接除进去了的。global fusion里面是那样 视觉残差也是那样，不对  sqrt_info  算不算。
 ![输入图片说明](https://foruda.gitee.com/images/1662277446714886227/dc0d8c56_8668676.png "屏幕截图")
 
 公式结合代码来看感觉更好一些。
 
+
+可以看出，最关键的还是problem.AddResidualBlock这个函数，残差，雅可比，协方差，优化变量都是通过它传给ceres去算
 
 
 ```
