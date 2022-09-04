@@ -14,6 +14,12 @@ IMU残差项可以任意加入或者不加入，独立的。用IMU的时候就�
 ![输入图片说明](https://foruda.gitee.com/images/1662274325771745527/c6075747_8668676.png "屏幕截图")
 
 
+
+视觉上的重投影误差似乎分为，两个摄像头同一次拍的和一个摄像头两次拍的，如果是双目的就用两个摄像头同一次拍的，如果是单目就用一个摄像头两次拍的
+https://gitee.com/maxibooksiyi/VINS-FUSION-leanrning/blob/master/vins_estimator/src/estimator/estimator.cpp
+![输入图片说明](https://foruda.gitee.com/images/1662275924895794634/0d18b38d_8668676.png "屏幕截图")
+
+
 公式结合代码来看感觉更好一些。
 
 
