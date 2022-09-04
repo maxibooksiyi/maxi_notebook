@@ -46,6 +46,10 @@ ceres里面没有专门的协方差项，所以好像是把协方差直接除进
 然后多个残差块可以直接线性叠加？通过多次调用AddResidualBlock( )函数？
 ceres可以同时优化多个残差项，而且两个残差项之间还有重叠的优化变量？
 
+可能就像这样，一个大的函数里面由多个小的函数组成，
+http://www.ceres-solver.org/nnls_tutorial.html#powell-s-function
+![输入图片说明](https://foruda.gitee.com/images/1662283456066423929/aa0df33d_8668676.png "屏幕截图")
+
 
 现在也明白为什么说global fusion里面是有两个约束项，实际就是两个残差块啊！！！！！确实对着代码看很多东西更为清晰。
 ![输入图片说明](https://foruda.gitee.com/images/1662283133927235385/210d3015_8668676.png "屏幕截图")
