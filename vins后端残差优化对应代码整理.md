@@ -19,6 +19,9 @@ IMU残差项可以任意加入或者不加入，独立的。用IMU的时候就�
 https://gitee.com/maxibooksiyi/VINS-FUSION-leanrning/blob/master/vins_estimator/src/estimator/estimator.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1662275924895794634/0d18b38d_8668676.png "屏幕截图")
 
+两个摄像头同时拍的重投影误差在这里被定义
+![输入图片说明](https://foruda.gitee.com/images/1662276658405301170/348a684f_8668676.png "屏幕截图")
+
 
 公式结合代码来看感觉更好一些。
 
