@@ -11,4 +11,5 @@ ManhattanSLAM（20220820）
 
 FAST_LIO2 (20220825) 基于bag包跑的
 
+GVINS（编译通过但是还没有跑）
 vins-fisheye(编译通过但是还没有跑)
