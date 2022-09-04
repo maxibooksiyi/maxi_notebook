@@ -37,6 +37,9 @@ ceres里面没有专门的协方差项，所以好像是把协方差直接除进
 
 可以看出，最关键的还是problem.AddResidualBlock这个函数，残差，雅可比，协方差，优化变量都是通过它传给ceres去算
 
+搜下problem.AddResidualBlock这个函数，确实后端里面，也就是estimator.cpp里面就用AddResidualBlock添加了三次残差块，分别对应先验项+IMU残差项+视觉残差项。搜索结果还多出两个那时对应不同情况的，比如是不是双目。
+![输入图片说明](https://foruda.gitee.com/images/1662282172623182917/c36a4041_8668676.png "屏幕截图")
+
 
 然后多个残差块可以直接线性叠加？通过多次调用AddResidualBlock( )函数？
 ceres可以同时优化多个残差项，而且两个残差项之间还有重叠的优化变量？
