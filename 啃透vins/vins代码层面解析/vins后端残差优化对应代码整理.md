@@ -44,6 +44,9 @@ ceres里面没有专门的协方差项，所以好像是把协方差直接除进
 ![输入图片说明](https://foruda.gitee.com/images/1662282321854595638/67ecccf7_8668676.png "屏幕截图")
 https://blog.sciencenet.cn/blog-3276147-1023387.html
 ![输入图片说明](https://foruda.gitee.com/images/1662283626095957253/cd3306ef_8668676.png "屏幕截图")
+这里说优化问题是多个残差块之和，是不是普通的优化问题就是这样的，有多个残差块。也就相当于有多个约束？
+https://cloud.tencent.com/developer/article/1759611
+![输入图片说明](https://foruda.gitee.com/images/1662286404587974434/f5c0f004_8668676.png "屏幕截图")
 
 
 然后多个残差块可以直接线性叠加？通过多次调用AddResidualBlock( )函数？
