@@ -4,7 +4,7 @@ MSCKF（基于bag包跑的）
 PL-vins（用D435i成功跑了）
 cartographer（真机跑过在无人机无人车上实现过定位）
 ORBSLAM3（D435i跑过，但是带IMU的初始化还有些问题）
-VINS-Mono-Optimization（https://gitee.com/maxibooksiyi/VINS-Mono-Optimization）
+VINS-Mono-Optimization（https://gitee.com/maxibooksiyi/VINS-Mono-Optimization）（数据集跑通了，基于D435i可以运行起来但是很快飘了效果不好）
 PL-VIO（用D435i跑成了的）
 
 ManhattanSLAM（20220820）（基于数据包跑过，不是bag包，不基于ros）
