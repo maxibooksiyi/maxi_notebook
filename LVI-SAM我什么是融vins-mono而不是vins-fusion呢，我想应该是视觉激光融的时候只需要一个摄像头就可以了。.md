@@ -1,1 +1,0 @@
-LVI-SAM我什么是融vins-mono而不是vins-fusion呢，我想应该是视觉激光融的时候只需要一个摄像头就可以了。
