@@ -15,5 +15,6 @@ GVINS（编译通过但是还没有跑）
 vins-fisheye(编译通过但是还没有跑)
 LVI-SAM（编译通过但是还没有跑，在装了vins-fusion的环境下二进制安装下gstam环境就够了）
 LIO-SAM（编译通过但是还没有跑，感觉激光SLAM的环境要求不高，很容易一次性编译通过）
+LeGO-LOAM（编译通过但是还没有跑过，在装过LVI-SAM LIO-SAM的ubuntu上，没有额外装东西一次性编译通过）
 
 准备要弄的：
