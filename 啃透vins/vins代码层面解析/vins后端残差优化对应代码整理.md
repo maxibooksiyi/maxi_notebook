@@ -65,6 +65,9 @@ https://blog.csdn.net/j_shui/article/details/109018351
 ![输入图片说明](https://foruda.gitee.com/images/1662292391311331845/b53bd5bf_8668676.png "屏幕截图")
 
 
+![输入图片说明](https://foruda.gitee.com/images/1662349539440283995/37e856c8_8668676.png "屏幕截图")
+
+
 
 现在也明白为什么说global fusion里面是有两个约束项，实际就是两个残差块啊！！！！！确实对着代码看很多东西更为清晰。
 ![输入图片说明](https://foruda.gitee.com/images/1662283133927235385/210d3015_8668676.png "屏幕截图")
