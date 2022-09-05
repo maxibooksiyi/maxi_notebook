@@ -7,4 +7,4 @@ https://github.com/TixiaoShan/LIO-SAM
 
 这样我有一种想部署更多激光SLAM的冲动，确实激光SLAM这样可以让我们更专注于代码逻辑层面，而不是各种环境依赖上面。
 
-很多激光SLAM应该可以很快跑起来。
+很多激光SLAM应该可以很快跑起来。比VINS和ORBSLAM的部署难度小多了
