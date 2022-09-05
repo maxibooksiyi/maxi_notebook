@@ -13,6 +13,6 @@ FAST_LIO2 (20220825) 基于bag包跑的
 
 GVINS（编译通过但是还没有跑）
 vins-fisheye(编译通过但是还没有跑)
-LVI-SAM（编译通过但是还没有跑）
+LVI-SAM（编译通过但是还没有跑，在装了vins-fusion的环境下二进制安装下gstam环境就够了）
 
 准备要弄的：
