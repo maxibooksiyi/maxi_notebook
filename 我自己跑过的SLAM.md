@@ -21,3 +21,5 @@ A-LOAM（编译通过但是还没有跑过，在装过LVI-SAM LIO-SAM LeGO-LOAM�
 总体感觉激光SLAM普遍比较好装，环境要求没有那么高，基本一次性编译通过，依赖基本是一些优化库。
 
 准备要弄的：
+Dynamic-VINS
+VINS-RGBD
