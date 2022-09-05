@@ -10,3 +10,6 @@ LVI-SAM既要装gstam也要装ceres，可能是因为，VIO-SAM基于gstam  vins
 
 
 感觉是不是激光SLAM的环境部署起来都比较快啊。前端基本没什么，后端装个优化库。
+
+
+我在公司笔记本Ubuntu上编译了下，到百分之43也卡死了。
