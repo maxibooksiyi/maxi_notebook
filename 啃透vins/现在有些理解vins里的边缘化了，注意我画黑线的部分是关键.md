@@ -15,6 +15,7 @@
 ![输入图片说明](https://foruda.gitee.com/images/1662514597317484820/2301acd8_8668676.png "屏幕截图")
 
 这两个图可以对比着理解，那些量不在了但是约束还在。
+感觉滑动窗口已经是一个普遍的做法了。
 https://guyuehome.com/35216
 ![输入图片说明](https://foruda.gitee.com/images/1662515177120820367/e3e85ddd_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1662515195276834668/ff4032f3_8668676.png "屏幕截图")
