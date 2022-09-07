@@ -62,3 +62,6 @@ https://blog.csdn.net/weixin_39752599/article/details/103497730#comments_2258994
 
 https://new.qq.com/rain/a/20211208A00YKT00
 ![输入图片说明](https://foruda.gitee.com/images/1662516407159573259/78946832_8668676.png "屏幕截图")
+ransac似乎是和最小二乘差不多等价的一个东西？也可以去求最优值？
+拍自《视觉SLAM十四讲》P177
+![输入图片说明](https://foruda.gitee.com/images/1662516465384095969/4e9ae963_8668676.png "屏幕截图")
