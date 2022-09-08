@@ -17,3 +17,8 @@ https://mp.weixin.qq.com/s/k2_DJIvcPEGuhNQjG0UbOw
 
 我觉得我也可以从效率上入手啊，提升速度，因为我这是在无人机上，放不了性能高的大型设备，这也好应对我的是无人机SLAM的题目对吧。
 改进前端检测，改进后端优化，使得算得更少更快同时不降低精度。
+
+
+这里也是说精度 效率 鲁棒性
+https://mp.weixin.qq.com/s/4BAOWbtBTKz_X2F171CTkw
+![输入图片说明](https://foruda.gitee.com/images/1662641037769017733/441cc9f2_8668676.png "屏幕截图")
