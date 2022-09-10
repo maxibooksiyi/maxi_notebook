@@ -74,3 +74,7 @@ a+b=2
 这样第一个式子和b无关了。b算不算都没有影响，但是b的约束起到了，在消元过程中肯定是借助于b的约束消出a=1的对吧。
 ![输入图片说明](https://foruda.gitee.com/images/1662794216029529025/a247c5fc_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1662794245324625352/ffbed011_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1662797205440153389/fd6ea3d1_8668676.png "屏幕截图")
+
+https://wenku.baidu.com/view/a86e963117791711cc7931b765ce0508763275f2.html
+![输入图片说明](https://foruda.gitee.com/images/1662797181309055404/2832c73d_8668676.png "屏幕截图")
