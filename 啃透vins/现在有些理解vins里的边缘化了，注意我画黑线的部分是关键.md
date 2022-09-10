@@ -50,6 +50,8 @@ https://www.likecs.com/show-204523665.html
 ![输入图片说明](https://foruda.gitee.com/images/1662482487259920491/5399f94f_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1662792162536016318/a63e2073_8668676.png "屏幕截图")
+https://cloud.tencent.com/developer/article/1822512
+![输入图片说明](https://foruda.gitee.com/images/1662792274269170041/2f4f869e_8668676.png "屏幕截图")
 
 http://t.zoukankan.com/penuel-p-14518371.html
 ![输入图片说明](https://foruda.gitee.com/images/1662790848563284190/b46e7af3_8668676.png "屏幕截图")
