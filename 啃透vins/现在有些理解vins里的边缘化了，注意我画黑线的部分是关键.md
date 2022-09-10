@@ -19,3 +19,17 @@
 https://guyuehome.com/35216
 ![输入图片说明](https://foruda.gitee.com/images/1662515177120820367/e3e85ddd_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1662515195276834668/ff4032f3_8668676.png "屏幕截图")
+
+
+2022.9.10
+
+边缘化的优化变量就是滑窗内第一帧和最后一帧相关的。
+
+
+https://blog.csdn.net/hltt3838/article/details/119800560
+![输入图片说明](https://foruda.gitee.com/images/1662779182645281180/a2968a29_8668676.png "屏幕截图")
+
+
+先验残差项到底是谁减谁，优化变量我可以确定。
+残差项应该是还是之前的残差项，包含视觉和IMU
+![输入图片说明](https://foruda.gitee.com/images/1662779325427534787/2aeb6c5d_8668676.png "屏幕截图")
