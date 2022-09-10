@@ -41,6 +41,10 @@ https://blog.csdn.net/HozenChe/article/details/125291285
 ![输入图片说明](https://foruda.gitee.com/images/1662783761073919306/d631dc21_8668676.png "屏幕截图")
 
 
+http://t.zoukankan.com/penuel-p-14518371.html
+![输入图片说明](https://foruda.gitee.com/images/1662790848563284190/b46e7af3_8668676.png "屏幕截图")
+
+
 下面三个连着合起来看，就清楚不少，都是说一个意思，加上视觉SLAM十四讲 P249讲舒尔补的部分也是的，舒尔补消元。
 https://zhuanlan.zhihu.com/p/58770250
 ![输入图片说明](https://foruda.gitee.com/images/1662788631786241579/6ee445d3_8668676.png "屏幕截图")
@@ -58,8 +62,6 @@ https://cloud.tencent.com/developer/article/1822512
 https://blog.csdn.net/neptune4751/article/details/107654541
 ![输入图片说明](https://foruda.gitee.com/images/1662792889875377648/e3571b81_8668676.png "屏幕截图")
 
-http://t.zoukankan.com/penuel-p-14518371.html
-![输入图片说明](https://foruda.gitee.com/images/1662790848563284190/b46e7af3_8668676.png "屏幕截图")
 
 现在看了这么多，大体清楚舒尔补的意思了，视觉SLAM十四讲上说的舒尔补也是这个意思。作用都是一样的。
 
