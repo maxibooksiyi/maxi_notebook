@@ -40,11 +40,15 @@ https://blog.csdn.net/hltt3838/article/details/109649675?spm=1001.2101.3001.6650
 https://blog.csdn.net/HozenChe/article/details/125291285
 ![输入图片说明](https://foruda.gitee.com/images/1662783761073919306/d631dc21_8668676.png "屏幕截图")
 
+
+下面三个连着合起来看，就清楚不少，都是说一个意思，加上视觉SLAM十四讲 P249讲舒尔补的部分也是的，舒尔补消元。
 https://zhuanlan.zhihu.com/p/58770250
 ![输入图片说明](https://foruda.gitee.com/images/1662788631786241579/6ee445d3_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1662789113886488884/5b8433ac_8668676.png "屏幕截图")
 https://www.likecs.com/show-204523665.html
 ![输入图片说明](https://foruda.gitee.com/images/1662790567325258422/204f5096_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1662482487259920491/5399f94f_8668676.png "屏幕截图")
+
 http://t.zoukankan.com/penuel-p-14518371.html
 ![输入图片说明](https://foruda.gitee.com/images/1662790848563284190/b46e7af3_8668676.png "屏幕截图")
 
