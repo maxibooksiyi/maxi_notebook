@@ -47,3 +47,5 @@ https://www.likecs.com/show-204523665.html
 ![输入图片说明](https://foruda.gitee.com/images/1662790567325258422/204f5096_8668676.png "屏幕截图")
 http://t.zoukankan.com/penuel-p-14518371.html
 ![输入图片说明](https://foruda.gitee.com/images/1662790848563284190/b46e7af3_8668676.png "屏幕截图")
+
+现在看了这么多，大体清楚舒尔补的意思了，视觉SLAM十四讲上说的舒尔补也是这个意思。作用都是一样的。
