@@ -33,3 +33,6 @@ https://blog.csdn.net/hltt3838/article/details/119800560
 先验残差项到底是谁减谁，优化变量我可以确定。
 残差项应该是还是之前的残差项，包含视觉和IMU，就是优化变量少了，可以不可以这么理解呢，
 ![输入图片说明](https://foruda.gitee.com/images/1662779325427534787/2aeb6c5d_8668676.png "屏幕截图")
+
+https://blog.csdn.net/hltt3838/article/details/109649675?spm=1001.2101.3001.6650.1&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-109649675-blog-119800560.pc_relevant_multi_platform_featuressortv2dupreplace&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-109649675-blog-119800560.pc_relevant_multi_platform_featuressortv2dupreplace&utm_relevant_index=2
+![输入图片说明](https://foruda.gitee.com/images/1662779910164432525/55c097b9_8668676.png "屏幕截图")
