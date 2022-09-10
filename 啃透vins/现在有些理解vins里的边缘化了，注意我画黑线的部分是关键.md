@@ -90,3 +90,7 @@ https://wenku.baidu.com/view/a86e963117791711cc7931b765ce0508763275f2.html
 ![输入图片说明](https://foruda.gitee.com/images/1662798939267551845/f661bab4_8668676.png "屏幕截图")
 
 感觉从数学层面看没那么复杂，舒尔补里面叫我加上线的优化变量我想我也可以加。
+
+现在应该也明白 构造先验项舒尔补AX=b的结构
+https://blog.csdn.net/hltt3838/article/details/109649675?spm=1001.2101.3001.6650.1&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-109649675-blog-119800560.pc_relevant_multi_platform_featuressortv2dupreplace&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-109649675-blog-119800560.pc_relevant_multi_platform_featuressortv2dupreplace&utm_relevant_index=2
+![输入图片说明](https://foruda.gitee.com/images/1662812411243624215/3e351623_8668676.png "屏幕截图")
