@@ -53,6 +53,11 @@ https://www.likecs.com/show-204523665.html
 https://cloud.tencent.com/developer/article/1822512
 ![输入图片说明](https://foruda.gitee.com/images/1662792274269170041/2f4f869e_8668676.png "屏幕截图")
 
+
+舒尔补消元是不是可以这么理解，就是只计算更新了我们想计算更新的量，不想计算的量就不算了。但是没有删掉。
+https://blog.csdn.net/neptune4751/article/details/107654541
+![输入图片说明](https://foruda.gitee.com/images/1662792889875377648/e3571b81_8668676.png "屏幕截图")
+
 http://t.zoukankan.com/penuel-p-14518371.html
 ![输入图片说明](https://foruda.gitee.com/images/1662790848563284190/b46e7af3_8668676.png "屏幕截图")
 
