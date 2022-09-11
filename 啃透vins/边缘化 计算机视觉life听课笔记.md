@@ -22,3 +22,6 @@
 ![输入图片说明](https://foruda.gitee.com/images/1662892821551215074/9e0ea466_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1662899797603333874/e1a88b2f_8668676.png "屏幕截图")
+
+根据H和g把δx求出来，我们实际上实现了一个手写后端的这么一个过程。
+![输入图片说明](https://foruda.gitee.com/images/1662901108333341903/6e591f99_8668676.png "屏幕截图")
