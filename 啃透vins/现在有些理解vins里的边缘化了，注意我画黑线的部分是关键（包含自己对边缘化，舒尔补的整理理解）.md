@@ -103,3 +103,4 @@ https://blog.csdn.net/hltt3838/article/details/109649675?spm=1001.2101.3001.6650
 是否最后恢复出的残差和雅可比再送到ceres里面去做优化。
 https://blog.csdn.net/hltt3838/article/details/109649675?spm=1001.2101.3001.6650.1&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-109649675-blog-119800560.pc_relevant_multi_platform_featuressortv2dupreplace&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-109649675-blog-119800560.pc_relevant_multi_platform_featuressortv2dupreplace&utm_relevant_index=2
 ![输入图片说明](https://foruda.gitee.com/images/1662830591784122027/70b3fc20_8668676.png "屏幕截图")
+是否这样就可以得到不带那些marg掉变量的雅克比了，是的，让残差和雅可比里面不带有那些要marg掉的变量，再送到ceres里面去。
