@@ -116,5 +116,6 @@ https://blog.csdn.net/hltt3838/article/details/109649675?spm=1001.2101.3001.6650
 ![输入图片说明](https://foruda.gitee.com/images/1662863614977647835/5a673b24_8668676.png "屏幕截图")
 
 
-marg应该是SLAM普遍有的一个操作。
+marg应该是SLAM普遍有的一个操作。okvis, dso都有这些marg，不是vins独创的
+https://blog.csdn.net/heyijia0327/article/details/52822104
 ![输入图片说明](https://foruda.gitee.com/images/1662864016523503503/0a6916f8_8668676.png "屏幕截图")
