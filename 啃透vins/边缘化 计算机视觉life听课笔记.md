@@ -14,6 +14,4 @@
 ![输入图片说明](https://foruda.gitee.com/images/1662869700985294408/50aa2e21_8668676.png "屏幕截图")
 还是这里给讲清楚了！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1662869932198457394/cdd4bff6_8668676.png "屏幕截图")
-
-![输入图片说明](https://foruda.gitee.com/images/1662875708756210022/b116ff97_8668676.png "屏幕截图")
-![输入图片说明](https://foruda.gitee.com/images/1662875827867438981/ba5ee1ab_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1662876207171881366/ea1be8b2_8668676.png "屏幕截图")
