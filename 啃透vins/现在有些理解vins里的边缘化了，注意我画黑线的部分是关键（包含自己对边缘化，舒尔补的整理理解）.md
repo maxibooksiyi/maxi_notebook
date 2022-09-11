@@ -118,7 +118,7 @@ https://blog.csdn.net/hltt3838/article/details/109649675?spm=1001.2101.3001.6650
 舒尔补之后得到新的A和b，基于新的A和b恢复出残差和雅可比，数学真是有意思。
 ![输入图片说明](https://foruda.gitee.com/images/1662870152698072332/4d4185d4_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1662875464702051722/859d0233_8668676.png "屏幕截图")
-![输入图片说明](https://foruda.gitee.com/images/1662875555715772917/4803e05f_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1662876231369539569/566401e5_8668676.png "屏幕截图")
 
 这里说边缘化的优化没有调用ceres接口？
 ![输入图片说明](https://foruda.gitee.com/images/1662863614977647835/5a673b24_8668676.png "屏幕截图")
