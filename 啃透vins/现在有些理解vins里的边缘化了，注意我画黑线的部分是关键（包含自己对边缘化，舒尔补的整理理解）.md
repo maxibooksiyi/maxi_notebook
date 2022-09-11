@@ -89,6 +89,10 @@ https://wenku.baidu.com/view/a86e963117791711cc7931b765ce0508763275f2.html
 这里也说了，舒尔补就是很简单的消元
 ![输入图片说明](https://foruda.gitee.com/images/1662863817689053699/7a13dc84_8668676.png "屏幕截图")
 
+舒尔补消元的作用就是减小计算量，不需要知道的量就不用去算了。
+https://blog.csdn.net/heyijia0327/article/details/52822104
+![输入图片说明](https://foruda.gitee.com/images/1662864087144633357/cb278a65_8668676.png "屏幕截图")
+
 现在这个细看也能看懂了
 ![输入图片说明](https://foruda.gitee.com/images/1662798939267551845/f661bab4_8668676.png "屏幕截图")
 
