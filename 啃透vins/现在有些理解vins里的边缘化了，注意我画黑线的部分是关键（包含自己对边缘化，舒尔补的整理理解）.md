@@ -86,6 +86,9 @@ https://wenku.baidu.com/view/a86e963117791711cc7931b765ce0508763275f2.html
 注意这是矩阵乘
 ![输入图片说明](https://foruda.gitee.com/images/1662797651063510619/6ade87ea_8668676.png "屏幕截图")
 
+这里也说了，舒尔补就是很简单的消元
+![输入图片说明](https://foruda.gitee.com/images/1662863817689053699/7a13dc84_8668676.png "屏幕截图")
+
 现在这个细看也能看懂了
 ![输入图片说明](https://foruda.gitee.com/images/1662798939267551845/f661bab4_8668676.png "屏幕截图")
 
