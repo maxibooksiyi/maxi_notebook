@@ -120,10 +120,14 @@ https://blog.csdn.net/hltt3838/article/details/109649675?spm=1001.2101.3001.6650
 ![输入图片说明](https://foruda.gitee.com/images/1662875464702051722/859d0233_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1662876231369539569/566401e5_8668676.png "屏幕截图")
 
-这里说边缘化的优化没有调用ceres接口？
+这里说边缘化的优化没有调用ceres接口？怪不得边缘化的代码那么多。。
 ![输入图片说明](https://foruda.gitee.com/images/1662863614977647835/5a673b24_8668676.png "屏幕截图")
 
 
 marg应该是SLAM普遍有的一个操作。okvis, dso都有这些marg，不是vins独创的
 https://blog.csdn.net/heyijia0327/article/details/52822104
 ![输入图片说明](https://foruda.gitee.com/images/1662864016523503503/0a6916f8_8668676.png "屏幕截图")
+
+边缘化和后端优化不是同时进行的？边缘化没有用ceres可能真的不是同时进行的，不是和IMU残差和视觉残差的优化同时进行的似乎。
+https://blog.csdn.net/hltt3838/article/details/109649675?spm=1001.2101.3001.6650.1&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-109649675-blog-119800560.pc_relevant_multi_platform_featuressortv2dupreplace&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-109649675-blog-119800560.pc_relevant_multi_platform_featuressortv2dupreplace&utm_relevant_index=2
+![输入图片说明](https://foruda.gitee.com/images/1662877716482781974/8b3f632c_8668676.png "屏幕截图")
