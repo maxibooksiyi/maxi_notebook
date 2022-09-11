@@ -34,3 +34,6 @@
 
 似乎是边缘化自己有专门一个evaluate函数，输入是参数，残差，雅可比。
 ![输入图片说明](https://foruda.gitee.com/images/1662910521729499294/e7fe9850_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1662911882011226846/1348ebae_8668676.png "屏幕截图")
