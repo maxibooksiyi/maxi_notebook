@@ -9,7 +9,7 @@ PL-VIO（用D435i跑成了的）
 
 ManhattanSLAM（20220820）（基于数据包跑过，不是bag包，不基于ros）
 
-FAST_LIO2 (20220825) 基于bag包跑的
+FAST_LIO2 (20220825) 基于bag包跑的，后来也基于Livox mid40跑了(20220912)。
 
 loam-livox (20220906) 真实基于livox跑了，在装了Vinsfusiongpu的镜像上一次性编译通过，实际跑的感觉是如果转动或者运动快了很容易丢，loam-livox就挂了不运行输出位姿了，效果一般般，没法上实机，车子可能都没法真正用，但可能是三年前的了。
 
