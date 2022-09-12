@@ -151,3 +151,12 @@ https://gitee.com/maxibooksiyi/VINS-Mono-noted/blob/master/vins_estimator/src/fa
 边缘化是处于ceres优化完成后，滑动窗口开始之前的操作，代码里也是这个顺序
 https://blog.csdn.net/huanghaihui_123/article/details/90765155?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_baidulandingword~default-1-90765155-blog-109649675.pc_relevant_aa_2&spm=1001.2101.3001.4242.2&utm_relevant_index=4
 ![输入图片说明](https://foruda.gitee.com/images/1662982771408766230/0e1771cd_8668676.png "屏幕截图")
+
+
+
+还是有用到ceres的
+https://blog.csdn.net/weixin_41394379/article/details/89975386
+![输入图片说明](https://foruda.gitee.com/images/1662983694788271934/c6cc89d4_8668676.png "屏幕截图")
+
+https://www.cnblogs.com/feifanrensheng/p/10532918.html
+![输入图片说明](https://foruda.gitee.com/images/1662983772540841498/d504b977_8668676.png "屏幕截图")
