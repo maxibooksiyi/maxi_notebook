@@ -190,3 +190,6 @@ https://blog.csdn.net/weixin_41394379/article/details/89975386
 ![输入图片说明](https://foruda.gitee.com/images/1662986969335698328/7f451d9e_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1662987182107271182/72fdc95e_8668676.png "屏幕截图")
+
+再结合这个看就明白为什么要求δx了！！！！！！！不断寻找下降增量。
+![输入图片说明](https://foruda.gitee.com/images/1662987845637250147/343c3f0d_8668676.png "屏幕截图")
