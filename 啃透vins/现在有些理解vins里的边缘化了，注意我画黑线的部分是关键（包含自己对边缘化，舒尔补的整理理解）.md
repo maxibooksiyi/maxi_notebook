@@ -132,6 +132,6 @@ https://blog.csdn.net/heyijia0327/article/details/52822104
 https://blog.csdn.net/hltt3838/article/details/109649675?spm=1001.2101.3001.6650.1&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-109649675-blog-119800560.pc_relevant_multi_platform_featuressortv2dupreplace&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-109649675-blog-119800560.pc_relevant_multi_platform_featuressortv2dupreplace&utm_relevant_index=2
 ![输入图片说明](https://foruda.gitee.com/images/1662877716482781974/8b3f632c_8668676.png "屏幕截图")
 
-从代码层面看，也确实是先ceres优化完IMU和视觉残差，再来专门跑边缘化的。ceres::Solve(options, &problem, &summary); 都运行完了，才去边缘化的，最终还是靠代码说明了一切。
+从代码层面看，也确实是先ceres优化完IMU和视觉残差，再来专门跑边缘化的，还专门留点时间给边缘化。ceres::Solve(options, &problem, &summary); 都运行完了，才去边缘化的，最终还是靠代码说明了一切。
 https://gitee.com/maxibooksiyi/VINS-Mono-noted/blob/master/vins_estimator/src/estimator.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1662980598258652832/4d39eccb_8668676.png "屏幕截图")
