@@ -147,3 +147,7 @@ https://gitee.com/maxibooksiyi/VINS-Mono-noted/blob/master/vins_estimator/src/es
 感觉最后A和b分解出的残差雅可比是送到这个函数里面，去迭代更新残差了，那这个过程是怎么更新优化变量的呢。是不是更新的残差自然就更新了优化变量，这个感觉是必然的啊。
 https://gitee.com/maxibooksiyi/VINS-Mono-noted/blob/master/vins_estimator/src/factor/marginalization_factor.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1662982229309056806/53551b38_8668676.png "屏幕截图")
+
+边缘化是处于ceres优化完成后，滑动窗口开始之前的操作，代码里也是这个顺序
+https://blog.csdn.net/huanghaihui_123/article/details/90765155?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_baidulandingword~default-1-90765155-blog-109649675.pc_relevant_aa_2&spm=1001.2101.3001.4242.2&utm_relevant_index=4
+![输入图片说明](https://foruda.gitee.com/images/1662982771408766230/0e1771cd_8668676.png "屏幕截图")
