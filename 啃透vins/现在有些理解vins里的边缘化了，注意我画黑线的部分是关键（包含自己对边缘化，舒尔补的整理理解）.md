@@ -143,3 +143,7 @@ https://gitee.com/maxibooksiyi/VINS-Mono-noted/blob/master/vins_estimator/src/es
 那迭代求解部分是在哪呢，现在我知道有残差，有雅可比，而且雅可比不会变。
 最后计算是在哪。
 
+
+感觉最后A和b分解出的残差雅可比是送到这个函数里面，去迭代更新残差了，
+https://gitee.com/maxibooksiyi/VINS-Mono-noted/blob/master/vins_estimator/src/factor/marginalization_factor.cpp
+![输入图片说明](https://foruda.gitee.com/images/1662982229309056806/53551b38_8668676.png "屏幕截图")
