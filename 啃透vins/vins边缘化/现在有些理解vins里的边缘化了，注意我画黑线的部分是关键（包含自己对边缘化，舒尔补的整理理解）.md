@@ -193,3 +193,5 @@ https://blog.csdn.net/weixin_41394379/article/details/89975386
 
 再结合这个看就明白为什么要求δx了！！！！！！！不断寻找下降增量。
 ![输入图片说明](https://foruda.gitee.com/images/1662987845637250147/343c3f0d_8668676.png "屏幕截图")
+求出δx后就更新x,更新了x那么残差也相应更新，再根据新的残差结合H b又算出新的δx，循环往复
+![输入图片说明](https://foruda.gitee.com/images/1662988180926196321/0d1a3588_8668676.png "屏幕截图")
