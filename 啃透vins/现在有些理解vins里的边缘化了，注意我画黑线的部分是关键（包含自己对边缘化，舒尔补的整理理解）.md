@@ -135,3 +135,11 @@ https://blog.csdn.net/hltt3838/article/details/109649675?spm=1001.2101.3001.6650
 从代码层面看，也确实是先ceres优化完IMU和视觉残差，再来专门跑边缘化的，还专门留点时间给边缘化。ceres::Solve(options, &problem, &summary); 都运行完了，才去边缘化的，最终还是靠代码说明了一切。
 https://gitee.com/maxibooksiyi/VINS-Mono-noted/blob/master/vins_estimator/src/estimator.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1662980598258652832/4d39eccb_8668676.png "屏幕截图")
+
+ 19:24:20
+所以边缘化的时候干了什么，优化那些优化变量减小残差？
+
+ 19:24:57
+那迭代求解部分是在哪呢，现在我知道有残差，有雅可比，而且雅可比不会变。
+最后计算是在哪。
+
