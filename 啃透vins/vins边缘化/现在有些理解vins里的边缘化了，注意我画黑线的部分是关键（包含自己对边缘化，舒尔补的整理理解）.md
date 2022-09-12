@@ -164,13 +164,27 @@ https://www.cnblogs.com/feifanrensheng/p/10532918.html
 ![输入图片说明](https://foruda.gitee.com/images/1662983772540841498/d504b977_8668676.png "屏幕截图")
 
 
-
-
 求解增量方程是整个优化问题的核心所在
 
 https://blog.csdn.net/weixin_41394379/article/details/89975386
 ![输入图片说明](https://foruda.gitee.com/images/1662985049392002688/e42362ab_8668676.png "屏幕截图")
 
+拍自《视觉SLAM十四讲》
 ![输入图片说明](https://foruda.gitee.com/images/1662985123956970398/03cf37f1_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1662985934384756903/b0ca9e89_8668676.png "屏幕截图")
 
 怪不得说边缘化到这里都可以自己手写后端了。
+
+
+这是不是让你对后端的理解更深了一个层次
+
+
+还有之前ceres添加IMU残差项，视觉残差项，是不是他们最后都合为一个H矩阵了！！！，你多加几个就叠几个？
+
+
+还有弄清楚普通优化的时候是怎么求解这个增量方程的呢。
+
+这个步骤不正和下下面的那个边缘化的步骤对应么，计算机视觉life的vins课里面也讲到了的，也是这个意思，现在看到官方正式描述了。
+![输入图片说明](https://foruda.gitee.com/images/1662986952787952999/069c83fb_8668676.png "屏幕截图")
+https://blog.csdn.net/weixin_41394379/article/details/89975386
+![输入图片说明](https://foruda.gitee.com/images/1662986969335698328/7f451d9e_8668676.png "屏幕截图")
