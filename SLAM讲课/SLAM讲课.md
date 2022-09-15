@@ -55,3 +55,6 @@ https://blog.csdn.net/xhtchina/article/details/125916811
 
 
 vins前端给后端发的东西
+![输入图片说明](https://foruda.gitee.com/images/1663245203950163113/45dbafb5_8668676.png "屏幕截图")
+看来vins前端没有直接算出位姿啊，前端似乎只是跟踪特征点用的
+![输入图片说明](https://foruda.gitee.com/images/1663245145684127732/05b9b750_8668676.png "屏幕截图")
