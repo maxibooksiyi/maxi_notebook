@@ -39,3 +39,7 @@ vins  LVI-SAM FAST-LIO
 
 
 把前端，后端的基础原理讲清楚，多视图几何讲清楚。ceres的原理讲清楚。
+
+SLAM
+我把视觉SLAM理解为你多视图几何+非线性优化是对的
+![输入图片说明](https://foruda.gitee.com/images/1663236880411816636/52aed152_8668676.png "屏幕截图")
