@@ -84,6 +84,8 @@ https://blog.csdn.net/weixin_41245988/article/details/115857142
 可以看到很多都是用光流去跟踪特征点，vins不是个例
 https://mp.weixin.qq.com/s/EPS1T-DLEndxYUFCFFzmdA
 ![输入图片说明](https://foruda.gitee.com/images/1663252940794133149/9153e4f2_8668676.png "屏幕截图")
+https://blog.csdn.net/qq_41861406/article/details/123833979
+![输入图片说明](https://foruda.gitee.com/images/1663254450592227010/532a25bc_8668676.png "屏幕截图")
 
 这个图可以再好好理解一下
 ![输入图片说明](https://foruda.gitee.com/images/1663246744333989652/95c2ecdc_8668676.png "屏幕截图")
