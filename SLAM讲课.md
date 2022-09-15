@@ -31,3 +31,8 @@ SLAM另一个是建图（我想起来了是，盐粒讲的）
 弄出一个思维导图
 
 自己手写VIO没有那么难。
+
+
+
+给看视频的SLAM
+vins  LVI-SAM FAST-LIO
