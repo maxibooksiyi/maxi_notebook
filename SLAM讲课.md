@@ -18,3 +18,6 @@ vins可以理解为  opencv+ceres，也就是前端+后端，前端给后端提�
 ![输入图片说明](https://foruda.gitee.com/images/1663209589386206804/a1a252ca_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1663209578796916904/24fc9302_8668676.png "屏幕截图")
 
+
+SLAM另一个是建图（我想起来了是，盐粒讲的）
+
