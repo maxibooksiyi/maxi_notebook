@@ -71,6 +71,16 @@ https://blog.csdn.net/jdy_lyy/article/details/119258236
 现在再看高翔PPT的目录有感觉了把，为什么第一个是特征点匹配，然后2D-2D 2D-3D 3D-3D 最后是三角化
 ![输入图片说明](https://foruda.gitee.com/images/1663248022837334176/b2e255ec_8668676.png "屏幕截图")
 
+ 22:35:54
+有一个各种SLAM前端方法的图，可以找出来
+
+ 22:37:56
+分为特征提取，特征匹配
+
+ORB属于特征提取，光流属于特征匹配方法，不冲突
+https://blog.csdn.net/weixin_41245988/article/details/115857142
+![输入图片说明](https://foruda.gitee.com/images/1663252722566587484/c26c8ae5_8668676.png "屏幕截图")
+
 这个图可以再好好理解一下
 ![输入图片说明](https://foruda.gitee.com/images/1663246744333989652/95c2ecdc_8668676.png "屏幕截图")
 
