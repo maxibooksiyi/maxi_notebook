@@ -6,4 +6,5 @@ https://blog.csdn.net/jdy_lyy/article/details/119258236
 ![输入图片说明](https://foruda.gitee.com/images/1663257188667010355/1bb9f338_8668676.png "屏幕截图")
 
 从这也可以看出，要么是PNP，要么是滑窗优化后的值
+下面是崔华坤的深蓝学院的vins-mono源码讲解的课程PPT，回环检测和初始化那节的。
 ![输入图片说明](https://foruda.gitee.com/images/1663257241757086580/286c3312_8668676.png "屏幕截图")
