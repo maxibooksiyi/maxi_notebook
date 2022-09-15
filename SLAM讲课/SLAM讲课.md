@@ -65,6 +65,8 @@ vins前端给后端发的东西
 
 三角化就是已知相机运动，求特征点3D位置
 ![输入图片说明](https://foruda.gitee.com/images/1663246614937909173/1c67ecd5_8668676.png "屏幕截图")
+https://blog.csdn.net/jdy_lyy/article/details/119258236
+![输入图片说明](https://foruda.gitee.com/images/1663247160673851784/e5cedf3d_8668676.png "屏幕截图")
 
 这个图可以再好好理解一下
 ![输入图片说明](https://foruda.gitee.com/images/1663246744333989652/95c2ecdc_8668676.png "屏幕截图")
