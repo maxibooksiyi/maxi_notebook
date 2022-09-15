@@ -110,3 +110,5 @@ https://blog.csdn.net/qq_41861406/article/details/123833979
 vins fusion gpu的残差项分析
 https://blog.csdn.net/xiaojinger_123/article/details/123176942
 ![输入图片说明](https://foruda.gitee.com/images/1663272686546852568/308d5b16_8668676.png "屏幕截图")
+两个约束即两个残差项，分别是：vio factor以及gps factor，对于vio factor，观测值由vio的结果提供，对于gps factor，观测值由Gps数据的结果提供。
+我似乎明白了，对于这两个残差项的估计值那就是实际的估计值！！！！！！！！！！！！！！！！！！！！！观测值就是各自的观测值！！！！！！！！！！！！！！是不是构建IMU残差项的时候也是这个思路！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！
