@@ -1,6 +1,10 @@
 
 我发现  一直很疑惑的位姿图优化是不是用在了回环里面，vins的后端优化还是优化了路标点的逆深度的
 
+
+https://gitee.com/maxibooksiyi/VINS-Fusion/tree/master/loop_fusion/src
+![输入图片说明](https://foruda.gitee.com/images/1663268646918572321/bbbd9722_8668676.png "屏幕截图")
+
 还分四自由度的位姿图优化和六自由度的位姿图优化
 https://www.bilibili.com/video/BV183411E7m2?spm_id_from=333.337.search-card.all.click&vd_source=7485d91e473ff9c14cdf7554a8a9b6d1
 ![输入图片说明](https://foruda.gitee.com/images/1663268166970838616/ef2f5e33_8668676.png "屏幕截图")
