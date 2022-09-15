@@ -105,3 +105,8 @@ https://blog.csdn.net/qq_41861406/article/details/123833979
 
 还是高翔跟我讲清楚了光流法和特征匹配的关系，用光流法就不需要计算描述子匹配了。光流法属于基于特征点的前端
 ![输入图片说明](https://foruda.gitee.com/images/1663269913828318943/4b57ef02_8668676.png "屏幕截图")
+
+
+vins fusion gpu的残差项分析
+https://blog.csdn.net/xiaojinger_123/article/details/123176942
+![输入图片说明](https://foruda.gitee.com/images/1663272686546852568/308d5b16_8668676.png "屏幕截图")
