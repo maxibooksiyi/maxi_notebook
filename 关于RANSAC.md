@@ -66,3 +66,6 @@ ransac似乎是和最小二乘差不多等价的一个东西？也可以去求�
 拍自《视觉SLAM十四讲》P177
 ![输入图片说明](https://foruda.gitee.com/images/1662516465384095969/4e9ae963_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1662516535109059248/e1713cf0_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1663220416049866454/fda3d624_8668676.png "屏幕截图")
