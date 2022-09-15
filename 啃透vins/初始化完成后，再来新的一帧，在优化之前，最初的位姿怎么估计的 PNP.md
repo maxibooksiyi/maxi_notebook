@@ -11,6 +11,7 @@ https://blog.csdn.net/jdy_lyy/article/details/119258236
 
 这里也说了pnp作为初值传入到滑窗去优化
 ![输入图片说明](https://foruda.gitee.com/images/1663261307706571344/919d12b7_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1663261350575421614/bf4af38d_8668676.png "屏幕截图")
 
 从这似乎也可以看出是PNP
 ![输入图片说明](https://foruda.gitee.com/images/1663261210313823160/a11082b3_8668676.png "屏幕截图")
