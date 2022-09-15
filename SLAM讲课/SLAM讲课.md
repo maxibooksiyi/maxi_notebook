@@ -68,6 +68,8 @@ vins前端给后端发的东西
 ![输入图片说明](https://foruda.gitee.com/images/1663246614937909173/1c67ecd5_8668676.png "屏幕截图")
 https://blog.csdn.net/jdy_lyy/article/details/119258236
 ![输入图片说明](https://foruda.gitee.com/images/1663247160673851784/e5cedf3d_8668676.png "屏幕截图")
+现在再看高翔PPT的目录有感觉了把，为什么第一个是特征点匹配，然后2D-2D 2D-3D 3D-3D 最后是三角化
+![输入图片说明](https://foruda.gitee.com/images/1663248022837334176/b2e255ec_8668676.png "屏幕截图")
 
 这个图可以再好好理解一下
 ![输入图片说明](https://foruda.gitee.com/images/1663246744333989652/95c2ecdc_8668676.png "屏幕截图")
