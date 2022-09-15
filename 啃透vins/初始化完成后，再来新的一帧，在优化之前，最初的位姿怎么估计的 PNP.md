@@ -9,6 +9,9 @@ https://blog.csdn.net/jdy_lyy/article/details/119258236
 下面是崔华坤的深蓝学院的vins-mono源码讲解的课程PPT，回环检测和初始化那节的。
 ![输入图片说明](https://foruda.gitee.com/images/1663257241757086580/286c3312_8668676.png "屏幕截图")
 
+这里也说了pnp作为初值传入到滑窗去优化
+![输入图片说明](https://foruda.gitee.com/images/1663261307706571344/919d12b7_8668676.png "屏幕截图")
+
 从这似乎也可以看出是PNP
 ![输入图片说明](https://foruda.gitee.com/images/1663261210313823160/a11082b3_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1663261218334043703/db4e6d80_8668676.png "屏幕截图")
