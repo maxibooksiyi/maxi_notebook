@@ -48,3 +48,7 @@ SLAM
 FAST-LIO2改进在哪里
 https://blog.csdn.net/xhtchina/article/details/125916811
 ![输入图片说明](https://foruda.gitee.com/images/1663240839585796577/ce048345_8668676.png "屏幕截图")
+
+
+注意优化的路标点的逆深度，不是路标点位姿。
+![输入图片说明](https://foruda.gitee.com/images/1663241878474338254/042dec82_8668676.png "屏幕截图")
