@@ -2,6 +2,7 @@
 我发现  一直很疑惑的位姿图优化是不是用在了回环里面，vins的后端优化还是优化了路标点的逆深度的
 
 还分四自由度的位姿图优化和六自由度的位姿图优化
+https://www.bilibili.com/video/BV183411E7m2?spm_id_from=333.337.search-card.all.click&vd_source=7485d91e473ff9c14cdf7554a8a9b6d1
 ![输入图片说明](https://foruda.gitee.com/images/1663268166970838616/ef2f5e33_8668676.png "屏幕截图")
 
 崔华坤的位姿图优化也是放在了回环这里讲的！！！！
