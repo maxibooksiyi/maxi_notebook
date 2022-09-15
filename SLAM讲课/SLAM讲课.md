@@ -64,7 +64,7 @@ vins前端给后端发的东西
 那些2D-2D 2D-3D 3D-3D是在特征点已经匹配的基础之上，特征点匹配,vins是用光流去跟踪匹配的。
 ![输入图片说明](https://foruda.gitee.com/images/1663246475395695610/d2698c28_8668676.png "屏幕截图")
 
-三角化就是已知相机运动，求特征点3D位置
+三角化就是已知相机运动，求特征点3D位置，2D-2D 2D-3D 3D-3D是求解相机位姿的不是特征点位姿的，三角化是求特征点位置了，所以区分开来，这样分得清楚了吧。
 ![输入图片说明](https://foruda.gitee.com/images/1663246614937909173/1c67ecd5_8668676.png "屏幕截图")
 https://blog.csdn.net/jdy_lyy/article/details/119258236
 ![输入图片说明](https://foruda.gitee.com/images/1663247160673851784/e5cedf3d_8668676.png "屏幕截图")
