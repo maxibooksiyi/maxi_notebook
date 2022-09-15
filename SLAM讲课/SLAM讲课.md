@@ -52,3 +52,6 @@ https://blog.csdn.net/xhtchina/article/details/125916811
 
 注意优化的路标点的逆深度，不是路标点位姿。
 ![输入图片说明](https://foruda.gitee.com/images/1663241878474338254/042dec82_8668676.png "屏幕截图")
+
+
+vins前端给后端发的东西
