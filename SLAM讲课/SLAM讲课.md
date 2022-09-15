@@ -73,3 +73,6 @@ https://blog.csdn.net/jdy_lyy/article/details/119258236
 
 这个图可以再好好理解一下
 ![输入图片说明](https://foruda.gitee.com/images/1663246744333989652/95c2ecdc_8668676.png "屏幕截图")
+
+
+真正讲一次课确实可以看到需要自己的还没有理解清楚的地方。
