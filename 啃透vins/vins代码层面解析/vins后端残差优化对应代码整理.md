@@ -797,3 +797,9 @@ void Estimator::optimization()
 这个图也不错
 https://blog.csdn.net/HozenChe/article/details/125291285
 ![输入图片说明](https://foruda.gitee.com/images/1662781170713251512/a0410318_8668676.png "屏幕截图")
+
+
+
+20220915
+最小二乘里面确实就是有多个误差项
+![输入图片说明](https://foruda.gitee.com/images/1663250598036711173/6526cf62_8668676.png "屏幕截图")
