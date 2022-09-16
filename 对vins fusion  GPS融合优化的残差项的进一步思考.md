@@ -10,3 +10,5 @@ https://blog.csdn.net/xiaojinger_123/article/details/123176942
 感觉这是否可以作为一个通用的多传感器融合的思路，融RTK，融UWB。
 
 话说这种叫松耦合。
+
+IMU就是这么弄的
