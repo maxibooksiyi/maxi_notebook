@@ -30,3 +30,7 @@ https://blog.csdn.net/weixin_35732969/article/details/88947517
 
 然后再去catkin_make VINS-RGBD-FAST 就完成了
 ![输入图片说明](https://foruda.gitee.com/images/1663401363837122834/893c87d6_8668676.png "屏幕截图")
+
+
+话题都凑齐之后发出来了
+![输入图片说明](https://foruda.gitee.com/images/1663404120205331986/30b858b0_8668676.png "屏幕截图")
