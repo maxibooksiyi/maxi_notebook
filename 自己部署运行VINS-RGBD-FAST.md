@@ -40,4 +40,8 @@ https://blog.csdn.net/weixin_35732969/article/details/88947517
 
 我把相机IMU外参改为D435i内和RGB和IMU的外参，用的当初电子科大标定的参数，然后再移动相机就没有飘了。
 而且单目IMU的RGBD vins不需要移动初始化
+![输入图片说明](https://foruda.gitee.com/images/1663404838042438967/cec8ad03_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1663404679372047807/a0b15cf5_8668676.png "屏幕截图")
+
+那么也就算了初步跑起来了这个VINS RGBD FAST了
+![输入图片说明](https://foruda.gitee.com/images/1663404813978964840/124415fb_8668676.png "屏幕截图")
