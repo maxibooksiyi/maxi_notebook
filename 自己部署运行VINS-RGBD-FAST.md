@@ -71,3 +71,6 @@ roslaunch vins_estimator realsense_vio_temp.launch
 感觉也就转弯的时候角度估计得准确一些，其他的位移什么的都挺一般的。当然至少没有crash掉。
 
 真正运行一下学生写的SLAM就可以感受到vins多么优秀了。
+
+
+这让我感觉靠VINS做RGBD可能不太行，怪不得那么多人弄RGBD基于ORBSLAM去做。
