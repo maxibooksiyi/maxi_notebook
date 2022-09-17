@@ -13,6 +13,9 @@ FAST_LIO2 (20220825) 基于bag包跑的，后来也基于Livox mid40跑了(20220
 
 loam-livox (20220906) 真实基于livox跑了，在装了Vinsfusiongpu的镜像上一次性编译通过，实际跑的感觉是如果转动或者运动快了很容易丢，loam-livox就挂了不运行输出位姿了，效果一般般，没法上实机，车子可能都没法真正用，但可能是三年前的了。
 
+VINS-RGBD-FAST（https://github.com/jianhengLiu/VINS-RGBD-FAST  基于真实的D435i跑了）
+
+
 GVINS（编译通过但是还没有跑）
 vins-fisheye(编译通过但是还没有跑)
 LVI-SAM（编译通过但是还没有跑，在装了vins-fusion的环境下二进制安装下gstam环境就够了）
