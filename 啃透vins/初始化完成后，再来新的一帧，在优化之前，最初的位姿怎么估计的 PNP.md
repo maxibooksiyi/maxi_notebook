@@ -23,3 +23,4 @@ https://blog.csdn.net/jdy_lyy/article/details/119258236
 ![输入图片说明](https://foruda.gitee.com/images/1663441060629067648/c699c141_8668676.png "屏幕截图")
 
 关键还是把Estimator::processImage这个函数弄清楚。
+https://gitee.com/maxibooksiyi/VINS-Mono-Learning/blob/master/vins_estimator/src/estimator.cpp
