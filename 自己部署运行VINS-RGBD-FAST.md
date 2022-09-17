@@ -48,3 +48,12 @@ https://blog.csdn.net/weixin_35732969/article/details/88947517
 
 有时候飘了也会跳回来。可能有回环
 ![输入图片说明](https://foruda.gitee.com/images/1663405054645385083/5480b2d8_8668676.png "屏幕截图")
+
+
+总的启动命令
+
+```
+roslaunch realsense2_camera rs_camera_temp.launch   //启动D435i，确保发出深度图对齐RGB的图像话题
+roslaunch vins_estimator vins_rviz.launch
+roslaunch vins_estimator realsense_vio_temp.launch
+```
