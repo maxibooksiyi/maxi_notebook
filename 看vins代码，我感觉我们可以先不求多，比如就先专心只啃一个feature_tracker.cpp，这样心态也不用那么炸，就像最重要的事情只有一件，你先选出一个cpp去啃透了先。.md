@@ -28,3 +28,8 @@ projection是投影的意思
 新来的一帧是否关键靠这个
 https://gitee.com/maxibooksiyi/VINS-Mono-noted/blob/master/vins_estimator/src/estimator.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1663438372338089821/40b065b0_8668676.png "屏幕截图")
+
+
+通过看代码，又确认清楚了一个东西！！！！
+![输入图片说明](https://foruda.gitee.com/images/1663447434258946646/b2132699_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1663447409525446885/1a8bea51_8668676.png "屏幕截图")
