@@ -23,3 +23,8 @@ projection是投影的意思
 而且我发现那些函数名称都起得标准，基本看一眼函数名称，就知道这个函数是做什么的了。
 
 主要还是把原理看懂了再来看代码确实是要轻松不少。
+
+
+新来的一帧是否关键靠这个
+https://gitee.com/maxibooksiyi/VINS-Mono-noted/blob/master/vins_estimator/src/estimator.cpp
+![输入图片说明](https://foruda.gitee.com/images/1663438372338089821/40b065b0_8668676.png "屏幕截图")
