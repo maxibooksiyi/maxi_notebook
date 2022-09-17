@@ -45,3 +45,6 @@ https://blog.csdn.net/weixin_35732969/article/details/88947517
 
 那么也就算了初步跑起来了这个VINS RGBD FAST了
 ![输入图片说明](https://foruda.gitee.com/images/1663404813978964840/124415fb_8668676.png "屏幕截图")
+
+有时候飘了也会跳回来。可能有回环
+![输入图片说明](https://foruda.gitee.com/images/1663405054645385083/5480b2d8_8668676.png "屏幕截图")
