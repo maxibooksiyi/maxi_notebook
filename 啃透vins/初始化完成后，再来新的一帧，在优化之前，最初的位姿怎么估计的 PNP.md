@@ -35,3 +35,10 @@ https://mp.weixin.qq.com/s/hoPDnZhT7ltkKib6mqSTcA
 ![输入图片说明](https://foruda.gitee.com/images/1663446958693926875/dfd4e948_8668676.png "屏幕截图")
 确认了代码，这里的Pnp和三角化不包含在初始化里面！！！！！！！！！！！！！！！！！！！如果不用IMU的话就先PNP，如果用了IMU，似乎就不PNP了，直接三角化了。可能是直接用IMU预积分的值了？
 ![输入图片说明](https://foruda.gitee.com/images/1663447046240627635/714e3dd3_8668676.png "屏幕截图")
+
+vins-mono因为必然要用IMU，所以，那就跳过PNP直接三角化了，三角化的函数是放在solveOdometry函数里面的
+https://gitee.com/maxibooksiyi/VINS-Mono-noted/blob/master/vins_estimator/src/estimator.cpp
+![输入图片说明](https://foruda.gitee.com/images/1663447268116547068/89b17130_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1663447213653871970/7ad5aae2_8668676.png "屏幕截图")
+
+这样真正从代码层面完全弄清楚了！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！初始化完成后，新来的一帧的初始位置值怎么得到的，你给到后端优化肯定得有个初始值，如果用了IMU，那似乎是直接用IMU预积分的值，如果没有用IMU，那就是PNP得到的值，总之可能都是一个不那么准确精确的值，需要优化。
