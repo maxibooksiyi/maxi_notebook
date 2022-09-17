@@ -64,3 +64,6 @@ roslaunch vins_estimator realsense_vio_temp.launch
 ![输入图片说明](https://foruda.gitee.com/images/1663405942893600777/ab41de09_8668676.png "屏幕截图")
 我走一圈回到起点，误差有这么大，我估计也就走个十几米。
 ![](https://foruda.gitee.com/images/1663405998530285864/b7db80b4_8668676.png "屏幕截图")
+
+整个建出的RGBD图也差强人意，看来单纯学生自己写的确实不太靠得住啊，还不如用原始Vins的呢。
+![输入图片说明](https://foruda.gitee.com/images/1663406048392090104/ff7dc4d2_8668676.png "屏幕截图")
