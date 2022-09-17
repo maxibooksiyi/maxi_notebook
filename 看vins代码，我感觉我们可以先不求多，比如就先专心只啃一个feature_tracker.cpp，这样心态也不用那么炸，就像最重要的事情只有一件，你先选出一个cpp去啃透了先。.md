@@ -14,4 +14,7 @@
 重投影误差分为三种情况。一个相机的两帧图像，两个相机的一帧，两个相机的两帧。
 https://gitee.com/maxibooksiyi/VINS-Fusion/tree/master/vins_estimator/src/factor
 ![输入图片说明](https://foruda.gitee.com/images/1663432224018321793/c4f0f436_8668676.png "屏幕截图")
+
+projection是投影的意思
+![输入图片说明](https://foruda.gitee.com/images/1663435129388038686/fc53d34c_8668676.png "屏幕截图")
 自己看代码也想写注释，这样自然就有注释版的vins了。
