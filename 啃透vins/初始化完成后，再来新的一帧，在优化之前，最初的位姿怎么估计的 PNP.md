@@ -30,3 +30,8 @@ https://mp.weixin.qq.com/s/hoPDnZhT7ltkKib6mqSTcA
 ![输入图片说明](https://foruda.gitee.com/images/1663446618072187638/88ec5bd0_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1663446725141841694/b8223e14_8668676.png "屏幕截图")
+
+不是初始化的时候，是会先pnp一下的！！！！！！
+![输入图片说明](https://foruda.gitee.com/images/1663446958693926875/dfd4e948_8668676.png "屏幕截图")
+确认了代码，这里的Pnp和三角化不包含在初始化里面！！！！！！！！！！！！！！！！！！！如果不用IMU的话就先PNP，如果用了IMU，似乎就不PNP了，直接三角化了。可能是直接用IMU预积分的值了？
+![输入图片说明](https://foruda.gitee.com/images/1663447046240627635/714e3dd3_8668676.png "屏幕截图")
