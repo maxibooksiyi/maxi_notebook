@@ -1,4 +1,4 @@
-自己部署运行VINS-RGBD-FAST
+自己部署运行VINS-RGBD-FAST，在ubuntu18.04上，已经装过vins fusion的环境上
 
 下下来，直接catkin_make会后面说缺少Sophus,其实readme里面已经说要装这个了，我先不装看看，看来不行，那就装下。
 ![输入图片说明](https://foruda.gitee.com/images/1663399598587997488/18fa4290_8668676.png "屏幕截图")
@@ -27,3 +27,6 @@ https://blog.csdn.net/weixin_35732969/article/details/88947517
 
 然后再sudo make install
 ![输入图片说明](https://foruda.gitee.com/images/1663401019444850239/c0a302d6_8668676.png "屏幕截图")
+
+然后再去catkin_make VINS-RGBD-FAST 就完成了
+![输入图片说明](https://foruda.gitee.com/images/1663401363837122834/893c87d6_8668676.png "屏幕截图")
