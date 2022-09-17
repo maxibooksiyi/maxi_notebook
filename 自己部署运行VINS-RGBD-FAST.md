@@ -24,3 +24,6 @@ https://blog.csdn.net/weixin_35732969/article/details/88947517
 ![输入图片说明](https://foruda.gitee.com/images/1663400860353894020/9913230d_8668676.png "屏幕截图")
 改了后make clean再make就通过了
 ![输入图片说明](https://foruda.gitee.com/images/1663400629054443659/3cbea21b_8668676.png "屏幕截图")
+
+然后再sudo make install
+![输入图片说明](https://foruda.gitee.com/images/1663401019444850239/c0a302d6_8668676.png "屏幕截图")
