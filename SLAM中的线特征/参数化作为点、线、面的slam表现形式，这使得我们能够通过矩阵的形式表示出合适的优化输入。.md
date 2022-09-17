@@ -8,3 +8,6 @@ https://guyuehome.com/36519
 ![输入图片说明](https://foruda.gitee.com/images/1663383864636477646/b22579dd_8668676.png "屏幕截图")
 https://blog.csdn.net/qq_35102059/article/details/122437847
 ![输入图片说明](https://foruda.gitee.com/images/1663383836214220927/5e6ea012_8668676.png "屏幕截图")
+
+《计算机中的多视图几何》里面对参数化的描述
+![输入图片说明](https://foruda.gitee.com/images/1663437267859094564/48adc5ef_8668676.png "屏幕截图")
