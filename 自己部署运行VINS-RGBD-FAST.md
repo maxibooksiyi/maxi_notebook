@@ -69,3 +69,5 @@ roslaunch vins_estimator realsense_vio_temp.launch
 ![输入图片说明](https://foruda.gitee.com/images/1663406048392090104/ff7dc4d2_8668676.png "屏幕截图")
 
 感觉也就转弯的时候角度估计得准确一些，其他的位移什么的都挺一般的。当然至少没有crash掉。
+
+真正运行一下学生写的SLAM就可以感受到vins多么优秀了。
