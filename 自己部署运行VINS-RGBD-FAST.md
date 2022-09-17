@@ -14,5 +14,6 @@ https://blog.csdn.net/weixin_35732969/article/details/88947517
 
 ![输入图片说明](https://foruda.gitee.com/images/1663400545691713166/7f9fe609_8668676.png "屏幕截图")
 
-
+![输入图片说明](https://foruda.gitee.com/images/1663400860353894020/9913230d_8668676.png "屏幕截图")
+改了后make clean再make就通过了
 ![输入图片说明](https://foruda.gitee.com/images/1663400629054443659/3cbea21b_8668676.png "屏幕截图")
