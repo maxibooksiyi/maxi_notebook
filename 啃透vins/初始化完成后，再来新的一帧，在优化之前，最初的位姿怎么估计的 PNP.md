@@ -21,3 +21,5 @@ https://blog.csdn.net/jdy_lyy/article/details/119258236
 20220918
 ![输入图片说明](https://foruda.gitee.com/images/1663440986626663369/1230df78_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1663441060629067648/c699c141_8668676.png "屏幕截图")
+
+关键还是把Estimator::processImage这个函数弄清楚。
