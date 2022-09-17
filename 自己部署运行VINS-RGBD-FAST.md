@@ -3,6 +3,13 @@
 下下来，直接catkin_make会后面说缺少Sophus,其实readme里面已经说要装这个了，我先不装看看，看来不行，那就装下。
 ![输入图片说明](https://foruda.gitee.com/images/1663399598587997488/18fa4290_8668676.png "屏幕截图")
 
+
+```
+git clone http://github.com/strasdat/Sophus.git
+cd Sophus
+git checkout a621ff
+```
+
 Sophus装的时候cmake ..没问题 ,make的时候有报错
 ![输入图片说明](https://foruda.gitee.com/images/1663400785826965787/c07fd99a_8668676.png "屏幕截图")
 我看下别人也是这么装的呀
