@@ -18,3 +18,6 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/tree/master/vins_estimator/src/factor
 projection是投影的意思
 ![输入图片说明](https://foruda.gitee.com/images/1663435129388038686/fc53d34c_8668676.png "屏幕截图")
 自己看代码也想写注释，这样自然就有注释版的vins了。
+
+
+而且我发现那些函数名称都起得标准，基本看一眼函数名称，就知道这个函数是做什么的了。
