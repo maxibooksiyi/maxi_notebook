@@ -2,3 +2,6 @@
 有一种是借助于平面或者地面去优化SLAM
 https://blog.csdn.net/wangshuailpp/article/details/103994434
 ![输入图片说明](https://foruda.gitee.com/images/1663410543015667298/e8a67ecc_8668676.png "屏幕截图")
+
+https://zhuanlan.zhihu.com/p/367450700
+![输入图片说明](https://foruda.gitee.com/images/1663410824601035435/be01b90c_8668676.png "屏幕截图")
