@@ -67,3 +67,5 @@ roslaunch vins_estimator realsense_vio_temp.launch
 
 整个建出的RGBD图也差强人意，看来单纯学生自己写的确实不太靠得住啊，还不如用原始Vins的呢。
 ![输入图片说明](https://foruda.gitee.com/images/1663406048392090104/ff7dc4d2_8668676.png "屏幕截图")
+
+感觉也就转弯的时候角度估计得准确一些，其他的位移什么的都挺一般的。
