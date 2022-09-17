@@ -57,3 +57,10 @@ roslaunch realsense2_camera rs_camera_temp.launch   //启动D435i，确保发出
 roslaunch vins_estimator vins_rviz.launch
 roslaunch vins_estimator realsense_vio_temp.launch
 ```
+
+
+
+不过我实际拿着走一圈的效果感觉挺一般的，或者说不太行，当然没有飘，但是位置估计得也不怎么样
+![输入图片说明](https://foruda.gitee.com/images/1663405942893600777/ab41de09_8668676.png "屏幕截图")
+我走一圈回到起点，误差有这么大，我估计也就走个十几米。
+![](https://foruda.gitee.com/images/1663405998530285864/b7db80b4_8668676.png "屏幕截图")
