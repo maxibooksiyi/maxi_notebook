@@ -73,4 +73,4 @@ roslaunch vins_estimator realsense_vio_temp.launch
 真正运行一下学生写的SLAM就可以感受到vins多么优秀了。
 
 
-这让我感觉靠VINS做RGBD可能不太行，怪不得那么多人弄RGBD基于ORBSLAM去做。
+这让我感觉靠VINS做RGBD可能不太行，怪不得那么多人弄RGBD基于ORBSLAM去改。
