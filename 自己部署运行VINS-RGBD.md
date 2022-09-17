@@ -1,5 +1,7 @@
 https://github.com/STAR-Center/VINS-RGBD
 
+VINS-RGBD-FAST是基于这个VINS-RGBD改的，当然我也看到这个VINS-RGBD已经三年没有更新代码了。
+
 在装了VINS-RGBD-FAST的ubuntu上一次性编译通过，关键是已经装了Sophus  opencv版本是3.2.0
 
 运行出现报错
