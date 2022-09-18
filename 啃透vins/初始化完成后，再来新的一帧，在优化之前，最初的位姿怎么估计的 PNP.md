@@ -46,3 +46,7 @@ https://gitee.com/maxibooksiyi/VINS-Mono-noted/blob/master/vins_estimator/src/es
 这里也说到是当前帧位姿+IMU预积分
 https://mp.weixin.qq.com/s/hoPDnZhT7ltkKib6mqSTcA
 ![输入图片说明](https://foruda.gitee.com/images/1663478637020547390/64b3b36e_8668676.png "屏幕截图")
+
+崔华坤也在这里说IMU积分出来给视觉提供初始值
+https://www.bilibili.com/video/av44472237/?vd_source=7485d91e473ff9c14cdf7554a8a9b6d1
+![输入图片说明](https://foruda.gitee.com/images/1663502836915203925/057a53f9_8668676.png "屏幕截图")
