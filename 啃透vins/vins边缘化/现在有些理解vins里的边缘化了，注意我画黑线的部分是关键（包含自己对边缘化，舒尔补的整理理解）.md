@@ -229,3 +229,7 @@ https://mp.weixin.qq.com/s/hoPDnZhT7ltkKib6mqSTcA
 
 
 现在的关键就是，这个先验残差项和IMU和视觉残差项是不是放在一起通过ceres优化的
+
+应该是先验残差项和IMU和视觉残差项联合在一起优化的
+https://blog.csdn.net/HozenChe/article/details/125291285
+![输入图片说明](https://foruda.gitee.com/images/1663484072082502917/7ff712fa_8668676.png "屏幕截图")
