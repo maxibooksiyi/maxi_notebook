@@ -50,3 +50,5 @@ https://mp.weixin.qq.com/s/hoPDnZhT7ltkKib6mqSTcA
 崔华坤也在这里说IMU积分出来给视觉提供初始值
 https://www.bilibili.com/video/av44472237/?vd_source=7485d91e473ff9c14cdf7554a8a9b6d1
 ![输入图片说明](https://foruda.gitee.com/images/1663502836915203925/057a53f9_8668676.png "屏幕截图")
+
+所以初始化后，新来一帧图像的位姿计算的逻辑，有IMU的时候就用IMU预积分，没有IMU的时候就通过PNP，这或许就是为什么跑单纯基于双目的vins-fusion的时候转弯多转几下可能就转不回去的原因，偏航累计误差越来越大。
