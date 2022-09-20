@@ -6,3 +6,6 @@ https://gitee.com/maxibooksiyi/PL-VIO/blob/master/feature_tracker/src/linefeatur
 这个lineDetector ld(lineMethod, isROI, 0, (float)img.cols, 0, (float)img.rows); 应该是opencv里面自带的，代码里面就这一处，没有其他专门定义了。
 
 ![输入图片说明](https://foruda.gitee.com/images/1663691661015840818/8e2e1962_8668676.png "屏幕截图")
+
+https://github.com/cnqiangfu/PL-VINS/issues/19
+![输入图片说明](https://foruda.gitee.com/images/1663691844831123447/cbd683ac_8668676.png "屏幕截图")
