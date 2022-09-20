@@ -13,3 +13,7 @@ https://github.com/cnqiangfu/PL-VINS/issues/19
 原来如此，确实是没有定义，也不是opencv里面的
 https://blog.csdn.net/ydy1107/article/details/121337321
 ![输入图片说明](https://foruda.gitee.com/images/1663691939749176495/efeeca09_8668676.png "屏幕截图")
+
+PL-VIO真正的线特征提取代码在这里
+https://blog.csdn.net/ydy1107/article/details/121337321
+![输入图片说明](https://foruda.gitee.com/images/1663692211390104557/849514bc_8668676.png "屏幕截图")
