@@ -1,0 +1,1 @@
+opencv contrib里面有专门的双目立体匹配模块stereo和线条提取和匹配
