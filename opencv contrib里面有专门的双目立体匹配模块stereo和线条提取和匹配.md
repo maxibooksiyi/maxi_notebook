@@ -9,3 +9,7 @@ https://gitee.com/maxibooksiyi/PL-VIO/blob/master/feature_tracker/src/linefeatur
 
 https://github.com/cnqiangfu/PL-VINS/issues/19
 ![输入图片说明](https://foruda.gitee.com/images/1663691844831123447/cbd683ac_8668676.png "屏幕截图")
+
+原来如此，确实是没有定义，也不是opencv里面的
+https://blog.csdn.net/ydy1107/article/details/121337321
+![输入图片说明](https://foruda.gitee.com/images/1663691939749176495/efeeca09_8668676.png "屏幕截图")
