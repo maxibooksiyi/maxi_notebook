@@ -21,3 +21,6 @@ https://blog.csdn.net/ydy1107/article/details/121337321
 看着没有想象中那么复杂
 https://gitee.com/maxibooksiyi/PL-VIO/blob/master/feature_tracker/src/linefeature_tracker.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1663692308961990525/f23744be_8668676.png "屏幕截图")
+
+
+检测直线，线段，普通opencv书上是有讲的。
