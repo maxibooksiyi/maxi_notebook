@@ -2,3 +2,7 @@ opencv contrib里面有专门的双目立体匹配模块stereo和线条提取和
 
 https://gitee.com/maxibooksiyi/PL-VIO/blob/master/feature_tracker/src/linefeature_tracker.h
 ![输入图片说明](https://foruda.gitee.com/images/1663689207896787569/0237decc_8668676.png "屏幕截图")
+
+这个lineDetector ld(lineMethod, isROI, 0, (float)img.cols, 0, (float)img.rows); 应该是opencv里面自带的，代码里面就这一处，没有其他专门定义了。
+
+![输入图片说明](https://foruda.gitee.com/images/1663691661015840818/8e2e1962_8668676.png "屏幕截图")
