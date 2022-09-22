@@ -1,5 +1,5 @@
 opencv contrib里面有专门的双目立体匹配模块stereo和线条提取和匹配
-还有Feature2d部分是包含用于检测，描述以及匹配特征点的算法。
+还有Feature2d部分是包含用于检测，描述以及匹配特征点的算法。PL-VIO前端正好也用了Feature2d，看它引用的头文件可以发现。
 
 https://gitee.com/maxibooksiyi/PL-VIO/blob/master/feature_tracker/src/linefeature_tracker.h
 ![输入图片说明](https://foruda.gitee.com/images/1663689207896787569/0237decc_8668676.png "屏幕截图")
