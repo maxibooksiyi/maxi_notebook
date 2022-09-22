@@ -72,3 +72,6 @@ ransac似乎是和最小二乘差不多等价的一个东西？也可以去求�
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1663382628356286323/9cca1eb9_8668676.png "屏幕截图")
+
+拍自《学习OpenCV3》P575
+![输入图片说明](https://foruda.gitee.com/images/1663864310077495087/039a2090_8668676.png "屏幕截图")
