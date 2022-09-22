@@ -28,3 +28,7 @@ https://gitee.com/maxibooksiyi/PL-VIO/blob/master/feature_tracker/src/linefeatur
 
 
 现在再去看opencv就有些逻辑和思路了。结合了vins前端，还有巡线，还有方框数字检测，自己改的那些提取颜色，膨胀腐蚀，canny边缘检测，aruco二维码检测结合起来，确实现在渐渐有感觉了。对opencv的大体框架有了认识，加上这么多次部署opencv，甚至交叉编译移植opencv。还是得多用多做项目，很多函数见多了，用多了，就熟悉了，就有感觉了。
+
+opencv_contrib里面还是有不少和SLAM相关的模块的，甚至rgbd里面有视觉里程计
+![输入图片说明](https://foruda.gitee.com/images/1663863656291531211/9291eb94_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1663863665774215048/d9a2b347_8668676.png "屏幕截图")
