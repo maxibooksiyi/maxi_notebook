@@ -1,4 +1,4 @@
-
+发现近期一篇点线特征的VIO论文，实际打开看发现里面有贺一家的名字，实际是在之前的PL-VIO的基础上加上结构化线特征的约束
 https://blog.csdn.net/m0_37604894/article/details/125369123
 ![输入图片说明](https://foruda.gitee.com/images/1660399349644654614/屏幕截图.png "屏幕截图.png")
 https://arxiv.org/abs/2105.04064v1
