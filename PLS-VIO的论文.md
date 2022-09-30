@@ -26,3 +26,7 @@ PLS-VIO的论文
 
 确实有通过灭点去构建回环的
 ![输入图片说明](https://foruda.gitee.com/images/1664546159852877220/6789b6b5_8668676.png "屏幕截图")
+
+邹丹平的结构线的重投影是有结合灭点的
+https://blog.csdn.net/ydy1107/article/details/124517396?spm=1001.2014.3001.5501
+![输入图片说明](https://foruda.gitee.com/images/1664550135423321811/ba8b0003_8668676.png "屏幕截图")
