@@ -1,4 +1,5 @@
 
+在武汉大学的PLS-VIO论文里面看到的这个Trifo-VIO
 
 ![输入图片说明](https://foruda.gitee.com/images/1664545105438948134/6e881085_8668676.png "屏幕截图")
 
