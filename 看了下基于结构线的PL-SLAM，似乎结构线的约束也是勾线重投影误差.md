@@ -5,3 +5,7 @@ https://github.com/xubogithub/Structural-and-Non-structural-line/blob/master/src
 或者优化的时候加入了线特征向量去进行优化？
 https://blog.csdn.net/ydy1107/article/details/123590437
 ![输入图片说明](https://foruda.gitee.com/images/1664542599986971553/77393ccd_8668676.png "屏幕截图")
+
+
+基于先验信息得到残差，先验信息相当于估计值，观测值就是观测值，两个一减，就得到残差就可以优化了。
+![输入图片说明](https://foruda.gitee.com/images/1664542953981644804/ea4dfa3a_8668676.png "屏幕截图")
