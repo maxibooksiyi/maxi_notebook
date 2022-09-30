@@ -30,3 +30,8 @@ PLS-VIO的论文
 邹丹平的结构线的重投影是有结合灭点的
 https://blog.csdn.net/ydy1107/article/details/124517396?spm=1001.2014.3001.5501
 ![输入图片说明](https://foruda.gitee.com/images/1664550135423321811/ba8b0003_8668676.png "屏幕截图")
+
+
+PLS-VIO 结构线重投影用到灭点  就是在这里，虽然论文本身没有说到，但是对应说到用到的引用论文就是讲这方面的！！！！！！！
+![输入图片说明](https://foruda.gitee.com/images/1664561258259946598/79d37624_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1664561281952703030/384afadf_8668676.png "屏幕截图")
