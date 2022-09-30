@@ -35,3 +35,6 @@ https://blog.csdn.net/ydy1107/article/details/124517396?spm=1001.2014.3001.5501
 PLS-VIO 结构线重投影用到灭点  就是在这里，虽然论文本身没有说到，但是对应说到用到的引用论文就是讲这方面的！！！！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1664561258259946598/79d37624_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1664561281952703030/384afadf_8668676.png "屏幕截图")
+这篇论文百度搜会发现别人博客里面有专门的解读
+https://blog.csdn.net/ydy1107/article/details/121207450
+![输入图片说明](https://foruda.gitee.com/images/1664561379788084677/b861d149_8668676.png "屏幕截图")
