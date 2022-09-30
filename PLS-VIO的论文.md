@@ -38,3 +38,6 @@ PLS-VIO 结构线重投影用到灭点  就是在这里，虽然论文本身没�
 这篇论文百度搜会发现别人博客里面有专门的解读
 https://blog.csdn.net/ydy1107/article/details/121207450
 ![输入图片说明](https://foruda.gitee.com/images/1664561379788084677/b861d149_8668676.png "屏幕截图")
+这篇论文对应的代码甚至都有。
+https://blog.csdn.net/ydy1107/article/details/121355836
+![输入图片说明](https://foruda.gitee.com/images/1664561431871235909/51b02481_8668676.png "屏幕截图")
