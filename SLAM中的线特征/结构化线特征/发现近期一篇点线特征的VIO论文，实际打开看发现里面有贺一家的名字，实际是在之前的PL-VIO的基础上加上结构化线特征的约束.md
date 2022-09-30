@@ -56,3 +56,6 @@ https://github.com/xubogithub/Structural-and-Non-structural-line
 这个github里面明确说了是这个论文，说明就是对应的这个仓库！！！！
 https://github.com/xubogithub/Structural-and-Non-structural-line
 ![输入图片说明](https://foruda.gitee.com/images/1664538304201075935/229f4cc8_8668676.png "屏幕截图")
+
+
+他们写个这么基础简单版本的SLAM也可以发论文啊看来。
