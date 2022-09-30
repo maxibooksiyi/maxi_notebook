@@ -41,3 +41,5 @@ https://blog.csdn.net/ydy1107/article/details/121207450
 这篇论文对应的代码甚至都有。
 https://blog.csdn.net/ydy1107/article/details/121355836
 ![输入图片说明](https://foruda.gitee.com/images/1664561431871235909/51b02481_8668676.png "屏幕截图")
+
+现在发现真正好好啃透这些论文是很有必要的啊。
