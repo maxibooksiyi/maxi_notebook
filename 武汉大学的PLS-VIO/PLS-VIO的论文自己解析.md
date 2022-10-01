@@ -54,3 +54,12 @@ PLS-VIO的结构线的重投影方法和structVIO的也是一样的。
 ![输入图片说明](https://foruda.gitee.com/images/1664634773262700329/24517550_8668676.png "屏幕截图")
 
 看来还是有必要把structVIO弄懂弄透。
+
+
+
+基本可以确定的一点PLS-VIO算非结构线或者结构线的重投影误差的时候，用的线段两个端点到线的距离来算的
+![输入图片说明](https://foruda.gitee.com/images/1664646703834006932/4996c6d7_8668676.png "屏幕截图")
+https://blog.csdn.net/ydy1107/article/details/121231148
+![输入图片说明](https://foruda.gitee.com/images/1664646760182231106/d6298bce_8668676.png "屏幕截图")
+和盐粒在《SLAM中几何与学习方法》所给的线特征的误差方程思路类似，都是借助于线段的两个端点。
+![输入图片说明](https://foruda.gitee.com/images/1664646851692597540/e9280082_8668676.png "屏幕截图")
