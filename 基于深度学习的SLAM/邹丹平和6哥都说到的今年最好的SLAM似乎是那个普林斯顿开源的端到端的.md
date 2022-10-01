@@ -1,4 +1,5 @@
 邹丹平和6哥都说到的今年最好的SLAM似乎是那个普林斯顿开源的端到端的
+应该是2021年，现在也清楚端到端是什么意思了。
 
 https://gitee.com/maxibooksiyi/CUGB_kaitibaogao/wikis/%E9%82%B9%E4%B8%B9%E5%B9%B3/%E5%90%AC%E9%82%B9%E4%B8%B9%E5%B9%B3%E8%AE%B2%E8%AF%BE%E7%9A%84%E4%B8%80%E4%BA%9B%E7%AC%94%E8%AE%B0
 ![输入图片说明](https://foruda.gitee.com/images/1663294169047714629/9c880147_8668676.png "屏幕截图")
