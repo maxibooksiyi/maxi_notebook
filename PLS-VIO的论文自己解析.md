@@ -43,3 +43,8 @@ https://blog.csdn.net/ydy1107/article/details/121355836
 ![输入图片说明](https://foruda.gitee.com/images/1664561431871235909/51b02481_8668676.png "屏幕截图")
 
 现在发现真正好好啃透这些论文是很有必要的啊。
+
+
+PLS-VIO的结构线的参数化表示方法和strcuVIO的完全一样
+https://blog.csdn.net/ydy1107/article/details/124517396?spm=1001.2014.3001.5501
+![输入图片说明](https://foruda.gitee.com/images/1664606215390639624/fec7ef70_8668676.png "屏幕截图")
