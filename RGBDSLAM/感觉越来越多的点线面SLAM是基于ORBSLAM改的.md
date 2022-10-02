@@ -26,3 +26,6 @@ https://www.doc88.com/p-03373034432817.html
 这个PSL-SLAM似乎也是的，基于ORBSLAM改的
 ![输入图片说明](https://foruda.gitee.com/images/1664715782693653769/27b6b139_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1664715716762568507/f84badc9_8668676.png "屏幕截图")
+
+
+感觉还是在ORBSLAM上这块有更多代码可以参考，vins的话很少，自己弄又太艰难，不如转啃ORBSLAM算了？
