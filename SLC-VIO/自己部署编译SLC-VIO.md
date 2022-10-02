@@ -37,3 +37,6 @@ https://www.codenong.com/js6fe251c80579/
 
 再运行rosrun structural_vio vins_node 就不会报之前那样的错误了，这里没有跑起来是说没有找到一个bag包
 ![输入图片说明](https://foruda.gitee.com/images/1664735830046400333/753a0d59_8668676.png "屏幕截图")
+
+代码里搜了下确实写死了一个bag包的路径，那我改为我实际bag包的路径看看
+![输入图片说明](https://foruda.gitee.com/images/1664735910868599372/605c5217_8668676.png "屏幕截图")
