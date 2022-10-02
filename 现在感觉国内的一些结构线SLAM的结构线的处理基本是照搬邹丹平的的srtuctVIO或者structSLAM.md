@@ -1,0 +1,5 @@
+现在感觉国内的一些结构线SLAM的结构线的处理基本是照搬邹丹平的的srtuctVIO或者structSLAM,当然srtuctVIO和structSLAM里面对结构线的处理一样
+
+武汉大学的PLS-VIO
+
+还有我找到的结构线的硕士论文，如湖南大学的那个，似乎都是这么弄的
