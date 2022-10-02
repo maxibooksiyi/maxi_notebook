@@ -30,3 +30,5 @@ https://www.codenong.com/js6fe251c80579/
 这里需要改下路径赋值，否则跑不起来的
 ![输入图片说明](https://foruda.gitee.com/images/1664735376931373673/eca298a4_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1664735413734527521/ede9a15c_8668676.png "屏幕截图")
+改了之后还需要注意重新catkin_make才能生效
+![输入图片说明](https://foruda.gitee.com/images/1664735545480246013/4740b334_8668676.png "屏幕截图")
