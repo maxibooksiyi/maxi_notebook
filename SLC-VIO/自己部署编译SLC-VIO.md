@@ -16,3 +16,7 @@ https://www.thinbug.com/q/16868230
 
 工作空间的src下就这两个文件夹
 ![输入图片说明](https://foruda.gitee.com/images/1664727236581295106/f4d606b4_8668676.png "屏幕截图")
+
+
+自己想基于bag包运行跑一下
+![输入图片说明](https://foruda.gitee.com/images/1664730124194523868/bf13de1b_8668676.png "屏幕截图")
