@@ -28,4 +28,5 @@ https://www.doc88.com/p-03373034432817.html
 ![输入图片说明](https://foruda.gitee.com/images/1664715716762568507/f84badc9_8668676.png "屏幕截图")
 
 
-感觉还是在ORBSLAM上这块有更多代码可以参考，vins的话很少，自己弄又太艰难，不如转啃ORBSLAM算了？基于ORBSLAM有这么多写好的基于结构化线特征的例子，基于Vins的只有基于线特征的，没有完整基于结构线特征的。
+感觉还是在ORBSLAM上这块有更多代码可以参考，vins的话很少，自己弄又太艰难，不如转啃ORBSLAM算了？基于ORBSLAM有这么多写好的基于结构化线特征的例子，基于Vins的只有基于线特征的，没有完整基于结构线特征的，PLS-VIO，又只是简单的demo基于仿真的一个结构化线特征的例子，不是基于vins改的。
+长远还是得回归到ORBSLAM啊，这样RGBDSLAM也可以用上了，可以把线面SLAM做得更好。
