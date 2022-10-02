@@ -37,3 +37,9 @@ https://github.com/weichench/Notes/blob/master/%E5%A4%87%E4%BB%BD%E7%9A%84%E7%A8
 自己部署编译了下
 ![输入图片说明](https://foruda.gitee.com/images/1664725797510499692/4ac9e601_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1664725767870555566/2e5cbb7e_8668676.png "屏幕截图")
+
+
+仓库导到gitee上后显示的提交记录里面，提交人就是魏琛琛 
+![输入图片说明](https://foruda.gitee.com/images/1664734337016996387/d363280f_8668676.png "屏幕截图")
+https://gitee.com/eswcc
+![输入图片说明](https://foruda.gitee.com/images/1664734273094055186/d6c5be42_8668676.png "屏幕截图")
