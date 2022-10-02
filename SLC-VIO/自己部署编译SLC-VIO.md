@@ -20,3 +20,6 @@ https://www.thinbug.com/q/16868230
 
 自己想基于bag包运行跑一下
 ![输入图片说明](https://foruda.gitee.com/images/1664730124194523868/bf13de1b_8668676.png "屏幕截图")
+
+会不会是opencv版本的问题
+![输入图片说明](https://foruda.gitee.com/images/1664730857919441443/bf669912_8668676.png "屏幕截图")
