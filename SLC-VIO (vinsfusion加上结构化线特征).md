@@ -24,3 +24,6 @@ https://github.com/weichench/Notes/tree/master/%E5%A4%87%E4%BB%BD%E7%9A%84%E7%A8
 ![输入图片说明](https://foruda.gitee.com/images/1664723218986790951/73a5d968_8668676.png "屏幕截图")
 https://github.com/weichench/Notes/blob/master/%E5%A4%87%E4%BB%BD%E7%9A%84%E7%A8%8B%E5%BA%8F/MH_03/VINS-Fusion/structural_vio/launch/euroc_line.launch
 ![输入图片说明](https://foruda.gitee.com/images/1664723260227647160/81c10418_8668676.png "屏幕截图")
+
+确实就是跑的这里面的代码
+![输入图片说明](https://foruda.gitee.com/images/1664723716428762208/58029c4c_8668676.png "屏幕截图")
