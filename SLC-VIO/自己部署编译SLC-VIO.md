@@ -23,3 +23,6 @@ https://www.thinbug.com/q/16868230
 
 会不会是opencv版本的问题
 ![输入图片说明](https://foruda.gitee.com/images/1664730857919441443/bf669912_8668676.png "屏幕截图")
+
+https://www.codenong.com/js6fe251c80579/
+![输入图片说明](https://foruda.gitee.com/images/1664733342277739217/6bf466a9_8668676.png "屏幕截图")
