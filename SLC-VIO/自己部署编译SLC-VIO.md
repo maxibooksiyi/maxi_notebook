@@ -40,3 +40,5 @@ https://www.codenong.com/js6fe251c80579/
 
 代码里搜了下确实写死了一个bag包的路径，那我改为我实际bag包的路径看看
 ![输入图片说明](https://foruda.gitee.com/images/1664735910868599372/605c5217_8668676.png "屏幕截图")
+这还有一处也需要改
+![输入图片说明](https://foruda.gitee.com/images/1664736136567920811/9ebdb161_8668676.png "屏幕截图")
