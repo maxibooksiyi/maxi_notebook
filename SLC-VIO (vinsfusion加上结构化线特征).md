@@ -31,3 +31,9 @@ https://github.com/weichench/Notes/blob/master/%E5%A4%87%E4%BB%BD%E7%9A%84%E7%A8
 可能就是启动这个 euroc_line.launch
 所以其实这两个都是有用到的
 ![输入图片说明](https://foruda.gitee.com/images/1664724647367725653/f908d584_8668676.png "屏幕截图")
+
+
+
+自己部署编译了下
+![输入图片说明](https://foruda.gitee.com/images/1664725797510499692/4ac9e601_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1664725767870555566/2e5cbb7e_8668676.png "屏幕截图")
