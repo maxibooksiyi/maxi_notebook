@@ -42,3 +42,5 @@ https://www.codenong.com/js6fe251c80579/
 ![输入图片说明](https://foruda.gitee.com/images/1664735910868599372/605c5217_8668676.png "屏幕截图")
 这还有一处也需要改
 ![输入图片说明](https://foruda.gitee.com/images/1664736136567920811/9ebdb161_8668676.png "屏幕截图")
+否则会有这个报错
+![输入图片说明](https://foruda.gitee.com/images/1664736194822352242/ed68c6a0_8668676.png "屏幕截图")
