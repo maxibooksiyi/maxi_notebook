@@ -8,3 +8,5 @@ https://www.thinbug.com/q/16868230
 ![输入图片说明](https://foruda.gitee.com/images/1664726042395928485/df0eac6f_8668676.png "屏幕截图")
 我现在加上#include <vector>
 ![输入图片说明](https://foruda.gitee.com/images/1664726070808654110/78f0d6b9_8668676.png "屏幕截图")
+这么改完再catkin_make就可以百分之百编译通过了
+![输入图片说明](https://foruda.gitee.com/images/1664727175770854920/70f74844_8668676.png "屏幕截图")
