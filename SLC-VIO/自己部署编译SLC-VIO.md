@@ -48,3 +48,7 @@ https://www.codenong.com/js6fe251c80579/
 
 改完后重新编译再运行rosrun structural_vio vins_node，再把bag跑也放起来，没有出现语法上的报错了，这个挂掉可能是我自己笔记本性能不行。
 ![输入图片说明](https://foruda.gitee.com/images/1664736382238511097/425362cc_8668676.png "屏幕截图")
+
+
+line_feature 这个起不来应该没有关系，这个应该是对应PL-VIO的。而我看作者的测试记录都是起vins的就可以了
+https://gitee.com/maxibooksiyi/Notes/blob/master/%E7%AC%94%E8%AE%B0%E6%96%87%E6%A1%A3/%E5%B0%8F%E8%A7%85%E6%B5%8B%E8%AF%95.md
