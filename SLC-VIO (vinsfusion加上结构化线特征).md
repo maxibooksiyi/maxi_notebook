@@ -22,3 +22,5 @@ https://github.com/weichench/Notes/blob/7cc348003acf397c5538c65d0475f3e6df855ed7
 ![输入图片说明](https://foruda.gitee.com/images/1664718991257926967/c73617f5_8668676.png "屏幕截图")
 https://github.com/weichench/Notes/tree/master/%E5%A4%87%E4%BB%BD%E7%9A%84%E7%A8%8B%E5%BA%8F/MH_03/VINS-Fusion/structural_vio/src/factor
 ![输入图片说明](https://foruda.gitee.com/images/1664723218986790951/73a5d968_8668676.png "屏幕截图")
+https://github.com/weichench/Notes/blob/master/%E5%A4%87%E4%BB%BD%E7%9A%84%E7%A8%8B%E5%BA%8F/MH_03/VINS-Fusion/structural_vio/launch/euroc_line.launch
+![输入图片说明](https://foruda.gitee.com/images/1664723260227647160/81c10418_8668676.png "屏幕截图")
