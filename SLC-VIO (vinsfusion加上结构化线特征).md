@@ -27,3 +27,5 @@ https://github.com/weichench/Notes/blob/master/%E5%A4%87%E4%BB%BD%E7%9A%84%E7%A8
 
 确实就是跑的这里面的代码
 ![输入图片说明](https://foruda.gitee.com/images/1664723716428762208/58029c4c_8668676.png "屏幕截图")
+
+可能就是启动这个 euroc_line.launch
