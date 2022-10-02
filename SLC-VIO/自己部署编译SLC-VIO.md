@@ -30,5 +30,10 @@ https://www.codenong.com/js6fe251c80579/
 这里需要改下路径赋值，否则跑不起来的
 ![输入图片说明](https://foruda.gitee.com/images/1664735376931373673/eca298a4_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1664735413734527521/ede9a15c_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1664735811848899600/3355287c_8668676.png "屏幕截图")
 改了之后还需要注意重新catkin_make才能生效
 ![输入图片说明](https://foruda.gitee.com/images/1664735545480246013/4740b334_8668676.png "屏幕截图")
+
+再运行rosrun structural_vio vins_node 就不会报之前那样的错误了，这里没有跑起来是说没有找到一个bag包
+![输入图片说明](https://foruda.gitee.com/images/1664735830046400333/753a0d59_8668676.png "屏幕截图")
