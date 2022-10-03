@@ -62,5 +62,5 @@ https://gitee.com/maxibooksiyi/Notes/blob/master/%E7%AC%94%E8%AE%B0%E6%96%87%E6%
 ![输入图片说明](https://foruda.gitee.com/images/1664775091478170324/457029aa_8668676.png "屏幕截图")
 
 
-果然那个线的bag包里的话题是这个功能包发出来的
+果然那个线的bag包里的话题是这个功能包发出来的，看来还得先用这个功能包录一个包啊。
 ![输入图片说明](https://foruda.gitee.com/images/1664776570931121452/ec1c4f17_8668676.png "屏幕截图")
