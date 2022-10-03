@@ -54,3 +54,5 @@ line_feature 这个起不来应该没有关系，这个应该是对应PL-VIO的�
 https://gitee.com/maxibooksiyi/Notes/blob/master/%E7%AC%94%E8%AE%B0%E6%96%87%E6%A1%A3/%E5%B0%8F%E8%A7%85%E6%B5%8B%E8%AF%95.md
 
 我发现在公司更好的笔记本上运行还是报段错误 核心已转存储
+
+会不会因为我同时都去打开一个bag包了啊。
