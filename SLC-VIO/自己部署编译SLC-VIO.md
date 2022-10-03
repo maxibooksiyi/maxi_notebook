@@ -83,3 +83,7 @@ https://gitee.com/maxibooksiyi/Notes/blob/master/%E7%AC%94%E8%AE%B0%E6%96%87%E6%
 
 怀疑是eadparameter那个函数出了问题
 ![输入图片说明](https://foruda.gitee.com/images/1664780620125054453/15ad20e2_8668676.png "屏幕截图")
+
+
+应该是这里参数读取出问题
+![输入图片说明](https://foruda.gitee.com/images/1664781221095264437/f93dcbda_8668676.png "屏幕截图")
