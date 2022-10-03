@@ -56,3 +56,7 @@ https://gitee.com/maxibooksiyi/Notes/blob/master/%E7%AC%94%E8%AE%B0%E6%96%87%E6%
 我发现在公司更好的笔记本上运行还是报段错误 核心已转存储
 
 会不会因为我同时都去打开一个bag包了啊。
+
+
+应该就是bag包加载这块出了问题。
+![输入图片说明](https://foruda.gitee.com/images/1664775091478170324/457029aa_8668676.png "屏幕截图")
