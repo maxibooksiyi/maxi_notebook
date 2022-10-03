@@ -92,3 +92,9 @@ https://gitee.com/maxibooksiyi/Notes/blob/master/%E7%AC%94%E8%AE%B0%E6%96%87%E6%
 
 这种的配置文件里面才有这个矩阵
 ![输入图片说明](https://foruda.gitee.com/images/1664781822148644895/d5e04e07_8668676.png "屏幕截图")
+
+
+我自己手动在这个配置yaml文件里面加上这个矩阵后
+![输入图片说明](https://foruda.gitee.com/images/1664782422525321728/489a5a3a_8668676.png "屏幕截图")
+再运行就运行得起来了。
+![输入图片说明](https://foruda.gitee.com/images/1664782434029947390/64b61c52_8668676.png "屏幕截图")
