@@ -11,3 +11,6 @@ https://zhuanlan.zhihu.com/p/367450700
 
 https://mp.weixin.qq.com/s/iinAwglbba9GJQiwwYoBpA
 ![输入图片说明](https://foruda.gitee.com/images/1663947454899596596/e3706d8a_8668676.png "屏幕截图")
+
+
+PaGO-LOAM基于地面优化的激光雷达里程计
