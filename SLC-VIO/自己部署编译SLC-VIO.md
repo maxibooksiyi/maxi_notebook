@@ -87,3 +87,8 @@ https://gitee.com/maxibooksiyi/Notes/blob/master/%E7%AC%94%E8%AE%B0%E6%96%87%E6%
 
 应该是这里参数读取出问题
 ![输入图片说明](https://foruda.gitee.com/images/1664781221095264437/f93dcbda_8668676.png "屏幕截图")
+
+
+
+这种的配置文件里面才有这个矩阵
+![输入图片说明](https://foruda.gitee.com/images/1664781822148644895/d5e04e07_8668676.png "屏幕截图")
