@@ -106,3 +106,12 @@ https://gitee.com/maxibooksiyi/Notes/blob/master/%E7%AC%94%E8%AE%B0%E6%96%87%E6%
 ![输入图片说明](https://foruda.gitee.com/images/1664783003462567791/488a2d48_8668676.png "屏幕截图")
 
 换到公司性能更强的笔记本上也还是挂掉了。。。。
+
+
+上回这么挂掉似乎是在2566板卡上跑二维码检测，是不是因为都用到了多线程。
+
+```
+[linefeature_tracker-1] process has died [pid 18093, exit code -11, cmd /home/maxi/SLC-VIO_ws/devel/lib/line_feature_tracker/LineFeature_tracker __name:=linefeature_tracker __log:=/home/maxi/catkin_ws2/log/a24a1904-42e2-11ed-96c6-3c6aa712cb18/linefeature_tracker-1.log].
+log file: /home/maxi/catkin_ws2/log/a24a1904-42e2-11ed-96c6-3c6aa712cb18/linefeature_tracker-1*.log
+
+```
