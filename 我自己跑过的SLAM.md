@@ -31,3 +31,4 @@ SLC-VIO 部署完成了，但是没有跑起来，跑起来节点就挂掉了。
 rp-vio
 Dynamic-VINS
 VINS-RGBD
+Structure-PLP-SLAM
