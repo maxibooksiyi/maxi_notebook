@@ -1,5 +1,5 @@
 整理一下基于ORBSLAM2修改弄的点线SLAM，这么多都是基于ORBSLAM2，怪不得小秋专门讲ORBSLAM2
-相比之下，基于vins改的，没有这么多，虽然有PL-VIO PL-VINS，但是目前没有跑成的基于结构线的点线SLAM。
+相比之下，基于vins改的，没有这么多，虽然有PL-VIO PL-VINS，但是目前没有跑成的基于结构线的点线SLAM。虽然SLC-VIO有硕士论文有论文，也有代码，但是代码目前没有跑起来。
 
 https://github.com/rubengooj/pl-slam
 
