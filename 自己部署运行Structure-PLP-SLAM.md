@@ -36,3 +36,8 @@ g2o按照上面装完了，现在又缺DBoW2
 
 https://blog.csdn.net/abcwoabcwo/article/details/108588048
 ![输入图片说明](https://foruda.gitee.com/images/1664965395458438812/d4f39808_8668676.png "屏幕截图")
+按照上面装DBoW2没有问题
+![输入图片说明](https://foruda.gitee.com/images/1664965593005277532/e7ba8ee1_8668676.png "屏幕截图")
+
+再去cmake ..     Structure-PLP-SLAM
+![输入图片说明](https://foruda.gitee.com/images/1664965656851945740/5931c79d_8668676.png "屏幕截图")
