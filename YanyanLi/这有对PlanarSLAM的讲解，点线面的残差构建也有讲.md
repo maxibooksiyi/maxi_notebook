@@ -1,4 +1,4 @@
-这有对PlanarSLAM的讲解
+这有对PlanarSLAM的讲解，点线面的残差构建也有讲
 
 PlanarSLAM：基于结构化约束的视觉SLAM 
 https://www.bilibili.com/read/cv12481692
