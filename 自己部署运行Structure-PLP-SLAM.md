@@ -33,3 +33,6 @@ https://www.jianshu.com/p/dd4af1c42b1a
 
 g2o按照上面装完了，现在又缺DBoW2
 ![输入图片说明](https://foruda.gitee.com/images/1664964438162984339/94172bf5_8668676.png "屏幕截图")
+
+https://blog.csdn.net/abcwoabcwo/article/details/108588048
+![输入图片说明](https://foruda.gitee.com/images/1664965395458438812/d4f39808_8668676.png "屏幕截图")
