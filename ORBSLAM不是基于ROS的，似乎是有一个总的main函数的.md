@@ -1,0 +1,1 @@
+ORBSLAM不是基于ROS的，似乎是有一个总的main函数的
