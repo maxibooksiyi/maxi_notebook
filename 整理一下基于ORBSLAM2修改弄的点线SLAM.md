@@ -34,3 +34,8 @@ https://github.com/zceeyh0/Plane-based-SLAM
 https://github.com/joanpepcompany/MSC-VO  （基于曼哈顿和结构约束的视觉里程计）
 
 PSL-SLAM （杨凤 东南大学 2020硕士论文 代码未开源）
+
+https://github.com/fishmarch/SP-SLAM   Point-Plane SLAM Using Supposed Planes for Indoor Environments 
+在manhattanSLAM的论文里面看到的SP-SLAM
+https://mp.weixin.qq.com/s?__biz=MzU2NjU3OTc5NA==&mid=2247544298&idx=3&sn=d2c5ae7072bc6be299ccb0bfd7a164d2&chksm=fca82ad7cbdfa3c1f3542247e651ac361b43a4e4a250fec7bc22e5430a5024bcfd7e89ad577a&scene=27
+![输入图片说明](https://foruda.gitee.com/images/1664991897539708607/a566a234_8668676.png "屏幕截图")
