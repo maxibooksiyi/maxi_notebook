@@ -44,3 +44,6 @@ https://blog.csdn.net/abcwoabcwo/article/details/108588048
 
 make编译报错
 ![输入图片说明](https://foruda.gitee.com/images/1664965751729440506/7328b3fc_8668676.png "屏幕截图")
+
+我换成opencv3.3.1再编译还是有这个问题
+![输入图片说明](https://foruda.gitee.com/images/1664973736803101552/35bb1b37_8668676.png "屏幕截图")
