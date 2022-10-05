@@ -1,4 +1,4 @@
-整理一下基于ORBSLAM2修改弄的点线SLAM
+整理一下基于ORBSLAM2修改弄的点线SLAM，这么多都是基于ORBSLAM2，怪不得小秋专门讲ORBSLAM2
 
 https://github.com/rubengooj/pl-slam
 
