@@ -6,6 +6,8 @@ https://github.com/HarborC/PL-SLAM
 
 https://github.com/yanyan-li/PlanarSLAM
 
+https://github.com/razayunus/ManhattanSLAM
+
 https://github.com/maxee1900/RGBD-PL-SLAM
 
 https://github.com/atlas-jj/ORB_Line_SLAM
