@@ -12,3 +12,7 @@
 
 我暂时改为opencv3.2.0,再cmake .. 现在是显示缺g2o
 ![输入图片说明](https://foruda.gitee.com/images/1664940035644256250/91913132_8668676.png "屏幕截图")
+
+
+g2o是要在这个cmakelists里面改
+![输入图片说明](https://foruda.gitee.com/images/1664954587043426279/4e7d004e_8668676.png "屏幕截图")
