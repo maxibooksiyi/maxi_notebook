@@ -16,3 +16,17 @@
 
 g2o是要在这个cmakelists里面改
 ![输入图片说明](https://foruda.gitee.com/images/1664954587043426279/4e7d004e_8668676.png "屏幕截图")
+这么改了还是没什么用，
+
+```
+list( APPEND CMAKE_MODULE_PATH /home/maxi/ManhattanSLAM/Thirdparty/g2o/cmake_modules )
+set(G2O_ROOT /home/maxi/ManhattanSLAM/Thirdparty/g2o/g2o/core)
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1664961187029067690/f262ec65_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1664961408011095080/db5f29d4_8668676.png "屏幕截图")
+
+
+那我自己装下g2o吧
+https://www.jianshu.com/p/dd4af1c42b1a
+![输入图片说明](https://foruda.gitee.com/images/1664961157236509119/23ea260c_8668676.png "屏幕截图")
