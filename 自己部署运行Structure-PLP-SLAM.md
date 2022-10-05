@@ -30,3 +30,6 @@ set(G2O_ROOT /home/maxi/ManhattanSLAM/Thirdparty/g2o/g2o/core)
 那我自己装下g2o吧
 https://www.jianshu.com/p/dd4af1c42b1a
 ![输入图片说明](https://foruda.gitee.com/images/1664961157236509119/23ea260c_8668676.png "屏幕截图")
+
+g2o按照上面装完了，现在又缺DBoW2
+![输入图片说明](https://foruda.gitee.com/images/1664964438162984339/94172bf5_8668676.png "屏幕截图")
