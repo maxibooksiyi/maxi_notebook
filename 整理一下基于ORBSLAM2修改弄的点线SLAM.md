@@ -30,4 +30,6 @@ https://github.com/VealFang/PLI-SLAM
 
 https://github.com/zceeyh0/Plane-based-SLAM
 
-PSL-SLAM （杨凤 东南大学 硕士论文 代码未开源）
+https://github.com/joanpepcompany/MSC-VO
+
+PSL-SLAM （杨凤 东南大学 2020硕士论文 代码未开源）
