@@ -4,9 +4,11 @@ https://github.com/rubengooj/pl-slam
 
 https://github.com/HarborC/PL-SLAM
 
-https://github.com/yanyan-li/PlanarSLAM
+https://github.com/yanyan-li/Structure-SLAM-PointLine  （盐粒）
 
-https://github.com/razayunus/ManhattanSLAM
+https://github.com/yanyan-li/PlanarSLAM   （盐粒）
+
+https://github.com/razayunus/ManhattanSLAM   （盐粒）
 
 https://github.com/maxee1900/RGBD-PL-SLAM
 
@@ -14,7 +16,7 @@ https://github.com/atlas-jj/ORB_Line_SLAM
 
 https://github.com/rubengooj/pl-slam-ros
 
-https://github.com/fishmarch/Stereo-Plane-SLAM
+https://github.com/fishmarch/Stereo-Plane-SLAM   (有论文)
 
 https://github.com/PeterFWS/Structure-PLP-SLAM
 
