@@ -13,3 +13,16 @@ https://github.com/atlas-jj/ORB_Line_SLAM
 https://github.com/rubengooj/pl-slam-ros
 
 https://github.com/fishmarch/Stereo-Plane-SLAM
+
+https://github.com/PeterFWS/Structure-PLP-SLAM
+
+https://github.com/HeadReaper-hc/PL-SLAM-plucker
+
+https://github.com/WangWen-Believer/PlanarSLAM_ros
+
+https://github.com/HeadReaper-hc/PL-inertial-slam
+
+https://github.com/VealFang/PLI-SLAM
+
+https://github.com/zceeyh0/Plane-based-SLAM
+
