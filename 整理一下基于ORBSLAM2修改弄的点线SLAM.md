@@ -30,6 +30,6 @@ https://github.com/VealFang/PLI-SLAM
 
 https://github.com/zceeyh0/Plane-based-SLAM
 
-https://github.com/joanpepcompany/MSC-VO
+https://github.com/joanpepcompany/MSC-VO  （基于曼哈顿和结构约束的视觉里程计）
 
 PSL-SLAM （杨凤 东南大学 2020硕士论文 代码未开源）
