@@ -9,3 +9,6 @@
 
 这里显示opencv3.3.1也是可以的
 ![输入图片说明](https://foruda.gitee.com/images/1664939934713615355/883952a1_8668676.png "屏幕截图")
+
+我暂时改为opencv3.2.0,再cmake .. 现在是显示缺g2o
+![输入图片说明](https://foruda.gitee.com/images/1664940035644256250/91913132_8668676.png "屏幕截图")
