@@ -41,3 +41,6 @@ https://blog.csdn.net/abcwoabcwo/article/details/108588048
 
 再去cmake ..     Structure-PLP-SLAM
 ![输入图片说明](https://foruda.gitee.com/images/1664965656851945740/5931c79d_8668676.png "屏幕截图")
+
+make编译报错
+![输入图片说明](https://foruda.gitee.com/images/1664965751729440506/7328b3fc_8668676.png "屏幕截图")
