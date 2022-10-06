@@ -158,3 +158,6 @@ https://blog.csdn.net/jnulzl/article/details/80907411
 
 似乎发现问题了，可能是我的数据集文件没有下全，还有一些csv文件什么的。
 ![输入图片说明](https://foruda.gitee.com/images/1665077935573029190/8a6f483e_8668676.png "屏幕截图")
+现在就清楚为什么路径里面有个mav0了对吧！！！
+![输入图片说明](https://foruda.gitee.com/images/1665078447779418959/6eac33ee_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665078471290822093/58fccd55_8668676.png "屏幕截图")
