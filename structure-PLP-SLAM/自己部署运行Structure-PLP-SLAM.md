@@ -161,3 +161,18 @@ https://blog.csdn.net/jnulzl/article/details/80907411
 现在就清楚为什么路径里面有个mav0了对吧！！！
 ![输入图片说明](https://foruda.gitee.com/images/1665078447779418959/6eac33ee_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665078471290822093/58fccd55_8668676.png "屏幕截图")
+
+
+./build/run_euroc_slam \
+-v ./orb_vocab/orb_vocab.dbow2 \
+-d /home/maxi/MH_01_easy/mav0 \
+-c ./example/euroc/EuRoC_mono.yaml
+
+
+./build/run_euroc_slam_with_line \
+-v ./orb_vocab/orb_vocab.dbow2 \
+-d /home/maxi/MH_01_easy/mav0 \
+-c ./example/euroc/EuRoC_mono.yaml
+
+现在跑倒是跑起来了，但是很快就挂掉了。
+![输入图片说明](https://foruda.gitee.com/images/1665078560581873608/1424e60f_8668676.png "屏幕截图")
