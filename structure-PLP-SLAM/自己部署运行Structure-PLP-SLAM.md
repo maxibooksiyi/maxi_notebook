@@ -47,3 +47,8 @@ make编译报错
 
 我换成opencv3.3.1再编译还是有这个问题
 ![输入图片说明](https://foruda.gitee.com/images/1664973736803101552/35bb1b37_8668676.png "屏幕截图")
+
+搜了下这个报错有人遇到过，然后报错也可以去Github里面issue看看有没有类似的
+![输入图片说明](https://foruda.gitee.com/images/1665047868939108622/c81b4fb7_8668676.png "屏幕截图")
+https://blog.csdn.net/zjf2543771964/article/details/103119548/
+![输入图片说明](https://foruda.gitee.com/images/1665047861422572304/a3f40244_8668676.png "屏幕截图")
