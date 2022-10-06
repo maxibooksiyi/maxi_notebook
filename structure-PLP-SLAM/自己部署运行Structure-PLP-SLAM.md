@@ -70,3 +70,9 @@ http://www.javashuo.com/article/p-heupamsk-bt.html
 
 但是最终还是有这个问题，用的ORBSLAM3里面DBoW2
 ![输入图片说明](https://foruda.gitee.com/images/1665054821990408290/c9bfd34a_8668676.png "屏幕截图")
+
+
+换了个DBoW2，再弄，这个报错过去了
+http://www.javashuo.com/article/p-heupamsk-bt.html   （因为这里明确说了这个里面的DBoW2添加了loadFromBinaryFile函数）
+https://gitee.com/maxibooksiyi/ORB-SLAM2
+![输入图片说明](https://foruda.gitee.com/images/1665057159021524776/faa4cfa0_8668676.png "屏幕截图")
