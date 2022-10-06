@@ -180,3 +180,7 @@ https://blog.csdn.net/jnulzl/article/details/80907411
 又是段错误 核心转存储
 ![输入图片说明](https://foruda.gitee.com/images/1665078681746614142/7895237d_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665078650697267948/0961d284_8668676.png "屏幕截图")
+
+
+
+会不会可能还是因为程序或者版本不对，就像ORBSLAM3别人挂掉了似乎可能也是opencv版本不对的原因？
