@@ -131,3 +131,7 @@ https://blog.csdn.net/chishuideyu/article/details/77189561
 
 https://blog.csdn.net/qq_41685265/article/details/104296344
 ![输入图片说明](https://foruda.gitee.com/images/1665072500802388964/2185bc6d_8668676.png "屏幕截图")
+
+仔细看问题是出在编译run_euroc_slam_with_line这里，那就是找编译run_euroc_slam_with_line对应的cmakelists
+![输入图片说明](https://foruda.gitee.com/images/1665073139569917901/2b6b1c4d_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665073120735910471/d87ed150_8668676.png "屏幕截图")
