@@ -189,3 +189,6 @@ https://blog.csdn.net/jnulzl/article/details/80907411
 
 我主要是特别期待看到这种效果
 ![输入图片说明](https://foruda.gitee.com/images/1665079558328914721/e1be5d5a_8668676.png "屏幕截图")
+
+issue里面看到有这种问题，解答说可能装的g2o版本不同
+![输入图片说明](https://foruda.gitee.com/images/1665079691683860675/76311a53_8668676.png "屏幕截图")
