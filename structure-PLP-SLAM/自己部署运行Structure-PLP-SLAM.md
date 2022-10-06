@@ -115,3 +115,9 @@ https://blog.51cto.com/u_15262460/2883153
 我locate pangolin
 ![输入图片说明](https://foruda.gitee.com/images/1665061333134756887/17814a29_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665061351232651884/775e4740_8668676.png "屏幕截图")
+
+我把cmakelists原来这块的pangolin去掉再make就好了，我也是奇怪，不应该是找pangolin库么，写${Pangolin_LIBRARIES}才是，为什么写个pangolin，我之前是加上了${Pangolin_LIBRARIES}但是没删掉pangolin，现在删掉了再编译这块就过了
+![输入图片说明](https://foruda.gitee.com/images/1665062425002693372/7e1f2370_8668676.png "屏幕截图")
+至少pangolin_viewer现在编译生成了，我没有动Pangolin的本身的安装，按理也不需要动
+当然出现了新的报错看看
+![输入图片说明](https://foruda.gitee.com/images/1665062536953741844/f855d1e0_8668676.png "屏幕截图")
