@@ -52,3 +52,5 @@ make编译报错
 ![输入图片说明](https://foruda.gitee.com/images/1665047868939108622/c81b4fb7_8668676.png "屏幕截图")
 https://blog.csdn.net/zjf2543771964/article/details/103119548/
 ![输入图片说明](https://foruda.gitee.com/images/1665047861422572304/a3f40244_8668676.png "屏幕截图")
+
+可能是DBoW2版本的问题，那我改用ORBSLAM里面的DBoW2看看
