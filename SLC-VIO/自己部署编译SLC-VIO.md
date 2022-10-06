@@ -162,3 +162,6 @@ https://gitee.com/maxibooksiyi/Notes/blob/master/catkin_make_m/git_log
 
 进一步定位到这里
 ![输入图片说明](https://foruda.gitee.com/images/1665031064556806947/25a2b748_8668676.png "屏幕截图")
+
+把这两句注释掉再运行可以推进到这里
+![输入图片说明](https://foruda.gitee.com/images/1665031524302541808/dd1d1c14_8668676.png "屏幕截图")
