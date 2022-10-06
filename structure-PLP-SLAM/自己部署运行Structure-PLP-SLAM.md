@@ -105,3 +105,5 @@ https://blog.csdn.net/WYB_2018/article/details/124965045
 在PLPSLAM里的pangolin_viewer对应的cmakelists里面加了下
 ![输入图片说明](https://foruda.gitee.com/images/1665059719532527238/81c37eac_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665059759134431372/008dc1f7_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1665059867773118932/a8c615f1_8668676.png "屏幕截图")
