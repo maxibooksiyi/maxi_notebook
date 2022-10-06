@@ -179,5 +179,8 @@ https://wenku.baidu.com/view/8b1a3f075a0102020740be1e650e52ea5518ceaf.html
 https://blog.csdn.net/qq_41861406/article/details/124668170
 ![输入图片说明](https://foruda.gitee.com/images/1665033193515081341/ad7cad08_8668676.png "屏幕截图")
 
-我暂时注释掉cv::remap那两句，直接对两个赋值，终于有前进了！！！！
+我暂时注释掉cv::remap那两句，直接对两个img img_right赋值，也就是不经过重映射赋值了，重新编译再运行终于有前进了！！！！说明确实就是cv::remap的锅！！！！！
 ![](https://foruda.gitee.com/images/1665038374012461112/a3faa467_8668676.png "屏幕截图")
+
+这步的挂解决了，但是运行完到maxitest 0后面又出现节点挂掉了
+![输入图片说明](https://foruda.gitee.com/images/1665038475997931922/a1907f11_8668676.png "屏幕截图")
