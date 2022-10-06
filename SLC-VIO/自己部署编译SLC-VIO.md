@@ -178,3 +178,6 @@ https://wenku.baidu.com/view/8b1a3f075a0102020740be1e650e52ea5518ceaf.html
 
 https://blog.csdn.net/qq_41861406/article/details/124668170
 ![输入图片说明](https://foruda.gitee.com/images/1665033193515081341/ad7cad08_8668676.png "屏幕截图")
+
+我暂时注释掉cv::remap那两句，直接对两个赋值，终于有前进了！！！！
+![](https://foruda.gitee.com/images/1665038374012461112/a3faa467_8668676.png "屏幕截图")
