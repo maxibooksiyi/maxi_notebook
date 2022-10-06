@@ -63,3 +63,6 @@ https://blog.csdn.net/zjf2543771964/article/details/103119548/
 
 出现这个问题极寒头文件路径改为绝对路径
 ![输入图片说明](https://foruda.gitee.com/images/1665054617884365309/647ae26f_8668676.png "屏幕截图")
+
+但是最终还是有这个问题，用的ORBSLAM3里面DBoW2
+![输入图片说明](https://foruda.gitee.com/images/1665054821990408290/c9bfd34a_8668676.png "屏幕截图")
