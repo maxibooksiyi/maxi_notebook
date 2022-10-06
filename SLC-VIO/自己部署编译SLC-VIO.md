@@ -127,3 +127,8 @@ https://blog.csdn.net/qq_43536313/article/details/107764000
 ![输入图片说明](https://foruda.gitee.com/images/1665022430170545675/38e53777_8668676.png "屏幕截图")
 https://blog.csdn.net/qq_38204686/article/details/116377795?spm=1001.2101.3001.6661.1&utm_medium=distribute.pc_relevant_t0.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-116377795-blog-107764000.pc_relevant_layerdownloadsortv1&depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-116377795-blog-107764000.pc_relevant_layerdownloadsortv1&utm_relevant_index=1
 ![输入图片说明](https://foruda.gitee.com/images/1665022449536514428/86a299f2_8668676.png "屏幕截图")
+
+
+
+确实我把这句注释掉了，再运行，就不会挂掉了
+![输入图片说明](https://foruda.gitee.com/images/1665027699223722427/d7d006aa_8668676.png "屏幕截图")
