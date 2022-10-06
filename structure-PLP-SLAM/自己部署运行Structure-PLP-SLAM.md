@@ -184,3 +184,5 @@ https://blog.csdn.net/jnulzl/article/details/80907411
 
 
 会不会可能还是因为程序或者版本不对，就像ORBSLAM3别人挂掉了似乎可能也是opencv版本不对的原因？
+
+有一次起起来多跑了一两秒
