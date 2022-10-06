@@ -115,3 +115,9 @@ https://gitee.com/maxibooksiyi/Notes/blob/master/%E7%AC%94%E8%AE%B0%E6%96%87%E6%
 log file: /home/maxi/catkin_ws2/log/a24a1904-42e2-11ed-96c6-3c6aa712cb18/linefeature_tracker-1*.log
 
 ```
+
+百度这个 exit code -11 的报错还真的是不少的，之前3566上跑二维码检测就是的，明明其他平台上OK，在这上面就报错，会不会是环境问题，作者当时是不是可能用的Ubuntu16.04?
+https://blog.csdn.net/qq_43536313/article/details/107764000
+![输入图片说明](https://foruda.gitee.com/images/1665022430170545675/38e53777_8668676.png "屏幕截图")
+https://blog.csdn.net/qq_38204686/article/details/116377795?spm=1001.2101.3001.6661.1&utm_medium=distribute.pc_relevant_t0.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-116377795-blog-107764000.pc_relevant_layerdownloadsortv1&depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-116377795-blog-107764000.pc_relevant_layerdownloadsortv1&utm_relevant_index=1
+![输入图片说明](https://foruda.gitee.com/images/1665022449536514428/86a299f2_8668676.png "屏幕截图")
