@@ -93,3 +93,9 @@ https://blog.csdn.net/Quner6/article/details/117639223
 
 继续编译又碰到新的问题中止了
 ![输入图片说明](https://foruda.gitee.com/images/1665059026379333969/272653b4_8668676.png "屏幕截图")
+error: ‘glCopyImageSubDataNV’ was not declared in this scope
+百度了一下
+https://blog.csdn.net/changym5/article/details/125033110
+![输入图片说明](https://foruda.gitee.com/images/1665059085932019275/83a75540_8668676.png "屏幕截图")
+https://blog.csdn.net/weixin_44235615/article/details/125636460
+![输入图片说明](https://foruda.gitee.com/images/1665059130556561965/8c6156b2_8668676.png "屏幕截图")
