@@ -135,3 +135,6 @@ https://blog.csdn.net/qq_41685265/article/details/104296344
 仔细看问题是出在编译run_euroc_slam_with_line这里，那就是找编译run_euroc_slam_with_line对应的cmakelists
 ![输入图片说明](https://foruda.gitee.com/images/1665073139569917901/2b6b1c4d_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665073120735910471/d87ed150_8668676.png "屏幕截图")
+
+我把libDBoW2.so复制一份到系统目录下看看
+![输入图片说明](https://foruda.gitee.com/images/1665073303768404130/352949a3_8668676.png "屏幕截图")
