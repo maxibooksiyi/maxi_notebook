@@ -53,6 +53,8 @@ make编译报错
 https://blog.csdn.net/zjf2543771964/article/details/103119548/
 ![输入图片说明](https://foruda.gitee.com/images/1665047861422572304/a3f40244_8668676.png "屏幕截图")
 
+![输入图片说明](https://foruda.gitee.com/images/1665056181338021397/fffea891_8668676.png "屏幕截图")
+
 可能是DBoW2版本的问题，那我改用ORBSLAM里面的DBoW2看看
 
 没想到这个还没法用sudo make uninstall卸载，那我直接去对应安装目录删掉吧。辛亏当初sudo make install的时候有截图，知道装到哪些目录下面了
