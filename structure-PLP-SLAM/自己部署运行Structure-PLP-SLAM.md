@@ -81,3 +81,6 @@ https://gitee.com/maxibooksiyi/ORB-SLAM2
 ![输入图片说明](https://foruda.gitee.com/images/1665057588740498542/d77b91f1_8668676.png "屏幕截图")
 改为绝对路径
 ![输入图片说明](https://foruda.gitee.com/images/1665057694823451224/ab781cd7_8668676.png "屏幕截图")
+
+继续make出现新的中止原因
+![输入图片说明](https://foruda.gitee.com/images/1665058378936675859/2a0a6671_8668676.png "屏幕截图")
