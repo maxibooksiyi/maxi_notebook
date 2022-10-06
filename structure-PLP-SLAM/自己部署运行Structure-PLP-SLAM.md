@@ -111,3 +111,7 @@ https://blog.csdn.net/WYB_2018/article/details/124965045
 记得ORBSLAM3和manhattan的pangolin的版本不一样，这么来回切换过的，对吧。
 https://blog.51cto.com/u_15262460/2883153
 ![输入图片说明](https://foruda.gitee.com/images/1665061256106055381/1be23700_8668676.png "屏幕截图")
+
+我locate pangolin
+![输入图片说明](https://foruda.gitee.com/images/1665061333134756887/17814a29_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665061351232651884/775e4740_8668676.png "屏幕截图")
