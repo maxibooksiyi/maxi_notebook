@@ -196,3 +196,15 @@ issue里面看到有这种问题，解答说可能装的g2o版本不同
 ![输入图片说明](https://foruda.gitee.com/images/1665079896724650276/8d365c45_8668676.png "屏幕截图")
 https://blog.csdn.net/weixin_45617478/article/details/116592698
 ![输入图片说明](https://foruda.gitee.com/images/1665079848758172208/9070a7c1_8668676.png "屏幕截图")
+
+我把cmake命令改为这样，改动就是第一个DBUILD_WITH_MARCH_NATIVE由ON改为OFF
+```
+cmake \
+    -DBUILD_WITH_MARCH_NATIVE=OFF \
+    -DUSE_PANGOLIN_VIEWER=ON \
+    -DUSE_SOCKET_PUBLISHER=OFF \
+    -DUSE_STACK_TRACE_LOGGER=ON \
+    -DBOW_FRAMEWORK=DBoW2 \
+    -DBUILD_TESTS=OFF \
+    ..
+```
