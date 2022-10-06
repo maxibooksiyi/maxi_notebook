@@ -192,3 +192,7 @@ https://blog.csdn.net/jnulzl/article/details/80907411
 
 issue里面看到有这种问题，解答说可能装的g2o版本不同
 ![输入图片说明](https://foruda.gitee.com/images/1665079691683860675/76311a53_8668676.png "屏幕截图")
+将-DBUILD_WITH_MARCH_NATIVE=ON替换成-DBUILD_WITH_MARCH_NATIVE=OFF,然后重新编译  这个看来不是个例
+![输入图片说明](https://foruda.gitee.com/images/1665079896724650276/8d365c45_8668676.png "屏幕截图")
+https://blog.csdn.net/weixin_45617478/article/details/116592698
+![输入图片说明](https://foruda.gitee.com/images/1665079848758172208/9070a7c1_8668676.png "屏幕截图")
