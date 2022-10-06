@@ -132,3 +132,6 @@ https://blog.csdn.net/qq_38204686/article/details/116377795?spm=1001.2101.3001.6
 
 确实我把这句注释掉了，再运行，就不会挂掉了
 ![输入图片说明](https://foruda.gitee.com/images/1665027699223722427/d7d006aa_8668676.png "屏幕截图")
+
+std::thread是写多线程的时候用的
+![输入图片说明](https://foruda.gitee.com/images/1665027765603437904/20108b1b_8668676.png "屏幕截图")
