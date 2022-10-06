@@ -144,3 +144,7 @@ https://gitee.com/maxibooksiyi/Notes/blob/master/catkin_make_m/git_log
 
 说明在那个多线程里面，还是运行到了这一句的。
 ![输入图片说明](https://foruda.gitee.com/images/1665028946875145052/067d6149_8668676.png "屏幕截图")
+
+
+这里也运行到了
+![输入图片说明](https://foruda.gitee.com/images/1665029240883648040/3f7b1616_8668676.png "屏幕截图")
