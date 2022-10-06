@@ -84,3 +84,7 @@ https://gitee.com/maxibooksiyi/ORB-SLAM2
 
 继续make出现新的中止原因
 ![输入图片说明](https://foruda.gitee.com/images/1665058378936675859/2a0a6671_8668676.png "屏幕截图")
+这应该是个比较常见的问题
+![输入图片说明](https://foruda.gitee.com/images/1665058460288715901/8f0d3102_8668676.png "屏幕截图")
+https://blog.csdn.net/Quner6/article/details/117639223
+![输入图片说明](https://foruda.gitee.com/images/1665058482857573478/2c537771_8668676.png "屏幕截图")
