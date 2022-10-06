@@ -122,5 +122,5 @@ https://blog.51cto.com/u_15262460/2883153
 当然出现了新的报错看看，难道又是DBoW2出问题了？
 ![输入图片说明](https://foruda.gitee.com/images/1665062536953741844/f855d1e0_8668676.png "屏幕截图")
 
-
+https://blog.csdn.net/weixin_44401286/article/details/111468851
 ![输入图片说明](https://foruda.gitee.com/images/1665065301153547881/d25ff69a_8668676.png "屏幕截图")
