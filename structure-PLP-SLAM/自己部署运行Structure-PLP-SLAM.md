@@ -90,3 +90,6 @@ https://blog.csdn.net/Quner6/article/details/117639223
 ![输入图片说明](https://foruda.gitee.com/images/1665058482857573478/2c537771_8668676.png "屏幕截图")
 我加了个这个头文件include
 ![输入图片说明](https://foruda.gitee.com/images/1665058562164786583/617cd2b4_8668676.png "屏幕截图")
+
+继续编译又碰到新的问题中止了
+![输入图片说明](https://foruda.gitee.com/images/1665059026379333969/272653b4_8668676.png "屏幕截图")
