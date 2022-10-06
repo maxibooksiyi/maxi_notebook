@@ -175,3 +175,6 @@ https://wenku.baidu.com/view/8b1a3f075a0102020740be1e650e52ea5518ceaf.html
 ![输入图片说明](https://foruda.gitee.com/images/1665032667229985855/8de39231_8668676.png "屏幕截图")
 
 是不是我什么相机IMU外参没有给正确？
+
+https://blog.csdn.net/qq_41861406/article/details/124668170
+![输入图片说明](https://foruda.gitee.com/images/1665033193515081341/ad7cad08_8668676.png "屏幕截图")
