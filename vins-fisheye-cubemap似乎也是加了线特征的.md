@@ -6,3 +6,8 @@ https://github.com/Roger-Chuh/vins-fisheye-cubemap
 
 https://www.bilibili.com/video/BV1wT4y1C7hy/?vd_source=7485d91e473ff9c14cdf7554a8a9b6d1
 ![输入图片说明](https://foruda.gitee.com/images/1665085270255451797/4a660b5d_8668676.png "屏幕截图")
+
+确实加了点线特征！！！！！！
+https://www.bilibili.com/video/BV1wS4y1F7Wf/?spm_id_from=333.999.0.0&vd_source=7485d91e473ff9c14cdf7554a8a9b6d1
+![输入图片说明](https://foruda.gitee.com/images/1665085332660167948/8a7f6604_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665085344982915818/61f11a7f_8668676.png "屏幕截图")
