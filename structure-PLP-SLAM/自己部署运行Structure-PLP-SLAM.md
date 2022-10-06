@@ -88,3 +88,5 @@ https://gitee.com/maxibooksiyi/ORB-SLAM2
 ![输入图片说明](https://foruda.gitee.com/images/1665058460288715901/8f0d3102_8668676.png "屏幕截图")
 https://blog.csdn.net/Quner6/article/details/117639223
 ![输入图片说明](https://foruda.gitee.com/images/1665058482857573478/2c537771_8668676.png "屏幕截图")
+我加了个这个头文件include
+![输入图片说明](https://foruda.gitee.com/images/1665058562164786583/617cd2b4_8668676.png "屏幕截图")
