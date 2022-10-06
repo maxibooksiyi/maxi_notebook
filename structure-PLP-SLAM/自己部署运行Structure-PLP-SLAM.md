@@ -176,3 +176,7 @@ https://blog.csdn.net/jnulzl/article/details/80907411
 
 现在跑倒是跑起来了，但是很快就挂掉了。
 ![输入图片说明](https://foruda.gitee.com/images/1665078560581873608/1424e60f_8668676.png "屏幕截图")
+
+又是段错误 核心转存储
+![输入图片说明](https://foruda.gitee.com/images/1665078681746614142/7895237d_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665078650697267948/0961d284_8668676.png "屏幕截图")
