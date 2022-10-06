@@ -152,3 +152,6 @@ https://blog.csdn.net/qq_41685265/article/details/104296344
 
 https://blog.csdn.net/yaojiawan/article/details/100045298
 ![输入图片说明](https://foruda.gitee.com/images/1665075078444995820/ec9bfeb2_8668676.png "屏幕截图")
+应该是可以不写到bashrc里面的，每个终端自己手动运行一下
+https://blog.csdn.net/jnulzl/article/details/80907411
+![输入图片说明](https://foruda.gitee.com/images/1665075236203387967/2507871c_8668676.png "屏幕截图")
