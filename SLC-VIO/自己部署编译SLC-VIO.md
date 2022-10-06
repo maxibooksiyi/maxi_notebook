@@ -151,3 +151,6 @@ https://gitee.com/maxibooksiyi/Notes/blob/master/catkin_make_m/git_log
 
 确实就可以通过自己加终端打印，看看，到底是在哪一步挂掉了，目前可以定位到就是这里挂掉了。
 ![输入图片说明](https://foruda.gitee.com/images/1665029662978827381/5a5044bb_8668676.png "屏幕截图")
+
+就是这个函数
+![输入图片说明](https://foruda.gitee.com/images/1665029780391323210/ce41a9e8_8668676.png "屏幕截图")
