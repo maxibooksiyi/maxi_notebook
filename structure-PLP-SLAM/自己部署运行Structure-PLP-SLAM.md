@@ -128,3 +128,6 @@ https://blog.csdn.net/weixin_44401286/article/details/111468851
 应该是因为我的DBoW2没有装到系统目录下面。
 https://blog.csdn.net/chishuideyu/article/details/77189561
 ![输入图片说明](https://foruda.gitee.com/images/1665066764836178126/497d61f7_8668676.png "屏幕截图")
+
+https://blog.csdn.net/qq_41685265/article/details/104296344
+![输入图片说明](https://foruda.gitee.com/images/1665072500802388964/2185bc6d_8668676.png "屏幕截图")
