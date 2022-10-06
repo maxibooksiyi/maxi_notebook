@@ -101,3 +101,7 @@ https://blog.csdn.net/weixin_44235615/article/details/125636460
 ![输入图片说明](https://foruda.gitee.com/images/1665059130556561965/8c6156b2_8668676.png "屏幕截图")
 https://blog.csdn.net/WYB_2018/article/details/124965045
 ![输入图片说明](https://foruda.gitee.com/images/1665059172622785065/a1306508_8668676.png "屏幕截图")
+
+在PLPSLAM里的pangolin_viewer对应的cmakelists里面加了下
+![输入图片说明](https://foruda.gitee.com/images/1665059719532527238/81c37eac_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665059759134431372/008dc1f7_8668676.png "屏幕截图")
