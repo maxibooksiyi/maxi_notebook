@@ -165,3 +165,6 @@ https://gitee.com/maxibooksiyi/Notes/blob/master/catkin_make_m/git_log
 
 把这两句注释掉再运行可以推进到这里
 ![输入图片说明](https://foruda.gitee.com/images/1665031524302541808/dd1d1c14_8668676.png "屏幕截图")
+
+这代码是PL-VINS里面就这么写的啊
+![输入图片说明](https://foruda.gitee.com/images/1665031957451487585/94b8f82e_8668676.png "屏幕截图")
