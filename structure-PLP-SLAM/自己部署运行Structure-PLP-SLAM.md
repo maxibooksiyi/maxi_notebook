@@ -145,3 +145,7 @@ https://blog.csdn.net/qq_41685265/article/details/104296344
 ![输入图片说明](https://foruda.gitee.com/images/1665073939599280196/21ea402e_8668676.png "屏幕截图")
 这回make就百分之百编译通过了
 ![输入图片说明](https://foruda.gitee.com/images/1665074031411289972/f98a577d_8668676.png "屏幕截图")
+
+
+试着拿euroc数据集跑下总是核心转存储
+![输入图片说明](https://foruda.gitee.com/images/1665074750950806508/f0e53cfa_8668676.png "屏幕截图")
