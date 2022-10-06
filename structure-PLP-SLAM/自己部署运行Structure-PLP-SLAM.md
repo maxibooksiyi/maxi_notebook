@@ -126,3 +126,5 @@ https://blog.csdn.net/weixin_44401286/article/details/111468851
 ![输入图片说明](https://foruda.gitee.com/images/1665065301153547881/d25ff69a_8668676.png "屏幕截图")
 
 应该是因为我的DBoW2没有装到系统目录下面。
+https://blog.csdn.net/chishuideyu/article/details/77189561
+![输入图片说明](https://foruda.gitee.com/images/1665066764836178126/497d61f7_8668676.png "屏幕截图")
