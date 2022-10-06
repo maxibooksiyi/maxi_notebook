@@ -138,3 +138,7 @@ https://blog.csdn.net/qq_41685265/article/details/104296344
 
 我把libDBoW2.so复制一份到系统目录下看看
 ![输入图片说明](https://foruda.gitee.com/images/1665073303768404130/352949a3_8668676.png "屏幕截图")
+
+
+我直接在这里target link的时候加上libDBoW2.so的绝对路径，之前manhatunSLAM也这么干过，再编译就OK了，根本还是这个libPLPSLAM生成的时候没有找到libDBoW2.so
+![输入图片说明](https://foruda.gitee.com/images/1665073939599280196/21ea402e_8668676.png "屏幕截图")
