@@ -132,13 +132,16 @@ https://blog.csdn.net/chishuideyu/article/details/77189561
 https://blog.csdn.net/qq_41685265/article/details/104296344
 ![输入图片说明](https://foruda.gitee.com/images/1665072500802388964/2185bc6d_8668676.png "屏幕截图")
 
-仔细看问题是出在编译run_euroc_slam_with_line这里，那就是找编译run_euroc_slam_with_line对应的cmakelists
+仔细看问题是出在编译run_euroc_slam_with_line这里，那就是找编译run_euroc_slam_with_line对应的cmakelists，这样试了不行，run_euroc_slam_with_line是link libPLPSLAM,不是直接link libDBoW2.so，所以还是不能在这改，得去PLPSLAM的cmakelists里面改
 ![输入图片说明](https://foruda.gitee.com/images/1665073139569917901/2b6b1c4d_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665073120735910471/d87ed150_8668676.png "屏幕截图")
 
-我把libDBoW2.so复制一份到系统目录下看看
+我把libDBoW2.so复制一份到系统目录下看看，这样还是不行
 ![输入图片说明](https://foruda.gitee.com/images/1665073303768404130/352949a3_8668676.png "屏幕截图")
 
-
+所以还是回到PLPSLAM的cmakelists里面改，我怀疑没有直接set(BoW_LIBRARY ${DBoW2_LIBS})多多少少可能有些问题，之前弄opencv的交叉编译移植的时候试过直接指定include和lib目录不指定opencvdir的目录，不行，还是直接指定opencvdir的目录就OK。
+之所以确认是没有找到libDBoW2.so，是因为上面百度的结果也说了，这种没有定义，那就是函数实现没有找到，不是头文件没有找到，所以是.so文件没有找到，头文件是有的。
 我直接在这里target link的时候加上libDBoW2.so的绝对路径，之前manhatunSLAM也这么干过，再编译就OK了，根本还是这个libPLPSLAM生成的时候没有找到libDBoW2.so
 ![输入图片说明](https://foruda.gitee.com/images/1665073939599280196/21ea402e_8668676.png "屏幕截图")
+这回make就百分之百编译通过了
+![输入图片说明](https://foruda.gitee.com/images/1665074031411289972/f98a577d_8668676.png "屏幕截图")
