@@ -27,8 +27,9 @@ A-LOAM（编译通过但是还没有跑过，在装过LVI-SAM LIO-SAM LeGO-LOAM�
 
 SLC-VIO 部署完成了，但是没有跑起来，跑起来节点就挂掉了。
 
+Structure-PLP-SLAM 部署完成了，基于数据集跑起来很快就挂掉了。
+
 准备要弄的：
 rp-vio
 Dynamic-VINS
 VINS-RGBD
-Structure-PLP-SLAM
