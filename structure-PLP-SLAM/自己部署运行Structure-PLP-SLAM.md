@@ -273,3 +273,6 @@ https://www.shuzhiduo.com/A/qVdeEVagdP/
 
 接着出现新报错
 ![输入图片说明](https://foruda.gitee.com/images/1665125775338457716/02300578_8668676.png "屏幕截图")
+
+搜了下也是常见错误
+![输入图片说明](https://foruda.gitee.com/images/1665125822878896237/599d454f_8668676.png "屏幕截图")
