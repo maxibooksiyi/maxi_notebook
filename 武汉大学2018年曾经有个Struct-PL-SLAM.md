@@ -4,3 +4,6 @@ https://slowlythinking.github.io/2019/07/Paper_StructralRegularity_ICRA2018/
 但是这个代码现在似乎看不到了
 https://cvrs.whu.edu.cn/projects/Struct-PL-SLAM/
 ![输入图片说明](https://foruda.gitee.com/images/1665157706272333058/72ea43f6_8668676.png "屏幕截图")
+
+https://cvrs.whu.edu.cn/struct-pl-slam/
+![输入图片说明](https://foruda.gitee.com/images/1665157743444783159/4f6d61ea_8668676.png "屏幕截图")
