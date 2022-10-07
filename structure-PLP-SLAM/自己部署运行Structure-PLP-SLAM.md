@@ -300,5 +300,19 @@ https://www.cnblogs.com/zhang-hongbo/p/12859405.html
 ![输入图片说明](https://foruda.gitee.com/images/1665127114691186362/a5c7f222_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665127162283494063/6fa571b1_8668676.png "屏幕截图")
 
-现在确实找到的3.4.6
+cmake现在确实找到的3.4.6
+cmake命令用的下面这个
+```
+cmake \
+    -DBUILD_WITH_MARCH_NATIVE=OFF \
+    -DUSE_PANGOLIN_VIEWER=ON \
+    -DUSE_SOCKET_PUBLISHER=OFF \
+    -DUSE_STACK_TRACE_LOGGER=ON \
+    -DBOW_FRAMEWORK=DBoW2 \
+    -DBUILD_TESTS=OFF \
+    ..
+```
 ![输入图片说明](https://foruda.gitee.com/images/1665127231642537637/daca3a4d_8668676.png "屏幕截图")
+
+再make编译完了
+![输入图片说明](https://foruda.gitee.com/images/1665127560645158568/4975371f_8668676.png "屏幕截图")
