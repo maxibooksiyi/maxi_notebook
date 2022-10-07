@@ -41,4 +41,4 @@ https://mp.weixin.qq.com/s?__biz=MzU2NjU3OTc5NA==&mid=2247544298&idx=3&sn=d2c5ae
 ![输入图片说明](https://foruda.gitee.com/images/1664991897539708607/a566a234_8668676.png "屏幕截图")
 
 
-https://github.com/joanpepcompany/MSC-VO  （基于曼哈顿和结构约束的视觉里程计）
+https://github.com/joanpepcompany/MSC-VO  （基于曼哈顿和结构约束的视觉里程计） 明确说了基于ORBSLAM2改的
