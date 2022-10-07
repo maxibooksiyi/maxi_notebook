@@ -8,3 +8,7 @@ https://github.com/SilenceOverflow/VI_ORB_SLAM2
 
 ![输入图片说明](https://foruda.gitee.com/images/1665047478134277946/81ee464d_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665047570077377576/bcce91dc_8668676.png "屏幕截图")
+
+这个是说RMSE或APE，莫非两个是一个意思？
+https://new.qq.com/rain/a/20220502A011VY00
+![输入图片说明](https://foruda.gitee.com/images/1665144815295437434/91df0d82_8668676.png "屏幕截图")
