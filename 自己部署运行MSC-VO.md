@@ -23,3 +23,6 @@ chmod +x build.sh
 ```
 
 ![输入图片说明](https://foruda.gitee.com/images/1665143412144948675/ed25d88c_8668676.png "屏幕截图")
+
+中途发生段错误退出
+![输入图片说明](https://foruda.gitee.com/images/1665145290020533510/d7b55c26_8668676.png "屏幕截图")
