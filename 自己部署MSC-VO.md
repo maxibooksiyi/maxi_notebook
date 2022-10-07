@@ -7,3 +7,7 @@ chmod +x build.sh
 ```
 
 ![输入图片说明](https://foruda.gitee.com/images/1665142088968388608/3c80c882_8668676.png "屏幕截图")
+
+
+用法感觉和manhattanSLAM差不多
+![输入图片说明](https://foruda.gitee.com/images/1665142492179042502/e5ac3023_8668676.png "屏幕截图")
