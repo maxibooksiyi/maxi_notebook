@@ -1,5 +1,6 @@
 
 用ORBSLAM3的编译方法编译完了，因为看着像是基于ORBSLAM改的
+一次性编译完了，当然我这个系统之前装过ORBSLAM3了的
 
 ```
 chmod +x build.sh
