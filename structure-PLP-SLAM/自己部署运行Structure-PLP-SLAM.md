@@ -295,3 +295,6 @@ https://www.cnblogs.com/zhang-hongbo/p/12859405.html
 
 改完那些头文件路径，最后终于编译完了
 ![输入图片说明](https://foruda.gitee.com/images/1665127056660338722/f3d8f77b_8668676.png "屏幕截图")
+
+那把struct-PLP-SLAM这里改过来并重新编译下
+![输入图片说明](https://foruda.gitee.com/images/1665127114691186362/a5c7f222_8668676.png "屏幕截图")
