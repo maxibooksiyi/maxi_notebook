@@ -251,3 +251,5 @@ cmake -D CMAKE_BUILD_TYPE=Release -D WITH_CUDA=OFF -D CMAKE_INSTALL_PREFIX=/usr/
 ```
 ![输入图片说明](https://foruda.gitee.com/images/1665124863095868310/46d7cb95_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665124822022661594/87e46a84_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1665124898623717033/0c1289f9_8668676.png "屏幕截图")
