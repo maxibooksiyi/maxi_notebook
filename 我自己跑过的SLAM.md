@@ -29,7 +29,7 @@ SLC-VIO 部署完成了，但是没有跑起来，跑起来节点就挂掉了。
 
 Structure-PLP-SLAM 部署完成了，基于数据集跑起来很快就挂掉了。
 
-MSC-VO ，一个RGBD SLAM，结合点线特征，曼哈顿世界，部署了，也基于TUM数据集跑了，部署和ORBSLAM3部署方式一样，运行的话和manhattanSLAM的方式一样，操作步骤都是一样的，应该说跟ORBSLAM的一样。
+MSC-VO 一个RGBD SLAM，结合点线特征，曼哈顿世界，部署了，也基于TUM数据集跑了，部署和ORBSLAM3部署方式一样，运行的话和manhattanSLAM的方式一样，操作步骤都是一样的，应该说跟ORBSLAM的一样。
 
 准备要弄的：
 rp-vio
