@@ -226,3 +226,14 @@ TUM数据集能多坚持几秒
 ```
 
 ![输入图片说明](https://foruda.gitee.com/images/1665121160319945790/687aee1a_8668676.png "屏幕截图")
+
+
+这个数据集可以坚持更长时间，似乎达到10秒左右，感觉是不是跟环境没有关系，跟处理性能有关系？
+```
+./build/run_tum_rgbd_slam \
+-v ./orb_vocab/orb_vocab.dbow2 \
+-d /home/maxi/下载/rgbd_dataset_freiburg3_structure_notexture_near \
+-c ./example/tum_rgbd/TUM_RGBD_mono_3.yaml
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1665121629248175651/128a5472_8668676.png "屏幕截图")
