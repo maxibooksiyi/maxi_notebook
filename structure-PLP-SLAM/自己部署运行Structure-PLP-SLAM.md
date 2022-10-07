@@ -259,3 +259,7 @@ make的时候出现报错
 需要改一处代码
 https://www.shuzhiduo.com/A/qVdeEVagdP/
 ![输入图片说明](https://foruda.gitee.com/images/1665125111028324750/7b808e8a_8668676.png "屏幕截图")
+
+我照着改
+![输入图片说明](https://foruda.gitee.com/images/1665125248356565449/91e3e1b0_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665125254120923535/50d0c381_8668676.png "屏幕截图")
