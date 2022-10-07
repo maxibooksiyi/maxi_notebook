@@ -324,3 +324,6 @@ cmake \
 
 
 这个国庆7天有3天是在弄Structure-PLP-SLAM，可惜结果不太满意。个人开源的SLAM还是需要谨慎。
+
+
+自己改动后可以编译通过的Structure-PLP-SLAM代码我也上传到了  https://gitee.com/maxibooksiyi/Structure-PLP-SLAM/tree/maxitest/
