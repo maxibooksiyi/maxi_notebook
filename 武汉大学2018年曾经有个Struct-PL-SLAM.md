@@ -7,3 +7,5 @@ https://cvrs.whu.edu.cn/projects/Struct-PL-SLAM/
 
 https://cvrs.whu.edu.cn/struct-pl-slam/
 ![输入图片说明](https://foruda.gitee.com/images/1665157743444783159/4f6d61ea_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1665157783746531426/e0273065_8668676.png "屏幕截图")
