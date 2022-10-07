@@ -15,7 +15,7 @@ chmod +x build.sh
 这里明确说了MSC-VO就是基于ORBSLAM2改的
 ![输入图片说明](https://foruda.gitee.com/images/1665143230035085727/68fd7db9_8668676.png "屏幕截图")
 
-跑成了！！！！！！！！！！！！！！！！
+跑成了！！！！！！！！！！！！！！！！总算跑成一个带有结构线的SLAM了！！！！！！！单纯的，除开manhattan
 
 ```
 ./Examples/RGB-D/rgbd_tum Vocabulary/ORBvoc.bin Examples/RGB-D/TUM1.yaml /home/maxi/下载/rgbd_dataset_freiburg3_structure_notexture_near /home/maxi/下载/associations.txt BOOL_USE_VIEWER
