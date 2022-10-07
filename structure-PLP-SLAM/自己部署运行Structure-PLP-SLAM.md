@@ -215,3 +215,14 @@ cmake \
 看来这种个人开源的SLAM真的可靠性不是很高啊，这个十一弄的struct PLP SLAM以及SLC-VIO，都.....之前自己跑的VINS RGBD FAST，虽然可以跑，但是效果很差....
 
 所以能找到个靠谱的真的不容易，PL-VINS算是不错的了，或者盐粒的。
+
+TUM数据集能多坚持几秒
+
+```
+./build/run_tum_rgbd_slam \
+-v ./orb_vocab/orb_vocab.dbow2 \
+-d /home/maxi/下载/rgbd_dataset_freiburg1_xyz \
+-c ./example/tum_rgbd/TUM_RGBD_mono_3.yaml
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1665121160319945790/687aee1a_8668676.png "屏幕截图")
