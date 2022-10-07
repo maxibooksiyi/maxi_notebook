@@ -265,3 +265,7 @@ https://www.shuzhiduo.com/A/qVdeEVagdP/
 ![输入图片说明](https://foruda.gitee.com/images/1665125254120923535/50d0c381_8668676.png "屏幕截图")
 改完再make又报了上面所说的编码错误
 ![输入图片说明](https://foruda.gitee.com/images/1665125307987839565/9893e0df_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1665125433960389228/d2974e60_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665125467456769904/3d5b7afa_8668676.png "屏幕截图")
+这么改完再make就没有了
