@@ -298,3 +298,4 @@ https://www.cnblogs.com/zhang-hongbo/p/12859405.html
 
 那把struct-PLP-SLAM这里改过来并重新编译下
 ![输入图片说明](https://foruda.gitee.com/images/1665127114691186362/a5c7f222_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665127162283494063/6fa571b1_8668676.png "屏幕截图")
