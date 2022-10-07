@@ -276,3 +276,10 @@ https://www.shuzhiduo.com/A/qVdeEVagdP/
 
 搜了下也是常见错误
 ![输入图片说明](https://foruda.gitee.com/images/1665125822878896237/599d454f_8668676.png "屏幕截图")
+
+照着这个弄就OK了
+https://www.cnblogs.com/zhang-hongbo/p/12859405.html
+![输入图片说明](https://foruda.gitee.com/images/1665126179142193387/e8896c58_8668676.png "屏幕截图")
+
+再make，出现新报错，这个之前也见过
+![输入图片说明](https://foruda.gitee.com/images/1665126211585250693/b25b481b_8668676.png "屏幕截图")
