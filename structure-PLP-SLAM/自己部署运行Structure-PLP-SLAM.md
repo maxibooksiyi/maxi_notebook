@@ -283,3 +283,6 @@ https://www.cnblogs.com/zhang-hongbo/p/12859405.html
 
 再make，出现新报错，这个之前也见过
 ![输入图片说明](https://foruda.gitee.com/images/1665126211585250693/b25b481b_8668676.png "屏幕截图")
+
+我直接把对应头文件路径改为绝对路径
+![输入图片说明](https://foruda.gitee.com/images/1665126304618841224/529b9a79_8668676.png "屏幕截图")
