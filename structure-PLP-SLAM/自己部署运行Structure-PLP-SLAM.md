@@ -256,3 +256,6 @@ cmake -D CMAKE_BUILD_TYPE=Release -D WITH_CUDA=OFF -D CMAKE_INSTALL_PREFIX=/usr/
 
 make的时候出现报错
 ![输入图片说明](https://foruda.gitee.com/images/1665125020532827957/a857ec1a_8668676.png "屏幕截图")
+需要改一处代码
+https://www.shuzhiduo.com/A/qVdeEVagdP/
+![输入图片说明](https://foruda.gitee.com/images/1665125111028324750/7b808e8a_8668676.png "屏幕截图")
