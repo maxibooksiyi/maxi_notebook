@@ -237,3 +237,8 @@ TUM数据集能多坚持几秒
 ```
 
 ![输入图片说明](https://foruda.gitee.com/images/1665121629248175651/128a5472_8668676.png "屏幕截图")
+
+
+看了下，他们是基于opencv3.4.6，有没有可能是opencv版本不太匹配
+https://github.com/PeterFWS/Structure-PLP-SLAM
+![输入图片说明](https://foruda.gitee.com/images/1665123953307374803/e4413b1c_8668676.png "屏幕截图")
