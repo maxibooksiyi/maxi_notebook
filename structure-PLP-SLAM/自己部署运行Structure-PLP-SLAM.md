@@ -263,3 +263,5 @@ https://www.shuzhiduo.com/A/qVdeEVagdP/
 我照着改
 ![输入图片说明](https://foruda.gitee.com/images/1665125248356565449/91e3e1b0_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665125254120923535/50d0c381_8668676.png "屏幕截图")
+改完再make又报了上面所说的编码错误
+![输入图片说明](https://foruda.gitee.com/images/1665125307987839565/9893e0df_8668676.png "屏幕截图")
