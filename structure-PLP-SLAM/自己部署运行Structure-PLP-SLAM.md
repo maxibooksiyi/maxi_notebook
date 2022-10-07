@@ -242,3 +242,12 @@ TUM数据集能多坚持几秒
 看了下，他们是基于opencv3.4.6，有没有可能是opencv版本不太匹配
 https://github.com/PeterFWS/Structure-PLP-SLAM
 ![输入图片说明](https://foruda.gitee.com/images/1665123953307374803/e4413b1c_8668676.png "屏幕截图")
+
+
+那我就再装个3.4.6呗opencv和oepncv_conrtib都下，cmake命令赋值普罗米修斯3.3.1的，对应opencv_controb路径改下即可应该
+下直接去opencv和opencv_contrib官方github下对应版本zip代码压缩包即可
+```
+cmake -D CMAKE_BUILD_TYPE=Release -D WITH_CUDA=OFF -D CMAKE_INSTALL_PREFIX=/usr/local -D OPENCV_EXTRA_MODULES_PATH=../../opencv_contrib-3.4.6/modules ..
+```
+![输入图片说明](https://foruda.gitee.com/images/1665124863095868310/46d7cb95_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665124822022661594/87e46a84_8668676.png "屏幕截图")
