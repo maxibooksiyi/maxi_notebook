@@ -289,3 +289,9 @@ https://www.cnblogs.com/zhang-hongbo/p/12859405.html
 
 这个一样，改为绝对路径
 ![输入图片说明](https://foruda.gitee.com/images/1665126366396887980/e2180dde_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665126495999752681/265a90f3_8668676.png "屏幕截图")
+一样继续改
+![输入图片说明](https://foruda.gitee.com/images/1665126514751289588/184d9370_8668676.png "屏幕截图")
+
+改完那些头文件路径，最后终于编译完了
+![输入图片说明](https://foruda.gitee.com/images/1665127056660338722/f3d8f77b_8668676.png "屏幕截图")
