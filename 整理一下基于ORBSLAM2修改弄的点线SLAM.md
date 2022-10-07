@@ -39,3 +39,6 @@ https://github.com/fishmarch/SP-SLAM   Point-Plane SLAM Using Supposed Planes fo
 在manhattanSLAM的论文里面看到的SP-SLAM，用来进行对比
 https://mp.weixin.qq.com/s?__biz=MzU2NjU3OTc5NA==&mid=2247544298&idx=3&sn=d2c5ae7072bc6be299ccb0bfd7a164d2&chksm=fca82ad7cbdfa3c1f3542247e651ac361b43a4e4a250fec7bc22e5430a5024bcfd7e89ad577a&scene=27
 ![输入图片说明](https://foruda.gitee.com/images/1664991897539708607/a566a234_8668676.png "屏幕截图")
+
+
+https://github.com/joanpepcompany/MSC-VO  （基于曼哈顿和结构约束的视觉里程计）
