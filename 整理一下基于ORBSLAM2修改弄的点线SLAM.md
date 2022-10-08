@@ -27,7 +27,7 @@ https://github.com/WangWen-Believer/PlanarSLAM_ros
 
 https://github.com/HeadReaper-hc/PL-inertial-slam
 
-https://github.com/VealFang/PLI-SLAM
+https://github.com/VealFang/PLI-SLAM  (PLI-SLAM: A Stereo Visual-Inertial SLAM based on Point-Line Features)
 
 https://github.com/zceeyh0/Plane-based-SLAM
 
