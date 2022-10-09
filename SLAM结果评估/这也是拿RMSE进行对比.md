@@ -12,3 +12,7 @@ https://github.com/SilenceOverflow/VI_ORB_SLAM2
 这个是说RMSE或APE，莫非两个是一个意思？
 https://new.qq.com/rain/a/20220502A011VY00
 ![输入图片说明](https://foruda.gitee.com/images/1665144815295437434/91df0d82_8668676.png "屏幕截图")
+
+
+APE是绝对轨迹误差，RMSE是APE的均方根值，两个确实是一个意思。
+![输入图片说明](https://foruda.gitee.com/images/1665318760318273269/921e72d5_8668676.png "屏幕截图")
