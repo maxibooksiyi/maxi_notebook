@@ -191,3 +191,9 @@ https://blog.csdn.net/qq_41861406/article/details/124668170
 或者是不是我的bag包没有下对
 我换为MH_01_easy.bag，运行后还是这样.....
 ![输入图片说明](https://foruda.gitee.com/images/1665045698750842040/c62ba110_8668676.png "屏幕截图")
+
+
+
+20221009
+是不是这个没有被赋值啊
+![输入图片说明](https://foruda.gitee.com/images/1665322470362339263/4fa6098d_8668676.png "屏幕截图")
