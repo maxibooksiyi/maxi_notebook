@@ -49,3 +49,8 @@ https://blog.csdn.net/weixin_64336132/article/details/123614404
 ![输入图片说明](https://foruda.gitee.com/images/1665232819561236212/f433ee5d_8668676.png "屏幕截图")
 
 可能就是调用灭点检测函数的时候进行图像拷贝那里出问题了。
+
+
+GDB调试出现报错之后还可以继续运行这些命令查看
+https://blog.csdn.net/oriel123/article/details/77715620?spm=1001.2101.3001.6661.1&utm_medium=distribute.pc_relevant_t0.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-77715620-blog-115791864.t0_edu_mix&depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-77715620-blog-115791864.t0_edu_mix&utm_relevant_index=1
+![输入图片说明](https://foruda.gitee.com/images/1665325090651706338/99e3ced7_8668676.png "屏幕截图")
