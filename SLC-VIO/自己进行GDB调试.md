@@ -66,3 +66,6 @@ https://blog.csdn.net/oriel123/article/details/77715620?spm=1001.2101.3001.6661.
 
 会不会是指针没有初始化
 ![输入图片说明](https://foruda.gitee.com/images/1665325514869573009/20a42eed_8668676.png "屏幕截图")
+
+是不是可能还是图像拷贝出问题了，是不是我自己写的图像拷贝那里！！！
+![输入图片说明](https://foruda.gitee.com/images/1665326775677742123/649d0bcc_8668676.png "屏幕截图")
