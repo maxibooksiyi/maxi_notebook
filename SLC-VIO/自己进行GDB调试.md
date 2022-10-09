@@ -54,3 +54,9 @@ https://blog.csdn.net/weixin_64336132/article/details/123614404
 GDB调试出现报错之后还可以继续运行这些命令查看
 https://blog.csdn.net/oriel123/article/details/77715620?spm=1001.2101.3001.6661.1&utm_medium=distribute.pc_relevant_t0.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-77715620-blog-115791864.t0_edu_mix&depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-77715620-blog-115791864.t0_edu_mix&utm_relevant_index=1
 ![输入图片说明](https://foruda.gitee.com/images/1665325090651706338/99e3ced7_8668676.png "屏幕截图")
+
+我自己继续打where查看
+![输入图片说明](https://foruda.gitee.com/images/1665325242120124879/63182240_8668676.png "屏幕截图")
+
+里面确实说到了这个的477行，正是这个检测灭点的函数
+![输入图片说明](https://foruda.gitee.com/images/1665325311508987721/7d0a4bd4_8668676.png "屏幕截图")
