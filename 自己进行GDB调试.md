@@ -1,0 +1,51 @@
+自己进行GDB调试
+
+因为我看到这个已经是debug模式编译生成的
+![输入图片说明](https://foruda.gitee.com/images/1665230681664456106/58af7d20_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1665230543270862896/f2d97f40_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1665230593329347936/a9acf3ac_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1665230660360537440/65486aac_8668676.png "屏幕截图")
+
+输入run我是从这里学到的
+https://blog.csdn.net/zdy0_2004/article/details/80102076
+![输入图片说明](https://foruda.gitee.com/images/1665231235358354705/946939a2_8668676.png "屏幕截图")
+
+现在问题是gdb调试的时候如何像launch文件一样传参，不然也不好调试
+
+![输入图片说明](https://foruda.gitee.com/images/1665231596788199390/9e8a4504_8668676.png "屏幕截图")
+
+现在明白他的launch文件为什么这么写了
+https://blog.csdn.net/Fang_cheng_/article/details/120133154
+![输入图片说明](https://foruda.gitee.com/images/1665231617967769045/b18b3585_8668676.png "屏幕截图")
+现在也明白为什么后面加这一句了。
+![输入图片说明](https://foruda.gitee.com/images/1665231661043659964/1eb116f6_8668676.png "屏幕截图")
+
+需要装xterm
+http://t.zoukankan.com/lvchaoshun-p-9253701.html
+![输入图片说明](https://foruda.gitee.com/images/1665231742370812325/a0ddeb89_8668676.png "屏幕截图")
+
+装了xterm之后，现在再运行auroc_line.launch，就可以起来了，而且看到GDB调试信息了！！！！
+![输入图片说明](https://foruda.gitee.com/images/1665232002490628581/5f37eaaa_8668676.png "屏幕截图")
+
+
+```
+his=0x7fff1e0d9de0, m=...)
+    at /usr/include/opencv2/core/mat.inl.hpp:408
+408         : flags(m.flags), dims(m.dims), rows(m.rows), cols(m.cols---Type <return> to continue, or q <return> to quit---
+```
+
+```
+Thread 6 "LineFeature_tra" received signal SIGSEGV, Segmentation faul
+[Switching to Thread 0x7fff1e0e2700 (LWP 1277
+```
+https://blog.csdn.net/weixin_64336132/article/details/123614404
+![输入图片说明](https://foruda.gitee.com/images/1665232109911558822/ea338a87_8668676.png "屏幕截图")
+
+似乎是在图像拷贝那里
+![输入图片说明](https://foruda.gitee.com/images/1665232819561236212/f433ee5d_8668676.png "屏幕截图")
+
+可能就是调用灭点检测函数的时候进行图像拷贝那里出问题了。
