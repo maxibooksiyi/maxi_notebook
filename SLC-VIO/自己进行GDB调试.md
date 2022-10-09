@@ -60,3 +60,9 @@ https://blog.csdn.net/oriel123/article/details/77715620?spm=1001.2101.3001.6661.
 
 里面确实说到了这个的477行，正是这个检测灭点的函数
 ![输入图片说明](https://foruda.gitee.com/images/1665325311508987721/7d0a4bd4_8668676.png "屏幕截图")
+
+这里也说where很好用，直接找到了出错的地方
+![输入图片说明](https://foruda.gitee.com/images/1665325470490396236/4629a0dc_8668676.png "屏幕截图")
+
+会不会是指针没有初始化
+![输入图片说明](https://foruda.gitee.com/images/1665325514869573009/20a42eed_8668676.png "屏幕截图")
