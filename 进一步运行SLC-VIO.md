@@ -4,3 +4,6 @@
 
 https://gitee.com/maxibooksiyi/Notes/blob/master/catkin_make_m/VINS-Fusion/structural_vio/src/rosNodeTest.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1665414783309501150/892f356b_8668676.png "屏幕截图")
+
+https://blog.csdn.net/QLeelq/article/details/123201294
+![输入图片说明](https://foruda.gitee.com/images/1665416549473883526/0aa4c862_8668676.png "屏幕截图")
