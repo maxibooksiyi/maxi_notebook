@@ -80,3 +80,6 @@ https://blog.csdn.net/oriel123/article/details/77715620?spm=1001.2101.3001.6661.
 ![输入图片说明](https://foruda.gitee.com/images/1665397615622204704/4ffe88b0_8668676.png "屏幕截图")
 加了这个的打印没有打印出东西，难道没有值。
 ![输入图片说明](https://foruda.gitee.com/images/1665397810660374662/e9a9b854_8668676.png "屏幕截图")
+
+我最后找到这个函数的调用被注释掉了，我去掉注释，再编译，运行，跑起来了！！！！！！！！！！！
+![输入图片说明](https://foruda.gitee.com/images/1665398673859422941/803c51b8_8668676.png "屏幕截图")
