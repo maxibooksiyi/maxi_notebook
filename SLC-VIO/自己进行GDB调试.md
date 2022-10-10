@@ -85,3 +85,6 @@ https://blog.csdn.net/oriel123/article/details/77715620?spm=1001.2101.3001.6661.
 那个函数没有调用，没有读取yaml文件参数，导致map1 map2没有赋值，导致那里出现段错误
 ![输入图片说明](https://foruda.gitee.com/images/1665398673859422941/803c51b8_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665398750945061929/a24e5165_8668676.png "屏幕截图")
+
+它的这个问题很明显，就是没能实时运行。
+![输入图片说明](https://foruda.gitee.com/images/1665398826007743885/af8a4660_8668676.png "屏幕截图")
