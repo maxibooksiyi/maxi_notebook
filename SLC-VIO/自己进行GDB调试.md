@@ -96,3 +96,8 @@ https://blog.csdn.net/oriel123/article/details/77715620?spm=1001.2101.3001.6661.
 
 这是改变的最关键一点。
 ![输入图片说明](https://foruda.gitee.com/images/1665402169920793081/58ce4a31_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1665404703596679798/9ac00eac_8668676.png "屏幕截图")
+
+这个时候打印这个话题就是有值的。
+![输入图片说明](https://foruda.gitee.com/images/1665404748661646039/2e20aacb_8668676.png "屏幕截图")
