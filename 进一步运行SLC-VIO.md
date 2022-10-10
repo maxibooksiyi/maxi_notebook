@@ -22,3 +22,6 @@ rosbag record -O MH_01_easy_line.bag /linefeature_tracker/linefeature_1 /linefea
 我起了这个launch 
 ![输入图片说明](https://foruda.gitee.com/images/1665422280330830865/fd6c9231_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665422261342920637/9225390f_8668676.png "屏幕截图")
+
+是有一处读取的bag包名没有写对，改过来后跑起来了。
+![输入图片说明](https://foruda.gitee.com/images/1665422931260660814/d613c1ef_8668676.png "屏幕截图")
