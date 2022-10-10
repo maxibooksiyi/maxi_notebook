@@ -73,3 +73,8 @@ https://blog.csdn.net/oriel123/article/details/77715620?spm=1001.2101.3001.6661.
 
 我把代码完全恢复回去再GDB调试了下，就是把我自己写的那两个图像拷贝的语句去掉了，我现在怀疑是我那两句出问题了
 ![输入图片说明](https://foruda.gitee.com/images/1665326936842431021/e3d8a0fe_8668676.png "屏幕截图")
+
+感觉是不是这两个大小不匹配造成的
+![输入图片说明](https://foruda.gitee.com/images/1665397561247293320/00865e1a_8668676.png "屏幕截图")
+明白了这些参数的含义
+![输入图片说明](https://foruda.gitee.com/images/1665397615622204704/4ffe88b0_8668676.png "屏幕截图")
