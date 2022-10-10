@@ -7,3 +7,5 @@ https://gitee.com/maxibooksiyi/Notes/blob/master/catkin_make_m/VINS-Fusion/struc
 
 https://blog.csdn.net/QLeelq/article/details/123201294
 ![输入图片说明](https://foruda.gitee.com/images/1665416549473883526/0aa4c862_8668676.png "屏幕截图")
+https://blog.csdn.net/The_Dream_Runner/article/details/106922495
+![输入图片说明](https://foruda.gitee.com/images/1665416961295206363/efb56808_8668676.png "屏幕截图")
