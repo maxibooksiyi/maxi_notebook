@@ -91,3 +91,5 @@ https://blog.csdn.net/oriel123/article/details/77715620?spm=1001.2101.3001.6661.
 ![输入图片说明](https://foruda.gitee.com/images/1665398938486119811/977f8b44_8668676.png "屏幕截图")
 最后跑完是这样
 ![输入图片说明](https://foruda.gitee.com/images/1665401369539317852/1cf598db_8668676.png "屏幕截图")
+终端打印的提取到的灭点。
+![输入图片说明](https://foruda.gitee.com/images/1665401709376636569/16f2c138_8668676.png "屏幕截图")
