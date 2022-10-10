@@ -101,3 +101,7 @@ https://blog.csdn.net/oriel123/article/details/77715620?spm=1001.2101.3001.6661.
 
 这个时候打印这个话题就是有值的。
 ![输入图片说明](https://foruda.gitee.com/images/1665404748661646039/2e20aacb_8668676.png "屏幕截图")
+
+
+这个速度确实，一个bag包跑了半个小时
+![输入图片说明](https://foruda.gitee.com/images/1665406759076423906/20c60223_8668676.png "屏幕截图")
