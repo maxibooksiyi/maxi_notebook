@@ -82,4 +82,6 @@ https://blog.csdn.net/oriel123/article/details/77715620?spm=1001.2101.3001.6661.
 ![输入图片说明](https://foruda.gitee.com/images/1665397810660374662/e9a9b854_8668676.png "屏幕截图")
 
 我最后找到这个函数的调用被注释掉了，我去掉注释，再编译，运行，跑起来了！！！！！！！！！！！
+那个函数没有调用，没有读取yaml文件参数，导致map1 map2没有赋值，导致那里出现段错误
 ![输入图片说明](https://foruda.gitee.com/images/1665398673859422941/803c51b8_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665398750945061929/a24e5165_8668676.png "屏幕截图")
