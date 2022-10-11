@@ -39,3 +39,5 @@ rosbag record -O MH_01_easy_line.bag /linefeature_tracker/linefeature_1 /linefea
 
 前面正常的情况是这样
 ![输入图片说明](https://foruda.gitee.com/images/1665458193070192225/caa49a01_8668676.png "屏幕截图")
+https://gitee.com/maxibooksiyi/Notes/blob/master/catkin_make_m/VINS-Fusion/structural_vio/src/estimator/estimator.cpp
+![输入图片说明](https://foruda.gitee.com/images/1665459217022106312/e2c6e1e9_8668676.png "屏幕截图")
