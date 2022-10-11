@@ -27,3 +27,7 @@ rosbag record -O MH_01_easy_line.bag /linefeature_tracker/linefeature_1 /linefea
 ![输入图片说明](https://foruda.gitee.com/images/1665422931260660814/d613c1ef_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665422971840626338/dc442569_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665423069106447502/1c1e79f3_8668676.png "屏幕截图")
+
+
+我看这里似乎就是有个CPU突然蹿得很高，然后就卡死了。
+![输入图片说明](https://foruda.gitee.com/images/1665456378292386274/48868e0b_8668676.png "屏幕截图")
