@@ -31,3 +31,5 @@ rosbag record -O MH_01_easy_line.bag /linefeature_tracker/linefeature_1 /linefea
 
 我看这里似乎就是有个CPU突然蹿得很高，然后就卡死了。
 ![输入图片说明](https://foruda.gitee.com/images/1665456378292386274/48868e0b_8668676.png "屏幕截图")
+
+可能操作系统给它卡掉了。
