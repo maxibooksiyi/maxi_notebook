@@ -105,3 +105,6 @@ https://blog.csdn.net/oriel123/article/details/77715620?spm=1001.2101.3001.6661.
 
 这个速度确实，一个bag包跑了半个小时
 ![输入图片说明](https://foruda.gitee.com/images/1665406759076423906/20c60223_8668676.png "屏幕截图")
+
+https://gitee.com/maxibooksiyi/Notes/blob/master/catkin_make_m/git_log
+![输入图片说明](https://foruda.gitee.com/images/1665460138348611481/417f3c0b_8668676.png "屏幕截图")
