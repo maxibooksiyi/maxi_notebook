@@ -33,3 +33,9 @@ rosbag record -O MH_01_easy_line.bag /linefeature_tracker/linefeature_1 /linefea
 ![输入图片说明](https://foruda.gitee.com/images/1665456378292386274/48868e0b_8668676.png "屏幕截图")
 
 可能操作系统给它卡掉了。
+
+每次都是卡在同一处
+![输入图片说明](https://foruda.gitee.com/images/1665458129250127983/28f0aa67_8668676.png "屏幕截图")
+
+前面正常的情况是这样
+![输入图片说明](https://foruda.gitee.com/images/1665458193070192225/caa49a01_8668676.png "屏幕截图")
