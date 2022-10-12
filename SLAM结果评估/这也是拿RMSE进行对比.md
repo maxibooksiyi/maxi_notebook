@@ -16,3 +16,6 @@ https://new.qq.com/rain/a/20220502A011VY00
 
 APE是绝对轨迹误差，RMSE是APE的均方根值，两个确实是一个意思。
 ![输入图片说明](https://foruda.gitee.com/images/1665318760318273269/921e72d5_8668676.png "屏幕截图")
+
+这里说APE的均方根值不就是指RMSE么
+![输入图片说明](https://foruda.gitee.com/images/1665560626843923569/978cd274_8668676.png "屏幕截图")
