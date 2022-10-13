@@ -16,3 +16,6 @@ https://gitee.com/maxibooksiyi/Notes/blob/master/%E7%AC%94%E8%AE%B0%E6%96%87%E6%
 
 应该就是指这个
 ![输入图片说明](https://foruda.gitee.com/images/1665667233892778978/0e6f7e74_8668676.png "屏幕截图")
+
+而且运行的时候有个生成的文件Output_Rws.txt，里面三个值可能就对应三个欧拉角吧。
+![输入图片说明](https://foruda.gitee.com/images/1665667268368693800/311eccae_8668676.png "屏幕截图")
