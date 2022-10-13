@@ -27,7 +27,7 @@ A-LOAM（编译通过但是还没有跑过，在装过LVI-SAM LIO-SAM LeGO-LOAM�
 
 SLC-VIO 部署完成了，也基于数据集跑起来了，但还存在一些小问题。
 
-Structure-PLP-SLAM 部署完成了，基于数据集跑起来很快就挂掉了。
+Structure-PLP-SLAM 部署完成了，基于数据集跑起来很快就挂掉了。（感觉一些个人开源的SLAM可靠性可能没有那么高）
 
 MSC-VO 一个RGBD SLAM，结合点线特征，曼哈顿世界，部署了，也基于TUM数据集跑了，部署和ORBSLAM3部署方式一样，运行的话和manhattanSLAM的方式一样，操作步骤都是一样的，应该说跟ORBSLAM的一样。
 
