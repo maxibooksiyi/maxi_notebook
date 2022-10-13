@@ -9,3 +9,5 @@
 
 正交表示法并不是贺一家先弄出来的
 ![输入图片说明](https://foruda.gitee.com/images/1665668937721423038/e3d5dc9c_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1665669443241410507/ed90e5e5_8668676.png "屏幕截图")
