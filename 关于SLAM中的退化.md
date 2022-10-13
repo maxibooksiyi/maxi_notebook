@@ -13,3 +13,6 @@ https://mp.weixin.qq.com/s/W8A_P8v0_XqD91FzMYzHSA
 这有对 退化更为  严格的数学表达
 https://blog.csdn.net/jacken123456/article/details/108893243
 ![输入图片说明](https://foruda.gitee.com/images/1665208452100749465/d1d157df_8668676.png "屏幕截图")
+
+
+退化是不是可以理解为丢失了一个自由度的信息。
