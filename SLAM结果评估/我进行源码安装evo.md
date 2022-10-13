@@ -30,3 +30,8 @@ pip install --editable . --upgrade --no-binary evo
 ![输入图片说明](https://foruda.gitee.com/images/1665633070517713270/6dd7e9c1_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665633178025154955/5866e89a_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665633089362406944/33721f40_8668676.png "屏幕截图")
+
+
+evo源码安装好是不是因为这样就可以改一些json配置文件
+https://blog.csdn.net/dcq1609931832/article/details/102465071#commentBox
+![输入图片说明](https://foruda.gitee.com/images/1665636283506112754/24c22333_8668676.png "屏幕截图")
