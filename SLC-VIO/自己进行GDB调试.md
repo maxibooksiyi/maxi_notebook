@@ -108,3 +108,5 @@ https://blog.csdn.net/oriel123/article/details/77715620?spm=1001.2101.3001.6661.
 
 https://gitee.com/maxibooksiyi/Notes/blob/master/catkin_make_m/git_log
 ![输入图片说明](https://foruda.gitee.com/images/1665460138348611481/417f3c0b_8668676.png "屏幕截图")
+
+感觉很多bag包都没有完整跑完，所以作者弄了个截取开头和结尾？通过时间戳截取？
