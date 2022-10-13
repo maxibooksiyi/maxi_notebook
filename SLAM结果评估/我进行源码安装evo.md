@@ -11,6 +11,19 @@ https://blog.csdn.net/YiYeZhiNian/article/details/120941694
 
 我换了个源码装evo教程，按照下面这个教程里面红框命令来的，更新pip我没有执行暂时不想更新，这么就就装成了，可能是要下evo的python2分支的代码
 https://blog.csdn.net/qq_36417804/article/details/123899227
+
+```
+sudo apt-get install libfreetype6-dev gfortran
+pip install matplotlib
+pip install scipy
+
+安装evo:  
+
+git clone -b python2  https://github.com/MichaelGrupp/evo.git
+cd evo
+pip install --editable . --upgrade --no-binary evo
+```
+
 ![输入图片说明](https://foruda.gitee.com/images/1665632976797305820/c68cc9d4_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665633046519843170/f1cfac77_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665633059579772419/f6fb6bfd_8668676.png "屏幕截图")
