@@ -19,3 +19,8 @@ https://gitee.com/maxibooksiyi/Notes/blob/master/%E7%AC%94%E8%AE%B0%E6%96%87%E6%
 
 而且运行的时候有个生成的文件Output_Rws.txt，里面三个值可能就对应三个欧拉角吧。
 ![输入图片说明](https://foruda.gitee.com/images/1665667268368693800/311eccae_8668676.png "屏幕截图")
+
+怪不得看到笔记里说Rws加入优化，不进行优化
+![输入图片说明](https://foruda.gitee.com/images/1665688395411529429/a4362295_8668676.png "屏幕截图")
+https://gitee.com/maxibooksiyi/Notes/blob/master/catkin_make_m/VINS-Fusion/result_MH_01/command
+![输入图片说明](https://foruda.gitee.com/images/1665688436960040746/055ea1d7_8668676.png "屏幕截图")
