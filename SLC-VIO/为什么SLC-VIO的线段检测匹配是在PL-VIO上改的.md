@@ -58,3 +58,6 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_
 https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_tracker/src/linefeature_tracker_node.cpp
 
 现在也可以理解为什么Line_feature在VPS的size为2的地方就会挂掉。
+
+
+line_feature基本可以认为是个非常简单的单一功能包了。
