@@ -6,3 +6,8 @@ SLC-VIO里面讲结构线的三角化部分我怀疑也是学的邹丹平的
 三角化确实很重要的一步，得到初值给后端进行优化。不管怎么样，三角化都是必须要走的一步。
 ![输入图片说明](https://foruda.gitee.com/images/1665832025724626439/c00489b6_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665832056964374602/0143a9d7_8668676.png "屏幕截图")
+
+
+这里也有讲到结构线的三角化
+https://www.bilibili.com/video/BV1mW4y1m754/?spm_id_from=333.337.search-card.all.click&vd_source=7485d91e473ff9c14cdf7554a8a9b6d1
+![输入图片说明](https://foruda.gitee.com/images/1665838789505535743/87d7ac47_8668676.png "屏幕截图")
