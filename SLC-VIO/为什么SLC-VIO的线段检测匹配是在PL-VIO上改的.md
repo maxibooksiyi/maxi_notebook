@@ -12,3 +12,6 @@ SLC-VIO的line_feature部分就是把PL-VIO的vins_estimator删掉了，现在�
 ![输入图片说明](https://foruda.gitee.com/images/1665807271378334827/826954ee_8668676.png "屏幕截图")
 
 PL-VIO的这种设计不正是一种解耦的设计么！！！！！！！！！！！！！真的是太棒了啊。你可以独立地改前端也可以独立地改后端。
+
+PL-VIO的后端确实就订阅这几个话题，这也是为什么SLC-VIO的VINS-FUSION要读两个bag包的原因了
+![输入图片说明](https://foruda.gitee.com/images/1665808011676624919/c96808c3_8668676.png "屏幕截图")
