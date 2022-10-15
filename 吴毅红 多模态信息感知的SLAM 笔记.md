@@ -24,3 +24,4 @@ https://www.bilibili.com/video/BV1mW4y1m754/?spm_id_from=333.337.search-card.all
 结构信息辅助的SLAM
 ![输入图片说明](https://foruda.gitee.com/images/1665835539456794485/3bb9e436_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665835601671660355/57deb1f1_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665835659344072885/89660bc5_8668676.png "屏幕截图")
