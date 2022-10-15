@@ -35,6 +35,6 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/tree/master/vins_estimator/src/featur
 这样SLC-VIO的大体系统架构图你也可以画出来了。
 
 
-我看SLC-VIO的前端是有进行灭点检测的
+我看SLC-VIO的前端是有进行灭点检测的，后面estimator进行结构线判断，以及曼哈顿世界判断是要结合灭点来判断的。
 https://gitee.com/maxibooksiyi/slc-vio_ws/tree/master/line_feature/line_feature_tracker/src
 ![输入图片说明](https://foruda.gitee.com/images/1665813230074583628/c0748947_8668676.png "屏幕截图")
