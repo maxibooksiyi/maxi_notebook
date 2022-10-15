@@ -27,3 +27,6 @@ https://www.bilibili.com/video/BV1mW4y1m754/?spm_id_from=333.337.search-card.all
 可以看出线的误差函数上也可以下功夫改进
 ![输入图片说明](https://foruda.gitee.com/images/1665835659344072885/89660bc5_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665835993909611835/1ed66ea6_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665836161010723975/c95bf31b_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665836253969387726/98f81d0a_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665836300276550738/f495087a_8668676.png "屏幕截图")
