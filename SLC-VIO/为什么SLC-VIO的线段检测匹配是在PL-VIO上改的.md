@@ -24,3 +24,8 @@ https://gitee.com/maxibooksiyi/VINS-Mono/blob/master/feature_tracker/src/feature
 ![输入图片说明](https://foruda.gitee.com/images/1665809584019315267/60fc00bf_8668676.png "屏幕截图")
 
 vins的前端确实就是只做特征点的检测匹配，什么里程计这种都没有放在前端，和普通的SLAM前端概念有点区别，这个之前讲课整理的时候意识到了的！！！！！！！！哪怕PNP 三角化这种都似乎是放到estimator里面了的。
+是的，从vins mono和vins fusion的功能包文件夹布局看得出来，原本是两个独立的功能包，到后面融为一体，融为一个功能包了，通信那也就不基于ROS话题了。
+https://gitee.com/maxibooksiyi/VINS-Mono
+![输入图片说明](https://foruda.gitee.com/images/1665809971410438744/6b12ad60_8668676.png "屏幕截图")
+https://gitee.com/maxibooksiyi/VINS-Fusion/tree/master/vins_estimator/src/featureTracker
+![输入图片说明](https://foruda.gitee.com/images/1665809953770530643/e84ce98b_8668676.png "屏幕截图")
