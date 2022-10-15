@@ -38,3 +38,6 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/tree/master/vins_estimator/src/featur
 我看SLC-VIO的前端是有进行灭点检测的，后面estimator进行结构线判断，以及曼哈顿世界判断是要结合灭点来判断的。
 https://gitee.com/maxibooksiyi/slc-vio_ws/tree/master/line_feature/line_feature_tracker/src
 ![输入图片说明](https://foruda.gitee.com/images/1665813230074583628/c0748947_8668676.png "屏幕截图")
+
+这是跑line_feature的时候的终端打印，明显有给出灭点
+![输入图片说明](https://foruda.gitee.com/images/1665814396949156515/b4039c83_8668676.png "屏幕截图")
