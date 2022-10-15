@@ -9,3 +9,8 @@ https://www.bilibili.com/video/BV1mW4y1m754/?spm_id_from=333.337.search-card.all
 ![输入图片说明](https://foruda.gitee.com/images/1665834352592201187/14a176f9_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665834377613841904/c6722929_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665834417150289092/cd1b93ad_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665834989399011182/b4b4e47b_8668676.png "屏幕截图")
+
+激光SLAM通常分为两大类
+![输入图片说明](https://foruda.gitee.com/images/1665835033534262376/65e436e8_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665835088066569271/3fc96c72_8668676.png "屏幕截图")
