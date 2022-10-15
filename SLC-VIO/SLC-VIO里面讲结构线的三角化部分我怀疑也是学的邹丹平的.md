@@ -13,3 +13,6 @@ https://www.bilibili.com/video/BV1mW4y1m754/?spm_id_from=333.337.search-card.all
 ![输入图片说明](https://foruda.gitee.com/images/1665838789505535743/87d7ac47_8668676.png "屏幕截图")
 这里有点的三角化和结构线的三角化
 ![输入图片说明](https://foruda.gitee.com/images/1665839394727324388/29b215b9_8668676.png "屏幕截图")
+
+structural regularity aided visual-inertial odometry with novel coordinate alignment and line tiangulation
+人家论文题目里面就包含了线三角化
