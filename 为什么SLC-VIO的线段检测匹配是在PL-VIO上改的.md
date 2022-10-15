@@ -1,4 +1,6 @@
 为什么SLC-VIO的线段检测匹配是在PL-VIO上改的，是不是PL-VIO也是提取出来之后，发出话题
 
+他可能就是仿照PL-VIO来的，PL-VIO后端是用的vins，所以SLC-VIO后面也是用的vins。
+
 我把PL-VIO跑起来了，节点图是这样子的
 ![输入图片说明](https://foruda.gitee.com/images/1665807166075496929/d56ecb07_8668676.png "屏幕截图")
