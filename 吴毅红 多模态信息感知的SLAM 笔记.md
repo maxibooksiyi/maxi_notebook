@@ -19,3 +19,7 @@ https://www.bilibili.com/video/BV1mW4y1m754/?spm_id_from=333.337.search-card.all
 ![输入图片说明](https://foruda.gitee.com/images/1665835424606896076/799aed3d_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665835475027168154/24e2b197_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665835495514204036/85967705_8668676.png "屏幕截图")
+
+
+结构信息辅助的SLAM
+![输入图片说明](https://foruda.gitee.com/images/1665835539456794485/3bb9e436_8668676.png "屏幕截图")
