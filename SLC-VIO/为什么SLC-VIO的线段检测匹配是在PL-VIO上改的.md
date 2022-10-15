@@ -41,4 +41,5 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/tree/master/line_feature/line_feature_
 
 这是跑line_feature的时候的终端打印，明显有给出灭点
 为什么没有在检测灭点的时候就把结构线挑出来呢，因为弄出结构线的前提是确定好曼哈顿世界！！！！可能是这样，所以不一定所有有灭点的线都是结构线！！！！！！
+这是不是存在一个问题，如果曼哈顿世界丢失了呢，这让我想起ORBSLAM有个重定位，或者多个地图....
 ![输入图片说明](https://foruda.gitee.com/images/1665814396949156515/b4039c83_8668676.png "屏幕截图")
