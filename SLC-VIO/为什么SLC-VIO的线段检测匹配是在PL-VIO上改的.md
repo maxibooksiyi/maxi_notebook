@@ -33,3 +33,8 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/tree/master/vins_estimator/src/featur
 所以SLC-VIO的前端后端是匹配vins的前端后端的，虽然和普通SLAM的前端后端概念有点小区别。
 
 这样SLC-VIO的大体系统架构图你也可以画出来了。
+
+
+我看SLC-VIO的前端是有进行灭点检测的
+https://gitee.com/maxibooksiyi/slc-vio_ws/tree/master/line_feature/line_feature_tracker/src
+![输入图片说明](https://foruda.gitee.com/images/1665813230074583628/c0748947_8668676.png "屏幕截图")
