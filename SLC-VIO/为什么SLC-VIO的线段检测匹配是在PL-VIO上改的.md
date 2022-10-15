@@ -61,3 +61,6 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_
 
 
 line_feature基本可以认为是个非常简单的单一功能包了。
+
+所以在跑line_feature的时候，显示的图片里面的线段是有三种颜色的，对应三个不同方向，说明已经是分类好了的
+![](https://foruda.gitee.com/images/1665830769034982920/51877390_8668676.png "屏幕截图")
