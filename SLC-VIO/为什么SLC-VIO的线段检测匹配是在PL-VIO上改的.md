@@ -53,3 +53,6 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_
 ![输入图片说明](https://foruda.gitee.com/images/1665829279509410827/1207dd36_8668676.png "屏幕截图")
 
 所以它实际提取出的线就是这三个方向的线，而且跑vins的时候rviz上显示的线也非常明显的就只有三个方向的线！！！！
+
+相当于结构线的筛选在line_feature这里已经完成了。仔细看linefeature_tracker_node.cpp的代码其实逻辑不复杂，主要内容都在void sync_process()函数里面。
+https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_tracker/src/linefeature_tracker_node.cpp
