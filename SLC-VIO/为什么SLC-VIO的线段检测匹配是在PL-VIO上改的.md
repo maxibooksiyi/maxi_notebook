@@ -16,3 +16,11 @@ PL-VIO的这种设计不正是一种解耦的设计么！！！！！！！！�
 PL-VIO的后端确实就订阅这几个话题，这也是为什么SLC-VIO的VINS-FUSION要读两个bag包的原因了
 https://gitee.com/maxibooksiyi/PL-VIO/blob/master/vins_estimator/src/estimator_node.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1665808011676624919/c96808c3_8668676.png "屏幕截图")
+
+
+vins mono前后端似乎还是这样的形式的，vins fusion没有了对吧
+看了下vins mono前端的代码，确实就是这样的
+https://gitee.com/maxibooksiyi/VINS-Mono/blob/master/feature_tracker/src/feature_tracker_node.cpp
+![输入图片说明](https://foruda.gitee.com/images/1665809584019315267/60fc00bf_8668676.png "屏幕截图")
+
+vins的前端确实就是只做特征点的检测匹配，什么里程计这种都没有放在前端，和普通的SLAM前端概念有点区别，这个之前讲课整理的时候意识到了的！！！！！！！！哪怕PNP 三角化这种都似乎是放到estimator里面了的。
