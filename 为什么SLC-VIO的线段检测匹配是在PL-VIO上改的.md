@@ -4,3 +4,7 @@
 
 我把PL-VIO跑起来了，节点图是这样子的
 ![输入图片说明](https://foruda.gitee.com/images/1665807166075496929/d56ecb07_8668676.png "屏幕截图")
+
+
+SLC-VIO的line_feature部分就是把PL-VIO的vins_estimator删掉了
+![输入图片说明](https://foruda.gitee.com/images/1665807271378334827/826954ee_8668676.png "屏幕截图")
