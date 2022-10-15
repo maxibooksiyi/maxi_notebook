@@ -5,6 +5,8 @@
 我把PL-VIO跑起来了，节点图是这样子的
 ![输入图片说明](https://foruda.gitee.com/images/1665807166075496929/d56ecb07_8668676.png "屏幕截图")
 
+![输入图片说明](https://foruda.gitee.com/images/1665807649485470347/5d4ddeca_8668676.png "屏幕截图")
+
 
 SLC-VIO的line_feature部分就是把PL-VIO的vins_estimator删掉了，现在大体明白这个逻辑了，作者最开始就是想仿照或者基于PL-VIO改。
 ![输入图片说明](https://foruda.gitee.com/images/1665807271378334827/826954ee_8668676.png "屏幕截图")
