@@ -53,3 +53,11 @@ https://www.bilibili.com/video/BV1mW4y1m754/?spm_id_from=333.337.search-card.all
 感觉SLC-VIO的精度比它高，不过ORBSLAM的精度确实看着吓人
 不过从这里也可以看到，并不是需要所有数据集上都好，按照实际情况来！！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1665840673362387918/1989ba3c_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665841759166022518/17ba823f_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665841810966683890/64028c72_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665841825233964986/e448f0fa_8668676.png "屏幕截图")
+速度得到提升，因为只采用显著方向上的线段进行跟踪，没有使用所有的线段进行跟踪。
+![输入图片说明](https://foruda.gitee.com/images/1665842003164467542/a9fd1c5e_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665841959255392278/d9068107_8668676.png "屏幕截图")
+他们这做的比SLC-VIO要完善鲁棒许多感觉
+![输入图片说明](https://foruda.gitee.com/images/1665842090034234959/45356257_8668676.png "屏幕截图")
