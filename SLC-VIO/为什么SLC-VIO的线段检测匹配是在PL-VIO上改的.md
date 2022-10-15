@@ -31,3 +31,5 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/tree/master/vins_estimator/src/featur
 ![输入图片说明](https://foruda.gitee.com/images/1665809953770530643/e84ce98b_8668676.png "屏幕截图")
 
 所以SLC-VIO的前端后端是匹配vins的前端后端的，虽然和普通SLAM的前端后端概念有点小区别。
+
+这样SLC-VIO的大体系统架构图你也可以画出来了。
