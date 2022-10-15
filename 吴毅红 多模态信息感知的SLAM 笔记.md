@@ -35,3 +35,6 @@ https://www.bilibili.com/video/BV1mW4y1m754/?spm_id_from=333.337.search-card.all
 ![输入图片说明](https://foruda.gitee.com/images/1665838714993136490/c85cf2d9_8668676.png "屏幕截图")
 这里说到了结构线的三角化
 ![输入图片说明](https://foruda.gitee.com/images/1665838740213924161/5cc5ab2c_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665839316820758160/5e72d357_8668676.png "屏幕截图")
+这里有点的三角化和结构线的三角化
+![输入图片说明](https://foruda.gitee.com/images/1665839394727324388/29b215b9_8668676.png "屏幕截图")
