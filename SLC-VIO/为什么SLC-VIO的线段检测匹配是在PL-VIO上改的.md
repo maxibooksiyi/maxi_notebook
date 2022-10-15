@@ -56,3 +56,5 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_
 
 相当于结构线的筛选在line_feature这里已经完成了。仔细看linefeature_tracker_node.cpp的代码其实逻辑不复杂，主要内容都在void sync_process()函数里面。
 https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_tracker/src/linefeature_tracker_node.cpp
+
+现在也可以理解为什么Line_feature在VPS的size为2的地方就会挂掉。
