@@ -51,4 +51,5 @@ https://www.bilibili.com/video/BV1mW4y1m754/?spm_id_from=333.337.search-card.all
 ![输入图片说明](https://foruda.gitee.com/images/1665840612455762326/76aa1867_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665840642600357670/d9a24197_8668676.png "屏幕截图")
 感觉SLC-VIO的精度比它高，不过ORBSLAM的精度确实看着吓人
+不过从这里也可以看到，并不是需要所有数据集上都好，按照实际情况来！！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1665840673362387918/1989ba3c_8668676.png "屏幕截图")
