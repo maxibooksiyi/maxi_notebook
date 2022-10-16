@@ -7,3 +7,9 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_
 
 https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio/src/rosNodeTest.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1665898552747849442/a0254fda_8668676.png "屏幕截图")
+
+sync_process()里面直接是个while(1)  是不是相当于替代掉while(ros::ok)
+![输入图片说明](https://foruda.gitee.com/images/1665899186580413983/32742ae5_8668676.png "屏幕截图")
+
+
+sync_process()调用了inputImage函数，inputImage函数调用了processMeasurements(); processMeasurements()调用processImage() processIMU(),似乎得到了位姿值
