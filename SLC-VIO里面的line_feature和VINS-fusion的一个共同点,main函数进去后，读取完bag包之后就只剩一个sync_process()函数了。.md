@@ -1,0 +1,9 @@
+SLC-VIO里面的line_feature和VINS-fusion的一个共同点,main函数进去后，读取完bag包之后就只剩一个sync_process()函数了。
+sync_process();
+
+line_feature的主要部分就在sync_process()函数这个我昨天总结过了，今天发现VINS-fusion里面似乎也是的
+https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_tracker/src/linefeature_tracker_node.cpp
+![](https://foruda.gitee.com/images/1665898499522073351/ad11c111_8668676.png "屏幕截图")
+
+https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio/src/rosNodeTest.cpp
+![输入图片说明](https://foruda.gitee.com/images/1665898552747849442/a0254fda_8668676.png "屏幕截图")
