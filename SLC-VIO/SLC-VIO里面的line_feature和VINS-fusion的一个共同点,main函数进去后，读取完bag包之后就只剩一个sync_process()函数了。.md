@@ -22,3 +22,9 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio
 
 
 这是不是提供了一个新的看SLAM代码的思路，从main函数看起。
+
+这些关键的东西都在processImage()里面了，结构线的三角化函数是f_manager.triangulateLine(Ps, tic, ric, Rws, Which_Rws, Rws_state);
+![](https://foruda.gitee.com/images/1665900200829338752/f843f274_8668676.png "屏幕截图")
+processImage()里面调用了优化函数实现优化，没有多线程进行，就是一个mian函数干到底！！！！可能它这也不追求实时性。
+那现在整个关系明了了
+![](https://foruda.gitee.com/images/1665900249480323219/8f23ea62_8668676.png "屏幕截图")
