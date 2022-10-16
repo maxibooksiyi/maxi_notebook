@@ -51,3 +51,4 @@ processImage()里面也有调用Estimator::get_start_frame函数，根据消失�
 
 这个流程感觉和VINS的代码是对应的，VINS原本的代码也是processImage()函数里面，三角化后调用优化函数。
 ![](https://foruda.gitee.com/images/1665904766730993444/27c8d07e_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1665905448322349029/a4d5b6fb_8668676.png "屏幕截图")
