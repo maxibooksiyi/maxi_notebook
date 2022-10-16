@@ -60,3 +60,6 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio
 
 后面紧接着就开始总的优化了。
 ![输入图片说明](https://foruda.gitee.com/images/1665934033166854576/8ab9126d_8668676.png "屏幕截图")
+
+
+但似乎并没有看到共线点线的残差项啊。
