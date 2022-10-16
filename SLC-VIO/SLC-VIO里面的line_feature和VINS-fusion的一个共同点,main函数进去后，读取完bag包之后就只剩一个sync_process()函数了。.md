@@ -63,3 +63,7 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio
 
 
 但似乎并没有看到共线点线的残差项啊。
+
+结构线重投影误差的计算函数的定义在这里
+https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio/src/factor/line_projection_factor.cpp
+![输入图片说明](https://foruda.gitee.com/images/1665936075415240858/9fe7b4d7_8668676.png "屏幕截图")
