@@ -22,3 +22,7 @@ APE是绝对轨迹误差，RMSE是APE的均方根值，两个确实是一个意�
 
 RMSE的计算公式其实很简单也很好理解
 ![输入图片说明](https://foruda.gitee.com/images/1665812480770889648/9989dac4_8668676.png "屏幕截图")
+
+吴毅红的这个视频报告里面都是拿RMSE进行对比的
+https://www.bilibili.com/video/BV1mW4y1m754/?spm_id_from=333.337.search-card.all.click&vd_source=7485d91e473ff9c14cdf7554a8a9b6d1
+![输入图片说明](https://foruda.gitee.com/images/1665903055996757416/0a092560_8668676.png "屏幕截图")
