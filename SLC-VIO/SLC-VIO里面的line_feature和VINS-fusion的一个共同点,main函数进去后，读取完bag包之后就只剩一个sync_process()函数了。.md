@@ -52,3 +52,11 @@ processImage()里面也有调用Estimator::get_start_frame函数，根据消失�
 这个流程感觉和VINS的代码是对应的，VINS原本的代码也是processImage()函数里面，三角化后调用优化函数。
 ![](https://foruda.gitee.com/images/1665904766730993444/27c8d07e_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665905448322349029/a4d5b6fb_8668676.png "屏幕截图")
+
+
+这应该是给ceres添加结构线的残差项
+https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio/src/estimator/estimator.cpp
+![输入图片说明](https://foruda.gitee.com/images/1665933974185235863/d7ca715e_8668676.png "屏幕截图")
+
+后面紧接着就开始总的优化了。
+![输入图片说明](https://foruda.gitee.com/images/1665934033166854576/8ab9126d_8668676.png "屏幕截图")
