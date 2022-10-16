@@ -27,3 +27,7 @@ https://www.cnblogs.com/FangLai-you/p/11276148.html
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1665906181803748409/9e0ed56b_8668676.png "屏幕截图")
+
+
+其实SLC-VIO里面结构线的三角化也不复杂，只是多了一步，把它弄得和曼哈顿世界平行，这也是为什么rviz上的线看起来都那么方方正正的，整齐，不像PL-VIO那样歪歪扭扭的。
+![输入图片说明](https://foruda.gitee.com/images/1665911762496850210/ad23f435_8668676.png "屏幕截图")
