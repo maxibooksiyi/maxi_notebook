@@ -21,3 +21,6 @@ structural regularity aided visual-inertial odometry with novel coordinate align
 感觉不管在哪三角化都是一个不可或缺的环节
 https://blog.csdn.net/ResumeProject/article/details/122035899
 ![输入图片说明](https://foruda.gitee.com/images/1665895673279385105/1112099d_8668676.png "屏幕截图")
+
+https://www.cnblogs.com/FangLai-you/p/11276148.html
+![输入图片说明](https://foruda.gitee.com/images/1665895920134075461/01d2758a_8668676.png "屏幕截图")
