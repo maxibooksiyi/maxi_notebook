@@ -35,4 +35,7 @@ processImage()里面调用了优化函数实现优化，没有多线程进行，
 这里也是分为初始化和滑窗两个来弄的
 ![输入图片说明](https://foruda.gitee.com/images/1665903154856919071/08cc1992_8668676.png "屏幕截图")
 
+processImage()里面也有调用Estimator::get_start_frame函数，根据消失点探测曼哈顿世界方向
+![输入图片说明](https://foruda.gitee.com/images/1665903331382006150/c288170c_8668676.png "屏幕截图")
+
 自己可以整理写出一个流程图出来，一个函数调用图，一个逻辑框图。
