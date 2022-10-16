@@ -28,3 +28,8 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio
 processImage()里面调用了优化函数实现优化，没有多线程进行，就是一个mian函数干到底！！！！可能它这也不追求实时性。
 那现在整个关系明了了
 ![](https://foruda.gitee.com/images/1665900249480323219/8f23ea62_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1665900779343168412/685e4151_8668676.png "屏幕截图")
+
+自己可以整理写出一个流程图出来
