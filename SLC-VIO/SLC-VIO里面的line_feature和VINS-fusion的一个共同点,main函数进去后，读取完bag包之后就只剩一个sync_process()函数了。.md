@@ -14,3 +14,8 @@ sync_process()里面直接是个while(1)  是不是相当于替代掉while(ros::
 
 sync_process()调用了inputImage函数，inputImage函数调用了processMeasurements(); processMeasurements()调用processImage() processIMU(),似乎得到了位姿值
 这么来看前端和后端似乎不是两个独立线程？
+
+
+画圆画线都是在processImage()函数里面做的
+https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio/src/estimator/estimator.cpp
+![输入图片说明](https://foruda.gitee.com/images/1665899880962044230/1133e3a0_8668676.png "屏幕截图")
