@@ -76,3 +76,7 @@ Mat类型赋值是可以这么赋值的
 ![输入图片说明](https://foruda.gitee.com/images/1666032596230925341/bf3549fb_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1666032609720227110/cf8e9a33_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1666032590854301166/94c007ad_8668676.png "屏幕截图")
+
+改成这样，想让它不是个固定值，还是挂了
+![输入图片说明](https://foruda.gitee.com/images/1666037170957699434/33d89f79_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1666037181011489934/681b78e1_8668676.png "屏幕截图")
