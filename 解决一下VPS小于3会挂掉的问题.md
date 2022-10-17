@@ -15,3 +15,6 @@ line_feature这里的processimage函数居然是返回一个VPS
 
 VPS里面存的值似乎是这样的
 ![输入图片说明](https://foruda.gitee.com/images/1666030187225413387/d3b1dfc8_8668676.png "屏幕截图")
+
+Mat类型赋值是可以这么赋值的
+![输入图片说明](https://foruda.gitee.com/images/1666031014603798897/a8582a93_8668676.png "屏幕截图")
