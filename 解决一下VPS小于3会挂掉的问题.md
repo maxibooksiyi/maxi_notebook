@@ -54,3 +54,6 @@ Mat类型赋值是可以这么赋值的
 	   cout<< "Final vanishing points is " << it_vp.at<float>(0,0)<<" "<<it_vp.at<float>(1,0)<<" "<<it_vp.at<float>(2,0)<<endl;
 	  }
 ```
+
+
+![输入图片说明](https://foruda.gitee.com/images/1666031387132071965/42f38746_8668676.png "屏幕截图")
