@@ -10,3 +10,8 @@ line_feature这里的processimage函数居然是返回一个VPS
 ![](https://foruda.gitee.com/images/1666029548360222423/0d1726d4_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1666029671048552621/1d6e1f78_8668676.png "屏幕截图")
+
+
+
+VPS里面存的值似乎是这样的
+![输入图片说明](https://foruda.gitee.com/images/1666030187225413387/d3b1dfc8_8668676.png "屏幕截图")
