@@ -18,3 +18,39 @@ VPS里面存的值似乎是这样的
 
 Mat类型赋值是可以这么赋值的
 ![输入图片说明](https://foruda.gitee.com/images/1666031014603798897/a8582a93_8668676.png "屏幕截图")
+
+
+
+```
+
+//判断提取出的消失点方向的夹角
+{
+     Eigen::Vector3d vp1, vp2, vp3;
+     double angle_1, angle_2, angle_3;
+     
+     
+     vp1 = Eigen::Vector3d(vps[0].at<float>(0,0), vps[0].at<float>(1,0), vps[0].at<float>(2,0));
+     vp2 = Eigen::Vector3d(vps[1].at<float>(0,0), vps[1].at<float>(1,0), vps[1].at<float>(2,0));
+     vp3 = Eigen::Vector3d(vps[2].at<float>(0,0), vps[2].at<float>(1,0), vps[2].at<float>(2,0));
+
+      angle_1 = acos(abs(vp1.dot(vp2)/(vp1.norm()*vp2.norm())));
+      angle_1 = (angle_1*180)/acos(-1.0);
+      angle_2 = acos(abs(vp1.dot(vp3)/(vp1.norm()*vp3.norm())));
+      angle_2 = (angle_2*180)/acos(-1.0);
+      angle_3 = acos(abs(vp2.dot(vp3)/(vp2.norm()*vp3.norm())));
+      angle_3 = (angle_3*180)/acos(-1.0);
+      cout<<"angle between vps "<<angle_1<<" "<<angle_2<<" "<<angle_3<<endl;   
+      
+ if(!(angle_1>55 && angle_2>55 && angle_3>55))
+  {
+    cv::waitKey(1);
+  }
+  
+}
+
+      
+	  for(auto &it_vp : vps)
+	  {
+	   cout<< "Final vanishing points is " << it_vp.at<float>(0,0)<<" "<<it_vp.at<float>(1,0)<<" "<<it_vp.at<float>(2,0)<<endl;
+	  }
+```
