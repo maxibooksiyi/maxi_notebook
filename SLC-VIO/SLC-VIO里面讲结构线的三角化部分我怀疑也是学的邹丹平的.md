@@ -31,3 +31,7 @@ https://www.cnblogs.com/FangLai-you/p/11276148.html
 
 其实SLC-VIO里面结构线的三角化也不复杂，只是多了一步，把它弄得和曼哈顿世界平行，这也是为什么rviz上的线看起来都那么方方正正的，整齐，不像PL-VIO那样歪歪扭扭的。
 ![输入图片说明](https://foruda.gitee.com/images/1665911762496850210/ad23f435_8668676.png "屏幕截图")
+
+
+PSL-SLAM的硕士论文里面也有讲到线的三角化，我现在感觉，但凡点线SLAM都会涉及到线的三角化吧。
+![输入图片说明](https://foruda.gitee.com/images/1666111259966328954/7b4a4d78_8668676.png "屏幕截图")
