@@ -6,3 +6,5 @@ MH_03_medium  line_feature可以运行3分34秒 vins fusion也可以运行3分34
 
 
 tum dataset-corridor4_512_16.bag   line_feature大概跑50秒左右挂掉，这个数据集场景不做，房间走廊，就是在走廊转头的时候挂掉了。 TUM的还是没法真正跑成，缺少对应双目IMU的yaml文件，只找到了单目IMU的。那euroc的yaml文件跑也不准，位姿飘。暂时不用TUM的了
+
+20221017_1.bag可以从第17秒开始跑
