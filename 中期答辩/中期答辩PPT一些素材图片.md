@@ -58,3 +58,9 @@ PL-VIO的
 
 原本的建图
 ![输入图片说明](https://foruda.gitee.com/images/1666325949480880890/4d340a2d_8668676.png "屏幕截图")
+
+
+vins跑MH_03_medium
+![输入图片说明](https://foruda.gitee.com/images/1666326847395079794/9e298768_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1666326854055414229/c37a98ff_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1666326860042930909/e9bbdd67_8668676.png "屏幕截图")
