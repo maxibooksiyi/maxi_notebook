@@ -87,3 +87,7 @@ ransac似乎是和最小二乘差不多等价的一个东西？也可以去求�
 
 我弄错了，上面应该就是完整的ransac流程，ransac感觉可以理解为加上了野值或者外点判断的非线性优化或者说最小二乘，就相当于非线性优化里面加上鲁棒核函数这种感觉，不让那些异常点对优化产生较大影响
 ![输入图片说明](https://foruda.gitee.com/images/1664625452429013731/80fd6dcc_8668676.png "屏幕截图")
+
+
+https://blog.csdn.net/djfjkj52/article/details/104746267
+![输入图片说明](https://foruda.gitee.com/images/1666331350839831840/36318eab_8668676.png "屏幕截图")
