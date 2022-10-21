@@ -54,3 +54,6 @@ PL-VIO的
 ![输入图片说明](https://foruda.gitee.com/images/1666325724043019145/7fa156c5_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1666325733391538864/bf603b3c_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1666325770355817822/5119fb6d_8668676.png "屏幕截图")
+
+原本的建图
+![输入图片说明](https://foruda.gitee.com/images/1666325949480880890/4d340a2d_8668676.png "屏幕截图")
