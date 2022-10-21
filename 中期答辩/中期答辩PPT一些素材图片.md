@@ -65,3 +65,4 @@ vins跑MH_03_medium
 ![输入图片说明](https://foruda.gitee.com/images/1666326847395079794/9e298768_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1666326854055414229/c37a98ff_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1666326860042930909/e9bbdd67_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1666328012670966613/1673c1a0_8668676.png "屏幕截图")
