@@ -91,3 +91,8 @@ ransac似乎是和最小二乘差不多等价的一个东西？也可以去求�
 
 https://blog.csdn.net/djfjkj52/article/details/104746267
 ![输入图片说明](https://foruda.gitee.com/images/1666331350839831840/36318eab_8668676.png "屏幕截图")
+
+https://mp.weixin.qq.com/s/qsAZYImFglfvhiv_rdy7rg
+![输入图片说明](https://foruda.gitee.com/images/1666664065896447613/e901c10f_8668676.png "屏幕截图")
+
+RANSAC为什么具有鲁棒性呢，我觉得关键就是它和拟合相比，不是一次性拿所有的数据去算！！！它有设定一个距离值和最大迭代次数。
