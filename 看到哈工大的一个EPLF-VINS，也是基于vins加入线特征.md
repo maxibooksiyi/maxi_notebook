@@ -4,6 +4,6 @@ https://www.bilibili.com/video/BV1ig411r7F5/?spm_id_from=333.337.search-card.all
 
 ![输入图片说明](https://foruda.gitee.com/images/1667143652499646245/62b32aa2_8668676.png "屏幕截图")
 
-在别人评论里面看到 UVSLAM
+在别人评论里面看到 UVSLAM，UVSLAM的改进点是去掉了曼哈顿世界假设，这个有意思。
 https://blog.csdn.net/dulu_301/article/details/125799147
 ![输入图片说明](https://foruda.gitee.com/images/1667143750830565233/2cf09ce5_8668676.png "屏幕截图")
