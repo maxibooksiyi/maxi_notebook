@@ -3,3 +3,7 @@ https://www.bilibili.com/video/BV1ig411r7F5/?spm_id_from=333.337.search-card.all
 ![输入图片说明](https://foruda.gitee.com/images/1667143597819176563/617ceb0c_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1667143652499646245/62b32aa2_8668676.png "屏幕截图")
+
+在别人评论里面看到 UVSLAM
+https://blog.csdn.net/dulu_301/article/details/125799147
+![输入图片说明](https://foruda.gitee.com/images/1667143750830565233/2cf09ce5_8668676.png "屏幕截图")
