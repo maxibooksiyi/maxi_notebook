@@ -11,4 +11,8 @@ https://blog.csdn.net/qq_35102059/article/details/121820471?spm=1001.2101.3001.6
 
 
 https://new.qq.com/rain/a/20220120A01JWZ00
-![输入图片说明](https://foruda.gitee.com/images/1667311307123824866/c2701b0f_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1667311307123824866/c2701b0f_8668676.png "屏幕截图")\
+
+这个SP-SLAM有开源
+https://zhuanlan.zhihu.com/p/143204294
+![输入图片说明](https://foruda.gitee.com/images/1667311693969275731/d2e2988f_8668676.png "屏幕截图")
