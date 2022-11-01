@@ -16,3 +16,9 @@ https://new.qq.com/rain/a/20220120A01JWZ00
 这个SP-SLAM有开源
 https://zhuanlan.zhihu.com/p/143204294
 ![输入图片说明](https://foruda.gitee.com/images/1667311693969275731/d2e2988f_8668676.png "屏幕截图")
+
+
+https://github.com/search?q=plane+slam
+![输入图片说明](https://foruda.gitee.com/images/1667313360614205970/82c6a25f_8668676.png "屏幕截图")
+https://www.sohu.com/a/424306257_100007727
+![输入图片说明](https://foruda.gitee.com/images/1667313389827904840/71c70a95_8668676.png "屏幕截图")
