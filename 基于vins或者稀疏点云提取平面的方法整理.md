@@ -10,3 +10,5 @@
 这有用CNN的
 https://view.inews.qq.com/k/20211208A00YKT00?web_channel=wap&openApp=false
 ![输入图片说明](https://foruda.gitee.com/images/1667397627932386643/efc8ae1c_8668676.png "屏幕截图")
+https://zhuanlan.zhihu.com/p/433158403
+![输入图片说明](https://foruda.gitee.com/images/1667398254581883035/0aaf3cf0_8668676.png "屏幕截图")
