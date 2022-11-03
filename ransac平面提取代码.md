@@ -6,3 +6,5 @@ https://www.cnblogs.com/billwong/archive/2019/04/12/10697927.html
 
 
 点云应该是pointcloud2数据，这个你需要自己写提取，处理。
+
+每个点的xyz你是提取得出来的对吧，需要用什么去存储呢，对不对。还有最后怎么在rviz上显示平面图像呢？
