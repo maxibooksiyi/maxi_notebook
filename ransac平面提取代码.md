@@ -28,5 +28,7 @@ https://www.cnblogs.com/billwong/archive/2019/04/12/10697927.html
 计算点到平面的距离，写一个函数。
 
 
-
+http://www.gaosan.com/gaokao/312941.html
 ![输入图片说明](https://foruda.gitee.com/images/1667522431451424233/22df1b65_8668676.png "屏幕截图")
+https://zhidao.baidu.com/question/750433485205532332.html
+![输入图片说明](https://foruda.gitee.com/images/1667522527847448985/1e420bc2_8668676.png "屏幕截图")
