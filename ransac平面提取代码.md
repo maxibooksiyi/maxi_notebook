@@ -26,3 +26,7 @@ https://www.cnblogs.com/billwong/archive/2019/04/12/10697927.html
 根据三个点，得到一个平面，写一个函数。
 
 计算点到平面的距离，写一个函数。
+
+
+
+![输入图片说明](https://foruda.gitee.com/images/1667522431451424233/22df1b65_8668676.png "屏幕截图")
