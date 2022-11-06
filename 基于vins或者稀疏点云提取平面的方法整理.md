@@ -3,6 +3,7 @@
 
 有用ransac的
 ![输入图片说明](https://foruda.gitee.com/images/1667398102440462657/2af3d907_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1667699966686350662/bae6e945_8668676.png "屏幕截图")
 
 贺一家的PLP-VIO
 ![输入图片说明](https://foruda.gitee.com/images/1667397593712276541/0bbc54da_8668676.png "屏幕截图")
