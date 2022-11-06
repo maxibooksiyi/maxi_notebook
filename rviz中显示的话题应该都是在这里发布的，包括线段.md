@@ -41,3 +41,9 @@ https://blog.csdn.net/ChuiGeDaQiQiu/article/details/119947080
 ![输入图片说明](https://foruda.gitee.com/images/1667746146319671849/858d44c2_8668676.png "屏幕截图")
 
 不知道可不可以设置正方体的倾斜角度。我感觉应该是可以的吧
+
+我看了下是可以的
+http://docs.ros.org/en/kinetic/api/visualization_msgs/html/msg/Marker.html
+![输入图片说明](https://foruda.gitee.com/images/1667746273112028479/730b8b80_8668676.png "屏幕截图")
+http://docs.ros.org/en/kinetic/api/geometry_msgs/html/msg/Pose.html
+![输入图片说明](https://foruda.gitee.com/images/1667746285692554567/86737321_8668676.png "屏幕截图")
