@@ -15,3 +15,6 @@ https://blog.csdn.net/ChuiGeDaQiQiu/article/details/119947080
 还可以设置透明度，这样弄面就比较方便了啊
 https://blog.csdn.net/ChuiGeDaQiQiu/article/details/119947080
 ![输入图片说明](https://foruda.gitee.com/images/1667732832567157186/a7f193a5_8668676.png "屏幕截图")
+
+线段这里关键就是给出两个端点位置就可以了
+![输入图片说明](https://foruda.gitee.com/images/1667733527820420465/cad1ec71_8668676.png "屏幕截图")
