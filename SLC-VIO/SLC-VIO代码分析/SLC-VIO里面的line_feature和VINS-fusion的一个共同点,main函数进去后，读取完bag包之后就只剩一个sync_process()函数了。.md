@@ -70,3 +70,7 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio
 
 我搜遍了，可以确认没有。没有共线点线的残差项。
 ![输入图片说明](https://foruda.gitee.com/images/1665936995846455393/a4387624_8668676.png "屏幕截图")
+
+
+
+![输入图片说明](https://foruda.gitee.com/images/1667729359646157496/f9a1035c_8668676.png "屏幕截图")
