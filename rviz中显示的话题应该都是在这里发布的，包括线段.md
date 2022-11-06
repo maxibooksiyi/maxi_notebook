@@ -47,3 +47,6 @@ http://docs.ros.org/en/kinetic/api/visualization_msgs/html/msg/Marker.html
 ![输入图片说明](https://foruda.gitee.com/images/1667746273112028479/730b8b80_8668676.png "屏幕截图")
 http://docs.ros.org/en/kinetic/api/geometry_msgs/html/msg/Pose.html
 ![输入图片说明](https://foruda.gitee.com/images/1667746285692554567/86737321_8668676.png "屏幕截图")
+
+是可以把立方体弄得很薄看起来像一个面
+![](https://foruda.gitee.com/images/1667747813812128463/30b845f8_8668676.png "屏幕截图")
