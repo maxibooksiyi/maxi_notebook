@@ -32,3 +32,8 @@ https://blog.csdn.net/ChuiGeDaQiQiu/article/details/119947080
 
 主要是仿照着这里加了个函数
 ![输入图片说明](https://foruda.gitee.com/images/1667745146221270737/ad072d9c_8668676.png "屏幕截图")
+
+改了下透明度立方体可以变为半透明的
+![输入图片说明](https://foruda.gitee.com/images/1667745363645982092/3d430e38_8668676.png "屏幕截图")
+也就是改这个参数，1是不透明
+![](https://foruda.gitee.com/images/1667745400694280738/0f2b2eeb_8668676.png "屏幕截图")
