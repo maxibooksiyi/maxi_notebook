@@ -24,3 +24,11 @@ https://blog.csdn.net/ChuiGeDaQiQiu/article/details/119947080
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1667741173322494706/74418592_8668676.png "屏幕截图")
+
+
+我添加的立方体的显示显示出来了，注意坐标系对
+![输入图片说明](https://foruda.gitee.com/images/1667745077547556161/808f0971_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1667745108280563813/21a2fa6a_8668676.png "屏幕截图")
+
+主要是仿照着这里加了个函数
+![输入图片说明](https://foruda.gitee.com/images/1667745146221270737/ad072d9c_8668676.png "屏幕截图")
