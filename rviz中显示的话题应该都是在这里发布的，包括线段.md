@@ -55,3 +55,6 @@ http://docs.ros.org/en/kinetic/api/geometry_msgs/html/msg/Pose.html
 我改了下四元数，确实显示的立方体的旋转就发生了变化
 ![](https://foruda.gitee.com/images/1667748999112628061/57879890_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1667748985101720120/824a88aa_8668676.png "屏幕截图")
+
+我再进一步把立方体改细，看得更像面了。
+![](https://foruda.gitee.com/images/1667749132105104246/e435858c_8668676.png "屏幕截图")
