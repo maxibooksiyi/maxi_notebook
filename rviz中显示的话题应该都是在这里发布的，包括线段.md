@@ -21,3 +21,6 @@ https://blog.csdn.net/ChuiGeDaQiQiu/article/details/119947080
 
 一个是发线段，一个是发线段的ID序号，所以一个是type 是LINE_LIST，一个是type 是TEXT_VIEW_FACING，现在好理解了
 ![输入图片说明](https://foruda.gitee.com/images/1667738306265226920/96bc053b_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1667741173322494706/74418592_8668676.png "屏幕截图")
