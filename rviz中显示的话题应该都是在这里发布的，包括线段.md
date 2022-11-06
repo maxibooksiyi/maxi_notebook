@@ -8,3 +8,6 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio
 
 https://blog.csdn.net/ChuiGeDaQiQiu/article/details/119947080
 ![输入图片说明](https://foruda.gitee.com/images/1667732713375201846/f39bd63a_8668676.png "屏幕截图")
+
+这是线条类型
+![输入图片说明](https://foruda.gitee.com/images/1667732790301618843/982f0836_8668676.png "屏幕截图")
