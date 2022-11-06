@@ -11,3 +11,7 @@ https://blog.csdn.net/ChuiGeDaQiQiu/article/details/119947080
 
 这是线条类型
 ![输入图片说明](https://foruda.gitee.com/images/1667732790301618843/982f0836_8668676.png "屏幕截图")
+
+还可以设置透明度，这样弄面就比较方便了啊
+https://blog.csdn.net/ChuiGeDaQiQiu/article/details/119947080
+![输入图片说明](https://foruda.gitee.com/images/1667732832567157186/a7f193a5_8668676.png "屏幕截图")
