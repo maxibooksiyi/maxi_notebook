@@ -58,3 +58,6 @@ http://docs.ros.org/en/kinetic/api/geometry_msgs/html/msg/Pose.html
 
 我再进一步把立方体改细，看得更像面了。
 ![](https://foruda.gitee.com/images/1667749132105104246/e435858c_8668676.png "屏幕截图")
+
+相关代码更改上传到了gitee
+https://gitee.com/maxibooksiyi/slc-vio_ws/commit/722559291cf15b2318f70c991b9f173a298f0270
