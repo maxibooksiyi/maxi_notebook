@@ -68,5 +68,5 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio
 https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio/src/factor/line_projection_factor.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1665936075415240858/9fe7b4d7_8668676.png "屏幕截图")
 
-我搜遍了，可以确认没有。
+我搜遍了，可以确认没有。没有共线点线的残差项。
 ![输入图片说明](https://foruda.gitee.com/images/1665936995846455393/a4387624_8668676.png "屏幕截图")
