@@ -51,3 +51,7 @@ http://docs.ros.org/en/kinetic/api/geometry_msgs/html/msg/Pose.html
 是可以把立方体弄得很薄看起来像一个面，我这里给的厚度是0.2米
 ![](https://foruda.gitee.com/images/1667747813812128463/30b845f8_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1667747851107836856/d9904c50_8668676.png "屏幕截图")
+
+我改了下四元数，确实显示的立方体的旋转就发生了变化
+![](https://foruda.gitee.com/images/1667748999112628061/57879890_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1667748985101720120/824a88aa_8668676.png "屏幕截图")
