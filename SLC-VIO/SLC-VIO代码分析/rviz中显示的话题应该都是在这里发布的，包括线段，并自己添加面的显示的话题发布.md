@@ -81,3 +81,9 @@ http://docs.ros.org/en/kinetic/api/visualization_msgs/html/msg/MarkerArray.html
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1667836215346006046/8471be66_8668676.png "屏幕截图")
+
+把id赋值那里改为变量不是固定值，这样就不会冲突了，然后多个面的显示就出来了
+现在多个平面出来了！！！！
+关键还是借助于MarkerArray.msg，这也是模仿上面结构线的发布来写的
+![输入图片说明](https://foruda.gitee.com/images/1667836479682744971/f4f82601_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1667836406546335681/8d12dfd7_8668676.png "屏幕截图")
