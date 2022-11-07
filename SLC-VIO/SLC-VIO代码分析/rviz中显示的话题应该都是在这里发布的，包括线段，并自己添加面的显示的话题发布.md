@@ -62,3 +62,8 @@ http://docs.ros.org/en/kinetic/api/geometry_msgs/html/msg/Pose.html
 
 相关代码更改上传到了gitee
 https://gitee.com/maxibooksiyi/slc-vio_ws/commit/722559291cf15b2318f70c991b9f173a298f0270
+
+
+
+看看这种写法，似乎是可以包含多个marker然后话题发出去啊，写一次publish就可以了
+![输入图片说明](https://foruda.gitee.com/images/1667830723177974155/a6f13f26_8668676.png "屏幕截图")
