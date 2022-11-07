@@ -67,3 +67,7 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/commit/722559291cf15b2318f70c991b9f173
 
 看看这种写法，似乎是可以包含多个marker然后话题发出去啊，写一次publish就可以了
 ![输入图片说明](https://foruda.gitee.com/images/1667830723177974155/a6f13f26_8668676.png "屏幕截图")
+是本身有这种话题类型
+![输入图片说明](https://foruda.gitee.com/images/1667831367880885107/f416d14f_8668676.png "屏幕截图")
+http://docs.ros.org/en/kinetic/api/visualization_msgs/html/msg/MarkerArray.html
+![输入图片说明](https://foruda.gitee.com/images/1667831385933826374/d9f503c3_8668676.png "屏幕截图")
