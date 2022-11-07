@@ -71,3 +71,9 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/commit/722559291cf15b2318f70c991b9f173
 ![输入图片说明](https://foruda.gitee.com/images/1667831367880885107/f416d14f_8668676.png "屏幕截图")
 http://docs.ros.org/en/kinetic/api/visualization_msgs/html/msg/MarkerArray.html
 ![输入图片说明](https://foruda.gitee.com/images/1667831385933826374/d9f503c3_8668676.png "屏幕截图")
+
+照着结构线的这么改，现在这个立方体的位置可以随着线的端点而改变了，但是还没有同时显示出多个面出来。
+![输入图片说明](https://foruda.gitee.com/images/1667833243637039554/09504df2_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1667833204609428529/063150af_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1667833211439450216/9ef5f8de_8668676.png "屏幕截图")
