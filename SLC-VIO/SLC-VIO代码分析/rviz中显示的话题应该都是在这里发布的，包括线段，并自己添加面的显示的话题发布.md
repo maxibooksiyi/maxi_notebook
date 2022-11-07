@@ -65,6 +65,7 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/commit/722559291cf15b2318f70c991b9f173
 
 
 
+20221107
 看看这种写法，似乎是可以包含多个marker然后话题发出去啊，写一次publish就可以了
 ![输入图片说明](https://foruda.gitee.com/images/1667830723177974155/a6f13f26_8668676.png "屏幕截图")
 是本身有这种话题类型
@@ -87,3 +88,5 @@ http://docs.ros.org/en/kinetic/api/visualization_msgs/html/msg/MarkerArray.html
 关键还是借助于MarkerArray.msg，这也是模仿上面结构线的发布来写的
 ![输入图片说明](https://foruda.gitee.com/images/1667836479682744971/f4f82601_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1667836406546335681/8d12dfd7_8668676.png "屏幕截图")
+
+现在改得可以所显示的平面(本质是立方体)根据线段端点的位置显示，而且借助于visualization_msgs/MarkerArray.msg类型实现了同时显示多个平面，不是一次只能显示一个了，也就是在每个结构线的一个端点上显示一个平面，同时显示这些平面的，在rviz上，这也是参考结构线的显示也就是pubStructuralonly函数里的写法改的。后面再具体优化下面显示的位置和旋转以及大小，就能初步看出一些建图效果了应该。需要在rviz里面手动添加strcutural_planes_array话题的显示，注意别忘记了。今天这弄出来的关键就是，弄清楚visualization_msgs::Marker类型和visualization_msgs::MarkerArray的用法，具体可以参考pubStructuralonly函数里markerArray的用法。
