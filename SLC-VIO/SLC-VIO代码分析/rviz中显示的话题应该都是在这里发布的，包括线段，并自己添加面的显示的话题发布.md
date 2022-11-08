@@ -118,3 +118,7 @@ http://docs.ros.org/en/kinetic/api/visualization_msgs/html/msg/MarkerArray.html
 
 错了，我赋值的是飞机位姿的四元数，不是曼哈顿世界的！！！！
 现在清楚为什么会跑成这样了吧
+
+
+我想把这两处的注释去掉
+![输入图片说明](https://foruda.gitee.com/images/1667922792797094975/a598f91f_8668676.png "屏幕截图")
