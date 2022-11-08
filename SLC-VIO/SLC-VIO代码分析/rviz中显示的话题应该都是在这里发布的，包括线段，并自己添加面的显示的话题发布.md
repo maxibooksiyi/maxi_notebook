@@ -90,3 +90,7 @@ http://docs.ros.org/en/kinetic/api/visualization_msgs/html/msg/MarkerArray.html
 ![输入图片说明](https://foruda.gitee.com/images/1667836406546335681/8d12dfd7_8668676.png "屏幕截图")
 
 现在改得可以所显示的平面(本质是立方体)根据线段端点的位置显示，而且借助于visualization_msgs/MarkerArray.msg类型实现了同时显示多个平面，不是一次只能显示一个了，也就是在每个结构线的一个端点上显示一个平面，同时显示这些平面的，在rviz上，这也是参考结构线的显示也就是pubStructuralonly函数里的写法改的。后面再具体优化下面显示的位置和旋转以及大小，就能初步看出一些建图效果了应该。需要在rviz里面手动添加strcutural_planes_array话题的显示，注意别忘记了。今天这弄出来的关键就是，弄清楚visualization_msgs::Marker类型和visualization_msgs::MarkerArray的用法，具体可以参考pubStructuralonly函数里markerArray的用法。
+
+
+20221108
+![输入图片说明](https://foruda.gitee.com/images/1667917587117307053/5b49498c_8668676.png "屏幕截图")
