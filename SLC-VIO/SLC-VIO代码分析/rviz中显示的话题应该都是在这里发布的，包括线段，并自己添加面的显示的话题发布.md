@@ -99,3 +99,4 @@ http://docs.ros.org/en/kinetic/api/visualization_msgs/html/msg/MarkerArray.html
 
 这里可以看出，给位置的时候，给的是立方体中心的位置
 ![输入图片说明](https://foruda.gitee.com/images/1667919413654926276/109edeb4_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1667919575051401546/2fbb5bed_8668676.png "屏幕截图")
