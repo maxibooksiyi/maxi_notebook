@@ -122,3 +122,7 @@ http://docs.ros.org/en/kinetic/api/visualization_msgs/html/msg/MarkerArray.html
 
 我想把这两处的注释去掉
 ![输入图片说明](https://foruda.gitee.com/images/1667922792797094975/a598f91f_8668676.png "屏幕截图")
+
+这好像把灭点都画出来了？那两句确实不用，可以注释掉
+![输入图片说明](https://foruda.gitee.com/images/1667923195795915261/9d7d1303_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1667923209544983941/368513bc_8668676.png "屏幕截图")
