@@ -114,3 +114,6 @@ http://docs.ros.org/en/kinetic/api/visualization_msgs/html/msg/MarkerArray.html
 
 也是看到这发现有多个的
 ![输入图片说明](https://foruda.gitee.com/images/1667921297417777256/03deb2a0_8668676.png "屏幕截图")
+
+
+错了，我赋值的是飞机位姿的四元数，不是曼哈顿世界的！！！！
