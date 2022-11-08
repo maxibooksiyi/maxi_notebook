@@ -130,3 +130,6 @@ http://docs.ros.org/en/kinetic/api/visualization_msgs/html/msg/MarkerArray.html
 
 端点的世界系坐标是这么得到的
 ![输入图片说明](https://foruda.gitee.com/images/1667923551638957180/eea26f77_8668676.png "屏幕截图")
+
+
+感觉是不是根据线段的方向向量，就可以确定旋转了啊，这样不更直接一些么。
