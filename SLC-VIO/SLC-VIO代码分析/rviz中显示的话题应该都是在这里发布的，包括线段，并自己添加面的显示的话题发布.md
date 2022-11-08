@@ -133,3 +133,8 @@ http://docs.ros.org/en/kinetic/api/visualization_msgs/html/msg/MarkerArray.html
 
 
 感觉是不是根据线段的方向向量，就可以确定旋转了啊，这样不更直接一些么。而且确定了一根，另外两个根据施密特正交化也可以确定。
+
+
+https://blog.csdn.net/weixin_42275416/article/details/97982965
+![输入图片说明](https://foruda.gitee.com/images/1667926416007586030/8e2ec2f0_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1667926427203887985/b9d8c336_8668676.png "屏幕截图")
