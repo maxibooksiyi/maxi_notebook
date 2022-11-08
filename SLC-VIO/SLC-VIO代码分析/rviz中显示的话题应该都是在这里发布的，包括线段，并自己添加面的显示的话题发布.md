@@ -96,3 +96,6 @@ http://docs.ros.org/en/kinetic/api/visualization_msgs/html/msg/MarkerArray.html
 ![输入图片说明](https://foruda.gitee.com/images/1667917587117307053/5b49498c_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1667918445931275077/d99cc990_8668676.png "屏幕截图")
+
+这里可以看出，给位置的时候，给的是立方体中心的位置
+![输入图片说明](https://foruda.gitee.com/images/1667919413654926276/109edeb4_8668676.png "屏幕截图")
