@@ -105,5 +105,5 @@ http://docs.ros.org/en/kinetic/api/visualization_msgs/html/msg/MarkerArray.html
 ![输入图片说明](https://foruda.gitee.com/images/1667920189916706707/11da1760_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1667920310168597457/8f7a6dc5_8668676.png "屏幕截图")
 
-现在新出来的面都跟结构线呈垂直关系
+现在新出来的面都跟结构线呈垂直关系，当然有的也呈平行关系
 ![输入图片说明](https://foruda.gitee.com/images/1667920358387610035/b1e90047_8668676.png "屏幕截图")
