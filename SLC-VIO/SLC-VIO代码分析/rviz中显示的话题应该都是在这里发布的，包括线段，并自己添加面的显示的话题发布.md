@@ -126,3 +126,7 @@ http://docs.ros.org/en/kinetic/api/visualization_msgs/html/msg/MarkerArray.html
 这好像把灭点都画出来了？那两句确实不用，可以注释掉
 ![输入图片说明](https://foruda.gitee.com/images/1667923195795915261/9d7d1303_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1667923209544983941/368513bc_8668676.png "屏幕截图")
+
+
+端点的世界系坐标是这么得到的
+![输入图片说明](https://foruda.gitee.com/images/1667923551638957180/eea26f77_8668676.png "屏幕截图")
