@@ -138,3 +138,8 @@ http://docs.ros.org/en/kinetic/api/visualization_msgs/html/msg/MarkerArray.html
 https://blog.csdn.net/weixin_42275416/article/details/97982965
 ![输入图片说明](https://foruda.gitee.com/images/1667926416007586030/8e2ec2f0_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1667926427203887985/b9d8c336_8668676.png "屏幕截图")
+
+
+
+20221109
+我觉得我可以先方向向量转欧拉角，再欧拉角转四元数，欧拉角转四元数这个我之前是弄过的对吧。
