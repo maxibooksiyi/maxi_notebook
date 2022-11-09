@@ -147,7 +147,7 @@ https://blog.csdn.net/weixin_42275416/article/details/97982965
 ![输入图片说明](https://foruda.gitee.com/images/1668006657769055449/e40cd8f6_8668676.png "屏幕截图")
 
 
-现在做到和曼哈顿世界一致了
+现在做到和曼哈顿世界一致了，最后弄成的方式比想象中简单，没有自己去扫描先方向向量转四元数了。
 ![输入图片说明](https://foruda.gitee.com/images/1668009072296266741/8c4fb1e5_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1668009088153632619/0927d465_8668676.png "屏幕截图")
 
