@@ -143,3 +143,16 @@ https://blog.csdn.net/weixin_42275416/article/details/97982965
 
 20221109
 我觉得我可以先方向向量转欧拉角，再欧拉角转四元数，欧拉角转四元数这个我之前是弄过的对吧。
+
+![输入图片说明](https://foruda.gitee.com/images/1668006657769055449/e40cd8f6_8668676.png "屏幕截图")
+
+
+现在做到和曼哈顿世界一致了
+![输入图片说明](https://foruda.gitee.com/images/1668009072296266741/8c4fb1e5_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1668009088153632619/0927d465_8668676.png "屏幕截图")
+
+我把曼哈顿世界的四元数四个值通过函数传参从estimator.cpp传给pubStructPlane函数内部让其显示
+![输入图片说明](https://foruda.gitee.com/images/1668009135269824413/981f28e2_8668676.png "屏幕截图")
+
+主要也是从这里看出这样可以提取出Rws里的四元数
+![输入图片说明](https://foruda.gitee.com/images/1668009237395734684/09d2e457_8668676.png "屏幕截图")
