@@ -156,3 +156,6 @@ https://blog.csdn.net/weixin_42275416/article/details/97982965
 
 主要也是从这里看出这样可以提取出Rws里的四元数
 ![输入图片说明](https://foruda.gitee.com/images/1668009237395734684/09d2e457_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1668009283697864176/f6c11943_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1668009444619281563/c7dbc14f_8668676.png "屏幕截图")
