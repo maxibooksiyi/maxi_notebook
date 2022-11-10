@@ -116,3 +116,6 @@ Mat类型赋值是可以这么赋值的
 这么直接定位精确到是在哪句挂了
 ![输入图片说明](https://foruda.gitee.com/images/1668096177659922215/d93a1bc3_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1668096198669909610/e64dd504_8668676.png "屏幕截图")
+
+似乎就是这句
+line_observe_check.erase(line_observe_check.begin() + ind_set[ind_set.size() - 1]);
