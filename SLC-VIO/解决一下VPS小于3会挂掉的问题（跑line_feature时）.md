@@ -96,3 +96,7 @@ Mat类型赋值是可以这么赋值的
 
 ![输入图片说明](https://foruda.gitee.com/images/1668094093241378792/de5b7287_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1668094103153587725/9b4154f8_8668676.png "屏幕截图")
+
+这回4没有打印出来，说明没有运行到这里
+![输入图片说明](https://foruda.gitee.com/images/1668094316751359252/7edc4c30_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1668094311933760381/2726b94c_8668676.png "屏幕截图")
