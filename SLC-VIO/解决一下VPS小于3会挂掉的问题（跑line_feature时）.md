@@ -123,3 +123,5 @@ line_observe_check.erase(line_observe_check.begin() + ind_set[ind_set.size() - 1
 
 这三句的意思就是清除掉最后一个对吧
 ![输入图片说明](https://foruda.gitee.com/images/1668097731260768512/0bc6dce6_8668676.png "屏幕截图")
+
+是不是没有探测到足够的结构线，就是三组，这里就会出问题。
