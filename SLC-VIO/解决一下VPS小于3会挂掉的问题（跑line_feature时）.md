@@ -89,3 +89,5 @@ Mat类型赋值是可以这么赋值的
 20221110
 我用gdb的bt命令看了下
 ![输入图片说明](https://foruda.gitee.com/images/1668093502258282061/b5df011b_8668676.png "屏幕截图")
+是在这个函数里面挂掉的应该。
+![输入图片说明](https://foruda.gitee.com/images/1668093649889182149/eebd2ca1_8668676.png "屏幕截图")
