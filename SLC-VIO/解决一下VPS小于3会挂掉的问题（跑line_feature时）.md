@@ -120,3 +120,6 @@ Mat类型赋值是可以这么赋值的
 似乎就是这句
 line_observe_check.erase(line_observe_check.begin() + ind_set[ind_set.size() - 1]);
 ![输入图片说明](https://foruda.gitee.com/images/1668096467580359672/6c517942_8668676.png "屏幕截图")
+
+这三句的意思就是清除掉最后一个对吧
+![输入图片说明](https://foruda.gitee.com/images/1668097731260768512/0bc6dce6_8668676.png "屏幕截图")
