@@ -119,3 +119,4 @@ Mat类型赋值是可以这么赋值的
 
 似乎就是这句
 line_observe_check.erase(line_observe_check.begin() + ind_set[ind_set.size() - 1]);
+![输入图片说明](https://foruda.gitee.com/images/1668096467580359672/6c517942_8668676.png "屏幕截图")
