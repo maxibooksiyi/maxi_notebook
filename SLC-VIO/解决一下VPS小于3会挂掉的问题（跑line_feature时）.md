@@ -140,5 +140,5 @@ line_observe_check.erase(line_observe_check.begin() + ind_set[ind_set.size() - 1
 这可能也是乐趣所在吧。
 
 
-此时对于灭点数小于3的处理还是用的作者原先的，似乎就克隆原有的。
+此时对于灭点数小于3的处理还是用的作者原先的，似乎就复制之前的
 ![输入图片说明](https://foruda.gitee.com/images/1668175254385155094/9444b194_8668676.png "屏幕截图")
