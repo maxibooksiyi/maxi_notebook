@@ -157,3 +157,5 @@ rosbag record -O maxi_d435i_20221017_1_line_20221111.bag /linefeature_tracker/li
 
 感觉建的地图和之前比要结构线稀疏少了很多。
 ![输入图片说明](https://foruda.gitee.com/images/1668182547704047816/591ccdf5_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1668182630609722509/f4a76b3f_8668676.png "屏幕截图")
