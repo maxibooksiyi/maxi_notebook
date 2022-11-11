@@ -147,3 +147,10 @@ line_observe_check.erase(line_observe_check.begin() + ind_set[ind_set.size() - 1
 还有这样弄出的线特征去跑SLC-VIO的时候会不会中途飘了或者发散，这个也是需要验证一下的
 
 这种通过终端打印一步步找到报错的位置，也是可取的。
+
+
+rosbag record -O maxi_d435i_20221017_1_line_20221111.bag /linefeature_tracker/linefeature_1 /linefeature_tracker/linefeature_2 /linefeature_tracker/linefeature_3
+录完整的线特征的包再去跑vins-fusion，完整跑完了，中途没有位姿发散，轨迹还不错，起点和终点对得上，但是感觉建图有些不对劲了，很多结构线似乎没有在rviz中显示，和之前相比。
+![输入图片说明](https://foruda.gitee.com/images/1668182390943383465/2b0edb1a_8668676.png "屏幕截图")
+
+![](https://foruda.gitee.com/images/1668182476477396064/7ff98497_8668676.png "屏幕截图")
