@@ -145,3 +145,5 @@ line_observe_check.erase(line_observe_check.begin() + ind_set[ind_set.size() - 1
 
 
 还有这样弄出的线特征去跑SLC-VIO的时候会不会中途飘了或者发散，这个也是需要验证一下的
+
+这种通过终端打印一步步找到报错的位置，也是可取的。
