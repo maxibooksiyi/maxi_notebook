@@ -169,3 +169,9 @@ rosbag record -O maxi_d435i_20221017_1_line_20221111.bag /linefeature_tracker/li
 
 
 解决问题的长久之计还是把那些都弄懂。
+
+
+ind_cs的意思是：ind是序号的意思
+![输入图片说明](https://foruda.gitee.com/images/1668188406333374088/e7854afd_8668676.png "屏幕截图")
+再看这就好理解一些了
+![输入图片说明](https://foruda.gitee.com/images/1668188577390719435/fce98c7c_8668676.png "屏幕截图")
