@@ -166,3 +166,6 @@ rosbag record -O maxi_d435i_20221017_1_line_20221111.bag /linefeature_tracker/li
 
 
 还有感觉曼哈顿世界前后有点不重合，漂移了还是什么。有角度差了。
+
+
+解决问题的长久之计还是把那些都弄懂。
