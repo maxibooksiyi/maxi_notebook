@@ -136,3 +136,5 @@ line_observe_check.erase(line_observe_check.begin() + ind_set[ind_set.size() - 1
 ![](https://foruda.gitee.com/images/1668174687873989024/7151ff17_8668676.png "屏幕截图")
 
 我原本还以为要大搞一番，很多函数变量弄清楚。
+
+这可能也是乐趣所在吧。
