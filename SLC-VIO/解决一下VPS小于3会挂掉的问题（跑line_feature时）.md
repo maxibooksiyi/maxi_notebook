@@ -163,3 +163,6 @@ rosbag record -O maxi_d435i_20221017_1_line_20221111.bag /linefeature_tracker/li
 
 这是最后估计出的位姿，大概累计偏差三十厘米左右可以看出
 ![输入图片说明](https://foruda.gitee.com/images/1668182725622785183/78df3d89_8668676.png "屏幕截图")
+
+
+还有感觉曼哈顿世界前后有点不重合，漂移了还是什么。有角度差了。
