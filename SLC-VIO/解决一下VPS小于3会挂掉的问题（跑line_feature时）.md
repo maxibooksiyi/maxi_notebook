@@ -144,4 +144,4 @@ line_observe_check.erase(line_observe_check.begin() + ind_set[ind_set.size() - 1
 ![输入图片说明](https://foruda.gitee.com/images/1668175254385155094/9444b194_8668676.png "屏幕截图")
 
 
-还有这样弄出的线特征去跑SLC-VIO的时候会不会中途飘了或者发散，这个也是需要解决一下的
+还有这样弄出的线特征去跑SLC-VIO的时候会不会中途飘了或者发散，这个也是需要验证一下的
