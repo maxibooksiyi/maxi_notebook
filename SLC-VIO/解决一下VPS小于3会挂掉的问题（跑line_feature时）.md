@@ -131,3 +131,6 @@ line_observe_check.erase(line_observe_check.begin() + ind_set[ind_set.size() - 1
 这里多加个减1，完整跑完了！！！！！！！！！！！！！！！！！！！！！！！！！！没有挂掉了！！！！！！！！！！！！！！！！
 20221017_1这个bag完整跑完了。
 ![](https://foruda.gitee.com/images/1668174229750136627/9b9571c4_8668676.png "屏幕截图")
+
+20221016_2这个bag也能完整跑完了！！！！！！！！！！！！！！！！！
+![](https://foruda.gitee.com/images/1668174687873989024/7151ff17_8668676.png "屏幕截图")
