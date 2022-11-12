@@ -283,4 +283,5 @@ line_fetaur跑MH_02的时候，开头20秒处挂掉的问题解决了，后面�
 
 
 录了一个完整跑完line_feature的MH02的线特征的包，再去跑SLC-VIO，这回出现是因为SLC-VIO挂了，在开头不久处
+这个假设不在SLC-VIO代码里面，因为是调用的什么库函数或者文件里面的代码。
 ![](https://foruda.gitee.com/images/1668260900590490976/a0d54b02_8668676.png "屏幕截图")
