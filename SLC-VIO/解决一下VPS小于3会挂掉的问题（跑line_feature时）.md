@@ -215,3 +215,6 @@ https://blog.csdn.net/Jason_Lee155/article/details/124968040
 加上这句之后前进到maxitest 20221110_5_5了
 ![输入图片说明](https://foruda.gitee.com/images/1668236703561793259/443b57c4_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1668236688849075153/324a8a24_8668676.png "屏幕截图")
+
+这两个判断都加上，完整跑完了！！！！
+![](https://foruda.gitee.com/images/1668236873807361501/07b311e6_8668676.png "屏幕截图")
