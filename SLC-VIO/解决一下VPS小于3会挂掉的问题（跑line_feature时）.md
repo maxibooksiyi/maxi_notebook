@@ -279,3 +279,8 @@ line_fetaur跑MH_02的时候，开头20秒处挂掉的问题解决了，后面�
 都是在开头几十秒处挂的
 ![输入图片说明](https://foruda.gitee.com/images/1668259376834454095/8c6818a6_8668676.png "屏幕截图")
 ![](https://foruda.gitee.com/images/1668259387695914546/bdb08c53_8668676.png "屏幕截图")
+
+
+
+录了一个完整跑完line_feature的MH02的线特征的包，再去跑SLC-VIO，这回出现是因为SLC-VIO挂了，在开头不久处
+![](https://foruda.gitee.com/images/1668260900590490976/a0d54b02_8668676.png "屏幕截图")
