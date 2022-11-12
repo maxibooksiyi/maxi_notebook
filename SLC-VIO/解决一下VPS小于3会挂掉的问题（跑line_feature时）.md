@@ -274,4 +274,8 @@ line_fetaur跑MH_02的时候，开头20秒处挂掉的问题解决了，后面�
 我再重新运行一遍，MH_02又完整跑完了，是不是 assert(line_observe_check[order].size() == 4);  这块引起的报错我可以不管它。
 ![输入图片说明](https://foruda.gitee.com/images/1668253173389962012/e439d95d_8668676.png "屏幕截图")
 
-刚刚又GDB模式下MH_02跑了三次，两次挂了，一次完整跑完了，挂了都是因为assert(line_observe_check[order].size() == 4);
+刚刚又GDB模式下MH_02跑了四次，两次挂了，两次完整跑完了，挂了都是因为assert(line_observe_check[order].size() == 4);
+
+都是在开头几十秒处挂的
+![输入图片说明](https://foruda.gitee.com/images/1668259376834454095/8c6818a6_8668676.png "屏幕截图")
+![](https://foruda.gitee.com/images/1668259387695914546/bdb08c53_8668676.png "屏幕截图")
