@@ -191,3 +191,8 @@ https://www.lmlphp.com/user/151109/article/item/3808894/
 
 https://zhuanlan.zhihu.com/p/419816011
 ![输入图片说明](https://foruda.gitee.com/images/1668227503699579556/e4f8e5cd_8668676.png "屏幕截图")
+https://blog.csdn.net/qq_62677880/article/details/123520259
+![输入图片说明](https://foruda.gitee.com/images/1668228530916873410/0d931f74_8668676.png "屏幕截图")
+
+
+看了下C++ primer  ,erase确实是vector的一个基础函数。
