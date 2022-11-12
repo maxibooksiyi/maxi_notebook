@@ -256,3 +256,6 @@ line_fetaur跑MH_02的时候，开头20秒处挂掉的问题解决了，后面�
 
 原作者是有在这里进行处理的，现在这代码我看明白了vps_.size()或者ind_cs.size()小于3就自己往里添一个。
 ![输入图片说明](https://foruda.gitee.com/images/1668248324521351893/26b949e4_8668676.png "屏幕截图")
+下面这两句就是把末尾的复制出来，再加进去，值也是复制的
+  cv::Mat a_vp = vps_.back().clone();
+	  vps_.push_back(a_vp);
