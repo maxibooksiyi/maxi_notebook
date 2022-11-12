@@ -179,5 +179,8 @@ ind_cs的意思是：ind是序号的意思
 
 删除一个不存在或者没有的东西就报错挂掉了嘛。
 ![输入图片说明](https://foruda.gitee.com/images/1668225311514503325/0e0580c7_8668676.png "屏幕截图")
-应该就是这个erase函数造成的
+应该就是这个erase函数造成的  free()  invalid pointer
 ![输入图片说明](https://foruda.gitee.com/images/1668226808390884511/321b69c3_8668676.png "屏幕截图")
+
+https://www.lmlphp.com/user/151109/article/item/3808894/
+![输入图片说明](https://foruda.gitee.com/images/1668226890627007179/007fb2bc_8668676.png "屏幕截图")
