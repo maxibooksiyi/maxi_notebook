@@ -234,3 +234,6 @@ https://blog.csdn.net/Jason_Lee155/article/details/124968040
 
 另一个数据集很容易自己跑着跑着位姿数据突然冲了
 ![输入图片说明](https://foruda.gitee.com/images/1668239865327060798/d8e65f66_8668676.png "屏幕截图")
+
+就算用我没改代码时录的线特征的bag跑也是到一些位置就突然冲了，所以应该不是我改代码的原因。
+![输入图片说明](https://foruda.gitee.com/images/1668240052299829485/362d3e3e_8668676.png "屏幕截图")
