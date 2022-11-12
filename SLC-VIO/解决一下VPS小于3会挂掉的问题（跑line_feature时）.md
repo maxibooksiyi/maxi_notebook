@@ -237,3 +237,9 @@ https://blog.csdn.net/Jason_Lee155/article/details/124968040
 
 就算用我没改代码时录的线特征的bag跑也是到一些位置就突然冲了，所以应该不是我改代码的原因。
 ![输入图片说明](https://foruda.gitee.com/images/1668240052299829485/362d3e3e_8668676.png "屏幕截图")
+
+
+
+
+line_fetaur跑MH_02的时候，开头20秒处挂掉的问题解决了，后面过来两三分钟出现这个原因挂掉的。
+![](https://foruda.gitee.com/images/1668244693858793934/d09da144_8668676.png "屏幕截图")
