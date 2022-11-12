@@ -246,3 +246,7 @@ https://blog.csdn.net/Jason_Lee155/article/details/124968040
 
 line_fetaur跑MH_02的时候，开头20秒处挂掉的问题解决了，后面过来两三分钟出现这个原因挂掉的。
 ![](https://foruda.gitee.com/images/1668244693858793934/d09da144_8668676.png "屏幕截图")
+
+注释掉assert(vps_.size() == 3);
+再运行又有这个
+![输入图片说明](https://foruda.gitee.com/images/1668247561804520510/751b5368_8668676.png "屏幕截图")
