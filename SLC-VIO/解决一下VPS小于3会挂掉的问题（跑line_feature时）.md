@@ -196,3 +196,5 @@ https://blog.csdn.net/qq_62677880/article/details/123520259
 
 
 看了下C++ primer  ,erase确实是vector的一个基础函数。
+https://blog.csdn.net/weixin_41969587/article/details/82587372
+![输入图片说明](https://foruda.gitee.com/images/1668230669133548657/391652ea_8668676.png "屏幕截图")
