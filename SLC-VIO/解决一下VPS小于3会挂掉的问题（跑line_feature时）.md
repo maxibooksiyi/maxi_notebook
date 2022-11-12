@@ -176,6 +176,9 @@ ind_cs的意思是：ind是序号的意思
 再看这就好理解一些了
 ![输入图片说明](https://foruda.gitee.com/images/1668188577390719435/fce98c7c_8668676.png "屏幕截图")
 
+ind_cs.size()为3，更说明是存结构线的应该
+![输入图片说明](https://foruda.gitee.com/images/1668247208367393481/a884a36a_8668676.png "屏幕截图")
+
 
 删除一个不存在或者没有的东西就报错挂掉了嘛。
 ![输入图片说明](https://foruda.gitee.com/images/1668225311514503325/0e0580c7_8668676.png "屏幕截图")
