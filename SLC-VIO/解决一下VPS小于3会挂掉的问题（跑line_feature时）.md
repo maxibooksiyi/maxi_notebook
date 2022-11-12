@@ -259,3 +259,11 @@ line_fetaur跑MH_02的时候，开头20秒处挂掉的问题解决了，后面�
 下面这两句就是把末尾的复制出来，再加进去，值也是复制的
   cv::Mat a_vp = vps_.back().clone();
 	  vps_.push_back(a_vp);
+
+
+![输入图片说明](https://foruda.gitee.com/images/1668251031029129078/cd34d11b_8668676.png "屏幕截图")
+
+在开着gdb的情况下我用line_feature把MH02完整跑完了，之前20秒会挂一次，2三分钟的时候会挂一次的
+![](https://foruda.gitee.com/images/1668251415270897484/3f78de72_8668676.png "屏幕截图")
+代码改动就是我加了这两处。讲道理之前没有开gdb的时候还是有挂掉的
+![输入图片说明](https://foruda.gitee.com/images/1668251475323965892/9f86f63b_8668676.png "屏幕截图")
