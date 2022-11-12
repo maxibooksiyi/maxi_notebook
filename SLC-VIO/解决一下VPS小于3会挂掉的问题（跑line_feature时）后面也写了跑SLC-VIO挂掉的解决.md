@@ -310,3 +310,6 @@ line_fetaur跑MH_02的时候，开头20秒处挂掉的问题解决了，后面�
 ![输入图片说明](https://foruda.gitee.com/images/1668268826540936645/5703acfd_8668676.png "屏幕截图")
 
 所以真的遇到错误的时候，不要盲目碰运气去调去改，可以先花点时间真正把这部分代码完全看懂啃透，甚至达到能跟别人讲的地步。
+
+https://gitee.com/maxibooksiyi/slc-vio_ws/commit/0ad1d2d51c5c49a4eea57f24d1e78d6e844cfcf3
+![输入图片说明](https://foruda.gitee.com/images/1668273728274800015/6e138de5_8668676.png "屏幕截图")
