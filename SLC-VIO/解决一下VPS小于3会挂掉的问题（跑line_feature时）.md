@@ -221,3 +221,4 @@ https://blog.csdn.net/Jason_Lee155/article/details/124968040
 
 这样再录线特征的包，跑SLC-VIO，效果比昨天晚上似乎好点但是感觉也没有好到哪去啊。
 ![输入图片说明](https://foruda.gitee.com/images/1668237856298922833/40018229_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1668237924308446599/c39c59e9_8668676.png "屏幕截图")
