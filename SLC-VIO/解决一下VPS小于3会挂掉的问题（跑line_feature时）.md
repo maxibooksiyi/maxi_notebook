@@ -283,11 +283,12 @@ line_fetaur跑MH_02的时候，开头20秒处挂掉的问题解决了，后面�
 
 
 录了一个完整跑完line_feature的MH02的线特征的包，再去跑SLC-VIO，这回出现是因为SLC-VIO挂了，在开头不久处
-
+因为 assert(max_z_col != max_y_col); 挂的，如果把这个注释掉运行，又会因为下面这个挂掉
 ![输入图片说明](https://foruda.gitee.com/images/1668266811759111964/ccb9a5c1_8668676.png "屏幕截图")
 
 这个假设不在SLC-VIO代码里面，因为是调用的什么库函数或者文件里面的代码。engin的
 ![](https://foruda.gitee.com/images/1668260900590490976/a0d54b02_8668676.png "屏幕截图")
-
-
 ![输入图片说明](https://foruda.gitee.com/images/1668266770227404250/38feba4d_8668676.png "屏幕截图")
+
+
+先不急着改，先弄清楚这个代码的意思，似乎这块代码还挺重要的
