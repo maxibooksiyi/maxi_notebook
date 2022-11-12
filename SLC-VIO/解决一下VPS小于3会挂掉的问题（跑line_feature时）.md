@@ -205,3 +205,5 @@ vector的添加删除都是在末尾添加删除
 似乎vector删除元素只能这么一个个删掉？
 https://blog.csdn.net/qq_37705385/article/details/123593950
 ![输入图片说明](https://foruda.gitee.com/images/1668233822743788465/97d18391_8668676.png "屏幕截图")
+https://blog.csdn.net/Jason_Lee155/article/details/124968040
+![输入图片说明](https://foruda.gitee.com/images/1668233897566521641/83bd9b8b_8668676.png "屏幕截图")
