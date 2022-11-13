@@ -340,3 +340,5 @@ line_feature跑MH_05_difficult全部跑完了，之前在1分20秒左右会挂�
 SLC-VIO跑完MH_05
 看着偏差有点大啊。
 ![输入图片说明](https://foruda.gitee.com/images/1668321203797666492/03347bc7_8668676.png "屏幕截图")
+感觉可能是一开始就偏得较多导致的
+![输入图片说明](https://foruda.gitee.com/images/1668321569832889531/66270e6e_8668676.png "屏幕截图")
