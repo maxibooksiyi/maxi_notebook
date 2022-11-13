@@ -324,3 +324,6 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/commit/0ad1d2d51c5c49a4eea57f24d1e78d6
 
 现在line_feature跑MH_04_difficult也跑完了，之前跑到一分多钟到外面那很黑的地方的时候会挂掉。
 ![输入图片说明](https://foruda.gitee.com/images/1668311698295609453/0d47df11_8668676.png "屏幕截图")
+
+现在SLC-VIO跑MH_04_difficult也跑完了，在黑暗的地方位姿没有飘，还是依旧可以提取出结构特征的
+![输入图片说明](https://foruda.gitee.com/images/1668312672741382599/0b5fcabc_8668676.png "屏幕截图")
