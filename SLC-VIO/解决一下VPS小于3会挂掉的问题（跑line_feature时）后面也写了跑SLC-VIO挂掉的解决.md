@@ -336,3 +336,6 @@ MH_04跑完的RMSE感觉也就和vins-fusion持平，都是39厘米
 
 
 line_feature跑MH_05_difficult全部跑完了，之前在1分20秒左右会挂。
+
+SLC-VIO跑完MH_05
+![输入图片说明](https://foruda.gitee.com/images/1668321203797666492/03347bc7_8668676.png "屏幕截图")
