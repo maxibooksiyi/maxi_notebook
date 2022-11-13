@@ -313,3 +313,7 @@ line_fetaur跑MH_02的时候，开头20秒处挂掉的问题解决了，后面�
 
 https://gitee.com/maxibooksiyi/slc-vio_ws/commit/0ad1d2d51c5c49a4eea57f24d1e78d6e844cfcf3
 ![输入图片说明](https://foruda.gitee.com/images/1668273728274800015/6e138de5_8668676.png "屏幕截图")
+
+
+这是真正完整跑完的MH_02的SLC-VIO的RMSE，这样才能真正和vins形成对比
+![输入图片说明](https://foruda.gitee.com/images/1668307443113109813/af6c6073_8668676.png "屏幕截图")
