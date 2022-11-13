@@ -350,4 +350,4 @@ SLC-VIO跑完MH_05
 line_feature可以把MH_03跑完，之前是没有跑完的， line_feature是可以运行3分34秒，但没有跑完
 
 
-MH_03应该是时间最长的，SLC-VIO也跑完了
+MH_03应该是时间最长的，SLC-VIO也跑完了,这次的RMSE只有0.13，比双目IMU的0.23要高！！！！！
