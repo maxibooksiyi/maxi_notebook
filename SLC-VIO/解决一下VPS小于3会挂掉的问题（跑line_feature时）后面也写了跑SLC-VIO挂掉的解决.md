@@ -317,3 +317,6 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/commit/0ad1d2d51c5c49a4eea57f24d1e78d6
 
 这是真正完整跑完的MH_02的SLC-VIO的RMSE，这样才能真正和vins形成对比
 ![输入图片说明](https://foruda.gitee.com/images/1668307443113109813/af6c6073_8668676.png "屏幕截图")
+
+这个RMSE比vins-fusion还差了一点点....
+![输入图片说明](https://foruda.gitee.com/images/1668307673173508413/308a8c1c_8668676.png "屏幕截图")
