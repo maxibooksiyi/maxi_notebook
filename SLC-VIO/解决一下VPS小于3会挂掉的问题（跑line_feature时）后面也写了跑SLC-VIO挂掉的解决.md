@@ -320,3 +320,7 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/commit/0ad1d2d51c5c49a4eea57f24d1e78d6
 
 这个RMSE比vins-fusion还差了一点点....
 ![输入图片说明](https://foruda.gitee.com/images/1668307673173508413/308a8c1c_8668676.png "屏幕截图")
+
+
+现在line_feature跑MH_04_difficult也跑完了，之前跑到一分多钟到外面那很黑的地方的时候会挂掉。
+![输入图片说明](https://foruda.gitee.com/images/1668311698295609453/0d47df11_8668676.png "屏幕截图")
