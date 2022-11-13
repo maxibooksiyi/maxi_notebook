@@ -327,3 +327,8 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/commit/0ad1d2d51c5c49a4eea57f24d1e78d6
 
 现在SLC-VIO跑MH_04_difficult也跑完了，在黑暗的地方位姿没有飘，还是依旧可以提取出结构特征的
 ![输入图片说明](https://foruda.gitee.com/images/1668312672741382599/0b5fcabc_8668676.png "屏幕截图")
+
+
+MH_04跑完的RMSE感觉也就和vins-fusion持平，都是39厘米
+![输入图片说明](https://foruda.gitee.com/images/1668313136220396505/dd8ea54d_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1668313183416966100/388bbaa9_8668676.png "屏幕截图")
