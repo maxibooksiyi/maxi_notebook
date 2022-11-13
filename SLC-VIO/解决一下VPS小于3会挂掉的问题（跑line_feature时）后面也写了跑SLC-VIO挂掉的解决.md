@@ -332,3 +332,7 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/commit/0ad1d2d51c5c49a4eea57f24d1e78d6
 MH_04跑完的RMSE感觉也就和vins-fusion持平，都是39厘米
 ![输入图片说明](https://foruda.gitee.com/images/1668313136220396505/dd8ea54d_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1668313183416966100/388bbaa9_8668676.png "屏幕截图")
+
+
+
+line_feature跑MH_05_difficult全部跑完了，之前在1分20秒左右会挂。
