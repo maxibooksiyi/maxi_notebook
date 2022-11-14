@@ -1,5 +1,9 @@
 对/linefeature_tracker/linefeature_1话题的分析
 
+
+可以结合这里对线特征话题进行转换的时候对话题里面项的处理来分析
+points项应该是灭点的坐标
+channel会有七个
 ![输入图片说明](https://foruda.gitee.com/images/1668429729968657232/8efd63c8_8668676.png "屏幕截图")
 
 ```
