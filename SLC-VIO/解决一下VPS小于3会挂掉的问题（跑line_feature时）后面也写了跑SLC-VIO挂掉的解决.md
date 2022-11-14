@@ -374,4 +374,4 @@ V2_02_medium跑完了，RMSE是9.5厘米，比同等vins下的10厘米要低（v
 V2_03_difficult也跑完了，RMSE是24，比vinsfusion的27要小！！！！！！！！！！！！！！！看来现在确实可以说在室内场景里面，SLC-VIO的优化是起到效果了的！！！！！！效果更明显一些，这个bag包也是晃得很厉害的，
 
 SLC-VIO完整跑完了
-V2_03_difficult，RMSE是24，比vinsfusion的27要小！！！那目前为止，euroc的V系列的六个室内房间的包，五个SLC的RMSE都是比同条件下的vins-fusion低的，那差不多可以说明，在室内房间环境下，SLC-VIO确实结合结构化线特征是有效果的。在工厂的那个5个MH包里面，反而就没有那么明显，可能确实更适合在室内房间环境内跑跑？
+V2_03_difficult，RMSE是24，比vinsfusion的27要小！！！那目前为止，euroc的V系列的六个室内房间的包，五个SLC的RMSE都是比同条件下的vins-fusion低的，那差不多可以说明，在室内房间环境下，SLC-VIO确实结合结构化线特征是有效果的。在工厂的那个5个MH包里面，反而就没有那么明显，甚至还比vins-fusion略差一些，可能确实更适合在室内房间环境内跑跑？
