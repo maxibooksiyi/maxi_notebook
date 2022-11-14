@@ -538,3 +538,6 @@ map<int, vector<pair<int, Vector4d>>> line_feature;
 
 你清楚了这个道理，想把程序改为订阅话题的方式，那也就可以改了对吧。
 ![输入图片说明](https://foruda.gitee.com/images/1668434205535412906/9a43be38_8668676.png "屏幕截图")
+
+
+把程序啃透啃透了，很多东西自然就能改了。
