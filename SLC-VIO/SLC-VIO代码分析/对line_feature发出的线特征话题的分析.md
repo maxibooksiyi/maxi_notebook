@@ -525,3 +525,8 @@ channels:
 
 这里就可以获得每个结构线的序号以及起始点坐标
 ![输入图片说明](https://foruda.gitee.com/images/1668430325860643942/f3e4d25f_8668676.png "屏幕截图")
+
+line_feature是STL里面的map类型，map类型当初姜工也建议我弄过，写传图功能包的时候
+map<int, vector<pair<int, Vector4d>>> line_feature;
+说明作者的这个C++功底很深厚啊。
+![输入图片说明](https://foruda.gitee.com/images/1668432738983962111/6e45a9c2_8668676.png "屏幕截图")
