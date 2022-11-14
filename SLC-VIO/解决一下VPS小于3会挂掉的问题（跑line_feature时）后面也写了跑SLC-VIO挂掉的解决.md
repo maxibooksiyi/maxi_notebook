@@ -363,4 +363,5 @@ evo评估了一下RMSE是25厘米。
 V2_01 line_feature可以跑完，SLC-VIO也可以完整跑完，RMSE是10厘米，双目IMU 的vins-fusion在V2_01论文上是12厘米，看来这回赢一回，感觉是不是普遍在室内效果好一些。
 
 
-SLC-VIO跑V1_02也可以完整跑完
+SLC-VIO跑V1_02也可以完整跑完，这个跑的我感觉曼哈顿世界的旋转不太对可能初始就没有估计好，但是跑完RMSE只有6厘米，比vins-fusion论文里面双目IMU的vins-fusion跑V1_02的RMSE10厘米要低。
+![输入图片说明](https://foruda.gitee.com/images/1668393687066963124/d0ab8ee0_8668676.png "屏幕截图")
