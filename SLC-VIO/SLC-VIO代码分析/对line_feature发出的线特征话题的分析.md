@@ -530,3 +530,7 @@ line_feature是STL里面的map类型，map类型当初姜工也建议我弄过�
 map<int, vector<pair<int, Vector4d>>> line_feature;
 说明作者的这个C++功底很深厚啊。
 ![输入图片说明](https://foruda.gitee.com/images/1668432738983962111/6e45a9c2_8668676.png "屏幕截图")
+
+
+可以看到给 processImage函数传入的有三个，点特征，线特征，以及灭点
+![输入图片说明](https://foruda.gitee.com/images/1668433106983873192/36adad3b_8668676.png "屏幕截图")
