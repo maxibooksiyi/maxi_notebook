@@ -56,3 +56,6 @@ ptl_1就由那交点坐标组成!!!!!，现在知道L系下什么意思了
 
 从这可以看出，我的残差计算函数需要写在符合ceres的格式里面，和雅可比的计算一起写了，仿照他们这种格式写。当然我们先写个小函数，先把单纯计算残差的程序写好先。
 https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio/src/factor/line_projection_factor.cpp
+
+那我们就可以模仿他们这计算残差的函数里面是如何获取到滑窗里所有变量的值的对吧，就可以先模仿这个函数来写嘛！！！！！
+![输入图片说明](https://foruda.gitee.com/images/1670096423134277958/7c1fff4b_8668676.png "屏幕截图")
