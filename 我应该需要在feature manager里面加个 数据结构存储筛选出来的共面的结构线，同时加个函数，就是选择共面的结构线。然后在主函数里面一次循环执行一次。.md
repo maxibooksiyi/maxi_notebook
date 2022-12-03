@@ -53,3 +53,6 @@ ptl_1就由那交点坐标组成!!!!!，现在知道L系下什么意思了
 ![输入图片说明](https://foruda.gitee.com/images/1670092676753246414/cbd7d8d7_8668676.png "屏幕截图")
 
 这么来看feature_manager里面的参数还挺全面的，更准确地说是lineFeaturePerId类，有线段在各个坐标系下的端点坐标，有结构线在曼哈顿世界系下的交点坐标以及逆深度表示法的两个参数的值，都有了。
+
+从这可以看出，我的残差计算函数需要写在符合ceres的格式里面，和雅可比的计算一起写了，仿照他们这种格式写。当然我们先写个小函数，先把单纯计算残差的程序写好先。
+https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio/src/factor/line_projection_factor.cpp
