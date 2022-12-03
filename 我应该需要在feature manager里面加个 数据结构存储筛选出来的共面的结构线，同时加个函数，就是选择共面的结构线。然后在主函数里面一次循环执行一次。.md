@@ -71,3 +71,5 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio
 
 那后面接着雅可比计算的公式也找到了，你会发现，论文里的4.4.2节就对应着bool ProjectionStructuralLine_Oneframe::Evaluate(const double*const* parameters, double* residuals, double** jacobians) const  这个函数里的代码！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1670098239490859449/819750be_8668676.png "屏幕截图")
+
+这种论文公式和代码都能对得起来的感觉就很爽啊。
