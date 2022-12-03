@@ -59,3 +59,15 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio
 
 那我们就可以模仿他们这计算残差的函数里面是如何获取到滑窗里所有变量的值的对吧，就可以先模仿这个函数来写嘛！！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1670096423134277958/7c1fff4b_8668676.png "屏幕截图")
+
+
+会发现这里的代码和论文里的重投影误差公式对应
+![输入图片说明](https://foruda.gitee.com/images/1670098070413904082/6b9af90d_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1670098087786926326/ef15c175_8668676.png "屏幕截图")
+
+正好这两处代码就对应这两处公式
+![输入图片说明](https://foruda.gitee.com/images/1670098175274863981/7aa3780e_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1670098203110064550/b533f7c6_8668676.png "屏幕截图")
+
+那后面接着雅可比计算的公式也找到了，你会发现，论文里的4.4.2节就对应着bool ProjectionStructuralLine_Oneframe::Evaluate(const double*const* parameters, double* residuals, double** jacobians) const  这个函数里的代码！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！
+![输入图片说明](https://foruda.gitee.com/images/1670098239490859449/819750be_8668676.png "屏幕截图")
