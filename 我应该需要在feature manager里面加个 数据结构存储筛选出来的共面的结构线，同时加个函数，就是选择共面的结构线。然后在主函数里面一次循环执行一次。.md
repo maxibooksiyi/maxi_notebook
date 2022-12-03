@@ -23,3 +23,6 @@
 ![输入图片说明](https://foruda.gitee.com/images/1670079401519028802/6df3075d_8668676.png "屏幕截图")
 单个的线特征的类的定义在这里
 ![输入图片说明](https://foruda.gitee.com/images/1670079426607131042/d76920ec_8668676.png "屏幕截图")
+
+对于原始vins也是这么弄的，单一的特征点有一个类，然后FeatureManager里面管理滑窗内所有特征点。
+![输入图片说明](https://foruda.gitee.com/images/1670080512134720964/4954e8dc_8668676.png "屏幕截图")
