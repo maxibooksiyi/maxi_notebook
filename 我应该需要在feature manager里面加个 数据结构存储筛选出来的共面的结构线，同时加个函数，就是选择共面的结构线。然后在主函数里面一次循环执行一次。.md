@@ -36,6 +36,7 @@ featuremanager里面曼哈顿世界系的端点坐标是这么得到的，这个
 
 应该有专门存储逆深度表示法的变量表示吧，
 
+![输入图片说明](https://foruda.gitee.com/images/1670091914966918104/8c8d7ea0_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1670089244061340407/820e666a_8668676.png "屏幕截图")
 
