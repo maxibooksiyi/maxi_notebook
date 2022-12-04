@@ -91,3 +91,6 @@ evaluate函数最后是放在这个ceres的类里了嘛
 
 这里很好总结了这三者的关系，也是我想说的
 ![输入图片说明](https://foruda.gitee.com/images/1670135297884420063/e9c97601_8668676.png "屏幕截图")
+
+https://www.zybuluo.com/Xiaobuyi/note/890320
+![输入图片说明](https://foruda.gitee.com/images/1670149930589227254/9c3e4c86_8668676.png "屏幕截图")
