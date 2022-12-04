@@ -44,4 +44,5 @@ https://gitee.com/maxibooksiyi/maxi-ceres-learning/blob/master/ceresCurveFitting
 ![输入图片说明](https://foruda.gitee.com/images/1670175852768157188/750d5538_8668676.png "屏幕截图")
 
 原始的ceres对应的最小二乘问题也就是这样的。
+http://www.ceres-solver.org/nnls_modeling.html
 ![输入图片说明](https://foruda.gitee.com/images/1670175924846926796/bd0381d0_8668676.png "屏幕截图")
