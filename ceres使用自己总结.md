@@ -49,3 +49,5 @@ http://www.ceres-solver.org/nnls_modeling.html
 
 vins里面也是循环添加残差项，这么把滑窗里的也就是feature_manager里的都遍历一遍，应该是这样的。你弄共面的残差的时候也可以这么弄。
 ![输入图片说明](https://foruda.gitee.com/images/1670176352190993307/a3ae9d83_8668676.png "屏幕截图")
+
+用ceres的核心也就是添加这些残差块。
