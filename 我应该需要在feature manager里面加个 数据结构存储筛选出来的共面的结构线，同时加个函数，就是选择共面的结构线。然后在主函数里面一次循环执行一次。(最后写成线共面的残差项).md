@@ -85,7 +85,9 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio
 evaluate函数是用ceres的固定的写法，应该是的
 https://blog.csdn.net/weixin_38216573/article/details/121816838
 ![输入图片说明](https://foruda.gitee.com/images/1670133709679375704/3f577cb4_8668676.png "屏幕截图")
-
+evaluate函数最后是放在这个ceres的类里了嘛
+![输入图片说明](https://foruda.gitee.com/images/1670137768880219527/48dbd38d_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1670137806013340478/d090e20e_8668676.png "屏幕截图")
 
 这里很好总结了这三者的关系，也是我想说的
 ![输入图片说明](https://foruda.gitee.com/images/1670135297884420063/e9c97601_8668676.png "屏幕截图")
