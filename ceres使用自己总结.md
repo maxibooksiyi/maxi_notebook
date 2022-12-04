@@ -57,3 +57,6 @@ vins里面也是循环添加残差项，这么把滑窗里的也就是feature_ma
 
 evaluate函数的输入参数永远都是这三个
 ![输入图片说明](https://foruda.gitee.com/images/1670178743075616487/180a8704_8668676.png "屏幕截图")
+
+evaluate输入的具体参数值似乎是这个时候传进去的
+![输入图片说明](https://foruda.gitee.com/images/1670179950937811544/175517e0_8668676.png "屏幕截图")
