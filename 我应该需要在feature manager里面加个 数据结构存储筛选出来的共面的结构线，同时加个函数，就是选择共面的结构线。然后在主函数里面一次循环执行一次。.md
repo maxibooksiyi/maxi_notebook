@@ -80,3 +80,8 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio
 
 再来看崔华坤的PPT也是很有感觉了！！！！所以真正自己动手去改比单纯在那看课程要好些，要理解得深一些。
 ![输入图片说明](https://foruda.gitee.com/images/1670132869175009074/954e8c52_8668676.png "屏幕截图")
+
+
+evaluate函数是用ceres的固定的写法，应该是的
+https://blog.csdn.net/weixin_38216573/article/details/121816838
+![输入图片说明](https://foruda.gitee.com/images/1670133709679375704/3f577cb4_8668676.png "屏幕截图")
