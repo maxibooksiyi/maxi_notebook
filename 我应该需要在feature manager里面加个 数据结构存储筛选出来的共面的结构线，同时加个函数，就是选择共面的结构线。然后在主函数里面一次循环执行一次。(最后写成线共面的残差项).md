@@ -94,3 +94,5 @@ evaluate函数最后是放在这个ceres的类里了嘛
 
 https://www.zybuluo.com/Xiaobuyi/note/890320
 ![输入图片说明](https://foruda.gitee.com/images/1670149930589227254/9c3e4c86_8668676.png "屏幕截图")
+
+http://www.ceres-solver.org/nnls_modeling.html
