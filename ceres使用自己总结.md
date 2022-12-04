@@ -9,3 +9,5 @@ https://gitee.com/maxibooksiyi/slambook2/tree/master/ch6
 自己基于这篇博文加了个解析求导的例子
 https://blog.csdn.net/weixin_45860565/article/details/126532570
 ![输入图片说明](https://foruda.gitee.com/images/1670171209709178562/5bd96a44_8668676.png "屏幕截图")
+
+这么可以看出写解析求导的一些关键因素是哪些，关键代码有哪些。
