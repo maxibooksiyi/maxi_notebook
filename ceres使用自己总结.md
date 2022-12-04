@@ -73,7 +73,8 @@ evaluate输入的具体参数值似乎是这个时候传进去的
 
 ![输入图片说明](https://foruda.gitee.com/images/1670183070563359578/5a5ef595_8668676.png "屏幕截图")
 
-应该是这么对应的，这里正好三个对三个
+应该是这么对应的，现在清楚了用problem.AddResidualBlock添加残差块的时候，传入参数具体传那些传多少怎么写，顺序怎么写，清楚了对吧。vector转为double类型是不是就指转了这里用的？
+这里正好三个对三个
 ![输入图片说明](https://foruda.gitee.com/images/1670183720621852695/da1ec1c4_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1670183746741380939/5dfdb8ad_8668676.png "屏幕截图")
 
