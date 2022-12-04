@@ -15,3 +15,7 @@ https://blog.csdn.net/weixin_45860565/article/details/126532570
 
 注意costfunction和lossfunction的区别
 ![输入图片说明](https://foruda.gitee.com/images/1670171818123808598/a77eda8a_8668676.png "屏幕截图")
+
+这个感觉讲得比较清楚
+https://blog.csdn.net/qq_32761549/article/details/123850009
+![输入图片说明](https://foruda.gitee.com/images/1670172683352107480/9098352b_8668676.png "屏幕截图")
