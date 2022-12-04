@@ -73,3 +73,7 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio
 ![输入图片说明](https://foruda.gitee.com/images/1670098239490859449/819750be_8668676.png "屏幕截图")
 
 这种论文公式和代码都能对得起来的感觉就很爽啊。
+
+
+现在再看vins-mono这里的代码是不是就有感觉了！！！！！！！这里就是计算重投影误差的，之前听课也理解了重投影误差的过程。
+![输入图片说明](https://foruda.gitee.com/images/1670130976386485566/0e5b935d_8668676.png "屏幕截图")
