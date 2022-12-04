@@ -19,3 +19,8 @@ https://blog.csdn.net/weixin_45860565/article/details/126532570
 这个感觉讲得比较清楚
 https://blog.csdn.net/qq_32761549/article/details/123850009
 ![输入图片说明](https://foruda.gitee.com/images/1670172683352107480/9098352b_8668676.png "屏幕截图")
+
+那几个数字现在也看得懂对得上了。
+![输入图片说明](https://foruda.gitee.com/images/1670173112598811995/1266b875_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1670173129955286522/876282fd_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1670173147666762723/bdd3d92e_8668676.png "屏幕截图")
