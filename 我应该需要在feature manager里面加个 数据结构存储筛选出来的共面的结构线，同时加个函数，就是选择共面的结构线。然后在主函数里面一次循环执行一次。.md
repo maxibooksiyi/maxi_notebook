@@ -77,3 +77,6 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio
 
 现在再看vins-mono这里的代码是不是就有感觉了！！！！！！！这里就是计算重投影误差的，之前听课也理解了重投影误差的过程。
 ![输入图片说明](https://foruda.gitee.com/images/1670130976386485566/0e5b935d_8668676.png "屏幕截图")
+
+再来看崔华坤的PPT也是很有感觉了！！！！所以真正自己动手去改比单纯在那看课程要好些，要理解得深一些。
+![输入图片说明](https://foruda.gitee.com/images/1670132869175009074/954e8c52_8668676.png "屏幕截图")
