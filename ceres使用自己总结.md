@@ -11,3 +11,7 @@ https://blog.csdn.net/weixin_45860565/article/details/126532570
 ![输入图片说明](https://foruda.gitee.com/images/1670171209709178562/5bd96a44_8668676.png "屏幕截图")
 
 这么可以看出写解析求导的一些关键因素是哪些，关键代码有哪些。
+
+
+注意costfunction和lossfunction的区别
+![输入图片说明](https://foruda.gitee.com/images/1670171818123808598/a77eda8a_8668676.png "屏幕截图")
