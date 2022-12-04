@@ -39,3 +39,9 @@ https://gitee.com/maxibooksiyi/slambook2/blob/master/ch9/bundle_adjustment_ceres
 ![输入图片说明](https://foruda.gitee.com/images/1670175619969997681/69763588_8668676.png "屏幕截图")
 https://gitee.com/maxibooksiyi/maxi-ceres-learning/blob/master/ceresCurveFitting.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1670175688046233582/54f193a3_8668676.png "屏幕截图")
+
+所以这里面平方项很多的，现在也可以更好理解多个平方项相加了吧。
+![输入图片说明](https://foruda.gitee.com/images/1670175852768157188/750d5538_8668676.png "屏幕截图")
+
+原始的ceres对应的最小二乘问题也就是这样的。
+![输入图片说明](https://foruda.gitee.com/images/1670175924846926796/bd0381d0_8668676.png "屏幕截图")
