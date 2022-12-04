@@ -69,3 +69,14 @@ evaluate输入的具体参数值似乎是这个时候传进去的
 现在感觉啊一些东西只有自己真正去改，去写，去讲，才能真正弄清楚，现在才发现原来ceres这么多地方没有弄清楚。
 
 用problem.AddResidualBlock添加残差块的时候，才会把具体的每个优化变量的值传进去。
+
+
+![输入图片说明](https://foruda.gitee.com/images/1670183070563359578/5a5ef595_8668676.png "屏幕截图")
+
+应该是这么对应的，这里正好三个对三个
+![输入图片说明](https://foruda.gitee.com/images/1670183720621852695/da1ec1c4_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1670183746741380939/5dfdb8ad_8668676.png "屏幕截图")
+
+这里正好五个对五个
+![输入图片说明](https://foruda.gitee.com/images/1670183813149060523/ec7068e0_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1670183833634333687/4b1a0782_8668676.png "屏幕截图")
