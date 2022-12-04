@@ -24,3 +24,8 @@ https://blog.csdn.net/qq_32761549/article/details/123850009
 ![输入图片说明](https://foruda.gitee.com/images/1670173112598811995/1266b875_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1670173129955286522/876282fd_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1670173147666762723/bdd3d92e_8668676.png "屏幕截图")
+
+关于为什么还会专门有一个pose_local_parameterization.h,现在或许相对好理解了一些
+https://blog.csdn.net/qq_32761549/article/details/123850009
+![输入图片说明](https://foruda.gitee.com/images/1670173230532491224/e925c4e0_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1670173210632785986/3a7724ad_8668676.png "屏幕截图")
