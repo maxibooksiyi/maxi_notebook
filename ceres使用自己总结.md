@@ -98,3 +98,10 @@ evaluate输入的具体参数值似乎是这个时候传进去的
 https://blog.csdn.net/weixin_38216573/article/details/121816838
 ![输入图片说明](https://foruda.gitee.com/images/1670216702683292786/7233ea51_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1670216684168481875/f190effd_8668676.png "屏幕截图")
+
+
+通过构造函数输入的应该是需要已知的参数，不是待优化变量，
+![输入图片说明](https://foruda.gitee.com/images/1670217944258140021/42378519_8668676.png "屏幕截图")
+这也是下面这两处输入参数的区别
+![输入图片说明](https://foruda.gitee.com/images/1670218046806670951/737091b3_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1670218011689156874/dd929ac3_8668676.png "屏幕截图")
