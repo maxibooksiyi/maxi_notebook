@@ -91,3 +91,5 @@ evaluate输入的具体参数值似乎是这个时候传进去的
 确实problem.AddResidualBlock时传的参数就是vector2doule函数里面转为double类型后的
 ![输入图片说明](https://foruda.gitee.com/images/1670184648508867920/4bb252f3_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1670184691817988045/4c4ba60f_8668676.png "屏幕截图")
+
+但是我要用到的特征管理器里面的
