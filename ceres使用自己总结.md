@@ -105,3 +105,8 @@ https://blog.csdn.net/weixin_38216573/article/details/121816838
 这也是下面这两处输入参数的区别
 ![输入图片说明](https://foruda.gitee.com/images/1670218046806670951/737091b3_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1670218011689156874/dd929ac3_8668676.png "屏幕截图")
+
+
+
+其实我可以不用再新建cpp或者头文件，就直接在这里面继续新建类就可以了。
+![输入图片说明](https://foruda.gitee.com/images/1670220324496879097/46b8bcf3_8668676.png "屏幕截图")
