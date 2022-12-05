@@ -96,3 +96,7 @@ https://www.zybuluo.com/Xiaobuyi/note/890320
 ![输入图片说明](https://foruda.gitee.com/images/1670149930589227254/9c3e4c86_8668676.png "屏幕截图")
 
 http://www.ceres-solver.org/nnls_modeling.html
+
+
+
+通过RANSAC选取共面的结构线，我觉得可以这么做,确实真正叫你自己写个提取算法，也不知道怎么弄才好，不如RANSAC了。
