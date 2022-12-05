@@ -110,3 +110,8 @@ https://blog.csdn.net/weixin_38216573/article/details/121816838
 
 其实我可以不用再新建cpp或者头文件，就直接在这里面继续新建类就可以了。
 ![输入图片说明](https://foruda.gitee.com/images/1670220324496879097/46b8bcf3_8668676.png "屏幕截图")
+
+确实这里定义的变量都是构造函数里的，包括那个obs_i就是opt_i !!!
+![输入图片说明](https://foruda.gitee.com/images/1670225301055421926/41fc6985_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1670225351835676179/849508e5_8668676.png "屏幕截图")
