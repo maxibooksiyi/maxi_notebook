@@ -130,3 +130,6 @@ http://www.ceres-solver.org/nnls_modeling.html
 https://blog.csdn.net/mlm5678/article/details/82721331
 ![输入图片说明](https://foruda.gitee.com/images/1670333162227754154/3cd66a60_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1670333261384315488/02aaef47_8668676.png "屏幕截图")
+
+我这么写编译没有问题。
+![输入图片说明](https://foruda.gitee.com/images/1670333846431024194/4ad9212b_8668676.png "屏幕截图")
