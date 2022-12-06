@@ -145,3 +145,8 @@ https://blog.csdn.net/mlm5678/article/details/82721331
 
 我决定在这里加上我的函数试试
 ![输入图片说明](https://foruda.gitee.com/images/1670344848887205084/2fccaa56_8668676.png "屏幕截图")
+也就是放在三角化之后和优化之前的位置
+![输入图片说明](https://foruda.gitee.com/images/1670345126090122987/613004c8_8668676.png "屏幕截图")
+
+我的打印有效果了，可以看到具体的值了
+![输入图片说明](https://foruda.gitee.com/images/1670345117457015009/cfa5144a_8668676.png "屏幕截图")
