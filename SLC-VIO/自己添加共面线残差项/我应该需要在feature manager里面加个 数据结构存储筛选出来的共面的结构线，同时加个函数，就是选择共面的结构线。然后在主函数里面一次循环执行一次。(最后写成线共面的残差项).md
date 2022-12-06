@@ -139,3 +139,5 @@ https://blog.csdn.net/mlm5678/article/details/82721331
 
 打印输出可以模仿这里的写法
 ![输入图片说明](https://foruda.gitee.com/images/1670340654800875252/d236caf6_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1670341856300977082/59733f50_8668676.png "屏幕截图")
