@@ -159,3 +159,6 @@ https://blog.csdn.net/mlm5678/article/details/82721331
 
 实际也确实是这样，初始位姿估计完了之后就开始滑窗优化。
 ![](https://foruda.gitee.com/images/1670350173475116018/af9d1aeb_8668676.png "屏幕截图")
+
+注意一点，ptl1和ptl_1是不同的，特征管理器里面放的ptl1
+![输入图片说明](https://foruda.gitee.com/images/1670350867049279425/1bc4a580_8668676.png "屏幕截图")
