@@ -106,3 +106,6 @@ http://www.ceres-solver.org/nnls_modeling.html
 
 
 可以暂时不定一个大的目标，比如明天一天就把RANSAC写出来，其他的都不弄，基本RANSAC选出共面线，残差什么的自然就有了对吧。所以这个RANSAC是一个核心。
+
+
+估计还是得老方法，那就是先把原本RANSAC的代码啃透，才可能自己去写。
