@@ -129,3 +129,4 @@ http://www.ceres-solver.org/nnls_modeling.html
 ![输入图片说明](https://foruda.gitee.com/images/1670331092927453423/d3222bd7_8668676.png "屏幕截图")
 https://blog.csdn.net/mlm5678/article/details/82721331
 ![输入图片说明](https://foruda.gitee.com/images/1670333162227754154/3cd66a60_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1670333261384315488/02aaef47_8668676.png "屏幕截图")
