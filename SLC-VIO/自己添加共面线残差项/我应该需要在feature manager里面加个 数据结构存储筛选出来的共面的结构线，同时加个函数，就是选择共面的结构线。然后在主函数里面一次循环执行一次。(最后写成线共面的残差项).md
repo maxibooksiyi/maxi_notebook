@@ -153,3 +153,6 @@ https://blog.csdn.net/mlm5678/article/details/82721331
 
 基本可以确认，单位应该就是米
 ![输入图片说明](https://foruda.gitee.com/images/1670345666289274902/ce422f75_8668676.png "屏幕截图")
+
+也确实是三角化后才能得到线的端点在世界系下的坐标。线的三角化可以是依靠点的三角化来的。
+![输入图片说明](https://foruda.gitee.com/images/1670349846930738904/65cde28a_8668676.png "屏幕截图")
