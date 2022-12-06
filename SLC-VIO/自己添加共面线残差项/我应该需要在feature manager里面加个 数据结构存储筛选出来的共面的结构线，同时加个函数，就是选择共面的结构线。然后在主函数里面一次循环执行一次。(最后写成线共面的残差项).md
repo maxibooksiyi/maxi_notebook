@@ -123,3 +123,7 @@ http://www.ceres-solver.org/nnls_modeling.html
  14:21:24
 而且我们是拿那些已经就是观察次数超过8次的线才拿出来做共面的约束
 
+
+可以用pair数据类型或者map数据类型。
+![输入图片说明](https://foruda.gitee.com/images/1670331074056206712/c3b0369e_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1670331092927453423/d3222bd7_8668676.png "屏幕截图")
