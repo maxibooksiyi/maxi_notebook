@@ -127,3 +127,5 @@ http://www.ceres-solver.org/nnls_modeling.html
 可以用pair数据类型或者map数据类型。
 ![输入图片说明](https://foruda.gitee.com/images/1670331074056206712/c3b0369e_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1670331092927453423/d3222bd7_8668676.png "屏幕截图")
+https://blog.csdn.net/mlm5678/article/details/82721331
+![输入图片说明](https://foruda.gitee.com/images/1670333162227754154/3cd66a60_8668676.png "屏幕截图")
