@@ -133,3 +133,6 @@ https://blog.csdn.net/mlm5678/article/details/82721331
 
 我这么写编译没有问题。
 ![输入图片说明](https://foruda.gitee.com/images/1670333846431024194/4ad9212b_8668676.png "屏幕截图")
+
+要想把终端刷屏打印去了，就可以把这些cout注释掉，或者自己想终端打印，就写cout
+![输入图片说明](https://foruda.gitee.com/images/1670340570652160565/1bb34b10_8668676.png "屏幕截图")
