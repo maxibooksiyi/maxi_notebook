@@ -136,3 +136,6 @@ https://blog.csdn.net/mlm5678/article/details/82721331
 
 要想把终端刷屏打印去了，就可以把这些cout注释掉，或者自己想终端打印，就写cout
 ![输入图片说明](https://foruda.gitee.com/images/1670340570652160565/1bb34b10_8668676.png "屏幕截图")
+
+打印输出可以模仿这里的写法
+![输入图片说明](https://foruda.gitee.com/images/1670340654800875252/d236caf6_8668676.png "屏幕截图")
