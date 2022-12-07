@@ -162,3 +162,7 @@ https://blog.csdn.net/mlm5678/article/details/82721331
 
 注意一点，ptl1和ptl_1是不同的，特征管理器里面放的ptl1
 ![输入图片说明](https://foruda.gitee.com/images/1670350867049279425/1bc4a580_8668676.png "屏幕截图")
+
+
+可以看到原本的代码里面pair的这种用法也不少。
+![输入图片说明](https://foruda.gitee.com/images/1670407932337143776/437ddc83_8668676.png "屏幕截图")
