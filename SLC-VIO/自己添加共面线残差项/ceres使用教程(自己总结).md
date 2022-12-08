@@ -51,11 +51,11 @@ bool lineCoplaneFactor::Evaluate(double const *const *parameters, double *residu
 用的时候这么用，先创建一个lineCoplaneFactor类的实例化对象，然后添加残差块
 在主函数cpp里面
 ```
-            lineProjectionFactor *f = new lineProjectionFactor(obs);     // 特征重投影误差
+            lineProjectionFactor *f = new lineProjectionFactor(obs);     // 参数是对应构造函数需要输入的已知变量
             problem.AddResidualBlock(f, loss_function,
                                      para_Pose[imu_j],
                                      para_Ex_Pose[0],
-                                     para_LineFeature[feature_index]);
+                                     para_LineFeature[feature_index]);   //参数对应待优化变量
 ```
 
 ```
