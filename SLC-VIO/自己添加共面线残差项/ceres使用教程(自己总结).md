@@ -30,5 +30,13 @@ class lineCoplaneFactor : public ceres::SizedCostFunction<2, 7, 7, 4>
                                      para_Pose[imu_j],
                                      para_Ex_Pose[0],
                                      para_LineFeature[feature_index]);
+```
 
+```
+    ceres::Solver::Options options;
+    options.linear_solver_type = ceres::DENSE_SCHUR;
+    //options.trust_region_strategy_type = ceres::DOGLEG;
+    options.max_num_iterations = NUM_ITERATIONS;
+    ceres::Solver::Summary summary;
+    ceres::Solve (options, &problem, & summary);
 ```
