@@ -4,6 +4,7 @@ ceres有三种求导，自动求导，数值求导，解析求导
 这里针对自己写雅可比时的解析求导的情况。
 
 关键是先自己继承ceres::SizedCostFunction类
+在一个头文件里面
 
 ```
 class lineCoplaneFactor : public ceres::SizedCostFunction<2, 7, 7, 4>
@@ -22,8 +23,33 @@ class lineCoplaneFactor : public ceres::SizedCostFunction<2, 7, 7, 4>
 };
 ```
 
+重写evaluate函数，残差和雅可比的计算都写在evaluate函数里面
+```
+Eigen::Matrix2d lineCoplaneFactor::sqrt_info;//maxi add ,为什么他们都要先定义好这两个变量呢，可能着两个量不是原有的已知变量。类里面定义的那些变量就这两个不是构造函数输入的，vins的原始代码也是这么弄的。
+double lineCoplaneFactor::sum_t;
+
+lineCoplaneFactor::lineCoplaneFactor(const Eigen::Vector4d &_obs_i) : obs_i(_obs_i)
+{
+};
+
+//maxi add,如果不写下面的Evaluate函数只写上面几句，也是会报错的
+bool lineCoplaneFactor::Evaluate(double const *const *parameters, double *residuals, double **jacobians) const
+{
+//maxi add,那我就需要确定，计算结构线共面残差的时候涉及到哪些变量，包含已知变量和待优化变量。
+//maxi add，最基本的，获得结构线曼哈顿世界系下的交点坐标。这个交点也是优化变量对吧。
+//maxi add,残差相对于优化变量的雅可比你还需要写出来。
+//maxi add,我感觉输入两个变量就好了，确定好的平面，以及对应的结构线的交点坐标。
+//maxi add，我是否还要确定协方差
+
+    return true;
+}
+
+```
+
+
 
 用的时候这么用，先创建一个lineCoplaneFactor类的实例化对象，然后添加残差块
+在主函数cpp里面
 ```
             lineProjectionFactor *f = new lineProjectionFactor(obs);     // 特征重投影误差
             problem.AddResidualBlock(f, loss_function,
