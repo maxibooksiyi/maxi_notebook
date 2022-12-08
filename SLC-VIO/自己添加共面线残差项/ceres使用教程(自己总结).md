@@ -66,3 +66,7 @@ bool lineCoplaneFactor::Evaluate(double const *const *parameters, double *residu
     ceres::Solver::Summary summary;
     ceres::Solve (options, &problem, & summary);
 ```
+
+
+vector2double
+![输入图片说明](https://foruda.gitee.com/images/1670514006338479407/3f6498d1_8668676.png "屏幕截图")
