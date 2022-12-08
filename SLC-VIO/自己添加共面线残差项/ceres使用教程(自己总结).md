@@ -21,3 +21,14 @@ class lineCoplaneFactor : public ceres::SizedCostFunction<2, 7, 7, 4>
     static double sum_t;
 };
 ```
+
+
+用的时候这么用，先创建一个lineCoplaneFactor类的实例化对象，然后添加残差块
+```
+            lineProjectionFactor *f = new lineProjectionFactor(obs);     // 特征重投影误差
+            problem.AddResidualBlock(f, loss_function,
+                                     para_Pose[imu_j],
+                                     para_Ex_Pose[0],
+                                     para_LineFeature[feature_index]);
+
+```
