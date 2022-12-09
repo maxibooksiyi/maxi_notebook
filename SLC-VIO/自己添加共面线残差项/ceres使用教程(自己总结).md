@@ -71,3 +71,7 @@ bool lineCoplaneFactor::Evaluate(double const *const *parameters, double *residu
 vector2double
 ceres用的double类型，所以需要把一些vector转为double类型再去参与ceres的运算。
 ![输入图片说明](https://foruda.gitee.com/images/1670514006338479407/3f6498d1_8668676.png "屏幕截图")
+
+
+sqrt_info是协方差
+![输入图片说明](https://foruda.gitee.com/images/1670585332864449856/a2522dcc_8668676.png "屏幕截图")
