@@ -191,3 +191,100 @@ https://blog.csdn.net/yu12345678900/article/details/45841547?utm_medium=distribu
 刚刚发现，这两个的函数是一起执行的，莫非还可以叠加着进行多次ceres优化？这个操作就有点迷了。
 它似乎是先单独优化结构线参数，再把结构线和其他参数联合优化，这么两步来走的。这操作有点意思啊。我之前跑的时候都是这么跑的。
 ![输入图片说明](https://foruda.gitee.com/images/1670559563766137217/12d7b75b_8668676.png "屏幕截图")
+
+
+这个函数就是一个标准的完整的优化函数了。
+```
+void Estimator::onlyStructuralLineOpt()
+{
+ //固定pose， 只优化line的参数，用来调试line的一些参数，看ba优化出来的最好line地图是啥样
+    ceres::Problem problem;
+    ceres::LossFunction *loss_function;
+    loss_function = new ceres::CauchyLoss(1.0);
+    for (int i = 0; i < WINDOW_SIZE + 1; i++)    // 将窗口内的 p,q 加入优化变量
+    {
+        ceres::LocalParameterization *local_parameterization = new PoseLocalParameterization();
+        problem.AddParameterBlock(para_Pose[i], SIZE_POSE, local_parameterization);  // p,q
+	
+	// 固定 pose
+         problem.SetParameterBlockConstant(para_Pose[i]);
+   }
+
+ 
+ //添加世界系下的Rws
+   ceres::LocalParameterization *local_parameterization = new PoseLocalParameterization();
+    problem.AddParameterBlock(para_Rws[0], SIZE_POSE, local_parameterization);  
+
+//         if(solver_flag  != INITIAL && If_Rws_constant)
+       problem.SetParameterBlockConstant(para_Rws[0]);
+  
+    vector2double();
+    // 将那些保存在 vector向量里的参数 移到 double指针数组里去
+
+    // 所有特征
+    int f_m_cnt = 0;
+    int feature_index = -1;
+    for (auto &it_per_id : f_manager.linefeature)
+    {
+        it_per_id.used_num = it_per_id.linefeature_per_frame.size();                // 已经被多少帧观测到， 这个已经在三角化那个函数里说了
+        if (!(it_per_id.used_num >= LINE_MIN_OBS && it_per_id.is_triangulation /*&& it_per_id.triangulate_frame_count < WINDOW_SIZE-1*/))  // 如果这个特征才被观测到，那就跳过。实际上这里为啥不直接用如果特征没有三角化这个条件。
+            continue;
+
+        ++feature_index;            // 这个变量会记录feature在 para_Feature 里的位置， 将深度存入para_Feature时索引的记录也是用的这种方式
+        /*
+        std::cout << para_LineFeature[feature_index][0] <<" "
+                << para_LineFeature[feature_index][1] <<" "
+                << para_LineFeature[feature_index][2] <<" "
+                << para_LineFeature[feature_index][3] <<"\n";
+        */
+   
+	
+	it_per_id.solve_flag = 1;
+        int imu_i = it_per_id.triangulate_frame_count;
+	int imu_j;
+        for (auto &it_per_frame : it_per_id.linefeature_per_frame)
+        {
+            imu_j = it_per_frame.In_frame_count;
+	     Vector4d obs = it_per_frame.lineobs;    
+           
+           
+	    // 在第j帧图像上的观测
+            ProjectionStructuralLine *f = new ProjectionStructuralLine(obs, it_per_id.Rsl, ric[0], tic[0]); 
+	   //重投影参差的构造函数，给一些固定的参数赋值
+            problem.AddResidualBlock(f, loss_function,
+                                     para_Pose[imu_j],
+                                     para_Rws[0],
+				     para_structural_line[feature_index]);
+	 
+            f_m_cnt++;
+        }
+    }
+
+    if(feature_index < 3)
+    {
+        return;
+    }
+    
+//     cout<<"before optimization Rcs "<<endl;
+//     for(int i=0; i<=WINDOW_SIZE; i++)
+//     {
+//       for(int j=0; j<7;j++)
+//       {
+// 	cout<<" "<<para_Rcs[i][j];
+//       }
+// 	cout<<endl;
+//     }
+    
+    ceres::Solver::Options options;
+    options.linear_solver_type = ceres::DENSE_SCHUR;
+    //options.trust_region_strategy_type = ceres::DOGLEG;
+    options.max_num_iterations = NUM_ITERATIONS;
+    ceres::Solver::Summary summary;
+    ceres::Solve (options, &problem, & summary);
+    
+    double2vector();
+//     std::cout << summary.FullReport()<<std::endl;
+
+    f_manager.removeLineOutlier(Ps,tic,ric,Rws);
+}
+```
