@@ -288,3 +288,6 @@ void Estimator::onlyStructuralLineOpt()
     f_manager.removeLineOutlier(Ps,tic,ric,Rws);
 }
 ```
+
+
+话说我残差项的协方差没有加啊，那个占比！！！！！！！！！！！！！！
