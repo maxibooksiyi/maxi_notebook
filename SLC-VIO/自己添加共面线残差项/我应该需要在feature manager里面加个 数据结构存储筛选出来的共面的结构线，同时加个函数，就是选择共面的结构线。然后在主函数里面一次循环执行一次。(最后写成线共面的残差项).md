@@ -188,5 +188,5 @@ https://blog.csdn.net/yu12345678900/article/details/45841547?utm_medium=distribu
 
 
 
-刚刚发现，这两个的函数是一起执行的
+刚刚发现，这两个的函数是一起执行的，莫非还可以叠加着进行多次ceres优化？这个操作就有点迷了。
 ![输入图片说明](https://foruda.gitee.com/images/1670559563766137217/12d7b75b_8668676.png "屏幕截图")
