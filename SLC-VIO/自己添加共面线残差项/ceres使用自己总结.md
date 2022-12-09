@@ -142,6 +142,15 @@ feature_manager里面是有一个类存储滑窗内所有的东西的，我觉�
 ![输入图片说明](https://foruda.gitee.com/images/1670578719150441817/f1bc4e22_8668676.png "屏幕截图")
 
 
+协方差是不是在这确定的！！！
+![输入图片说明](https://foruda.gitee.com/images/1670585146915690164/aeceb8a0_8668676.png "屏幕截图")
+确实那个sqrt_info就是协方差！！！
+![](https://foruda.gitee.com/images/1670585263401432762/9558bc97_8668676.png "屏幕截图")
+
+
+
+
+
 
 ![输入图片说明](https://foruda.gitee.com/images/1670582195968300438/50e4a8af_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1670583973119006462/bfab6129_8668676.png "屏幕截图")
@@ -150,12 +159,6 @@ feature_manager里面是有一个类存储滑窗内所有的东西的，我觉�
 ![输入图片说明](https://foruda.gitee.com/images/1670597966338933793/cda4daa8_8668676.png "屏幕截图")
 https://stackoverflow.com/questions/56434365/solving-a-nonlinear-system-using-ceres-solver-compilation-problem
 ![输入图片说明](https://foruda.gitee.com/images/1670597946978157414/0347e076_8668676.png "屏幕截图")
-
-协方差是不是在这确定的！！！
-![输入图片说明](https://foruda.gitee.com/images/1670585146915690164/aeceb8a0_8668676.png "屏幕截图")
-确实那个sqrt_info就是协方差！！！
-![](https://foruda.gitee.com/images/1670585263401432762/9558bc97_8668676.png "屏幕截图")
-
 
 ![输入图片说明](https://foruda.gitee.com/images/1670598832338256844/b8cb2636_8668676.png "屏幕截图")
 改为这么写之后这回编译通过了！！！！！！！完全是受这里的启发！！！！https://stackoverflow.com/questions/56434365/solving-a-nonlinear-system-using-ceres-solver-compilation-problem
