@@ -291,3 +291,9 @@ void Estimator::onlyStructuralLineOpt()
 
 
 话说我残差项的协方差没有加啊，那个占比！！！！！！！！！！！！！！
+
+https://blog.csdn.net/qq_38663663/article/details/98882223
+![输入图片说明](https://foruda.gitee.com/images/1670568614572907481/15fe4d04_8668676.png "屏幕截图")
+
+return是不能返回两个的，现在明白为什么很多返回值是写在函数传入参数里面了吧。
+![输入图片说明](https://foruda.gitee.com/images/1670568638299973893/52aa715d_8668676.png "屏幕截图")
