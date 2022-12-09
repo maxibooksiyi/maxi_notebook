@@ -148,3 +148,5 @@ feature_manager里面是有一个类存储滑窗内所有的东西的，我觉�
 
 协方差是不是在这确定的！！！
 ![输入图片说明](https://foruda.gitee.com/images/1670585146915690164/aeceb8a0_8668676.png "屏幕截图")
+确实那个sqrt_info就是协方差！！！
+![](https://foruda.gitee.com/images/1670585263401432762/9558bc97_8668676.png "屏幕截图")
