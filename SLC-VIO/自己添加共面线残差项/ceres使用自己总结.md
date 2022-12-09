@@ -155,3 +155,6 @@ https://stackoverflow.com/questions/56434365/solving-a-nonlinear-system-using-ce
 ![输入图片说明](https://foruda.gitee.com/images/1670585146915690164/aeceb8a0_8668676.png "屏幕截图")
 确实那个sqrt_info就是协方差！！！
 ![](https://foruda.gitee.com/images/1670585263401432762/9558bc97_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1670598832338256844/b8cb2636_8668676.png "屏幕截图")
