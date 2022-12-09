@@ -160,3 +160,6 @@ https://stackoverflow.com/questions/56434365/solving-a-nonlinear-system-using-ce
 ![输入图片说明](https://foruda.gitee.com/images/1670598832338256844/b8cb2636_8668676.png "屏幕截图")
 改为这么写之后这回编译通过了！！！！！！！完全是受这里的启发！！！！https://stackoverflow.com/questions/56434365/solving-a-nonlinear-system-using-ceres-solver-compilation-problem
 ![](https://foruda.gitee.com/images/1670598949918346480/c8eabc3b_8668676.png "屏幕截图")
+
+然后我运行了下，很快挂掉了。是不是我的协方差还没有加
+![输入图片说明](https://foruda.gitee.com/images/1670599515650070419/2c922423_8668676.png "屏幕截图")
