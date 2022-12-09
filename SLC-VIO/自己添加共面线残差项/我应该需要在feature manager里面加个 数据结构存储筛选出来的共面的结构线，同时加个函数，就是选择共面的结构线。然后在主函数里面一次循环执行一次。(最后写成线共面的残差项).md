@@ -185,3 +185,8 @@ https://blog.csdn.net/yu12345678900/article/details/45841547?utm_medium=distribu
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1670487741989872377/01cf33db_8668676.png "屏幕截图")
+
+
+
+刚刚发现，这两个的函数是一起执行的
+![输入图片说明](https://foruda.gitee.com/images/1670559563766137217/12d7b75b_8668676.png "屏幕截图")
