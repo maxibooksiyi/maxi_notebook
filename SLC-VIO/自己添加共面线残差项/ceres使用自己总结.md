@@ -146,6 +146,11 @@ feature_manager里面是有一个类存储滑窗内所有的东西的，我觉�
 ![输入图片说明](https://foruda.gitee.com/images/1670582195968300438/50e4a8af_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1670583973119006462/bfab6129_8668676.png "屏幕截图")
 
+
+![输入图片说明](https://foruda.gitee.com/images/1670597966338933793/cda4daa8_8668676.png "屏幕截图")
+https://stackoverflow.com/questions/56434365/solving-a-nonlinear-system-using-ceres-solver-compilation-problem
+![输入图片说明](https://foruda.gitee.com/images/1670597946978157414/0347e076_8668676.png "屏幕截图")
+
 协方差是不是在这确定的！！！
 ![输入图片说明](https://foruda.gitee.com/images/1670585146915690164/aeceb8a0_8668676.png "屏幕截图")
 确实那个sqrt_info就是协方差！！！
