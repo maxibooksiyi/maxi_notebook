@@ -301,3 +301,39 @@ return是不能返回两个的，现在明白为什么很多返回值是写在�
 
 vector做函数参数传地址的时候可以这么写。
 ![输入图片说明](https://foruda.gitee.com/images/1670570444135371285/fe9f0fd7_8668676.png "屏幕截图")
+
+
+
+20221209
+
+然后我运行了下，很快挂掉了。是不是我的协方差还没有加，加上协方差之后也还是很快挂掉了
+![输入图片说明](https://foruda.gitee.com/images/1670599515650070419/2c922423_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1670600123328772291/c17df40b_8668676.png "屏幕截图")
+
+
+
+用gdb调试跑了下
+![输入图片说明](https://foruda.gitee.com/images/1670637344980893536/5fe19803_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1670637526108309444/ad5199fd_8668676.png "屏幕截图")
+
+
+w问题好像出在这个输入变量coplaneLine_pos
+
+应该还没有运行到这句，因为终端还没有打印。
+![输入图片说明](https://foruda.gitee.com/images/1670638051725358874/d213894d_8668676.png "屏幕截图")
+
+从终端打印可以看出是这个区间的出了问题。
+![输入图片说明](https://foruda.gitee.com/images/1670643974507876878/b70eb460_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1670644200546314589/3f97502d_8668676.png "屏幕截图")
+
+这回确定问题出在哪句了，确实是这句。
+![](https://foruda.gitee.com/images/1670644372613294397/d275e1d4_8668676.png "屏幕截图")
+应该得这么push_back才行
+![输入图片说明](https://foruda.gitee.com/images/1670644986698351223/a193b549_8668676.png "屏幕截图")
+
+
+
+![输入图片说明](https://foruda.gitee.com/images/1670645432697797800/f22082c8_8668676.png "屏幕截图")
