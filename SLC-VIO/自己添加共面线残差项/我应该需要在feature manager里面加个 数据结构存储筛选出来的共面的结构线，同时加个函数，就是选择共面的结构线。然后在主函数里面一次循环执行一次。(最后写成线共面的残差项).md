@@ -365,4 +365,6 @@ https://blog.csdn.net/weixin_46308081/article/details/118607011
 
 加了下终端打印，发现之前还是运行到了点五点六点七的，是OK的
 ![输入图片说明](https://foruda.gitee.com/images/1670676735197126588/7ef50401_8668676.png "屏幕截图")
+这里的点五不同点在于没有顺序出现点一 二三四，直接出现点五，是不是因为这个挂掉的，程序执行顺序出问题了？可能那个时候CoplaneLine_count_vector还没有值，导致挂了
 ![输入图片说明](https://foruda.gitee.com/images/1670676710285699886/8886f4ee_8668676.png "屏幕截图")
+![](https://foruda.gitee.com/images/1670677134735042629/2f55dd9c_8668676.png "屏幕截图")
