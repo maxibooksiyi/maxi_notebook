@@ -185,3 +185,7 @@ w问题好像出在这个输入变量coplaneLine_pos
 
 从终端打印可以看出是这个区间的出了问题。
 ![输入图片说明](https://foruda.gitee.com/images/1670643974507876878/b70eb460_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1670644200546314589/3f97502d_8668676.png "屏幕截图")
+
+这回确定问题出在哪句了，确实是这句。
+![](https://foruda.gitee.com/images/1670644372613294397/d275e1d4_8668676.png "屏幕截图")
