@@ -337,3 +337,10 @@ w问题好像出在这个输入变量coplaneLine_pos
 
 https://blog.csdn.net/Jason_Lee155/article/details/124968040
 ![输入图片说明](https://foruda.gitee.com/images/1670645432697797800/f22082c8_8668676.png "屏幕截图")
+
+
+注释掉这句之后能跑一段时间了，然后挂掉，注释掉哪句是因为后来发现那句根本不应该写在那。是一句没用的。
+![](https://foruda.gitee.com/images/1670648288925275687/86cedc8d_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1670648251269845860/69655e2c_8668676.png "屏幕截图")
+我猜应该是这句这种写法的问题
+![](https://foruda.gitee.com/images/1670648324747566300/6dd1df7f_8668676.png "屏幕截图")
