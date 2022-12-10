@@ -168,3 +168,8 @@ https://stackoverflow.com/questions/56434365/solving-a-nonlinear-system-using-ce
 ![输入图片说明](https://foruda.gitee.com/images/1670599515650070419/2c922423_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1670600123328772291/c17df40b_8668676.png "屏幕截图")
+
+
+
+用gdb调试跑了下
+![输入图片说明](https://foruda.gitee.com/images/1670637344980893536/5fe19803_8668676.png "屏幕截图")
