@@ -368,3 +368,7 @@ https://blog.csdn.net/weixin_46308081/article/details/118607011
 这里的点五不同点在于没有顺序出现点一 二三四，直接出现点五，是不是因为这个挂掉的，程序执行顺序出问题了？可能那个时候CoplaneLine_count_vector还没有值，导致挂了
 ![输入图片说明](https://foruda.gitee.com/images/1670676710285699886/8886f4ee_8668676.png "屏幕截图")
 ![](https://foruda.gitee.com/images/1670677134735042629/2f55dd9c_8668676.png "屏幕截图")
+
+
+我加了点0的打印之后可以看出问题了，前面的两处循环没有进行，所以直接到了点五这里。CoplaneLine_count_vector肯定没值，挂掉也正常。
+![输入图片说明](https://foruda.gitee.com/images/1670677919862694564/da3e8cb2_8668676.png "屏幕截图")
