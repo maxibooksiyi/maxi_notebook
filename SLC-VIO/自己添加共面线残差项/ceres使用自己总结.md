@@ -179,3 +179,6 @@ https://stackoverflow.com/questions/56434365/solving-a-nonlinear-system-using-ce
 
 
 w问题好像出在这个输入变量coplaneLine_pos
+
+应该还没有运行到这句，因为终端还没有打印。
+![输入图片说明](https://foruda.gitee.com/images/1670638051725358874/d213894d_8668676.png "屏幕截图")
