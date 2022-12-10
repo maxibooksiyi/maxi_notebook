@@ -176,3 +176,6 @@ https://stackoverflow.com/questions/56434365/solving-a-nonlinear-system-using-ce
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1670637526108309444/ad5199fd_8668676.png "屏幕截图")
+
+
+w问题好像出在这个输入变量coplaneLine_pos
