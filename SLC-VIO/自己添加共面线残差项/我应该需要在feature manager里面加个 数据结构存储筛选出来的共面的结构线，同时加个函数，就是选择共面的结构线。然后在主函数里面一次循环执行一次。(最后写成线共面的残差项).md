@@ -378,3 +378,7 @@ https://blog.csdn.net/weixin_46308081/article/details/118607011
 
 刚刚发现我这块的代码是注释掉的，等于我的残差没有加到ceres里面
 ![输入图片说明](https://foruda.gitee.com/images/1670678860573091398/717433bb_8668676.png "屏幕截图")
+
+
+现在把没有共面线的逻辑也加上，然后ceres的添加的注释去掉，可以完整跑完了，也就是加上我的共面线残差之后可以完整跑完，而且位姿没有发散
+![输入图片说明](https://foruda.gitee.com/images/1670679679016448231/1d4bacc3_8668676.png "屏幕截图")
