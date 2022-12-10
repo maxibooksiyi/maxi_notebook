@@ -353,3 +353,10 @@ https://blog.csdn.net/VariatioZbw/article/details/116485536
 
 https://blog.csdn.net/weixin_46308081/article/details/118607011
 ![输入图片说明](https://foruda.gitee.com/images/1670661280354279442/1d481b6f_8668676.png "屏幕截图")
+
+
+现在可以跑起来了，跑个一分多钟，然后卡住了，但至少之前挂掉的那个问题暂时解决了
+![](https://foruda.gitee.com/images/1670663851653354454/41677116_8668676.png "屏幕截图")
+
+似乎是这句代码出了问题
+![输入图片说明](https://foruda.gitee.com/images/1670663970379322614/e61733cd_8668676.png "屏幕截图")
