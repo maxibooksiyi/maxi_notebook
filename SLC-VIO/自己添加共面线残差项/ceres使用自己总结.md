@@ -189,3 +189,5 @@ w问题好像出在这个输入变量coplaneLine_pos
 
 这回确定问题出在哪句了，确实是这句。
 ![](https://foruda.gitee.com/images/1670644372613294397/d275e1d4_8668676.png "屏幕截图")
+应该得这么push_back才行
+![输入图片说明](https://foruda.gitee.com/images/1670644986698351223/a193b549_8668676.png "屏幕截图")
