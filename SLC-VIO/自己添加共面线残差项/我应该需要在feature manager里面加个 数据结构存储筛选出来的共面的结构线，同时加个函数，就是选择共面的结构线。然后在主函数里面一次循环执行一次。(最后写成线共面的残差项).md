@@ -382,3 +382,7 @@ https://blog.csdn.net/weixin_46308081/article/details/118607011
 
 现在把没有共面线的逻辑也加上，然后ceres的添加的注释去掉，可以完整跑完了，也就是加上我的共面线残差之后可以完整跑完，而且位姿没有发散
 ![输入图片说明](https://foruda.gitee.com/images/1670679679016448231/1d4bacc3_8668676.png "屏幕截图")
+
+
+RMSE相比于原来的SLC-VIO真的提升了！！！！！！！！！！！！！！！！！在刚才跑的V2_03_difficult数据集上,我改之后的RMSE是22厘米，原本的SLC-VIO跑的RMSE是24厘米！！！！！！这还是我写的一个逻辑比较简单的共面线判断！！！！！
+![](https://foruda.gitee.com/images/1670679993114635011/219b87a7_8668676.png "屏幕截图")
