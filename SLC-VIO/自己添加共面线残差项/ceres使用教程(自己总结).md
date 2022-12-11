@@ -46,6 +46,41 @@ bool lineCoplaneFactor::Evaluate(double const *const *parameters, double *residu
 
 ```
 
+参数对应上我得着重说一下
+
+```
+class ProjectionStructuralLine : public ceres::SizedCostFunction<2, 7, 7, 2>
+{
+  public:
+    ProjectionStructuralLine(const Eigen::Vector4d &_pts_i, const Eigen::Matrix3d &_Rsl, 
+			     const Eigen::Matrix3d &_ric, const Eigen::Vector3d &_tic);
+    virtual bool Evaluate(double const *const *parameters, double *residuals, double **jacobians) const;
+    void check(double **parameters);
+
+    Eigen::Vector4d obs_i;
+    Eigen::Matrix3d Rsl;
+    Eigen::Matrix3d ric;
+    Eigen::Vector3d tic;
+    
+    Eigen::Matrix<double, 2, 3> tangent_base;
+    static Eigen::Matrix2d sqrt_info;
+    static double sum_t;
+};
+
+```
+
+```
+	    // 在第j帧图像上的观测
+            ProjectionStructuralLine *f = new ProjectionStructuralLine(obs, it_per_id.Rsl, ric[0], tic[0]); 
+	   //重投影参差的构造函数，给一些固定的参数赋值
+            problem.AddResidualBlock(f, loss_function,
+                                     para_Pose[imu_j],
+                                     para_Rws[0],
+				     para_structural_line[feature_index]);
+
+```
+
+
 
 
 用的时候这么用，先创建一个lineCoplaneFactor类的实例化对象，然后添加残差块
