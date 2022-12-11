@@ -396,3 +396,7 @@ MH_03也跑完了，RMSE是13.2，比原本的SLC-VIO的13.6要低，比vins原�
 
 MH_02也完整跑完了，RMSE是19.7，比SLAC-VIO原本的19.9要好些，但是比vins原本的18要差些。
 ![输入图片说明](https://foruda.gitee.com/images/1670732935539522217/f78ebef6_8668676.png "屏幕截图")
+
+
+V1_03也完整跑完了,RMSE是14.8，比原始的SLC-VIO的18要好！！！！当然比vins原本的18厘米要差。
+![输入图片说明](https://foruda.gitee.com/images/1670734274854331265/504fe2f7_8668676.png "屏幕截图")
