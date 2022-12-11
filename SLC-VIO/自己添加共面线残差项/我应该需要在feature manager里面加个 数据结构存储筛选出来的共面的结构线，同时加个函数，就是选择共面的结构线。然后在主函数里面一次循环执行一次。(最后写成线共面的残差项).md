@@ -386,3 +386,6 @@ https://blog.csdn.net/weixin_46308081/article/details/118607011
 
 RMSE相比于原来的SLC-VIO真的提升了！！！！！！！！！！！！！！！！！在刚才跑的V2_03_difficult数据集上,我改之后的RMSE是22厘米，原本的SLC-VIO跑的RMSE是24厘米！！！！！！这还是我写的一个逻辑比较简单的共面线判断！！！！！
 ![](https://foruda.gitee.com/images/1670679993114635011/219b87a7_8668676.png "屏幕截图")
+
+跑MH_04_difficult也跑完了
+![输入图片说明](https://foruda.gitee.com/images/1670720898402142658/b3e7c669_8668676.png "屏幕截图")
