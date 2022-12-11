@@ -68,7 +68,7 @@ bool lineCoplaneFactor::Evaluate(double const *const *parameters, double *residu
     ceres::Solve (options, &problem, & summary);
 ```
 
-参数对应上我得着重说一下
+参数对应上我得着重说一下，以ProjectionStructuralLine 为例，他们之间的对应关系是这样的
 
 ```
 class ProjectionStructuralLine : public ceres::SizedCostFunction<2, 7, 7, 2>
@@ -101,6 +101,8 @@ class ProjectionStructuralLine : public ceres::SizedCostFunction<2, 7, 7, 2>
 				     para_structural_line[feature_index]);
 
 ```
+
+![输入图片说明](https://foruda.gitee.com/images/1670751427171803303/2c3350f5_8668676.png "屏幕截图")
 
 
 
