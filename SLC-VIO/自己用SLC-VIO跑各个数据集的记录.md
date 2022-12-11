@@ -40,7 +40,7 @@ tum dataset-corridor4_512_16.bag   line_feature大概跑50秒左右挂掉，这�
 
 
 
-| 数据集   | vins-fusion | SLC-VIO |SLC-VIO加共面线残差|
+| 数据集   | vins-fusion | SLC-VIO |SLC-VIO加共面线残差20221211|
 |-------|-------------|---------|-------------------|
 | MH_01 | 24            | 25.76        |  25.78          |
 | MH_02 | 18            | 19.9        |19.7         |
