@@ -115,3 +115,7 @@ sqrt_info是协方差
 ![输入图片说明](https://foruda.gitee.com/images/1670585332864449856/a2522dcc_8668676.png "屏幕截图")
 这是我自己写的共面线残差的协方差
 ![输入图片说明](https://foruda.gitee.com/images/1670749965710228558/206e8111_8668676.png "屏幕截图")
+
+```
+lineCoplaneFactor::sqrt_info = FOCAL_LENGTH / 1.2 * Matrix2d::Identity();  //maxi add，这是残差的协方差
+```
