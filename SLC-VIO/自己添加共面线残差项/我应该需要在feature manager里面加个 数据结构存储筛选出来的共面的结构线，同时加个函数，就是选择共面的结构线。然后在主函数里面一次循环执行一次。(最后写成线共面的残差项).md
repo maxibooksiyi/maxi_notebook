@@ -417,5 +417,5 @@ V2_02也跑完了，RMSE是7.9厘米，比SLC-VIO原始的9.5厘米提升不少�
 MH_05也完整跑完了，RMSE是1.8米，比SLC-VIO原本的1.53米要大。比vins原本的19厘米也要大。
 ![输入图片说明](https://foruda.gitee.com/images/1670740020282858757/14daf4f4_8668676.png "屏幕截图")
 
-MH_01也完整跑完了跑了，RMSE是25.78,SLC-VIO的RMSE是25.76
+MH_01也完整跑完了跑了，RMSE是25.78,SLC-VIO的RMSE是25.76，居然还差了一点点，原始vins的RMSE是24
 ![输入图片说明](https://foruda.gitee.com/images/1670745294254949594/17a2378f_8668676.png "屏幕截图")
