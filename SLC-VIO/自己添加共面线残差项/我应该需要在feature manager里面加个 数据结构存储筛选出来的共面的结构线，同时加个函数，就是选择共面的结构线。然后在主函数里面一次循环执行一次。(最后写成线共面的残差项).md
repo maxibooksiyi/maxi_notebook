@@ -389,3 +389,6 @@ RMSE相比于原来的SLC-VIO真的提升了！！！！！！！！！！！！
 
 跑MH_04_difficult也跑完了，RMSE是39.9，比原来的SLC-VIO的39.3还差了，比原始的vins也差。
 ![输入图片说明](https://foruda.gitee.com/images/1670720898402142658/b3e7c669_8668676.png "屏幕截图")
+
+MH_03也跑完了，RMSE是13.2，比原本的SLC-VIO的13.6要低，比vins原本的也要低
+![输入图片说明](https://foruda.gitee.com/images/1670722374865443027/137e0ef8_8668676.png "屏幕截图")
