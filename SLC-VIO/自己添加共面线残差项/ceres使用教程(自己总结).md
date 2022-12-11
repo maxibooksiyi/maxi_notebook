@@ -119,3 +119,9 @@ sqrt_info是协方差
 ```
 lineCoplaneFactor::sqrt_info = FOCAL_LENGTH / 1.2 * Matrix2d::Identity();  //maxi add，这是残差的协方差
 ```
+
+
+这里有个细节需要注意地方是，你写成图二图三的形式，编译都会报错。
+![输入图片说明](https://foruda.gitee.com/images/1670752076930627012/99365b54_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1670752474699637899/40565e0d_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1670752489830846263/22f93bd3_8668676.png "屏幕截图")
