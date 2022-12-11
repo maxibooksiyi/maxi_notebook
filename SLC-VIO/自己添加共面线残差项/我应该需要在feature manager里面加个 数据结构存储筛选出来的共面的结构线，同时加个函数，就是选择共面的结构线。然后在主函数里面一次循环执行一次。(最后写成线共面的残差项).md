@@ -407,5 +407,5 @@ V1_01完整跑完，RMSE是7厘米，比原始的SLC-VIO的6厘米差些，但�
 V1_02也完整跑完,RMSE是7.4，比原始SLC-VIO的RMSE6厘米大，但是比vins原始的10厘米小。
 ![](https://foruda.gitee.com/images/1670736663001721848/d919de31_8668676.png "屏幕截图")
 
-V2_01也跑完了
+V2_01也跑完了,RMSE是10.1，比SLC-VIO的10.2要好些，比vins的12厘米也要好些
 ![](https://foruda.gitee.com/images/1670737596966743856/9361ec1c_8668676.png "屏幕截图")
