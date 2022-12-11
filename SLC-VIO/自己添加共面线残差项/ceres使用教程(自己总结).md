@@ -46,6 +46,28 @@ bool lineCoplaneFactor::Evaluate(double const *const *parameters, double *residu
 
 ```
 
+
+
+
+用的时候这么用，先创建一个lineCoplaneFactor类的实例化对象，然后添加残差块
+在主函数cpp里面
+```
+            lineProjectionFactor *f = new lineProjectionFactor(obs);     // 参数是对应构造函数需要输入的已知变量
+            problem.AddResidualBlock(f, loss_function,
+                                     para_Pose[imu_j],
+                                     para_Ex_Pose[0],
+                                     para_LineFeature[feature_index]);   //参数对应待优化变量
+```
+
+```
+    ceres::Solver::Options options;
+    options.linear_solver_type = ceres::DENSE_SCHUR;
+    //options.trust_region_strategy_type = ceres::DOGLEG;
+    options.max_num_iterations = NUM_ITERATIONS;
+    ceres::Solver::Summary summary;
+    ceres::Solve (options, &problem, & summary);
+```
+
 参数对应上我得着重说一下
 
 ```
@@ -80,27 +102,6 @@ class ProjectionStructuralLine : public ceres::SizedCostFunction<2, 7, 7, 2>
 
 ```
 
-
-
-
-用的时候这么用，先创建一个lineCoplaneFactor类的实例化对象，然后添加残差块
-在主函数cpp里面
-```
-            lineProjectionFactor *f = new lineProjectionFactor(obs);     // 参数是对应构造函数需要输入的已知变量
-            problem.AddResidualBlock(f, loss_function,
-                                     para_Pose[imu_j],
-                                     para_Ex_Pose[0],
-                                     para_LineFeature[feature_index]);   //参数对应待优化变量
-```
-
-```
-    ceres::Solver::Options options;
-    options.linear_solver_type = ceres::DENSE_SCHUR;
-    //options.trust_region_strategy_type = ceres::DOGLEG;
-    options.max_num_iterations = NUM_ITERATIONS;
-    ceres::Solver::Summary summary;
-    ceres::Solve (options, &problem, & summary);
-```
 
 
 vector2double
