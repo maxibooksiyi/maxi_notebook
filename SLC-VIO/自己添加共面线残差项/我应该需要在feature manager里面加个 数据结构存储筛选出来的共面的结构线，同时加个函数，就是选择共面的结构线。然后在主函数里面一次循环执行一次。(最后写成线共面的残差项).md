@@ -392,3 +392,7 @@ RMSE相比于原来的SLC-VIO真的提升了！！！！！！！！！！！！
 
 MH_03也跑完了，RMSE是13.2，比原本的SLC-VIO的13.6要低，比vins原本的RMSE23厘米也要低
 ![输入图片说明](https://foruda.gitee.com/images/1670722374865443027/137e0ef8_8668676.png "屏幕截图")
+
+
+MH_02也完整跑完了
+![输入图片说明](https://foruda.gitee.com/images/1670732935539522217/f78ebef6_8668676.png "屏幕截图")
