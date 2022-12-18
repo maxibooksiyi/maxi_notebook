@@ -46,3 +46,4 @@ vins论文里面有讲到FEJ对整个VIO的影响不是很大，因此不用做�
 这里也是说雅可比不变
 https://blog.csdn.net/hltt3838/article/details/109649675?spm=1001.2101.3001.6650.1&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-109649675-blog-119800560.pc_relevant_multi_platform_featuressortv2dupreplace&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-109649675-blog-119800560.pc_relevant_multi_platform_featuressortv2dupreplace&utm_relevant_index=2
 [图片上传中…(image-UXM60hlimwGcRz7a73EV)]
+![输入图片说明](https://foruda.gitee.com/images/1671376425613298395/5bb14e87_8668676.png "屏幕截图")
