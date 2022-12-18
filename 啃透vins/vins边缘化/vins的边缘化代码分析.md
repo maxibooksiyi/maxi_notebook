@@ -26,6 +26,8 @@ https://gitee.com/maxibooksiyi/VINS-FUSION-leanrning/blob/master/vins_estimator/
 边缘化是指每滑动窗口移动一次，就得执行一次边缘化，它和后端优化是两个概念！！！！！！！在后端优化的时候，先验残差项还是一起进行优化的。
 只是每次滑动窗口移动（有帧被丢掉了），先验残差项的残差和雅可比就得更新，用更新的残差和雅可比参与到ceres优化里面。
 从上面两处代码是可以看出这一点的。
+下面这个图也可以说明这一点
+![输入图片说明](https://foruda.gitee.com/images/1671376336497222226/3c34e88a_8668676.png "屏幕截图")
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1671376020286637833/650baa95_8668676.png "屏幕截图")
