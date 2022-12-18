@@ -31,3 +31,6 @@ https://gitee.com/maxibooksiyi/VINS-FUSION-leanrning/blob/master/vins_estimator/
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1671376020286637833/650baa95_8668676.png "屏幕截图")
+
+
+可以明显感受到后端的核心就是维护那个滑动窗口。
