@@ -478,3 +478,8 @@ MH_01也完整跑完了跑了，RMSE是25.78,SLC-VIO的RMSE是25.76，居然还�
 
 https://blog.csdn.net/wangfan110/article/details/118336751
 ![输入图片说明](https://foruda.gitee.com/images/1671331533179304125/522ef568_8668676.png "屏幕截图")
+
+
+
+加了三个方向的共面线残差，MH_02完整跑完了。
+![输入图片说明](https://foruda.gitee.com/images/1671341698383892545/84a89b2a_8668676.png "屏幕截图")
