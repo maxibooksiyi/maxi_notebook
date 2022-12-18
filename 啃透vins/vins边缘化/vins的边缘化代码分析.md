@@ -18,11 +18,14 @@ https://blog.csdn.net/hltt3838/article/details/109649675?spm=1001.2101.3001.6650
 
 https://gitee.com/maxibooksiyi/VINS-FUSION-leanrning/blob/master/vins_estimator/src/factor/marginalization_factor.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1671375592566466064/35f68713_8668676.png "屏幕截图")
+https://gitee.com/maxibooksiyi/VINS-FUSION-leanrning/blob/master/vins_estimator/src/estimator/estimator.cpp
+![输入图片说明](https://foruda.gitee.com/images/1671376172220789397/3fa1ac21_8668676.png "屏幕截图")
 
 
 上面说边缘化和后端优化不在一起应该是那个意思，边缘化就是指更新先验残差项和雅克比的过程，更新完了残差项和雅克比最终还是作为先验残差项和视觉残差项以及IMU残差项一起在ceres做后端优化了的，这个看代码看得出来。
 边缘化是指每滑动窗口移动一次，就得执行一次边缘化，它和后端优化是两个概念！！！！！！！在后端优化的时候，先验残差项还是一起进行优化的。
 只是每次滑动窗口移动（有帧被丢掉了），先验残差项的残差和雅可比就得更新，用更新的残差和雅可比参与到ceres优化里面。
+从上面两处代码是可以看出这一点的。
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1671376020286637833/650baa95_8668676.png "屏幕截图")
