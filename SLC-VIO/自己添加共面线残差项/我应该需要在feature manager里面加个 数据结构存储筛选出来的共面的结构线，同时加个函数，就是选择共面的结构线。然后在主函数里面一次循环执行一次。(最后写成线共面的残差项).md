@@ -486,3 +486,6 @@ https://blog.csdn.net/wangfan110/article/details/118336751
 
 V2_02完整跑完，在V2_02上RMSE居然增大到14了！！！！
 ![](https://foruda.gitee.com/images/1671342547872759122/d8191350_8668676.png "屏幕截图")
+
+euroc的11个数据集都完整跑完了，简直了，特别是MH_05，简直了，RMSE没有再说达到米级。
+![输入图片说明](https://foruda.gitee.com/images/1671350019360021199/19e83ad5_8668676.png "屏幕截图")
