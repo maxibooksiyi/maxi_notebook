@@ -484,5 +484,5 @@ https://blog.csdn.net/wangfan110/article/details/118336751
 加了三个方向的共面线残差，MH_02完整跑完了。RMSE是17.7，比之前一个方向的共面线残差17.4还差点了，但是依旧比vins好。也比SLC-VIO好。
 ![输入图片说明](https://foruda.gitee.com/images/1671341698383892545/84a89b2a_8668676.png "屏幕截图")
 
-V2_02完整跑完
+V2_02完整跑完，在V2_02上RMSE居然增大到14了！！！！
 ![](https://foruda.gitee.com/images/1671342547872759122/d8191350_8668676.png "屏幕截图")
