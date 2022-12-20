@@ -14,3 +14,5 @@
 
 我感觉线段前端提取还是可以改进一下的，用点高级方法，什么深度学习都可以来一点的我觉得，或者之前论文收集了那么多的方法。还有一些是别人开源的线段提取，也是可以自己跑跑呀。像这个  https://gitee.com/maxibooksiyi/LineTR
 还有旷视的那个线段提取我觉得也挺好的
+https://gitee.com/maxibooksiyi/TP-LSD
+![输入图片说明](https://foruda.gitee.com/images/1671538656991488350/dbcb9a6e_8668676.png "屏幕截图")
