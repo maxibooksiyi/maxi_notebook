@@ -3,3 +3,18 @@
 
 搜了下发现这是TP-LSD自己的库
 ![输入图片说明](https://foruda.gitee.com/images/1671544603869103783/966cff29_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1671544742994534616/62fd8e4f_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1671545048378098941/f75d4448_8668676.png "屏幕截图")
+
+我参考这篇博客建立了软链接
+https://blog.csdn.net/qq_42138662/article/details/105677869
+![输入图片说明](https://foruda.gitee.com/images/1671546202117407816/f97670e8_8668676.png "屏幕截图")
+
+再cmake 就通过了
+![](https://foruda.gitee.com/images/1671546251864059726/bc2ebbc7_8668676.png "屏幕截图")
+
+再make
+![](https://foruda.gitee.com/images/1671546314515118595/4c4312ac_8668676.png "屏幕截图")
