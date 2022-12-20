@@ -17,5 +17,5 @@
 https://gitee.com/maxibooksiyi/TP-LSD
 ![输入图片说明](https://foruda.gitee.com/images/1671538656991488350/dbcb9a6e_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1671538944886230423/3d14ac6f_8668676.png "屏幕截图")
-这个很不错，结合深度学习，感觉有望做个面检测。
+这个很不错，结合深度学习，感觉有望做个面检测。深度学习看来确实是香啊
 https://blog.csdn.net/violetsakura/article/details/125534534
