@@ -18,3 +18,9 @@ https://blog.csdn.net/qq_42138662/article/details/105677869
 
 再make
 ![](https://foruda.gitee.com/images/1671546314515118595/4c4312ac_8668676.png "屏幕截图")
+
+
+
+这个报错我搜了下，传统方法没有解决
+我找到Python.h所在位置
+![输入图片说明](https://foruda.gitee.com/images/1671547447672495495/3759a167_8668676.png "屏幕截图")
