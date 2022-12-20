@@ -24,3 +24,6 @@ https://blog.csdn.net/qq_42138662/article/details/105677869
 这个报错我搜了下，传统方法没有解决
 我找到Python.h所在位置
 ![输入图片说明](https://foruda.gitee.com/images/1671547447672495495/3759a167_8668676.png "屏幕截图")
+那我把这里的路径改为绝对路径吧
+![输入图片说明](https://foruda.gitee.com/images/1671547550930806734/4e125361_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1671547721653662164/43c8787f_8668676.png "屏幕截图")
