@@ -34,3 +34,11 @@ https://blog.csdn.net/qq_42138662/article/details/105677869
 ![输入图片说明](https://foruda.gitee.com/images/1671549565106326425/3da9c7ff_8668676.png "屏幕截图")
 再编译还是有东西需要改
 ![输入图片说明](https://foruda.gitee.com/images/1671549597421426659/330d71ad_8668676.png "屏幕截图")
+
+
+那我接着改这个
+![输入图片说明](https://foruda.gitee.com/images/1671549665318419449/e548f3df_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1671549689064738662/a8eb0592_8668676.png "屏幕截图")
+
+再编译，还有，发现改不完，算了
+![输入图片说明](https://foruda.gitee.com/images/1671549714915783393/14a6dfa3_8668676.png "屏幕截图")
