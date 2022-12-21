@@ -67,3 +67,7 @@ gedit /home/wsh/TP-LSD/lbdmod/cpp/src/python_module.cpp
 
 我再运行了下python demo_line.py imgdir_path --method=tplsd说还是缺包，于是我sudo make install了下lbdmod，但是再运行还是说缺这个包。
 ![输入图片说明](https://foruda.gitee.com/images/1671631942444175702/3dcf5ed5_8668676.png "屏幕截图")
+
+
+我想可能我的python命令默认对应的python2.7，不是python3.6,于是我改为python3 demo_line.py imgdir_path --method=tplsd，这个命令，就没有报错说找不到lbdmod包了，现在是缺torch包。
+![输入图片说明](https://foruda.gitee.com/images/1671632068387635529/a50375e1_8668676.png "屏幕截图")
