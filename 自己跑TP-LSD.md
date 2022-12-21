@@ -72,5 +72,5 @@ gedit /home/wsh/TP-LSD/lbdmod/cpp/src/python_module.cpp
 我想可能我的python命令默认对应的python2.7，不是python3.6,于是我改为python3 demo_line.py imgdir_path --method=tplsd，这个命令，就没有报错说找不到lbdmod包了，现在是缺torch包。
 ![输入图片说明](https://foruda.gitee.com/images/1671632068387635529/a50375e1_8668676.png "屏幕截图")
 
-参考下面，我运行pip3 install torch，确保torch装在了python3.6上面。
+参考下面，我运行pip3 install torch，确保torch装在了python3.6上面。辛亏当初帮仿真那边弄过一些python库的安装。
 ![输入图片说明](https://foruda.gitee.com/images/1671632180220863009/d005c794_8668676.png "屏幕截图")
