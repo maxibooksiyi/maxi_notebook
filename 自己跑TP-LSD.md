@@ -74,3 +74,9 @@ gedit /home/wsh/TP-LSD/lbdmod/cpp/src/python_module.cpp
 
 参考下面，我运行pip3 install torch，确保torch装在了python3.6上面。辛亏当初帮仿真那边弄过一些python库的安装。
 ![输入图片说明](https://foruda.gitee.com/images/1671632180220863009/d005c794_8668676.png "屏幕截图")
+
+torch装完了再运行说缺这个
+![输入图片说明](https://foruda.gitee.com/images/1671638796829910793/eb16366e_8668676.png "屏幕截图")
+那就继续pip3 install
+https://blog.csdn.net/qq_40902709/article/details/123838935
+![输入图片说明](https://foruda.gitee.com/images/1671638842880845353/66ba8e75_8668676.png "屏幕截图")
