@@ -42,3 +42,7 @@ https://blog.csdn.net/qq_42138662/article/details/105677869
 
 再编译，还有，发现改不完，算了，我把numpy的那两处改回去了
 ![输入图片说明](https://foruda.gitee.com/images/1671549714915783393/14a6dfa3_8668676.png "屏幕截图")
+
+
+我在ubuntu虚拟机上弄，也还是这样。
+![输入图片说明](https://foruda.gitee.com/images/1671631040115335085/9bf4ac99_8668676.png "屏幕截图")
