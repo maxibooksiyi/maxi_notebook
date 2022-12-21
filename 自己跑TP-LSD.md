@@ -80,3 +80,5 @@ torch装完了再运行说缺这个
 那就继续pip3 install
 https://blog.csdn.net/qq_40902709/article/details/123838935
 ![输入图片说明](https://foruda.gitee.com/images/1671638842880845353/66ba8e75_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1671638925801516581/fa52f604_8668676.png "屏幕截图")
