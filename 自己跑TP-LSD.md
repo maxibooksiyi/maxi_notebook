@@ -56,3 +56,14 @@ https://blog.csdn.net/qq_42138662/article/details/105677869
 
 再编译那个报错就跳过了
 ![输入图片说明](https://foruda.gitee.com/images/1671631382755459409/b3aa1199_8668676.png "屏幕截图")
+
+我百度了一下这个爆错
+https://blog.csdn.net/qq_44624722/article/details/125275805
+![](https://foruda.gitee.com/images/1671631783507697906/16f8891e_8668676.png "屏幕截图")
+我打开报错的代码文件，发现附近有个跟上面类似的代码，我再类似的代码地方添加两句宏定义，再编译居然通过了！！！
+gedit /home/wsh/TP-LSD/lbdmod/cpp/src/python_module.cpp
+![输入图片说明](https://foruda.gitee.com/images/1671631757060114571/afe9a5f0_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1671631873075935926/8843908c_8668676.png "屏幕截图")
+
+我再运行了下python demo_line.py imgdir_path --method=tplsd说还是缺包，于是我sudo make install了下lbdmod，但是再运行还是说缺这个包。
+![输入图片说明](https://foruda.gitee.com/images/1671631942444175702/3dcf5ed5_8668676.png "屏幕截图")
