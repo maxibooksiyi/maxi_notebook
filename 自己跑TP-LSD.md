@@ -46,3 +46,13 @@ https://blog.csdn.net/qq_42138662/article/details/105677869
 
 我在ubuntu虚拟机上弄，也还是这样。
 ![输入图片说明](https://foruda.gitee.com/images/1671631040115335085/9bf4ac99_8668676.png "屏幕截图")
+
+看到这里受到启发
+![](https://foruda.gitee.com/images/1671631290789281472/99a5b90f_8668676.png "屏幕截图")
+我打开cmakelists发现问题了，为什么找不到Python.h
+![输入图片说明](https://foruda.gitee.com/images/1671631202880624379/db89329f_8668676.png "屏幕截图")
+确实python路径不对，我改为3.6
+![](https://foruda.gitee.com/images/1671631349599152255/36817b92_8668676.png "屏幕截图")
+
+再编译那个报错就跳过了
+![输入图片说明](https://foruda.gitee.com/images/1671631382755459409/b3aa1199_8668676.png "屏幕截图")
