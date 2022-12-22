@@ -98,3 +98,9 @@ python3 demo_line.py /home/wsh/TP-LSD/lbdmod/test_imgs/000000.png --method=tplsd
 ![输入图片说明](https://foruda.gitee.com/images/1671670672848320683/69af5e45_8668676.png "屏幕截图")
 百度了下这种问题的不少
 ![输入图片说明](https://foruda.gitee.com/images/1671670756113441497/180d3701_8668676.png "屏幕截图")
+
+我这好像也确实是有这个DCVn
+![输入图片说明](https://foruda.gitee.com/images/1671673735196020225/c1f1d2ef_8668676.png "屏幕截图")
+
+好像TP-LSD提供了DCVn
+![输入图片说明](https://foruda.gitee.com/images/1671673845385614242/5b13318d_8668676.png "屏幕截图")
