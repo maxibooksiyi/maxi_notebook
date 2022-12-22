@@ -113,3 +113,8 @@ python3 demo_line.py /home/wsh/TP-LSD/lbdmod/test_imgs/000000.png --method=tplsd
 百度了一下说DCNv2编译需要用GPU
 https://blog.csdn.net/Jverson2009/article/details/107067997/
 ![输入图片说明](https://foruda.gitee.com/images/1671674082623920959/312ebb7b_8668676.png "屏幕截图")
+
+
+在自己笔记本ubuntu上运行
+![输入图片说明](https://foruda.gitee.com/images/1671718432733731204/d3f6da3f_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1671718845945303456/429a3441_8668676.png "屏幕截图")
