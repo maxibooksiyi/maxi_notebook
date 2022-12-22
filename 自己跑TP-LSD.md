@@ -85,3 +85,6 @@ https://blog.csdn.net/qq_40902709/article/details/123838935
 
 再运行又说缺scipy,那就继续pip3 install scipy
 ![输入图片说明](https://foruda.gitee.com/images/1671670530888463397/05892600_8668676.png "屏幕截图")
+
+再运行终于说找不到图片了
+![输入图片说明](https://foruda.gitee.com/images/1671670595003452427/577b54d8_8668676.png "屏幕截图")
