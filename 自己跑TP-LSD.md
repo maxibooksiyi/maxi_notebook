@@ -90,6 +90,11 @@ https://blog.csdn.net/qq_40902709/article/details/123838935
 ![输入图片说明](https://foruda.gitee.com/images/1671670595003452427/577b54d8_8668676.png "屏幕截图")
 
 我把图片路径改对，改为包里面提供的图片路径，再运行又说缺包。
+
+```
+python3 demo_line.py /home/wsh/TP-LSD/lbdmod/test_imgs/000000.png --method=tplsd
+```
+
 ![输入图片说明](https://foruda.gitee.com/images/1671670672848320683/69af5e45_8668676.png "屏幕截图")
 百度了下这种问题的不少
 ![输入图片说明](https://foruda.gitee.com/images/1671670756113441497/180d3701_8668676.png "屏幕截图")
