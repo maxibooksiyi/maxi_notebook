@@ -121,5 +121,9 @@ https://blog.csdn.net/Jverson2009/article/details/107067997/
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1671719373572140866/4595ee38_8668676.png "屏幕截图")
+照着这个弄解决了，就运行了第一个命令
 https://blog.csdn.net/weixin_44996884/article/details/108678298
 ![输入图片说明](https://foruda.gitee.com/images/1671719438439674362/d919f835_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1671720848878814332/1cb7d89b_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1671720833654632180/d1fc5c24_8668676.png "屏幕截图")
