@@ -118,3 +118,8 @@ https://blog.csdn.net/Jverson2009/article/details/107067997/
 在自己笔记本ubuntu上运行
 ![输入图片说明](https://foruda.gitee.com/images/1671718432733731204/d3f6da3f_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1671718845945303456/429a3441_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1671719373572140866/4595ee38_8668676.png "屏幕截图")
+https://blog.csdn.net/weixin_44996884/article/details/108678298
+![输入图片说明](https://foruda.gitee.com/images/1671719438439674362/d919f835_8668676.png "屏幕截图")
