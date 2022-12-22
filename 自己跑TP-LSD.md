@@ -105,4 +105,8 @@ python3 demo_line.py /home/wsh/TP-LSD/lbdmod/test_imgs/000000.png --method=tplsd
 好像TP-LSD提供了DCNv2
 ![输入图片说明](https://foruda.gitee.com/images/1671673845385614242/5b13318d_8668676.png "屏幕截图")
 
+看到了setup.py
 ![输入图片说明](https://foruda.gitee.com/images/1671673889398907291/a5b339cb_8668676.png "屏幕截图")
+
+那我在这个文件夹下运行python3 setup.py install develop，结果说这个，看来不能在虚拟机里面弄了？
+![输入图片说明](https://foruda.gitee.com/images/1671673978030186908/98b4c089_8668676.png "屏幕截图")
