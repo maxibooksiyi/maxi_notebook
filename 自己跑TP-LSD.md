@@ -104,3 +104,5 @@ python3 demo_line.py /home/wsh/TP-LSD/lbdmod/test_imgs/000000.png --method=tplsd
 
 好像TP-LSD提供了DCVn
 ![输入图片说明](https://foruda.gitee.com/images/1671673845385614242/5b13318d_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1671673889398907291/a5b339cb_8668676.png "屏幕截图")
