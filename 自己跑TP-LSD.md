@@ -99,10 +99,10 @@ python3 demo_line.py /home/wsh/TP-LSD/lbdmod/test_imgs/000000.png --method=tplsd
 百度了下这种问题的不少
 ![输入图片说明](https://foruda.gitee.com/images/1671670756113441497/180d3701_8668676.png "屏幕截图")
 
-我这好像也确实是有这个DCVn
+我这好像也确实是有这个DCNv2
 ![输入图片说明](https://foruda.gitee.com/images/1671673735196020225/c1f1d2ef_8668676.png "屏幕截图")
 
-好像TP-LSD提供了DCVn
+好像TP-LSD提供了DCNv2
 ![输入图片说明](https://foruda.gitee.com/images/1671673845385614242/5b13318d_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1671673889398907291/a5b339cb_8668676.png "屏幕截图")
