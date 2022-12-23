@@ -132,3 +132,7 @@ https://blog.csdn.net/weixin_44996884/article/details/108678298
 ![输入图片说明](https://foruda.gitee.com/images/1671720911448400406/2dbdb430_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1671725711781373073/1ef63b6a_8668676.png "屏幕截图")
+
+
+又说缺scipy
+![输入图片说明](https://foruda.gitee.com/images/1671754665861906381/d7fa00ac_8668676.png "屏幕截图")
