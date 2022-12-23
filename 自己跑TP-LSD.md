@@ -165,3 +165,7 @@ https://developer.nvidia.com/cuda-toolkit-archive
 wget https://developer.download.nvidia.com/compute/cuda/10.2/Prod/local_installers/cuda_10.2.89_440.33.01_linux.run
 sudo sh cuda_10.2.89_440.33.01_linux.run
 ```
+
+居然还安装失败了，看了下日志说驱动安装失败
+![输入图片说明](https://foruda.gitee.com/images/1671810762050983823/9797769e_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1671810751332484741/425fe0da_8668676.png "屏幕截图")
