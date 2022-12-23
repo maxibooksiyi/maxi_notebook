@@ -138,3 +138,6 @@ https://blog.csdn.net/weixin_44996884/article/details/108678298
 ![输入图片说明](https://foruda.gitee.com/images/1671754665861906381/d7fa00ac_8668676.png "屏幕截图")
 再运行又到这里了。
 ![输入图片说明](https://foruda.gitee.com/images/1671754722084948374/4bd618af_8668676.png "屏幕截图")
+
+在自己笔记本ubuntu上运行，不是在虚拟机上，还是说cuda的问题
+![输入图片说明](https://foruda.gitee.com/images/1671754784255246545/c6774897_8668676.png "屏幕截图")
