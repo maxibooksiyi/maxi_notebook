@@ -136,3 +136,5 @@ https://blog.csdn.net/weixin_44996884/article/details/108678298
 
 又说缺scipy
 ![输入图片说明](https://foruda.gitee.com/images/1671754665861906381/d7fa00ac_8668676.png "屏幕截图")
+再运行又到这里了。
+![输入图片说明](https://foruda.gitee.com/images/1671754722084948374/4bd618af_8668676.png "屏幕截图")
