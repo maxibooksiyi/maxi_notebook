@@ -152,3 +152,16 @@ https://blog.csdn.net/weixin_44996884/article/details/108678298
 ![输入图片说明](https://foruda.gitee.com/images/1671808639776314885/a23f7dd1_8668676.png "屏幕截图")
 https://github.com/dbolya/yolact/issues/405
 ![输入图片说明](https://foruda.gitee.com/images/1671808670331079089/a30b5e1e_8668676.png "屏幕截图")
+
+https://blog.csdn.net/moneymyone/article/details/122711846
+https://blog.csdn.net/weixin_34910922/article/details/118046455
+
+https://developer.nvidia.com/cuda-toolkit-archive
+
+![输入图片说明](https://foruda.gitee.com/images/1671809135477685567/849d8a7d_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1671809166065266277/9ca923e5_8668676.png "屏幕截图")
+
+```
+wget https://developer.download.nvidia.com/compute/cuda/10.2/Prod/local_installers/cuda_10.2.89_440.33.01_linux.run
+sudo sh cuda_10.2.89_440.33.01_linux.run
+```
