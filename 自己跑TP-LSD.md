@@ -148,3 +148,7 @@ https://blog.csdn.net/weixin_44996884/article/details/108678298
 
 
 感觉可能自己没有装cuda
+因为我电脑找不到这个路径
+![输入图片说明](https://foruda.gitee.com/images/1671808639776314885/a23f7dd1_8668676.png "屏幕截图")
+https://github.com/dbolya/yolact/issues/405
+![输入图片说明](https://foruda.gitee.com/images/1671808670331079089/a30b5e1e_8668676.png "屏幕截图")
