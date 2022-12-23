@@ -177,3 +177,6 @@ sudo sh cuda_10.2.89_440.33.01_linux.run
 
 现在这个文件夹下就有CUDA了
 ![输入图片说明](https://foruda.gitee.com/images/1671811460800739104/14d0136c_8668676.png "屏幕截图")
+
+参照博客加这两条
+![输入图片说明](https://foruda.gitee.com/images/1671811770587858689/fa13f673_8668676.png "屏幕截图")
