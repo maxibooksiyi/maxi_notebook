@@ -145,3 +145,6 @@ https://blog.csdn.net/weixin_44996884/article/details/108678298
 
 看这是说python3.6未安装cuda驱动。
 ![](https://foruda.gitee.com/images/1671759697284591613/30bb303f_8668676.png "屏幕截图")
+
+
+感觉可能自己没有装cuda
