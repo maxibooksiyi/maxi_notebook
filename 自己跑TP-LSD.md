@@ -141,3 +141,7 @@ https://blog.csdn.net/weixin_44996884/article/details/108678298
 
 在自己笔记本ubuntu上运行，不是在虚拟机上，还是说cuda的问题
 ![输入图片说明](https://foruda.gitee.com/images/1671754784255246545/c6774897_8668676.png "屏幕截图")
+
+
+看这是说python3.6未安装cuda驱动。
+![](https://foruda.gitee.com/images/1671759697284591613/30bb303f_8668676.png "屏幕截图")
