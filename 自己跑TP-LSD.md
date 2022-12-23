@@ -172,3 +172,8 @@ sudo sh cuda_10.2.89_440.33.01_linux.run
 
 我改为博客里说的，先单独装驱动，然后在装CUDA的时候不选择驱动，就装成了！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1671811394455207322/bcd8951b_8668676.png "屏幕截图")
+装驱动我用的命令是
+![输入图片说明](https://foruda.gitee.com/images/1671811503684608769/3bc41b46_8668676.png "屏幕截图")
+
+现在这个文件夹下就有CUDA了
+![输入图片说明](https://foruda.gitee.com/images/1671811460800739104/14d0136c_8668676.png "屏幕截图")
