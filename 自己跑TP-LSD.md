@@ -180,3 +180,8 @@ sudo sh cuda_10.2.89_440.33.01_linux.run
 
 参照博客加这两条
 ![输入图片说明](https://foruda.gitee.com/images/1671811770587858689/fa13f673_8668676.png "屏幕截图")
+
+
+再运行出现这个问题，搜了下是说torch和CUDA的版本需要对应。
+![输入图片说明](https://foruda.gitee.com/images/1671812235071644618/98aea69b_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1671812224675161714/fb37b944_8668676.png "屏幕截图")
