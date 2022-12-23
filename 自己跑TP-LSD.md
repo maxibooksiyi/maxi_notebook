@@ -185,3 +185,8 @@ sudo sh cuda_10.2.89_440.33.01_linux.run
 再运行出现这个问题，搜了下是说torch和CUDA的版本需要对应。
 ![输入图片说明](https://foruda.gitee.com/images/1671812235071644618/98aea69b_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1671812224675161714/fb37b944_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1671812316031138672/75357dcd_8668676.png "屏幕截图")
+按照博文说了可以直接安装指定版本torch覆盖掉之前版本的
+https://blog.csdn.net/threestooegs/article/details/119531414
+![输入图片说明](https://foruda.gitee.com/images/1671812402360091446/6201cdff_8668676.png "屏幕截图")
