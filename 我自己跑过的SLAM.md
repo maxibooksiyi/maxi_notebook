@@ -31,6 +31,9 @@ Structure-PLP-SLAM 部署完成了，基于数据集跑起来很快就挂掉了�
 
 MSC-VO 一个RGBD SLAM，结合点线特征，曼哈顿世界，部署了，也基于TUM数据集跑了，部署和ORBSLAM3部署方式一样，运行的话和manhattanSLAM的方式一样，操作步骤都是一样的，应该说跟ORBSLAM的一样。
 
+
+Real-Time-PL-VIO  https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/tree/master，在部署过vins-fusion的ubuntu上一次性编译通过，一次性运行起来，实时性OK。
+
 准备要弄的：
 rp-vio
 Dynamic-VINS
