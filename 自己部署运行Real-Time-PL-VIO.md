@@ -9,3 +9,6 @@
 确实不太如SLC-VIO
 ![输入图片说明](https://foruda.gitee.com/images/1671874877572221797/f85ac467_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1671874919789471122/84a05f4e_8668676.png "屏幕截图")
+
+不过他这最后回到起点的精度，在MH_05数据集上比SLC-VIO要高呀
+![](https://foruda.gitee.com/images/1671875179902778705/cdc4c1f6_8668676.png "屏幕截图")
