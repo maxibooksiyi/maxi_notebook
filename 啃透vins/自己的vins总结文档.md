@@ -4,7 +4,7 @@ vins的前端只是起到特征点的检测和跟踪的作用，和传图SLAM对
 
 readImage函数里面进行特征点的提取和光流跟踪
 
-vins-fusion里面双目的时候，左右摄像头图像里特征点的匹配跟踪也还是用的光流！
+vins-fusion里面双目的时候，左右摄像头图像里特征点的匹配跟踪也还是用的光流！也就是不光上下帧之间的特征点跟踪是用光流，左右目之间的也是靠光流。
 https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/featureTracker/feature_tracker.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672048547523349967/afaa4b86_8668676.png "屏幕截图")
 
