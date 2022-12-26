@@ -8,7 +8,7 @@ vins-fusion里面双目的时候，左右摄像头图像里特征点的匹配跟
 https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/featureTracker/feature_tracker.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672048547523349967/afaa4b86_8668676.png "屏幕截图")
 
-
+## 初始化
 ## 2 后端
 后端感觉一个核心就是在维护滑窗这个特征管理器。
 
