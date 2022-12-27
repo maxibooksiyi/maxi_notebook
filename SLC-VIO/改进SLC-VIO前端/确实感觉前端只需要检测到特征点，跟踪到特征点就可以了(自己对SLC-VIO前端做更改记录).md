@@ -303,3 +303,6 @@ https://www.cnblogs.com/yanghh/p/12965858.html
 ![输入图片说明](https://foruda.gitee.com/images/1672126421876646880/4e7e045d_8668676.png "屏幕截图")
 
 我暂时注释掉着四句话
+
+结果运行起来就挂掉了
+![输入图片说明](https://foruda.gitee.com/images/1672142855854409506/fbb88537_8668676.png "屏幕截图")
