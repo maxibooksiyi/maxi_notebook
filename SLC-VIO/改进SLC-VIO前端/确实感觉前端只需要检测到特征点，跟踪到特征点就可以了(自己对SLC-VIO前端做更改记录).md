@@ -309,3 +309,8 @@ https://www.cnblogs.com/yanghh/p/12965858.html
 
 我把光流部分的代码注释掉后，再运行可以到这里再挂掉，好像是到计算lbd那里挂掉的，是不是我keyline里面给的一些信息还不够，不够进行lbd计算的，可能是的，EDline得到的一些信息可能还不够。
 ![输入图片说明](https://foruda.gitee.com/images/1672143007375192488/3eda766f_8668676.png "屏幕截图")
+
+opencv3.4似乎已经移除了
+![输入图片说明](https://foruda.gitee.com/images/1672146734608102826/df4f6d9d_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1672146784280014004/a1408084_8668676.png "屏幕截图")
