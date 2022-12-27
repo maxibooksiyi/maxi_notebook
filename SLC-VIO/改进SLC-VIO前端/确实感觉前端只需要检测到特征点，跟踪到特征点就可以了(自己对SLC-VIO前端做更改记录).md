@@ -346,4 +346,8 @@ https://gitee.com/maxibooksiyi/opencv_contrib/blob/3.4/modules/line_descriptor/s
 ![输入图片说明](https://foruda.gitee.com/images/1672152271964920589/e181dea3_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1672152333372145111/6e2bc0a6_8668676.png "屏幕截图")
 可以看到确实有些用到的keyline参数值我没有进行赋值
+https://gitee.com/maxibooksiyi/opencv_contrib/blob/3.4/modules/line_descriptor/src/binary_descriptor.cpp
 ![](https://foruda.gitee.com/images/1672152374958455861/cadb57c6_8668676.png "屏幕截图")
+
+那我是否可以参考下这个代码，别人写的EDline线段检测和LBD描述子
+https://gitee.com/maxibooksiyi/LBD_and_LineMatching
