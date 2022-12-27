@@ -389,3 +389,9 @@ https://github.com/jiamen/D-PL-VINS/blob/403a8f4406acdbed32c51c8076110d1a904a83e
 
 
 或者找找有没有其他的EDline检测库，能够返回keyline类型的
+
+我又补充了一些keyline项的赋值之后，再运行，还真的跑起来了！！！！！！有的项比如numOfPixels我是先给个固定值，按理要算出像素个数的，我就先看跑不跑得通。
+有些赋值我原本不确定的，受到上面那个的启发，填了一些赋值。
+那目前算是基于EDline+LBD初步跑起来了，也可以确认之前挂掉就是因为Keyline里面一些项的值没有给全。
+![输入图片说明](https://foruda.gitee.com/images/1672163637459046258/12981724_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672163594617709449/eb62ad67_8668676.png "屏幕截图")
