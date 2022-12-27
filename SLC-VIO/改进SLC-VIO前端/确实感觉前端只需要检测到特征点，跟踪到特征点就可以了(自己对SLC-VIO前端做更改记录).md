@@ -341,7 +341,9 @@ gdb看了下
 
 
 感觉还是keyline里面一些参数没有赋值全可能，我们可以看下LDB的计算函数，也就是compute函数，compute函数里面应该也是调用的computeImpl函数,从gbd报错显示的函数看出来的。
+![输入图片说明](https://foruda.gitee.com/images/1672152812299954412/f14518d7_8668676.png "屏幕截图")
 gdb报错显示也出现了这个函数
+![输入图片说明](https://foruda.gitee.com/images/1672152786346243371/2c503314_8668676.png "屏幕截图")
 https://gitee.com/maxibooksiyi/opencv_contrib/blob/3.4/modules/line_descriptor/src/binary_descriptor.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672152271964920589/e181dea3_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1672152333372145111/6e2bc0a6_8668676.png "屏幕截图")
