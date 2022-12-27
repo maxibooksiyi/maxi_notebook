@@ -286,3 +286,7 @@ https://blog.csdn.net/ydy1107/article/details/121337321
 ![输入图片说明](https://foruda.gitee.com/images/1672111941187576478/a8c76385_8668676.png "屏幕截图")
 他们把LSD的keyline类型转为line类型的时候，也就赋值了这三个量，也就是线段端点坐标以及线段长度。
 ![输入图片说明](https://foruda.gitee.com/images/1672112837280610562/f55f2389_8668676.png "屏幕截图")
+
+
+lsd的检测结果应该是返回到这个keylsd里面去了。
+![输入图片说明](https://foruda.gitee.com/images/1672118665623174463/9158bde8_8668676.png "屏幕截图")
