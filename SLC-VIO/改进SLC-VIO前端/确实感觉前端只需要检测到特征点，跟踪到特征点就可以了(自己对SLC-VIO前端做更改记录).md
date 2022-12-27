@@ -386,3 +386,6 @@ https://docs.opencv.org/3.4/d1/dd7/structcv_1_1line__descriptor_1_1KeyLine.html#
 github搜EDline LBD搜到的
 https://github.com/jiamen/D-PL-VINS/blob/403a8f4406acdbed32c51c8076110d1a904a83ed/feature_tracker/src/linefeature_tracker.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672162752054166505/b0705154_8668676.png "屏幕截图")
+
+
+或者找找有没有其他的EDline检测库，能够返回keyline类型的
