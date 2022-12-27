@@ -321,3 +321,7 @@ https://docs.opencv.org/3.4.0/d1/dbd/classcv_1_1line__descriptor_1_1LSDDetector.
 
 注意在opencv_contrib里面
 ![输入图片说明](https://foruda.gitee.com/images/1672148424675189229/339233ce_8668676.png "屏幕截图")
+
+这里可以找到detect函数的实现了
+https://gitee.com/maxibooksiyi/opencv_contrib/blob/3.4/modules/line_descriptor/src/LSDDetector.cpp
+![输入图片说明](https://foruda.gitee.com/images/1672148660048437619/cb8d7deb_8668676.png "屏幕截图")
