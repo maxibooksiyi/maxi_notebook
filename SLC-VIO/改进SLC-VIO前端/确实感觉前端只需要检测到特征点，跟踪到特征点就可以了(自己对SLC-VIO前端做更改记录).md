@@ -325,3 +325,6 @@ https://docs.opencv.org/3.4.0/d1/dbd/classcv_1_1line__descriptor_1_1LSDDetector.
 这里可以找到LSD的detect函数的实现了，怪不得opencv里面没有实现，具体函数实现在opencv_contrib里面。
 https://gitee.com/maxibooksiyi/opencv_contrib/blob/3.4/modules/line_descriptor/src/LSDDetector.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672148660048437619/cb8d7deb_8668676.png "屏幕截图")
+detect函数里面又是调用的LSDDetector::detectImpl函数，所以真正的函数实现在LSDDetector::detectImpl这里
+https://gitee.com/maxibooksiyi/opencv_contrib/blob/3.4/modules/line_descriptor/src/LSDDetector.cpp
+![输入图片说明](https://foruda.gitee.com/images/1672150555943249005/33cc448e_8668676.png "屏幕截图")
