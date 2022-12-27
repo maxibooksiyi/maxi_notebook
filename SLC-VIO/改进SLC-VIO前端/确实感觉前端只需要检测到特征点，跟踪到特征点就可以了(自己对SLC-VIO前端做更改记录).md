@@ -335,3 +335,6 @@ https://gitee.com/maxibooksiyi/opencv_contrib/blob/3.4/modules/line_descriptor/s
 运行还是在计算lbd的地方挂掉了
 gdb看了下
 ![输入图片说明](https://foruda.gitee.com/images/1672151584762080850/3505d89d_8668676.png "屏幕截图")
+
+确实有先清零的操作
+![输入图片说明](https://foruda.gitee.com/images/1672151735208774383/b9331f2a_8668676.png "屏幕截图")
