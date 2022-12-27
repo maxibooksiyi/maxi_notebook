@@ -395,3 +395,6 @@ https://github.com/jiamen/D-PL-VINS/blob/403a8f4406acdbed32c51c8076110d1a904a83e
 那目前算是基于EDline+LBD初步跑起来了，也可以确认之前挂掉就是因为Keyline里面一些项的值没有给全。
 ![输入图片说明](https://foruda.gitee.com/images/1672163637459046258/12981724_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1672163594617709449/eb62ad67_8668676.png "屏幕截图")
+
+虽然跑到一半因为某个其他原因挂掉了，但是至少初步跑起来了。
+![输入图片说明](https://foruda.gitee.com/images/1672163953494910951/528f8d9d_8668676.png "屏幕截图")
