@@ -293,3 +293,5 @@ lsd的检测结果应该是返回到这个keylsd里面去了。
 
 计算LBD用到的keylines不正是LSD检测结果存放的forwframe_->keylsd么！！！！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1672119713464455558/20f218d2_8668676.png "屏幕截图")
+
+现在感觉只要把EDline的检测结果存放到forwframe_->keylsd里面是不是就可以完成替换了。
