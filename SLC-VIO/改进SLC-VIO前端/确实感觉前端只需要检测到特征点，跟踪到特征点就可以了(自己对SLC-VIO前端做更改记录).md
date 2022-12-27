@@ -328,3 +328,5 @@ https://gitee.com/maxibooksiyi/opencv_contrib/blob/3.4/modules/line_descriptor/s
 detect函数里面又是调用的LSDDetector::detectImpl函数，所以真正的函数实现在LSDDetector::detectImpl这里
 https://gitee.com/maxibooksiyi/opencv_contrib/blob/3.4/modules/line_descriptor/src/LSDDetector.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672150555943249005/33cc448e_8668676.png "屏幕截图")
+可以看到对keyline的赋值项有这些
+![输入图片说明](https://foruda.gitee.com/images/1672150658234463838/c6209a2e_8668676.png "屏幕截图")
