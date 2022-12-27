@@ -377,3 +377,7 @@ https://mp.weixin.qq.com/s/YQC8tGx3Yo4bt1JomNn8tg
 
 https://www.zhihu.com/question/43328717/answer/2254056255
 ![输入图片说明](https://foruda.gitee.com/images/1672157807825681990/86eae468_8668676.png "屏幕截图")
+
+这里也有对keyline的说明
+https://docs.opencv.org/3.4/d1/dd7/structcv_1_1line__descriptor_1_1KeyLine.html#a260a577f6dc5778ef2fc668c5df32eb7
+![](https://foruda.gitee.com/images/1672162046610946468/febe7f09_8668676.png "屏幕截图")
