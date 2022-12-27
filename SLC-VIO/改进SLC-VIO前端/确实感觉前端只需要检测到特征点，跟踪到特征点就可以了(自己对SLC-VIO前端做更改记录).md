@@ -340,7 +340,7 @@ gdb看了下
 ![输入图片说明](https://foruda.gitee.com/images/1672151735208774383/b9331f2a_8668676.png "屏幕截图")
 
 
-感觉还是keyline里面一些参数没有赋值全可能，我们可以看下LDB的计算函数
+感觉还是keyline里面一些参数没有赋值全可能，我们可以看下LDB的计算函数，也就是compute函数，compute函数里面应该也是调用的computeImpl函数,从gbd报错显示的函数看出来的。
 gdb报错显示也出现了这个函数
 https://gitee.com/maxibooksiyi/opencv_contrib/blob/3.4/modules/line_descriptor/src/binary_descriptor.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672152271964920589/e181dea3_8668676.png "屏幕截图")
