@@ -365,3 +365,6 @@ https://gitee.com/maxibooksiyi/LBD_and_LineMatching
 那些项的含义这里有写
 https://www.thinbug.com/q/48679507
 ![输入图片说明](https://foruda.gitee.com/images/1672153603312361864/a5200cd7_8668676.png "屏幕截图")
+
+
+要么就是EDline不适合用LBD描述子，LBD描述子里面需要的一些东西是LSD里面内置函数计算出来的....
