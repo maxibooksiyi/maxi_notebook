@@ -369,3 +369,8 @@ https://www.thinbug.com/q/48679507
 
 要么就是EDline不适合用LBD描述子，LBD描述子里面需要的一些东西是LSD里面内置函数计算出来的....
 仔细看下其实也还好，有些量知道具体含义之后是可以自己去算的，并不一定飞要调用LSD的函数。
+
+
+这篇论文上是提出了新的描述子，看来每一个小点都可以改进呐，关键还是深入啊，不求多求大。
+https://mp.weixin.qq.com/s/YQC8tGx3Yo4bt1JomNn8tg
+![输入图片说明](https://foruda.gitee.com/images/1672155604726639022/529d2b9b_8668676.png "屏幕截图")
