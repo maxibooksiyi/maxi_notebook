@@ -330,3 +330,8 @@ https://gitee.com/maxibooksiyi/opencv_contrib/blob/3.4/modules/line_descriptor/s
 ![输入图片说明](https://foruda.gitee.com/images/1672150555943249005/33cc448e_8668676.png "屏幕截图")
 可以看到对keyline的赋值项有这些
 ![输入图片说明](https://foruda.gitee.com/images/1672150658234463838/c6209a2e_8668676.png "屏幕截图")
+我对keyline又加上了这些项的赋值
+![](https://foruda.gitee.com/images/1672151621563642825/4c7041ab_8668676.png "屏幕截图")
+运行还是在计算lbd的地方挂掉了
+gdb看了下
+![输入图片说明](https://foruda.gitee.com/images/1672151584762080850/3505d89d_8668676.png "屏幕截图")
