@@ -312,5 +312,5 @@ https://www.cnblogs.com/yanghh/p/12965858.html
 
 opencv3.4似乎已经移除了
 ![输入图片说明](https://foruda.gitee.com/images/1672146734608102826/df4f6d9d_8668676.png "屏幕截图")
-
+https://gitee.com/maxibooksiyi/opencv/blob/3.3.1/modules/imgproc/src/lsd.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672146784280014004/a1408084_8668676.png "屏幕截图")
