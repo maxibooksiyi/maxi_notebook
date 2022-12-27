@@ -353,3 +353,15 @@ https://gitee.com/maxibooksiyi/opencv_contrib/blob/3.4/modules/line_descriptor/s
 
 那我是否可以参考下这个代码，别人写的EDline线段检测和LBD描述子
 https://gitee.com/maxibooksiyi/LBD_and_LineMatching
+
+
+ 22:56:30
+把那些项的含义弄清楚，自己写出来
+
+ 22:56:34
+自己算出来
+
+
+那些项的含义这里有写
+https://www.thinbug.com/q/48679507
+![输入图片说明](https://foruda.gitee.com/images/1672153603312361864/a5200cd7_8668676.png "屏幕截图")
