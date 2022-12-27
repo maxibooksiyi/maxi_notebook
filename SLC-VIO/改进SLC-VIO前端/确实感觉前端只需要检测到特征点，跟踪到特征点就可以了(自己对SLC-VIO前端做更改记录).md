@@ -318,3 +318,6 @@ https://gitee.com/maxibooksiyi/opencv/blob/3.3.1/modules/imgproc/src/lsd.cpp
 opencv的文档里面
 https://docs.opencv.org/3.4.0/d1/dbd/classcv_1_1line__descriptor_1_1LSDDetector.html
 ![输入图片说明](https://foruda.gitee.com/images/1672148370026343779/0540dd6c_8668676.png "屏幕截图")
+
+注意在opencv_contrib里面
+![输入图片说明](https://foruda.gitee.com/images/1672148424675189229/339233ce_8668676.png "屏幕截图")
