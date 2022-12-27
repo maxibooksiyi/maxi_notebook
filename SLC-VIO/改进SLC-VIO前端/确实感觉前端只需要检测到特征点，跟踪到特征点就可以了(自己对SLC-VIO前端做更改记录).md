@@ -381,3 +381,8 @@ https://www.zhihu.com/question/43328717/answer/2254056255
 这里也有对keyline的说明
 https://docs.opencv.org/3.4/d1/dd7/structcv_1_1line__descriptor_1_1KeyLine.html#a260a577f6dc5778ef2fc668c5df32eb7
 ![](https://foruda.gitee.com/images/1672162046610946468/febe7f09_8668676.png "屏幕截图")
+
+
+github搜EDline LBD搜到的
+https://github.com/jiamen/D-PL-VINS/blob/403a8f4406acdbed32c51c8076110d1a904a83ed/feature_tracker/src/linefeature_tracker.cpp
+![输入图片说明](https://foruda.gitee.com/images/1672162752054166505/b0705154_8668676.png "屏幕截图")
