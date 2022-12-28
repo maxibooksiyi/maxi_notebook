@@ -405,3 +405,8 @@ https://github.com/jiamen/D-PL-VINS/blob/403a8f4406acdbed32c51c8076110d1a904a83e
 
 
 这么看来双目我没有用多线程的方式也是可以的。
+
+
+
+是这块假设不成立挂掉的
+![输入图片说明](https://foruda.gitee.com/images/1672203942740237510/72ff7a5e_8668676.png "屏幕截图")
