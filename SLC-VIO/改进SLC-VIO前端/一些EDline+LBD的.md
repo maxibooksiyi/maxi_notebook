@@ -61,3 +61,6 @@ https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/binary_descriptor/TestLineMat
 我放了两张图片，运行命令，跑出了结果
 ![输入图片说明](https://foruda.gitee.com/images/1672246876027949167/29599f42_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1672246926766933413/9c14344f_8668676.png "屏幕截图")
+
+现在发现这个工程也是来自于此应该，所以实际搜到的EDline+LBD的代码基本是来自于这个仓库应该。
+https://gitee.com/maxibooksiyi/LBD_and_LineMatching/tree/master
