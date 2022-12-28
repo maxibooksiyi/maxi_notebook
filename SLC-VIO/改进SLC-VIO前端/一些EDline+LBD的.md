@@ -17,3 +17,13 @@ https://github.com/jiamen/D-PL-VINS/blob/403a8f4406acdbed32c51c8076110d1a904a83e
 ![输入图片说明](https://foruda.gitee.com/images/1672227395180817956/1411703f_8668676.png "屏幕截图")
 https://gitee.com/maxibooksiyi/LineSegmentsDetection/tree/f2475e76d3aaa7279e35ae082f6a9c33c1ccf309/EDline-LBD
 ![输入图片说明](https://foruda.gitee.com/images/1672227677025060016/eb6c92db_8668676.png "屏幕截图")
+
+
+
+这篇论文细看是EDline+LBD,准确地讲是改进的EDline+LBD
+![输入图片说明](https://foruda.gitee.com/images/1672230569815960281/2578f2e4_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672231044899974125/18bb1af2_8668676.png "屏幕截图")
+
+这篇看论文是EDline+LBD
+![输入图片说明](https://foruda.gitee.com/images/1672230685861934117/115fedf5_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672230928386013486/9f57c6ab_8668676.png "屏幕截图")
