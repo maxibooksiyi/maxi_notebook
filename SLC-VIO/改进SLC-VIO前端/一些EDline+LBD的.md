@@ -15,3 +15,5 @@ https://github.com/jiamen/D-PL-VINS/blob/403a8f4406acdbed32c51c8076110d1a904a83e
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1672227395180817956/1411703f_8668676.png "屏幕截图")
+https://gitee.com/maxibooksiyi/LineSegmentsDetection/tree/f2475e76d3aaa7279e35ae082f6a9c33c1ccf309/EDline-LBD
+![输入图片说明](https://foruda.gitee.com/images/1672227677025060016/eb6c92db_8668676.png "屏幕截图")
