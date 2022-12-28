@@ -31,6 +31,7 @@ https://gitee.com/maxibooksiyi/LineSegmentsDetection/tree/f2475e76d3aaa7279e35ae
 你看看别人硕士论文都弄出来了，我也应该弄得出来啊。
 
 我发现这个就是https://gitee.com/maxibooksiyi/LineSegmentsDetection/tree/f2475e76d3aaa7279e35ae082f6a9c33c1ccf309/EDline-LBD里面的这个EDline-LBD
+居然七年前就写出来了
 https://gitee.com/maxibooksiyi/LBD_Descriptor
 https://github.com/mtamburrano/LBD_Descriptor/blob/master/EDLineDetector.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672233689250332262/6acbe795_8668676.png "屏幕截图")
