@@ -65,3 +65,7 @@ https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/binary_descriptor/TestLineMat
 现在发现这个工程也是来自于此应该，所以实际搜到的EDline+LBD的代码基本是来自于这个仓库应该。对，他的readme里面也说了！！！！！
 https://gitee.com/maxibooksiyi/LBD_and_LineMatching/tree/master
 ![输入图片说明](https://foruda.gitee.com/images/1672248808461543133/709726a7_8668676.png "屏幕截图")
+
+
+就是这个的EDline+LBD可能是自己写的
+https://github.com/jiamen/D-PL-VINS/blob/403a8f4406acdbed32c51c8076110d1a904a83ed/feature_tracker/src/linefeature_tracker.cpp
