@@ -442,3 +442,5 @@ LBD的BD就是binary_descriptor，就是二进制描述符。
 
 
 感觉可能是序号什么的错了，都差不多时候挂掉的。
+
+![输入图片说明](https://foruda.gitee.com/images/1672220527168411082/11e6208c_8668676.png "屏幕截图")
