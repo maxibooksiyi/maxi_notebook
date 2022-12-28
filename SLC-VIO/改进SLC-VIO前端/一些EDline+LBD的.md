@@ -42,3 +42,6 @@ https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/master/TestLineMatchingAlgori
 你看这个和keyline不是差不多么，而且这里也看到了Octave这个单词
 https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/binary_descriptor/LineStructure.hh
 ![输入图片说明](https://foruda.gitee.com/images/1672239107327377409/819031f6_8668676.png "屏幕截图")
+这是计算LDB函数
+https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/binary_descriptor/LineDescriptor.cpp
+![](https://foruda.gitee.com/images/1672239225077272200/1f2f7bd9_8668676.png "屏幕截图")
