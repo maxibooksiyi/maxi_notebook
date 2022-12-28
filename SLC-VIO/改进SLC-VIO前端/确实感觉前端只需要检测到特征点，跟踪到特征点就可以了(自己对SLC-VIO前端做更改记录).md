@@ -448,3 +448,6 @@ LBD的BD就是binary_descriptor，就是二进制描述符。
 
 这是计算高斯金字塔的意思
 ![输入图片说明](https://foruda.gitee.com/images/1672221539961078629/8e8ec8ee_8668676.png "屏幕截图")
+
+把LBD原理看懂里面一些东西可能就好懂了。
+![输入图片说明](https://foruda.gitee.com/images/1672223686863281242/c2667dbf_8668676.png "屏幕截图")
