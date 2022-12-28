@@ -423,3 +423,11 @@ https://github.com/jiamen/D-PL-VINS/blob/403a8f4406acdbed32c51c8076110d1a904a83e
 
 V1_01也跑一段时间后挂掉了，可能大概一分钟左右，V2_01也差不多的时间挂掉，当然精确时间我没有计时。
 ![](https://foruda.gitee.com/images/1672209690626774195/70c49a8c_8668676.png "屏幕截图")
+
+我想着我吧opencv里面对应头文件加进来是不是也可以调用opencv那些函数计算keyline里面一些项的值了...
+我看这个能用我应该也能用啊
+https://github.com/jiamen/D-PL-VINS/blob/403a8f4406acdbed32c51c8076110d1a904a83ed/feature_tracker/src/linefeature_tracker.cpp
+我参照加了这个头文件目前编译没有报错。
+![输入图片说明](https://foruda.gitee.com/images/1672211343237853406/913e6ae1_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672211328566300223/2ad3e996_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672211248448015715/513e49d8_8668676.png "屏幕截图")
