@@ -466,3 +466,6 @@ TP-LSD+LineTR这个组合就无敌了，相比于LSD+LBD
 LBD描述子最后算出来得到的是什么，一个数字么？
 似乎是MAT类型的
 ![](https://foruda.gitee.com/images/1672229319992934730/dbec82d1_8668676.png "屏幕截图")
+
+从这看我在gaussianPyrs[octaveIdx]写成img感觉也没错啊。
+![输入图片说明](https://foruda.gitee.com/images/1672237263010176452/e7f98d63_8668676.png "屏幕截图")
