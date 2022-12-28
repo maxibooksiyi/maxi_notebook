@@ -29,3 +29,6 @@ https://gitee.com/maxibooksiyi/LineSegmentsDetection/tree/f2475e76d3aaa7279e35ae
 ![输入图片说明](https://foruda.gitee.com/images/1672230928386013486/9f57c6ab_8668676.png "屏幕截图")
 
 你看看别人硕士论文都弄出来了，我也应该弄得出来啊。
+
+
+![输入图片说明](https://foruda.gitee.com/images/1672233689250332262/6acbe795_8668676.png "屏幕截图")
