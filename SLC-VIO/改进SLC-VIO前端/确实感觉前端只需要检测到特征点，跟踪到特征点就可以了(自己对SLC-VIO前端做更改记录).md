@@ -445,3 +445,6 @@ LBD的BD就是binary_descriptor，就是二进制描述符。
 注意是有两个编号，第一个可能是代表第几个图像，第二个代表第几条线段。
 
 ![输入图片说明](https://foruda.gitee.com/images/1672220527168411082/11e6208c_8668676.png "屏幕截图")
+
+这是计算高斯金字塔的意思
+![输入图片说明](https://foruda.gitee.com/images/1672221539961078629/8e8ec8ee_8668676.png "屏幕截图")
