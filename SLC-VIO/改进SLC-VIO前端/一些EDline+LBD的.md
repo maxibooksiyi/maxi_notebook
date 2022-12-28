@@ -35,3 +35,5 @@ https://gitee.com/maxibooksiyi/LineSegmentsDetection/tree/f2475e76d3aaa7279e35ae
 https://gitee.com/maxibooksiyi/LBD_Descriptor
 https://github.com/mtamburrano/LBD_Descriptor/blob/master/EDLineDetector.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672233689250332262/6acbe795_8668676.png "屏幕截图")
+用法可以看这里的代码，不是用的opencv里的LBD
+https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/master/TestLineMatchingAlgorithm.cpp
