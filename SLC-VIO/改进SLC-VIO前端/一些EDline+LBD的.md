@@ -49,3 +49,6 @@ https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/binary_descriptor/TestLineMat
 ![输入图片说明](https://foruda.gitee.com/images/1672239553677583836/bc29f51a_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1672239679511196069/cf1b7a69_8668676.png "屏幕截图")
+
+自己编译还有这么多未定义的引用，估计是没有调用opencv在cmakelists里面。
+![输入图片说明](https://foruda.gitee.com/images/1672241029930120039/ca77a4ba_8668676.png "屏幕截图")
