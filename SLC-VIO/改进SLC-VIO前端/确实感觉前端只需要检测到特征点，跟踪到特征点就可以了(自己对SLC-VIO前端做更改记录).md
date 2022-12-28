@@ -469,3 +469,7 @@ LBD描述子最后算出来得到的是什么，一个数字么？
 
 从这看我在gaussianPyrs[octaveIdx]写成img感觉也没错啊。
 ![输入图片说明](https://foruda.gitee.com/images/1672237263010176452/e7f98d63_8668676.png "屏幕截图")
+
+
+到底是因为什么原因或者哪个参数挂掉的，可不可以找出来
+![输入图片说明](https://foruda.gitee.com/images/1672237489465071828/b48ae2a5_8668676.png "屏幕截图")
