@@ -459,3 +459,5 @@ https://github.com/yosungho/LineTR
 
 TP-LSD+LineTR这个组合就无敌了，相比于LSD+LBD
 可以研究研究，这样论文可以写得非常漂亮，但是做不出来。
+
+我还是想实际自己能做出个简单的改进，论文可以再写复杂些。
