@@ -45,3 +45,5 @@ https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/binary_descriptor/LineStructu
 这是计算LDB函数
 https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/binary_descriptor/LineDescriptor.cpp
 ![](https://foruda.gitee.com/images/1672239225077272200/1f2f7bd9_8668676.png "屏幕截图")
+https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/binary_descriptor/TestLineMatchingAlgorithm.cpp
+![输入图片说明](https://foruda.gitee.com/images/1672239553677583836/bc29f51a_8668676.png "屏幕截图")
