@@ -434,3 +434,8 @@ https://github.com/jiamen/D-PL-VINS/blob/403a8f4406acdbed32c51c8076110d1a904a83e
 
 LBD的BD就是binary_descriptor，就是二进制描述符。
 ![输入图片说明](https://foruda.gitee.com/images/1672211853348097003/4603488d_8668676.png "屏幕截图")
+
+然后我把这加上了，编译没有报错
+![](https://foruda.gitee.com/images/1672212464475898942/828a9c13_8668676.png "屏幕截图")
+
+再运行，V1_01似乎还是在相同的地方挂掉了。
