@@ -415,3 +415,7 @@ https://github.com/jiamen/D-PL-VINS/blob/403a8f4406acdbed32c51c8076110d1a904a83e
 ![输入图片说明](https://foruda.gitee.com/images/1672204248756369278/6f30a1cb_8668676.png "屏幕截图")
 ![](https://foruda.gitee.com/images/1672204472720510946/61f3a9fb_8668676.png "屏幕截图")
 
+
+
+我换了个V2_01数据集，也跑一段时间挂掉了，当然这次挂掉的原因应该是我keyline里面有些值不对导致的，和上面跑V2_03挂掉的原因不是一样的，这个要解决应该是得好好把keyline里面的值弄正确了先。
+![输入图片说明](https://foruda.gitee.com/images/1672205796411024235/892082f0_8668676.png "屏幕截图")
