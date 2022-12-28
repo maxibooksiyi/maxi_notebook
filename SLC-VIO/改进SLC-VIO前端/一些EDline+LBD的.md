@@ -60,3 +60,4 @@ https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/binary_descriptor/TestLineMat
 ![输入图片说明](https://foruda.gitee.com/images/1672245623008077423/a08b6f76_8668676.png "屏幕截图")
 我放了两张图片，运行命令，跑出了结果
 ![输入图片说明](https://foruda.gitee.com/images/1672246876027949167/29599f42_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672246926766933413/9c14344f_8668676.png "屏幕截图")
