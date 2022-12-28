@@ -451,3 +451,7 @@ LBD的BD就是binary_descriptor，就是二进制描述符。
 
 把LBD原理看懂里面一些东西可能就好懂了。
 ![输入图片说明](https://foruda.gitee.com/images/1672223686863281242/c2667dbf_8668676.png "屏幕截图")
+
+这个也有keyline
+https://github.com/yosungho/LineTR
+![输入图片说明](https://foruda.gitee.com/images/1672225709548370458/97d0ba29_8668676.png "屏幕截图")
