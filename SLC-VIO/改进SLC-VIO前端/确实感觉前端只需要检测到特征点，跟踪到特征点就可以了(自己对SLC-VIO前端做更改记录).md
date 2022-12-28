@@ -455,3 +455,7 @@ LBD的BD就是binary_descriptor，就是二进制描述符。
 这个也有keyline
 https://github.com/yosungho/LineTR
 ![输入图片说明](https://foruda.gitee.com/images/1672225709548370458/97d0ba29_8668676.png "屏幕截图")
+
+
+TP-LSD+LineTR这个组合就无敌了，相比于LSD+LBD
+可以研究研究
