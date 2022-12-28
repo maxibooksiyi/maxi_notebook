@@ -411,5 +411,7 @@ https://github.com/jiamen/D-PL-VINS/blob/403a8f4406acdbed32c51c8076110d1a904a83e
 是这块假设不成立挂掉的
 ![输入图片说明](https://foruda.gitee.com/images/1672203942740237510/72ff7a5e_8668676.png "屏幕截图")
 
-我把那个假设去掉，再运行还是到这里挂了。
+我把那个假设去掉，再运行还是到这里挂了。难不成
 ![输入图片说明](https://foruda.gitee.com/images/1672204248756369278/6f30a1cb_8668676.png "屏幕截图")
+
+
