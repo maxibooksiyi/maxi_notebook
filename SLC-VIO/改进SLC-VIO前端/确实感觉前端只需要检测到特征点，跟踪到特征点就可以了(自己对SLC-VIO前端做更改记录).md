@@ -431,3 +431,6 @@ https://github.com/jiamen/D-PL-VINS/blob/403a8f4406acdbed32c51c8076110d1a904a83e
 ![输入图片说明](https://foruda.gitee.com/images/1672211343237853406/913e6ae1_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1672211328566300223/2ad3e996_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1672211248448015715/513e49d8_8668676.png "屏幕截图")
+
+LBD的BD就是binary_descriptor，就是二进制描述符。
+![输入图片说明](https://foruda.gitee.com/images/1672211853348097003/4603488d_8668676.png "屏幕截图")
