@@ -575,3 +575,6 @@ https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/blob/maxi_add_comment/feature_tr
 
 
 找到最后线匹配的存储方式，通过ID？还是什么，我估计可能是ID。这个匹配结果后端还需要用呢。
+
+
+你看看写特征匹配多繁琐，还不如光流跟踪来得省事啊。
