@@ -76,3 +76,8 @@ https://github.com/jiamen/D-PL-VINS/blob/403a8f4406acdbed32c51c8076110d1a904a83e
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1672281867530362814/7697d925_8668676.png "屏幕截图")
+
+
+要么线段检测，描述子计算，线段匹配一次性都给替换了。
+
+应该是有个专门的数据结构存放匹配好的线段的吧。
