@@ -523,7 +523,7 @@ https://gitee.com/maxibooksiyi/LBD_and_LineMatching/tree/master
 https://github.com/jiamen/D-PL-VINS/blob/403a8f4406acdbed32c51c8076110d1a904a83ed/feature_tracker/src/linefeature_tracker.cpp
 
 
-我在SLC-VIO的cmakelists里面加上对应EDLine_LBD部分的调用，我直接把所有CPP和头文件放进去了，PairwiseLineMatching.cpp和PairwiseLineMatching.hh没有放里面，因为一个调用的额头文件找不到，我看这个cpp可能用不到先干脆删了，因为之前单独编译ELine_LBD的时候也没有问题啊。
+我在SLC-VIO的cmakelists里面加上对应EDLine_LBD部分的调用，我直接把所有CPP和头文件放进去了，PairwiseLineMatching.cpp和PairwiseLineMatching.hh没有放里面，因为一个调用的额头文件找不到，我看这个cpp可能用不到先干脆删了，因为之前单独编译ELine_LBD的时候也没有问题啊。再加上我目前不用它的匹配部分，只是先用下EDLine部分，
 ![输入图片说明](https://foruda.gitee.com/images/1672281867530362814/7697d925_8668676.png "屏幕截图")
 然后这么加编译没有问题
 ![输入图片说明](https://foruda.gitee.com/images/1672282099274921016/afc81449_8668676.png "屏幕截图")
