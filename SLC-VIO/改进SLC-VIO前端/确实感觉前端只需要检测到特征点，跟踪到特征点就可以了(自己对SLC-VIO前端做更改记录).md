@@ -589,3 +589,6 @@ https://blog.csdn.net/West_brook/article/details/103086927
 
 good_match里面存放着最终的匹配结果，根据good_match，给对应线段赋予相同ID
 ![输入图片说明](https://foruda.gitee.com/images/1672329091615128134/f21707c6_8668676.png "屏幕截图")
+
+DMatch是opencv里的一种类型
+![](https://foruda.gitee.com/images/1672329433676673795/bfad31e0_8668676.png "屏幕截图")
