@@ -578,3 +578,8 @@ https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/blob/maxi_add_comment/feature_tr
 
 
 你看看写特征匹配多繁琐，还不如光流跟踪来得省事啊。
+
+
+NFA的意思
+https://blog.csdn.net/West_brook/article/details/103086927
+![输入图片说明](https://foruda.gitee.com/images/1672323178554469927/04bc5607_8668676.png "屏幕截图")
