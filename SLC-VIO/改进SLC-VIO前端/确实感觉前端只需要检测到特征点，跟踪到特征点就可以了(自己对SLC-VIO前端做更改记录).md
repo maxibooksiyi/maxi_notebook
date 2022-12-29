@@ -550,6 +550,8 @@ https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/maxitest/TestLineMatchingAlgo
 跑MH_01也过一阵子卡住了，可能也是几十秒左右，或者十几秒，感觉是通病。
 ![输入图片说明](https://foruda.gitee.com/images/1672306150012011590/557d5fa0_8668676.png "屏幕截图")
 
+![输入图片说明](https://foruda.gitee.com/images/1672316775705986703/ec35bb95_8668676.png "屏幕截图")
+
 
 这么，我花一晚上，不为了工程实现，就单纯把LBD看懂。就能够把LBD讲清楚。
 
