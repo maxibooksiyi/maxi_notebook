@@ -537,3 +537,6 @@ https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/maxitest/TestLineMatchingAlgo
 改了后，运行下，什么都没起来就挂了....
 ![输入图片说明](https://foruda.gitee.com/images/1672286628717299009/c8af6a3e_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1672286596628327195/4b8e5781_8668676.png "屏幕截图")
+
+
+估计，这个EDLine_LBD里面也并不是所有项都有值，可能还不如我写的。我的至少还可以跑一段时间。
