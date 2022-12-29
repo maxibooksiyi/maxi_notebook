@@ -532,3 +532,8 @@ https://github.com/jiamen/D-PL-VINS/blob/403a8f4406acdbed32c51c8076110d1a904a83e
 
 https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/maxitest/TestLineMatchingAlgorithm.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672283030657283315/6942afe3_8668676.png "屏幕截图")
+
+
+改了后，运行下，什么都没起来就挂了....
+![输入图片说明](https://foruda.gitee.com/images/1672286628717299009/c8af6a3e_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672286596628327195/4b8e5781_8668676.png "屏幕截图")
