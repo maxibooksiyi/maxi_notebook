@@ -593,5 +593,7 @@ good_match里面存放着最终的匹配结果，根据good_match，给对应线
 DMatch是opencv里的一种类型
 ![](https://foruda.gitee.com/images/1672329433676673795/bfad31e0_8668676.png "屏幕截图")
 
-RTPL-VIO  光流跟踪后的也是对lineID赋值的！！！！
+RTPL-VIO  光流跟踪后的也是对lineID赋值的！！！！所以最后是保证对应的lineID是对的就可以了对吧。
 ![输入图片说明](https://foruda.gitee.com/images/1672329716709945419/f868c367_8668676.png "屏幕截图")
+
+lineID是FrameLines里的项。
