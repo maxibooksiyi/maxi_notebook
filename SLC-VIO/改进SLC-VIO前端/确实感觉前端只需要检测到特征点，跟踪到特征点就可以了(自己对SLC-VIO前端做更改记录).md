@@ -585,3 +585,7 @@ https://blog.csdn.net/West_brook/article/details/103086927
 ![输入图片说明](https://foruda.gitee.com/images/1672323178554469927/04bc5607_8668676.png "屏幕截图")
 
 线段的匹配结果应该只影响具体的ID号吧，不影响灭点检测应该。
+
+
+good_match里面存放着最终的匹配结果，根据good_match，给对应线段赋予相同ID
+![输入图片说明](https://foruda.gitee.com/images/1672329091615128134/f21707c6_8668676.png "屏幕截图")
