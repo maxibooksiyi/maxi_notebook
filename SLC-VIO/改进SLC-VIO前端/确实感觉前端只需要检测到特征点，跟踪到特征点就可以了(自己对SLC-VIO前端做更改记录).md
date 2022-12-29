@@ -552,3 +552,6 @@ https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/maxitest/TestLineMatchingAlgo
 
 
 这么，我花一晚上，不为了工程实现，就单纯把LBD看懂。就能够把LBD讲清楚。
+
+
+那不如直接用RTPL-VIO的前端算了，有现成的啊。只要最后拿到匹配的结果就可以了啊。
