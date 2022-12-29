@@ -559,3 +559,6 @@ https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/maxitest/TestLineMatchingAlgo
 
 https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/blob/maxi_add_comment/feature_tracker/src/linefeature_tracker.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672312465383719697/d5ecaef5_8668676.png "屏幕截图")
+
+
+找到最后线匹配的存储方式，通过ID？还是什么，我估计可能是ID。这个匹配结果后端还需要用呢。
