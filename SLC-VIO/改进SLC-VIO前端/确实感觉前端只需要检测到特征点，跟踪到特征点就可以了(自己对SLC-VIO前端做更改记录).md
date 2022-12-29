@@ -476,3 +476,55 @@ LBD描述子最后算出来得到的是什么，一个数字么？
 
 看这线段数已经到九千多了
 ![输入图片说明](https://foruda.gitee.com/images/1672237572443514451/37ca72d7_8668676.png "屏幕截图")
+
+
+
+
+
+
+我发现这个就是https://gitee.com/maxibooksiyi/LineSegmentsDetection/tree/f2475e76d3aaa7279e35ae082f6a9c33c1ccf309/EDline-LBD里面的这个EDline-LBD
+居然七年前就写出来了
+https://gitee.com/maxibooksiyi/LBD_Descriptor
+https://github.com/mtamburrano/LBD_Descriptor/blob/master/EDLineDetector.cpp
+![输入图片说明](https://foruda.gitee.com/images/1672237067929258891/a1a971d7_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672233689250332262/6acbe795_8668676.png "屏幕截图")
+用法可以看这里的代码，不是用的opencv里的LBD
+https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/master/TestLineMatchingAlgorithm.cpp
+
+你看这个和keyline不是差不多么，而且这里也看到了Octave这个单词
+https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/binary_descriptor/LineStructure.hh
+![输入图片说明](https://foruda.gitee.com/images/1672239107327377409/819031f6_8668676.png "屏幕截图")
+这是计算LDB函数
+https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/binary_descriptor/LineDescriptor.cpp
+![](https://foruda.gitee.com/images/1672239225077272200/1f2f7bd9_8668676.png "屏幕截图")
+https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/binary_descriptor/TestLineMatchingAlgorithm.cpp
+![输入图片说明](https://foruda.gitee.com/images/1672239553677583836/bc29f51a_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1672239679511196069/cf1b7a69_8668676.png "屏幕截图")
+
+自己编译还有这么多未定义的引用，估计是没有调用opencv在cmakelists里面。
+![输入图片说明](https://foruda.gitee.com/images/1672241029930120039/ca77a4ba_8668676.png "屏幕截图")
+我加了opencv的链接之后现在编译通过了
+![输入图片说明](https://foruda.gitee.com/images/1672245540772020617/99401fa8_8668676.png "屏幕截图")
+![](https://foruda.gitee.com/images/1672245552798844882/16737bb7_8668676.png "屏幕截图")
+
+然后用的话是这么用
+![输入图片说明](https://foruda.gitee.com/images/1672245623008077423/a08b6f76_8668676.png "屏幕截图")
+我放了两张图片，运行命令，跑出了结果
+![输入图片说明](https://foruda.gitee.com/images/1672246876027949167/29599f42_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672246926766933413/9c14344f_8668676.png "屏幕截图")
+
+现在发现这个工程也是来自于此应该，所以实际搜到的EDline+LBD的代码基本是来自于这个仓库应该。对，他的readme里面也说了！！！！！
+https://gitee.com/maxibooksiyi/LBD_and_LineMatching/tree/master
+![输入图片说明](https://foruda.gitee.com/images/1672248808461543133/709726a7_8668676.png "屏幕截图")
+
+
+就是这个的EDline+LBD可能是自己写的
+https://github.com/jiamen/D-PL-VINS/blob/403a8f4406acdbed32c51c8076110d1a904a83ed/feature_tracker/src/linefeature_tracker.cpp
+
+
+我在SLC-VIO的cmakelists里面加上对应EDLine_LBD部分的调用，我直接把所有CPP和头文件放进去了，PairwiseLineMatching.cpp和PairwiseLineMatching.hh没有放里面，因为一个调用的额头文件找不到，我看这个cpp可能用不到先干脆删了，因为之前单独编译ELine_LBD的时候也没有问题啊。
+![输入图片说明](https://foruda.gitee.com/images/1672281867530362814/7697d925_8668676.png "屏幕截图")
+然后这么加编译没有问题
+![输入图片说明](https://foruda.gitee.com/images/1672282099274921016/afc81449_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672282078464550242/6c942898_8668676.png "屏幕截图")
