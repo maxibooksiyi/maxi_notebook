@@ -540,3 +540,6 @@ https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/maxitest/TestLineMatchingAlgo
 
 
 估计，这个EDLine_LBD里面也并不是所有项都有值，可能还不如我写的。我的至少还可以跑一段时间。
+
+那我的那个挂掉的原因到底是什么呢？？？？
+![输入图片说明](https://foruda.gitee.com/images/1672305802032886396/abdfd56e_8668676.png "屏幕截图")
