@@ -553,6 +553,9 @@ https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/maxitest/TestLineMatchingAlgo
 
 ![输入图片说明](https://foruda.gitee.com/images/1672316775705986703/ec35bb95_8668676.png "屏幕截图")
 
+我再运行了一次，这次运行时间变长了许多才卡住。
+![输入图片说明](https://foruda.gitee.com/images/1672316946550791013/27b6f361_8668676.png "屏幕截图")
+
 
 这么，我花一晚上，不为了工程实现，就单纯把LBD看懂。就能够把LBD讲清楚。
 
