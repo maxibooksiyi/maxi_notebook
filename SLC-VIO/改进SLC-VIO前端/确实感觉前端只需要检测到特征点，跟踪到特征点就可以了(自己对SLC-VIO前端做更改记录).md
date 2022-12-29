@@ -548,6 +548,7 @@ https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/maxitest/TestLineMatchingAlgo
 ![输入图片说明](https://foruda.gitee.com/images/1672305986946361843/c12edd80_8668676.png "屏幕截图")
 
 跑MH_01也过一阵子卡住了，可能也是几十秒左右，或者十几秒，感觉是通病。
+跑了两次，都是在同一时刻卡住的
 ![输入图片说明](https://foruda.gitee.com/images/1672306150012011590/557d5fa0_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1672316775705986703/ec35bb95_8668676.png "屏幕截图")
