@@ -583,3 +583,5 @@ https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/blob/maxi_add_comment/feature_tr
 NFA的意思
 https://blog.csdn.net/West_brook/article/details/103086927
 ![输入图片说明](https://foruda.gitee.com/images/1672323178554469927/04bc5607_8668676.png "屏幕截图")
+
+线段的匹配结果应该只影响具体的ID号吧，不影响灭点检测应该。
