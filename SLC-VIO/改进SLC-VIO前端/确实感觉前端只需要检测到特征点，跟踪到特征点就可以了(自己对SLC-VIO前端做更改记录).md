@@ -557,6 +557,8 @@ https://gitee.com/maxibooksiyi/LBD_Descriptor/blob/maxitest/TestLineMatchingAlgo
 ![输入图片说明](https://foruda.gitee.com/images/1672316946550791013/27b6f361_8668676.png "屏幕截图")
 再运行了一次，又不太一样。
 ![输入图片说明](https://foruda.gitee.com/images/1672317023451955464/72656ba8_8668676.png "屏幕截图")
+再跑有个因为这个原因挂掉的
+![输入图片说明](https://foruda.gitee.com/images/1672317772591678862/ef60cc03_8668676.png "屏幕截图")
 
 
 会不会是什么变量存储爆了，什么vector不够存了？
