@@ -700,3 +700,6 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/commit/f13276985c3bd5a4e01b93741cec29f
 
 
 这样的前端，就相对而言对得起一篇论文了。
+
+
+没有右目，灭点检测没有受影响，可能是因为，灭点检测只检测了左目图像
