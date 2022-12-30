@@ -628,5 +628,8 @@ https://gitee.com/maxibooksiyi/PL-VIO-Learning/blob/master/linefeature_tracker.c
 每张图片最开始会进行一次线段检测，检测完， forwframe_->keylsd 里面就应该有值了，再继而计算LBD，再跟踪的时候再次更新 forwframe_->keylsd ，应该是这次是只让 forwframe_->keylsd 里面存跟踪上的线，不是所有检测到的线都存了，可能是这个意思。
 ![输入图片说明](https://foruda.gitee.com/images/1672383546399086199/5ca2ad7b_8668676.png "屏幕截图")
 
-这块就可以说明了对每个图像进行LSD检测后， forwframe_->keylsd 里面就有值了。
+这块就可以说明了对每个图像进行LSD检测后， forwframe_->keylsd 里面就有值了。每一幅图像里面的keyline的vector更新了,lineID的vector也更新那是自然啊。
 ![输入图片说明](https://foruda.gitee.com/images/1672383778173972139/596f6864_8668676.png "屏幕截图")
+这个FrameLines类就是存放一幅图像里面的所有的线的嘛！！！！！！这么去理解好理解了
+forwframe_->keylsd 就是最新一幅图像里的。
+![输入图片说明](https://foruda.gitee.com/images/1672384027908022849/9d67c291_8668676.png "屏幕截图")
