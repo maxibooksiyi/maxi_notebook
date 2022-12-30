@@ -653,3 +653,6 @@ forwframe_->keylsd 就是最新一幅图像里的。
 ![输入图片说明](https://foruda.gitee.com/images/1672392490373216531/ee339914_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1672392534087238848/c40e402b_8668676.png "屏幕截图")
+
+我加了终端打印，目前可以找到报错的位置
+![输入图片说明](https://foruda.gitee.com/images/1672393233211075921/1241924c_8668676.png "屏幕截图")
