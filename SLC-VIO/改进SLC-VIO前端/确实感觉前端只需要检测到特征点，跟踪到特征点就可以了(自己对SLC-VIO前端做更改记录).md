@@ -678,3 +678,6 @@ https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/blob/maxi_add_comment/feature_tr
 
 我把这几行注释掉，不再访问那个反向匹配的ID，因为我把原本的SLC-VIO注释掉了嘛，在运行就可以了
 ![输入图片说明](https://foruda.gitee.com/images/1672404327691144323/2d195d63_8668676.png "屏幕截图")
+
+然后进行到第二帧这回是到光流那里报错了应该。
+![输入图片说明](https://foruda.gitee.com/images/1672404413595174878/ce70e3fc_8668676.png "屏幕截图")
