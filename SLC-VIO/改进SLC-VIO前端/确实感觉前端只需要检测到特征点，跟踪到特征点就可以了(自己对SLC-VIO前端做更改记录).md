@@ -633,3 +633,5 @@ https://gitee.com/maxibooksiyi/PL-VIO-Learning/blob/master/linefeature_tracker.c
 这个FrameLines类就是存放一幅图像里面的所有的线的嘛！！！！！！这么去理解好理解了
 forwframe_->keylsd 就是最新一幅图像里的。
 ![输入图片说明](https://foruda.gitee.com/images/1672384027908022849/9d67c291_8668676.png "屏幕截图")
+
+就是你时刻要维护好当前图像里的所有线的keyline和lineID
