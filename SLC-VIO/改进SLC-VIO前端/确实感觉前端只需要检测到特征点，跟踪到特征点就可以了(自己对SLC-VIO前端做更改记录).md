@@ -634,4 +634,6 @@ https://gitee.com/maxibooksiyi/PL-VIO-Learning/blob/master/linefeature_tracker.c
 forwframe_->keylsd 就是最新一幅图像里的。
 ![输入图片说明](https://foruda.gitee.com/images/1672384027908022849/9d67c291_8668676.png "屏幕截图")
 
-就是你时刻要维护好当前图像里的所有线的keyline和lineID
+就是你时刻要维护好当前图像里的所有线的keyline和lineID,你现在回看FrameLines里的变量，确实最主要的可能就是这两个了。
+
+所以你特征匹配的时候也是要维护好这两个。后面灭点检测也是读取keyline去做灭点检测的。
