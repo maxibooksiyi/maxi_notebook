@@ -672,3 +672,6 @@ https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/blob/maxi_add_comment/feature_tr
 ![输入图片说明](https://foruda.gitee.com/images/1672400308164329868/05c81c46_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1672400389093663574/bcaae429_8668676.png "屏幕截图")
+
+是在这里挂的，因为我现在还没有加上右目的检测
+![输入图片说明](https://foruda.gitee.com/images/1672400459138576246/9dd69552_8668676.png "屏幕截图")
