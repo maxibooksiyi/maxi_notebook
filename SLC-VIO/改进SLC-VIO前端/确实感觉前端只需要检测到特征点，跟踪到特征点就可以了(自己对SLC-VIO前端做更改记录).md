@@ -637,3 +637,5 @@ forwframe_->keylsd 就是最新一幅图像里的。
 就是你时刻要维护好当前图像里的所有线的keyline和lineID,你现在回看FrameLines里的变量，确实最主要的可能就是这两个了。
 
 所以你特征匹配的时候也是要维护好这两个。后面灭点检测也是读取keyline去做灭点检测的。
+
+维护好当前帧，和上一帧，以及左右目的FrameLines。这就好像找到后端里面的核心数据结构，featuremanager一样。
