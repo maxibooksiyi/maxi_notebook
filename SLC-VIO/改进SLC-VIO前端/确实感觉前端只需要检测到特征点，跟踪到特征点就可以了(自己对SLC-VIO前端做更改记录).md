@@ -681,3 +681,9 @@ https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/blob/maxi_add_comment/feature_tr
 
 然后进行到第二帧这回是到光流那里报错了应该。
 ![输入图片说明](https://foruda.gitee.com/images/1672404413595174878/ce70e3fc_8668676.png "屏幕截图")
+
+我把这里这几处原本我改为了forwframe_   现在改回到curframe_，因为原本RTPL-VIO代码里就是curframe_，原本代码是第二帧才开始光流检测，第二帧一开始不是进行EDline线段检测所以，当前帧里面没有线段端点所以会报错，既然我现在较为原本地移植RTPL-VIO的前端了，就再改回一致，之前是单纯的就移植个光流跟踪函数过来。
+![输入图片说明](https://foruda.gitee.com/images/1672404853959119170/09541ba7_8668676.png "屏幕截图")
+
+刚刚把MH_01完整跑完了！！！！！！！！！！！！！！！！！！！！！
+![输入图片说明](https://foruda.gitee.com/images/1672404806854399785/d76cda2c_8668676.png "屏幕截图")
