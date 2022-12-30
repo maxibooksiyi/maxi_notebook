@@ -675,3 +675,6 @@ https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/blob/maxi_add_comment/feature_tr
 
 是在这里挂的，因为我现在还没有加上右目的检测
 ![输入图片说明](https://foruda.gitee.com/images/1672400459138576246/9dd69552_8668676.png "屏幕截图")
+
+我把这几行注释掉，不再访问那个反向匹配的ID，因为我把原本的SLC-VIO注释掉了嘛，在运行就可以了
+![输入图片说明](https://foruda.gitee.com/images/1672404327691144323/2d195d63_8668676.png "屏幕截图")
