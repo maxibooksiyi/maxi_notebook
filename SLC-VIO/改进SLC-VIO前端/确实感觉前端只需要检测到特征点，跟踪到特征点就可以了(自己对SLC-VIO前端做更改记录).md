@@ -670,3 +670,5 @@ https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/blob/maxi_add_comment/feature_tr
 
 把keyls转keylsd加上后，keylsd里面有值，再运行后面灭点检测也检测出来了，虽然挂掉了也最后，但是还是相比于之前前进了的。
 ![输入图片说明](https://foruda.gitee.com/images/1672400308164329868/05c81c46_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1672400389093663574/bcaae429_8668676.png "屏幕截图")
