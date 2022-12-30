@@ -693,6 +693,8 @@ https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/blob/maxi_add_comment/feature_tr
 虽然目前没有右目的，但是确实完整跑完了！！！！！！！而且感觉似乎是比之前运行速度快些，是不是光流快了些。
 看来我那么大段注释掉SLC-VIO的匹配还是过得去的啊。
 
+https://gitee.com/maxibooksiyi/slc-vio_ws/commit/f13276985c3bd5a4e01b93741cec29f2e8ba25dc
+![输入图片说明](https://foruda.gitee.com/images/1672409255973323971/af8d1fa1_8668676.png "屏幕截图")
 
 双目的问题，你终究还是得解决一下的。
 
