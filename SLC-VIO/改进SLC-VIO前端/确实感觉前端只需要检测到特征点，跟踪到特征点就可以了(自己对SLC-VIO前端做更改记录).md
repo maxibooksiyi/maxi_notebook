@@ -710,3 +710,6 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/commit/f13276985c3bd5a4e01b93741cec29f
 
 
 可以把右目的图像当成下一帧图像一样处理，这样代码差不多，就是变量名改改。line_ID也不乱。
+
+再看看，发现问题了，右目图像没有检测出线段，结构线，灭点。
+![输入图片说明](https://foruda.gitee.com/images/1672413019353369573/4f7c94f8_8668676.png "屏幕截图")
