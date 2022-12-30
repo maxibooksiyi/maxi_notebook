@@ -713,3 +713,11 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/commit/f13276985c3bd5a4e01b93741cec29f
 
 再看看，发现问题了，右目图像没有检测出线段，结构线，灭点。
 ![输入图片说明](https://foruda.gitee.com/images/1672413019353369573/4f7c94f8_8668676.png "屏幕截图")
+
+我在代码里面临时这样弄，给forwframe_->lineID_right和forwframe_->keylsd_right.赋值，只是赋的左目的值，这样再跑右目图像里面就有结构线了，只是和实际图像有序诶对不上
+![输入图片说明](https://foruda.gitee.com/images/1672414177554583524/4b501023_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672414161316068887/b0e58208_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672414268071258993/3e47c9de_8668676.png "屏幕截图")
+
+
+不过看效果上下帧的跟踪匹配感觉还是挺好的呀。
