@@ -615,6 +615,9 @@ lineID是FrameLines里的项。
 
 灭点检测只对左目的图像做了检测，那讲道理我跟踪了左目就可以让程序跑下去了呀。
 ![输入图片说明](https://foruda.gitee.com/images/1672378421557257444/0429578a_8668676.png "屏幕截图")
-RTPL-VIO光流跟踪完之后也是更新一个线类型以及一个lineID
+RTPL-VIO光流跟踪完之后也是更新一个线类型(LS)以及一个lineID
+https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/blob/maxi_add_comment/feature_tracker/src/linefeature_tracker.cpp
+![输入图片说明](https://foruda.gitee.com/images/1672379100917045042/1f84db58_8668676.png "屏幕截图")
+PL-VIO光流跟踪完之后也是更新一个线类型以及一个lineID
 https://gitee.com/maxibooksiyi/PL-VIO-Learning/blob/master/linefeature_tracker.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672378985640591633/6e75e645_8668676.png "屏幕截图")
