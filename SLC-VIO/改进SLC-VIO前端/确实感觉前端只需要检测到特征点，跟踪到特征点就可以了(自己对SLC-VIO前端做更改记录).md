@@ -621,3 +621,6 @@ https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/blob/maxi_add_comment/feature_tr
 PL-VIO光流跟踪完之后也是更新一个线类型(Line类型)以及一个lineID
 https://gitee.com/maxibooksiyi/PL-VIO-Learning/blob/master/linefeature_tracker.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672378985640591633/6e75e645_8668676.png "屏幕截图")
+
+更新线类型应该对新检测到的线去添加。
+![输入图片说明](https://foruda.gitee.com/images/1672379805265566455/3c926d40_8668676.png "屏幕截图")
