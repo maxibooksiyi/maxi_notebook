@@ -661,4 +661,5 @@ forwframe_->keylsd 就是最新一幅图像里的。
 ![](https://foruda.gitee.com/images/1672394265858626826/2270d40e_8668676.png "屏幕截图")
 
 再对比下RTPL-VIO源代码，确实我之前lineID都没有赋值的！！！！！
+https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/blob/maxi_add_comment/feature_tracker/src/linefeature_tracker.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672394364804132432/eddbf9cc_8668676.png "屏幕截图")
