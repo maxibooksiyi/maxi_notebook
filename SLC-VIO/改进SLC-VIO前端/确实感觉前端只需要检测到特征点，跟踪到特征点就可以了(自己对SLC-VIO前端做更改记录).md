@@ -659,3 +659,6 @@ forwframe_->keylsd 就是最新一幅图像里的。
 
 我继续加终端打印，又进一步定位到这里
 ![](https://foruda.gitee.com/images/1672394265858626826/2270d40e_8668676.png "屏幕截图")
+
+再对比下RTPL-VIO源代码，确实我之前lineID都没有赋值的！！！！！
+![输入图片说明](https://foruda.gitee.com/images/1672394364804132432/eddbf9cc_8668676.png "屏幕截图")
