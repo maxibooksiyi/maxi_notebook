@@ -624,3 +624,6 @@ https://gitee.com/maxibooksiyi/PL-VIO-Learning/blob/master/linefeature_tracker.c
 
 更新线类型应该对新检测到的线去添加。
 ![输入图片说明](https://foruda.gitee.com/images/1672379805265566455/3c926d40_8668676.png "屏幕截图")
+
+每张图片最开始会进行一次线段检测，检测完， forwframe_->keylsd 里面就应该有值了，再继而计算LBD，再跟踪的时候再次更新 forwframe_->keylsd ，应该是这次是只让 forwframe_->keylsd 里面存跟踪上的线，不是所有检测到的线都存了，可能是这个意思。
+![输入图片说明](https://foruda.gitee.com/images/1672383546399086199/5ca2ad7b_8668676.png "屏幕截图")
