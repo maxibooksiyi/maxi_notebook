@@ -725,3 +725,6 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/commit/f13276985c3bd5a4e01b93741cec29f
 
 我初步加上左目对右目的光流跟踪，似乎都没有跟上，不知道是不是我代码的问题...还是双目视差太大，太大也不应该一个都没有呀....
 ![](https://foruda.gitee.com/images/1672419545478848283/38ecb20c_8668676.png "屏幕截图")
+
+还有对于左右目的匹配，这个阈值是不是需要改大一些
+![输入图片说明](https://foruda.gitee.com/images/1672461519607402691/17ece2af_8668676.png "屏幕截图")
