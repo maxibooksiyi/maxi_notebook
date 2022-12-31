@@ -781,4 +781,9 @@ rviz有点零星的显示，摄像头朝向也不太对。
 
 
 似乎需要那种左右目匹配的线
-[图片上传中…(image-XPIMnAyTc8pKS0zxfkq5)]
+![](https://foruda.gitee.com/images/1672490775380883555/f667a422_8668676.png "屏幕截图")
+
+vins-fusion前端代码里搜了下calcOpticalFlowPyrLK，似乎只有两种光流跟踪，上一帧到这一帧的和左目到右目的（当然还有个右目到左目的反向验证）
+https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/featureTracker/feature_tracker.cpp
+![输入图片说明](https://foruda.gitee.com/images/1672490833030759647/a5719132_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672490704819236826/c4ba5196_8668676.png "屏幕截图")
