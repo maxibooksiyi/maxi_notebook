@@ -742,3 +742,10 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/commit/f13276985c3bd5a4e01b93741cec29f
 录了一个包，似乎线数比之前的少
 ![输入图片说明](https://foruda.gitee.com/images/1672473920728056750/dadbe32a_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1672473932868741628/a18d9b3c_8668676.png "屏幕截图")
+
+
+
+拿着录的包再去跑后端，报错挂掉了
+![输入图片说明](https://foruda.gitee.com/images/1672474359503182152/d5db15ac_8668676.png "屏幕截图")
+rviz有点零星的显示，摄像头朝向也不太对。
+![输入图片说明](https://foruda.gitee.com/images/1672474393970709538/485e5cf9_8668676.png "屏幕截图")
