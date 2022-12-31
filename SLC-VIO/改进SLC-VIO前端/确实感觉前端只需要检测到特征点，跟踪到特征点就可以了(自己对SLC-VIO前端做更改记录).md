@@ -752,3 +752,21 @@ rviz有点零星的显示，摄像头朝向也不太对。
 
 会不会因为这个挂掉的
 ![](https://foruda.gitee.com/images/1672474449464290922/064dee16_8668676.png "屏幕截图")
+
+我改成从第四十秒处开始还是不行
+![输入图片说明](https://foruda.gitee.com/images/1672474606900647475/f35b575e_8668676.png "屏幕截图")
+
+改为从第50秒开始跑，跑起来了
+![输入图片说明](https://foruda.gitee.com/images/1672475203388901047/b4b9c5fa_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672475222573947499/d647302e_8668676.png "屏幕截图")
+![](https://foruda.gitee.com/images/1672475237039069191/e4f73359_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672475247974161729/1da57200_8668676.png "屏幕截图")
+跑了一段时间后位姿有些飘了
+![输入图片说明](https://foruda.gitee.com/images/1672475255470377485/612fb5aa_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672475280548700930/ed5b0a9f_8668676.png "屏幕截图")
+飘了一段时间后它自己又稳定住了
+![输入图片说明](https://foruda.gitee.com/images/1672475287572996521/cee3081f_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672475322919706379/e817af09_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672475326385543298/4d55359f_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672475335671936064/547c96f3_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672475353840117346/7b02ca71_8668676.png "屏幕截图")
