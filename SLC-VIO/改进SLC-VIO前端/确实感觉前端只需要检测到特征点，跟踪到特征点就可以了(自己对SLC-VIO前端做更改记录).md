@@ -794,3 +794,5 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/featur
 ![输入图片说明](https://foruda.gitee.com/images/1672492772469815048/c8c73bfb_8668676.png "屏幕截图")
 pt1 pt2又来自于last_observe.lineobs_R
 ![输入图片说明](https://foruda.gitee.com/images/1672492855813307398/df47d4bc_8668676.png "屏幕截图")
+last_observe其实是这个，似乎又回到了特征管理器里面。
+![输入图片说明](https://foruda.gitee.com/images/1672493615863746745/0e562bff_8668676.png "屏幕截图")
