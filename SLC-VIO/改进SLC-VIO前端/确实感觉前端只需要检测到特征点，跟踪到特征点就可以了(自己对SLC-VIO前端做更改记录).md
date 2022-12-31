@@ -849,6 +849,5 @@ last_observe其实是这个，似乎又回到了特征管理器里面。
 一次性读取存到line_1_Buf line_2_Buf line_3_Buf里
 ![输入图片说明](https://foruda.gitee.com/images/1672504400527003551/7ee630dd_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1672504413699222233/dfc50993_8668676.png "屏幕截图")
-再要用这些线的时候，依次弹出来，一次循环提取一组线特征，然后后面传入processImage函数，一次循环传一次，直到提取完成，这就保证从bag包一次性提取出来的线特征可以一词随着图像处理完
-line_1_Buf line_2_Buf line_3_Buf
+再要用这些线的时候，line_1_Buf line_2_Buf line_3_Buf依次弹出来，一次循环提取一组线特征，然后后面传入processImage函数，一次循环传一次，直到提取完成，这就保证从bag包一次性提取出来的线特征可以一词随着图像处理完
 ![输入图片说明](https://foruda.gitee.com/images/1672504344767570516/db8065c5_8668676.png "屏幕截图")
