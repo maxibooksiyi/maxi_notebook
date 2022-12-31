@@ -787,3 +787,10 @@ vins-fusion前端代码里搜了下calcOpticalFlowPyrLK，似乎只有两种光�
 https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/featureTracker/feature_tracker.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672490833030759647/a5719132_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1672490704819236826/c4ba5196_8668676.png "屏幕截图")
+
+
+
+我从显示端着手排查一下，Check right这个图像上面没有画出线，说明这里的pt1 pt2没有值
+![输入图片说明](https://foruda.gitee.com/images/1672492772469815048/c8c73bfb_8668676.png "屏幕截图")
+pt1 pt2又来自于last_observe.lineobs_R
+![输入图片说明](https://foruda.gitee.com/images/1672492855813307398/df47d4bc_8668676.png "屏幕截图")
