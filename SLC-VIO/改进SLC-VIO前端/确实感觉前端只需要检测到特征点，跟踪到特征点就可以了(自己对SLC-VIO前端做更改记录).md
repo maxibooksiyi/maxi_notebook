@@ -738,3 +738,7 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/commit/f13276985c3bd5a4e01b93741cec29f
 
 然后跑的时候这些话题是有值的，可以尝试录包给后端跑跑看看。
 ![输入图片说明](https://foruda.gitee.com/images/1672473060798082731/3875ae74_8668676.png "屏幕截图")
+
+录了一个包，似乎线数比之前的少
+![输入图片说明](https://foruda.gitee.com/images/1672473920728056750/dadbe32a_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672473932868741628/a18d9b3c_8668676.png "屏幕截图")
