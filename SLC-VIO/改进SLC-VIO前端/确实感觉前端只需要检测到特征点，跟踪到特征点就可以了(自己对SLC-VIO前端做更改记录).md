@@ -824,3 +824,6 @@ last_observe其实是这个，似乎又回到了特征管理器里面。
 ![输入图片说明](https://foruda.gitee.com/images/1672499662810596329/9d865fbc_8668676.png "屏幕截图")
 话题里面7行value正好和这起个对应！！！！！第一个是ID，第二三是灭点坐标，四五六七是点线其实点坐标的xy。
 ![输入图片说明](https://foruda.gitee.com/images/1672500381249373337/2bd7915e_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672500552833533285/b03898bc_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672500566622672316/25bfe278_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672500579853873821/f16ee836_8668676.png "屏幕截图")
