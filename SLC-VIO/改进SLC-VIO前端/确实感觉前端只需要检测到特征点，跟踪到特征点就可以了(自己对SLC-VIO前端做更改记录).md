@@ -827,3 +827,6 @@ last_observe其实是这个，似乎又回到了特征管理器里面。
 ![输入图片说明](https://foruda.gitee.com/images/1672500552833533285/b03898bc_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1672500566622672316/25bfe278_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1672500579853873821/f16ee836_8668676.png "屏幕截图")
+
+我看话题里面基本右目观测线段都是有的呀。并不是全部都是-99
+![](https://foruda.gitee.com/images/1672500741340556013/315a3166_8668676.png "屏幕截图")
