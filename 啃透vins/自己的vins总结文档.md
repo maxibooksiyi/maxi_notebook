@@ -6,10 +6,17 @@ vins的前端只是起到特征点的检测和跟踪的作用，和传图SLAM对
 
 readImage函数里面进行特征点的提取和光流跟踪
 
+
+vins-fusion前端代码里搜了下calcOpticalFlowPyrLK，似乎只有两种光流跟踪，上一帧到这一帧的和左目到右目的（当然还有个右目到左目的反向验证）
+https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/featureTracker/feature_tracker.cpp
+![输入图片说明](https://foruda.gitee.com/images/1672490833030759647/a5719132_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672490704819236826/c4ba5196_8668676.png "屏幕截图")
 vins-fusion里面双目的时候，左右摄像头图像里特征点的匹配跟踪也还是用的光流！也就是不光上下帧之间的特征点跟踪是用光流，左右目之间的也是靠光流。（在map<int, vector<pair<int, Eigen::Matrix<double, 7, 1>>>> FeatureTracker::trackImage(double _cur_time, const cv::Mat &_img, const cv::Mat &_img1)函数里面）
 而且从左目到右目跟一次之后，再反过来右目跟左目一次，应该是反向确认一下。(SLC-VIO里的反向匹配确认可能也是从这学的)
 https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/featureTracker/feature_tracker.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672050573733221177/37faeec8_8668676.png "屏幕截图")
+
+
 
 ## 初始化
 ## 2 后端
