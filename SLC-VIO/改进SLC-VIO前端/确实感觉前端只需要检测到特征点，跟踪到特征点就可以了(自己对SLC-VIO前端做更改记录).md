@@ -749,3 +749,6 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/commit/f13276985c3bd5a4e01b93741cec29f
 ![输入图片说明](https://foruda.gitee.com/images/1672474359503182152/d5db15ac_8668676.png "屏幕截图")
 rviz有点零星的显示，摄像头朝向也不太对。
 ![输入图片说明](https://foruda.gitee.com/images/1672474393970709538/485e5cf9_8668676.png "屏幕截图")
+
+会不会因为这个挂掉的
+![](https://foruda.gitee.com/images/1672474449464290922/064dee16_8668676.png "屏幕截图")
