@@ -778,3 +778,7 @@ rviz有点零星的显示，摄像头朝向也不太对。
 
 
 问题是不是可能出在lineID赋值这块，对右目的lineID_right的赋值。
+
+
+似乎需要那种左右目匹配的线
+[图片上传中…(image-XPIMnAyTc8pKS0zxfkq5)]
