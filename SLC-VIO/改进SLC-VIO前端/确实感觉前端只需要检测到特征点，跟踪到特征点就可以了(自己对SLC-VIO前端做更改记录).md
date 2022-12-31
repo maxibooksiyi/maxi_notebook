@@ -728,3 +728,8 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/commit/f13276985c3bd5a4e01b93741cec29f
 
 还有对于左右目的匹配，这个阈值是不是需要改大一些
 ![输入图片说明](https://foruda.gitee.com/images/1672461519607402691/17ece2af_8668676.png "屏幕截图")
+
+
+再改了几个变量之后，现在实现左目到右目的光流跟踪了，关键是改了这个变量，从forwframe_->keyls_right.size()改为forwframe_->keyls.size()，因为要知道那个时候forwframe_->keyls_right.size()是没有值的，所以造成之前跑的右目图根本没有检测出线段。也没有匹配，最后是改了这个变量就好了。当然前面也改了不少变量，但是这个不改，右目图的线段检测是出不来的。
+![](https://foruda.gitee.com/images/1672464562449368970/ac7b9b54_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1672464547773405589/3b92e7af_8668676.png "屏幕截图")
