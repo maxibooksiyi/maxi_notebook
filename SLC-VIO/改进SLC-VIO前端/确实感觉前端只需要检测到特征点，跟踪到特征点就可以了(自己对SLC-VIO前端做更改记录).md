@@ -796,3 +796,10 @@ pt1 pt2又来自于last_observe.lineobs_R
 ![输入图片说明](https://foruda.gitee.com/images/1672492855813307398/df47d4bc_8668676.png "屏幕截图")
 last_observe其实是这个，似乎又回到了特征管理器里面。
 ![输入图片说明](https://foruda.gitee.com/images/1672493615863746745/0e562bff_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1672495091231254612/d6cd8938_8668676.png "屏幕截图")
+
+可以看到这里把读取到的装载进去
+![输入图片说明](https://foruda.gitee.com/images/1672495251615682172/5a834850_8668676.png "屏幕截图")
+那我们可以看看终端打印这里有没有值
+![](https://foruda.gitee.com/images/1672495304457247991/96e6c9f0_8668676.png "屏幕截图")
