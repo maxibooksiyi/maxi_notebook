@@ -52,6 +52,9 @@ vins-fusion中的回环部分和VIO部分解耦，即回环结构不参与到VIO
 ![输入图片说明](https://foruda.gitee.com/images/1672567259494383497/5e02c109_8668676.png "屏幕截图")
 ![](https://foruda.gitee.com/images/1672567269405305174/182c82cb_8668676.png "屏幕截图")
 
+位姿图优化（就是只优化相机位姿了，不优化路标点了）是用在了回环里面
+![输入图片说明](https://foruda.gitee.com/images/1672567931883277415/aa488ed9_8668676.png "屏幕截图")
+
 ### 重定位（地图加载和保存）
 https://cvlife.net/detail/v_61f1541be4b02b82584711f3/3?from=term_61809f630fbb4_kdvntH&type=25&parent_pro_id=
 ![输入图片说明](https://foruda.gitee.com/images/1672567356844860267/cf5658ef_8668676.png "屏幕截图")
