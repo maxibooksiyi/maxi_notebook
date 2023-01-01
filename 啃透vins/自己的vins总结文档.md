@@ -2,10 +2,13 @@
 如图所示，第一部分是Measuremen Preprocessing：观测值数据预处理，包含图像数据跟踪IMU数据预积分；第二部分是Initialization：初始化，包含单纯的视觉初始化和视觉惯性联合初始化；第三部分Local Visual-Inertia BA and Relocalization：局部BA联合优化和重定位，包含一个基于滑动窗口的BA优化模型；第四部分Global Pose Graph Optimization：全局图优化，只对全局的位姿进行优化；第五部分Loop detection：回环检测。
 
 ## 1 前端
-vins的前端只是起到特征点的检测和跟踪的作用，和传图SLAM对前端的定义稍微有些区别。vins-mono的前端就是把提取好的点特征以点云话题的形式发布，给后端订阅，vins-fusion则是直接以数据结构的形式传递，前端和后端不是拆分为两个节点了，但是功能还是一样的，前端只是提取特征点和跟踪特征点或者叫特征点匹配，还没有计算出特征点的位置初值，计算出位置初始给优化进行优化都是放在后端的代码里的。
+vins的前端只是起到特征点的检测和跟踪的作用(所以也就叫featureTracker),没有算pnp，和传图SLAM对前端的定义稍微有些区别。vins-mono的前端就是把提取好的点特征以点云话题的形式发布，给后端订阅，vins-fusion则是直接以数据结构的形式传递，前端和后端不是拆分为两个节点了，但是功能还是一样的，前端只是提取特征点和跟踪特征点或者叫特征点匹配，还没有计算出特征点的位置初值，计算出位置初始给优化进行优化都是放在后端的代码里的。
 
 vins-mono前端发布的点云话题内容是这样的
 ![输入图片说明](https://foruda.gitee.com/images/1672499397778177481/df647800_8668676.png "屏幕截图")
+
+前端给后端发这些
+![输入图片说明](https://foruda.gitee.com/images/1672567473386723902/c753c2a1_8668676.png "屏幕截图")
 
 readImage函数里面进行特征点的提取和光流跟踪
 
@@ -22,6 +25,8 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/featur
 
 
 ## 初始化
+
+![输入图片说明](https://foruda.gitee.com/images/1672567534925217248/23532c7d_8668676.png "屏幕截图")
 初始化后，新来一帧图像的位姿计算的逻辑，有IMU的时候就用IMU预积分，没有IMU的时候就通过PNP
 我在这篇博文里面有结合代码的详细分析
 ![输入图片说明](https://foruda.gitee.com/images/1672567138015999766/2ec3a200_8668676.png "屏幕截图")
