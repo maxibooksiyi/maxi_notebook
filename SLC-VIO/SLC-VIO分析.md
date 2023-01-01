@@ -15,6 +15,9 @@ Line类是存储一根线的信息，FrameLines类是存储一帧里面所有特
 
 LBD的全称是line binary descriptor，就是线段二进制描述符
 LSD检测后会生成对应线段的keyline类型信息，LBD计算函数就根据keyline类型里面的信息计算出对应的LBD。
+下面是LBD的计算函数，计算出的LBD是放在函数第三个参数里面也就是mLdesc和mLdesc_right里面，最后会存放在FrameLines类型的描述子的项里面。
+https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_tracker/src/linefeature_tracker.cpp
+![输入图片说明](https://foruda.gitee.com/images/1672566770867861317/c256dc4a_8668676.png "屏幕截图")
 
 opencv的keyline数据结构（SLC-VIO也是延续的PL-VIO继续用这个）
 ![输入图片说明](https://foruda.gitee.com/images/1672558346204517432/99ff87fe_8668676.png "屏幕截图")
