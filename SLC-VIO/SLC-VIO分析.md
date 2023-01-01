@@ -9,6 +9,7 @@ Line类是存储一根线的信息，FrameLines类是存储一帧里面所有特
 作者在匹配里面用到的反向匹配也是一种基本操作，vins里面光流跟踪的时候也有反向验证。
 
 LBD的全称是line binary descriptor，就是线段二进制描述符
+LSD检测后会生成对应线段的keyline类型信息，LBD计算函数就根据keyline类型里面的信息计算出对应的LBD。
 
 opencv的keyline数据结构（SLC-VIO也是延续的PL-VIO继续用这个）
 ![输入图片说明](https://foruda.gitee.com/images/1672558346204517432/99ff87fe_8668676.png "屏幕截图")
