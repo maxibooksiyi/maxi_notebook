@@ -8,6 +8,8 @@ Line类是存储一根线的信息，FrameLines类是存储一帧里面所有特
 前端的readImage函数其实就是标准的三部分组成，LSD线段检测，LBD描述子计算，线段描述子匹配！！！！！！（其实LSD线段检测，LBD描述子计算部分就是直接用的PL-VIO的，匹配部分因为是双目了，所以得改动下，大部分代码是匹配的代码）
 作者在匹配里面用到的反向匹配也是一种基本操作，vins里面光流跟踪的时候也有反向验证。
 
+LBD的全称是line binary descriptor，就是线段二进制描述符
+
 opencv的keyline数据结构（SLC-VIO也是延续的PL-VIO继续用这个）
 ![输入图片说明](https://foruda.gitee.com/images/1672558346204517432/99ff87fe_8668676.png "屏幕截图")
 
