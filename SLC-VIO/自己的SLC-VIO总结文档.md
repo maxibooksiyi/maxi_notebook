@@ -28,6 +28,7 @@ opencv的keyline数据结构（SLC-VIO也是延续的PL-VIO继续用这个）
 ![输入图片说明](https://foruda.gitee.com/images/1672503269937711218/869b5caf_8668676.png "屏幕截图")
 
 话题里面7行value正好和这起个对应！！！！！第一个是ID，第二三是灭点坐标，四五六七是点线其实点坐标的xy。
+有不少赋值为-99的，代码里说了，-99代表没有右目观测
 ![输入图片说明](https://foruda.gitee.com/images/1672500381249373337/2bd7915e_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1672500552833533285/b03898bc_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1672500566622672316/25bfe278_8668676.png "屏幕截图")
