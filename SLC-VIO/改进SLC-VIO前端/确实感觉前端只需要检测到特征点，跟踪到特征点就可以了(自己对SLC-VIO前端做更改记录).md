@@ -889,3 +889,6 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/80bb267f05bdc8d79d3c19c15d0bda49a
 ![输入图片说明](https://foruda.gitee.com/images/1672551284390850246/e4a24b26_8668676.png "屏幕截图")
 感觉线条比之前多些啊
 ![输入图片说明](https://foruda.gitee.com/images/1672551321749514471/47186550_8668676.png "屏幕截图")
+
+RMSE出来了是14厘米，虽然比之前大了，但是能完整跑完已经感觉很不错了
+![输入图片说明](https://foruda.gitee.com/images/1672552697351731840/60806563_8668676.png "屏幕截图")
