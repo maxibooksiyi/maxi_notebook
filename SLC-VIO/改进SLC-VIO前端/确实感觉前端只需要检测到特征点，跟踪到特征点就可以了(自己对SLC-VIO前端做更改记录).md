@@ -882,3 +882,9 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/80bb267f05bdc8d79d3c19c15d0bda49a
 
 我暂时把线段和ID的显示加上把，方便调试，后面万一不想用了就去这里把if(0)前的注释符去掉吧。
 ![](https://foruda.gitee.com/images/1672549912444910218/60a3bd7e_8668676.png "屏幕截图")
+
+
+把V1_01完整跑完了
+![输入图片说明](https://foruda.gitee.com/images/1672551284390850246/e4a24b26_8668676.png "屏幕截图")
+感觉线条比之前多些啊
+![输入图片说明](https://foruda.gitee.com/images/1672551321749514471/47186550_8668676.png "屏幕截图")
