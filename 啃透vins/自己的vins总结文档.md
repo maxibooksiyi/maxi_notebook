@@ -33,6 +33,12 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/featur
 ## 2 后端
 后端感觉一个核心就是在维护滑窗这个特征管理器。
 
+### 相机重投影误差(这个可以分析得非常透彻)
+
+### IMU残差
+
+### 边缘化残差项
+
 ###  核心数据结构  特征管理器
 
 ### 2.2 边缘化
