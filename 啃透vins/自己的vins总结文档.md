@@ -34,4 +34,12 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/featur
 
 ## 3 回环
 
+vins-fusion中的回环部分和VIO部分解耦，即回环结构不参与到VIO滑窗估计中，这个感觉和global fusion的一样(vins mono里面回环部分和VIO部分不是解耦的)
+![输入图片说明](https://foruda.gitee.com/images/1672567259494383497/5e02c109_8668676.png "屏幕截图")
+![](https://foruda.gitee.com/images/1672567269405305174/182c82cb_8668676.png "屏幕截图")
+
+### 重定位（地图加载和保存）
+https://cvlife.net/detail/v_61f1541be4b02b82584711f3/3?from=term_61809f630fbb4_kdvntH&type=25&parent_pro_id=
+![输入图片说明](https://foruda.gitee.com/images/1672567356844860267/cf5658ef_8668676.png "屏幕截图")
+
 ## 4 融GPS
