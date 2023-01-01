@@ -22,6 +22,9 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/featur
 
 
 ## 初始化
+初始化后，新来一帧图像的位姿计算的逻辑，有IMU的时候就用IMU预积分，没有IMU的时候就通过PNP
+我在这篇博文里面有结合代码的详细分析
+![输入图片说明](https://foruda.gitee.com/images/1672567138015999766/2ec3a200_8668676.png "屏幕截图")
 ## 2 后端
 后端感觉一个核心就是在维护滑窗这个特征管理器。
 
