@@ -34,6 +34,9 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/featur
 后端感觉一个核心就是在维护滑窗这个特征管理器。
 
 ### 相机重投影误差(这个可以分析得非常透彻)
+关键就是一个坐标再不同坐标系之间的层层转换，理解了这个看公式代码就一目了然。
+https://zhuanlan.zhihu.com/p/492125536
+![输入图片说明](https://foruda.gitee.com/images/1672567703976070872/d3f1a650_8668676.png "屏幕截图")
 
 ### IMU残差
 
