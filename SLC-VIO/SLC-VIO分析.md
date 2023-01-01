@@ -42,6 +42,7 @@ opencv的keyline数据结构（SLC-VIO也是延续的PL-VIO继续用这个）
 
 ##### 灭点检测函数
 灭点检测函数就调用了一次
+![输入图片说明](https://foruda.gitee.com/images/1672566078112256411/c7c779f8_8668676.png "屏幕截图")
 
 
 ## 后端
