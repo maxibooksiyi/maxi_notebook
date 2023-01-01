@@ -1,6 +1,9 @@
 
 ## 前端
 
+### 代码结构图
+![输入图片说明](https://foruda.gitee.com/images/1672565313851119619/18c8fa4e_8668676.png "屏幕截图")
+
 前端的核心数据结构在 linefeature_tracker.h里
 Line类是存储一根线的信息，FrameLines类是存储一帧里面所有特征线的信息(最关键的有lineID keyline 描述子)，LineFeatureTracker是存放前端进行跟踪匹配的时候所需要的所有帧的信息(一般是上一帧和当前帧)
 
