@@ -41,6 +41,8 @@ opencv的keyline数据结构（SLC-VIO也是延续的PL-VIO继续用这个）
 
 
 ##### 灭点检测函数
+https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_tracker/src/vanishing_point/vanishing_point_detect.h
+![输入图片说明](https://foruda.gitee.com/images/1672566248044851196/6a900857_8668676.png "屏幕截图")
 灭点检测函数就调用了一次
 ![输入图片说明](https://foruda.gitee.com/images/1672566078112256411/c7c779f8_8668676.png "屏幕截图")
 
