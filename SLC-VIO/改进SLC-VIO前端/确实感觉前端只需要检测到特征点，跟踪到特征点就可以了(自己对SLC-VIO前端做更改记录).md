@@ -873,6 +873,7 @@ last_observe其实是这个，似乎又回到了特征管理器里面。
 
 是不是我后来把什么注释去掉了导致右目显示出来了？
 确实我回看了下原始我没有改动过的SLC-VIO的代码  Check right图像的显示确实是注释掉的！！！！！！现在也可以理解作者为什么注释掉了，因为确实没什么显示！！！！！！应该是原本就是如此！！！！！看来折腾了一点，发现原来没错
+原始的LSC-VIO的显示就显示个原图像和左目图像，应该是它在前端的时候只对左目进行了灭点检测。
 https://gitee.com/maxibooksiyi/slc-vio_ws/blob/80bb267f05bdc8d79d3c19c15d0bda49a1a06500/VINS-Fusion/structural_vio/src/estimator/estimator.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672545305948650703/b177b93b_8668676.png "屏幕截图")
 
