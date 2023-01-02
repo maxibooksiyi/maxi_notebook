@@ -579,7 +579,7 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_
 
 
 
-###结构线重投影误差
+### 结构线重投影误差
 结构线重投影误差的相关ceres接口的定义在这两个文件里(我后来为了方便把共面线残差也直接写在这里面了)
 ![输入图片说明](https://foruda.gitee.com/images/1672667723285338505/5062f0e1_8668676.png "屏幕截图")
 具体的残差和雅可比的计算在对应的Evaluate函数里
