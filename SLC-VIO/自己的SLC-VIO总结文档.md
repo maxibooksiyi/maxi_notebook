@@ -585,3 +585,4 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_
 具体的残差和雅可比的计算在对应的Evaluate函数里
 https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio/src/factor/line_projection_factor.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672667833804467936/d4d0ad54_8668676.png "屏幕截图")
+
