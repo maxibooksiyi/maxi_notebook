@@ -1,6 +1,8 @@
 
 ## 前端
 
+核心函数 line_featuretracker.cpp里的readImage函数
+
 前端是基于PL-VIO的前端改的，大体风格跟vins-mono差不多，前端实际做的事情是，LSD线段检测，LBD描述子计算，线段描述子匹配，灭点检测，分出三个方向的结构线段并以三个线特征话题的形式发出，给后端订阅，PNP 三角化都放在了后端（vins也是这样，注意这和普通传统的SLAM前端定义不同）。
 
 ### 前端代码结构图
@@ -569,7 +571,7 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_
 
 
 ## 后端
-
+核心函数，estimator.cpp里的  processImage
 ### 后端代码结构图
 ![输入图片说明](https://foruda.gitee.com/images/1672565419939317707/5b3dd421_8668676.png "屏幕截图")
 
