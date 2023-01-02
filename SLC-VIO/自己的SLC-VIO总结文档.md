@@ -588,3 +588,9 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_
 https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio/src/factor/line_projection_factor.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672667833804467936/d4d0ad54_8668676.png "屏幕截图")
 
+
+#### 如何只用单目IMU
+is_stereo参数
+#### 不如不加结构线残差来跑SLC-VIO
+ready_use_line参数
+if_use_line参数
