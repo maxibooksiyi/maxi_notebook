@@ -594,3 +594,11 @@ is_stereo参数
 #### 不如不加结构线残差来跑SLC-VIO
 ready_use_line参数
 if_use_line参数
+
+
+
+
+
+
+曼哈顿世界旋转Rws的初始估计在这里
+![输入图片说明](https://foruda.gitee.com/images/1673162206331688164/456e516d_8668676.png "屏幕截图")
