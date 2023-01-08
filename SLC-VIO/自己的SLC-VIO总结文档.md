@@ -602,3 +602,8 @@ if_use_line参数
 
 曼哈顿世界旋转Rws的初始估计在这里
 ![输入图片说明](https://foruda.gitee.com/images/1673162206331688164/456e516d_8668676.png "屏幕截图")
+
+
+作者代码里还有判断是否有新的曼哈顿世界的逻辑
+![输入图片说明](https://foruda.gitee.com/images/1673187001387321721/af288cce_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1673187083125309644/f0214875_8668676.png "屏幕截图")
