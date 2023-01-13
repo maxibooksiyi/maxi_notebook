@@ -31,3 +31,14 @@ https://blog.csdn.net/violetsakura/article/details/125534534
 
 灭点检测可以自己改改写写，甚至基于深度学习的灭点检测，这样改起来难度相对小些。
 ![输入图片说明](https://foruda.gitee.com/images/1671992048520461511/237cc647_8668676.png "屏幕截图")
+
+
+
+
+EDLine线特征提取+光流跟踪
+
+
+
+感觉动态权重也是一个不错的思路啊，我看SLC-VIO的作者也是有弄动态权重的
+![输入图片说明](https://foruda.gitee.com/images/1673623315523706908/8db6f9a3_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1673623270712975977/abf1618a_8668676.png "屏幕截图")
