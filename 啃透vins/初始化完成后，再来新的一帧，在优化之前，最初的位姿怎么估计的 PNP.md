@@ -52,3 +52,9 @@ https://www.bilibili.com/video/av44472237/?vd_source=7485d91e473ff9c14cdf7554a8a
 ![输入图片说明](https://foruda.gitee.com/images/1663502836915203925/057a53f9_8668676.png "屏幕截图")
 
 所以初始化后，新来一帧图像的位姿计算的逻辑，有IMU的时候就用IMU预积分，没有IMU的时候就通过PNP，这或许就是为什么跑单纯基于双目的vins-fusion的时候转弯多转几下可能就转不回去的原因，偏航累计误差越来越大。
+
+
+
+2023.1.13
+这里也说初值由IMU提供
+![输入图片说明](https://foruda.gitee.com/images/1673624549370440989/7e33ea45_8668676.png "屏幕截图")
