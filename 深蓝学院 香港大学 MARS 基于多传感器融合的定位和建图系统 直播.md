@@ -133,3 +133,103 @@ FASLLIO2用的点到面的残差做的观测
 ![输入图片说明](https://foruda.gitee.com/images/1673876666313289147/9a3fedfb_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1673876728604087617/c93c5514_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1673876752509440465/864ac413_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1673876811014367968/94ebedc0_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673876850684724986/c61d930e_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673876922784580807/fbd67a46_8668676.png "屏幕截图")
+
+实时的网格重建
+![输入图片说明](https://foruda.gitee.com/images/1673876956752135791/e7b7acfe_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673877142539593983/b60e2760_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673877204592368003/b46bdea9_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673877268001952885/fff2d2d9_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1673877404171740683/138f4660_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673877482079833676/7a86214b_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673877522720734379/3a022108_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673877603904211892/5c524b63_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673877616215878612/a98a780f_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673877671090889177/b40ba8d7_8668676.png "屏幕截图")
+
+精度足够高，不需要回环也能回到起点
+![输入图片说明](https://foruda.gitee.com/images/1673877690564448965/9508d9e6_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1673877728837164099/dad11eb3_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1673877748609219396/485fd4b9_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1673877762299405743/15702c4f_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673877797107809890/5f5eccf9_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673877895777757874/3aae8a8b_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1673877927680511817/0d335df6_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673877960583210825/94c0d1de_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673878161145787507/885fcb2b_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673878393026884739/215eaf38_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673878487526349744/e75641c2_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673878528483551809/30804af2_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673878549059627797/feb2a93f_8668676.png "屏幕截图")
+
+
+我看飞这么高估计的位姿也很OK啊  对地可以视觉+激光啊！！！，单单激光或者单单视觉可能都不够。
+![输入图片说明](https://foruda.gitee.com/images/1673878626406194698/8bc490f2_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1673878637101745548/0581116a_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1673878654843684081/97334991_8668676.png "屏幕截图")
+![](https://foruda.gitee.com/images/1673878664989042969/85595a92_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1673878701979850021/7800ed8f_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1673878710692561152/909ceb80_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673878802021641171/6133b1c3_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1673878818585969002/da148a8d_8668676.png "屏幕截图")
+
+i9上的
+![输入图片说明](https://foruda.gitee.com/images/1673878865426033034/21eb1d9f_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673878910821841130/ef8d49b3_8668676.png "屏幕截图")
+
+高度在几十米左右
+![输入图片说明](https://foruda.gitee.com/images/1673878983952103585/689a18c0_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673879008763078059/edb12e0d_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673879021012080381/ef2f5055_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673879067739780713/18599a22_8668676.png "屏幕截图")、
+
+![输入图片说明](https://foruda.gitee.com/images/1673879143238487109/05586fdf_8668676.png "屏幕截图")
+
+我所有的工作都开源
+![输入图片说明](https://foruda.gitee.com/images/1673879151233926805/3c500bab_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1673879189341891765/3485cd73_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673879323752128922/f8a16108_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1673879472046467155/484c1180_8668676.png "屏幕截图")
+
+
+R3LIVE更像视觉里面的直接法，直接拿RGB信息去做。
