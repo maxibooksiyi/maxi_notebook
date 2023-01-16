@@ -15,3 +15,30 @@ FASTLIO基础上出了FASTLIO2，算得更快了，没有特征点提取了。
 ![输入图片说明](https://foruda.gitee.com/images/1673872804487311964/729cbd64_8668676.png "屏幕截图")
 
 FASTLIO2和其他比的优势是增量式KT Tree的引进
+
+![输入图片说明](https://foruda.gitee.com/images/1673872884518556041/ee768100_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1673872904793097212/7be96edb_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673872944643203379/c7075fc3_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1673872952773624116/1aa1c7cb_8668676.png "屏幕截图")
+无人机翻转测试鲁棒性
+![输入图片说明](https://foruda.gitee.com/images/1673872987984488631/5d763263_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1673873053832755608/97eb99f3_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1673873075720733264/ef699484_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1673873083390185366/2051da65_8668676.png "屏幕截图")
+[图片上传失败(image-yHq457uV7XohkPpnJAqJ)]
+雷达可以看到细小的障碍物，视觉很难，比如一个杆子
+![](https://foruda.gitee.com/images/1673873123754848668/39145648_8668676.png "屏幕截图")
+
+超过14米每秒的在线规划，目前这个领域内最快的无人机之一了
+![输入图片说明](https://foruda.gitee.com/images/1673873199682687703/28a23541_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1673873237694954231/45cabb89_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673873257512203490/b24ce30d_8668676.png "屏幕截图")
+
+全姿态的运动规划
+
+
+
+
+![输入图片说明](https://foruda.gitee.com/images/1673873326233828930/38d206fa_8668676.png "屏幕截图")
