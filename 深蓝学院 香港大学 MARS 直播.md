@@ -50,3 +50,9 @@ FASTLIO2和其他比的优势是增量式KT Tree的引进
 ![输入图片说明](https://foruda.gitee.com/images/1673873480597058052/d2e16a55_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1673873571319803501/d0778ba7_8668676.png "屏幕截图")
+
+
+
+![](https://foruda.gitee.com/images/1673873755238568891/079580c7_8668676.png "屏幕截图")
+
+FASTLIO目前没有回环
