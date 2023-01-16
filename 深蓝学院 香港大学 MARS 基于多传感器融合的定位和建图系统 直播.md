@@ -129,3 +129,7 @@ FASLLIO2用的点到面的残差做的观测
 ![输入图片说明](https://foruda.gitee.com/images/1673876525466916297/64df4650_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1673876554511937987/8affa965_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673876666313289147/9a3fedfb_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1673876728604087617/c93c5514_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1673876752509440465/864ac413_8668676.png "屏幕截图")
