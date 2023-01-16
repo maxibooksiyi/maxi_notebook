@@ -89,3 +89,43 @@ FASLLIO2用的点到面的残差做的观测
 ![输入图片说明](https://foruda.gitee.com/images/1673874940696835053/2741b05a_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1673875010654685268/8ce7d90b_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673875132859107759/5ef2a5d0_8668676.png "屏幕截图")
+
+对着地面，雷达会退化，但是有相机，就不会退化了
+![输入图片说明](https://foruda.gitee.com/images/1673875202360028434/92c86167_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1673875305102747966/87538629_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673875332776251506/7eb65f39_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673875415947249911/bacb2798_8668676.png "屏幕截图")
+
+真彩地图重现
+![输入图片说明](https://foruda.gitee.com/images/1673875503894182266/b87311cc_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673875660565045538/d24d7da5_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673875693266235077/139e0892_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673875777683529893/3892e4a3_8668676.png "屏幕截图")
+
+在CPU平台上不依赖GPU下完成这个建图
+
+![输入图片说明](https://foruda.gitee.com/images/1673875899844238852/e3146f5c_8668676.png "屏幕截图")
+和谷歌地图match
+![输入图片说明](https://foruda.gitee.com/images/1673875938011858894/69204e00_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1673876003885423975/f3c7bb58_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673876074611319737/693f8cc1_8668676.png "屏幕截图")
+
+他们基于此开发一款游戏
+![输入图片说明](https://foruda.gitee.com/images/1673876114838959209/8ac7994e_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1673876365741252074/be94b82c_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673876525466916297/64df4650_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673876554511937987/8affa965_8668676.png "屏幕截图")
