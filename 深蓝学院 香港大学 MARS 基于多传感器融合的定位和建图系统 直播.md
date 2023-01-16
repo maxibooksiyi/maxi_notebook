@@ -73,3 +73,19 @@ FASLLIO2用的点到面的残差做的观测
 
 鲁棒性测试是真的牛逼，各种疯狂甩
 ![输入图片说明](https://foruda.gitee.com/images/1673874614349144486/8a67b1fd_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673874703278837565/75b27609_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673874788729888329/92043c72_8668676.png "屏幕截图")
+
+有R3LIVE++了
+
+![输入图片说明](https://foruda.gitee.com/images/1673874897988255446/eac477ab_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1673874858939672001/f0aa76e7_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1673874913420654142/13f77987_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673874940696835053/2741b05a_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1673875010654685268/8ce7d90b_8668676.png "屏幕截图")
