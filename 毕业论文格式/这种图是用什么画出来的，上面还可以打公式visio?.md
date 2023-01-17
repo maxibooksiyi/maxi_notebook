@@ -15,3 +15,6 @@
 ![输入图片说明](https://foruda.gitee.com/images/1673950114751255200/31437e26_8668676.png "屏幕截图")
 它这也可以插入公式
 ![输入图片说明](https://foruda.gitee.com/images/1673950150740657020/e182d87b_8668676.png "屏幕截图")
+
+还是可以像点样子的
+![输入图片说明](https://foruda.gitee.com/images/1673950501446495179/845c12de_8668676.png "屏幕截图")
