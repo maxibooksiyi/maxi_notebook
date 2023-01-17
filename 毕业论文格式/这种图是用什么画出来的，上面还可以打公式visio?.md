@@ -10,3 +10,6 @@
 
 ![输入图片说明](https://foruda.gitee.com/images/1673949878784139576/efdf6205_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1673949905552090666/0ab10bdd_8668676.png "屏幕截图")
+
+我自己还真画出了一个坐标系
+![输入图片说明](https://foruda.gitee.com/images/1673950114751255200/31437e26_8668676.png "屏幕截图")
