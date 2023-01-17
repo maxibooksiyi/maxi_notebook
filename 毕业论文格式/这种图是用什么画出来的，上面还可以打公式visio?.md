@@ -2,3 +2,6 @@
 ![输入图片说明](https://foruda.gitee.com/images/1673945547705238396/91fe2700_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1673948400822311049/d3b50075_8668676.png "屏幕截图")
+
+亿图里面似乎可以画这种图
+![输入图片说明](https://foruda.gitee.com/images/1673948451040140174/9c51b155_8668676.png "屏幕截图")
