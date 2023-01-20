@@ -2,3 +2,6 @@
 ![](https://foruda.gitee.com/images/1674223848920874429/3561bbe2_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1674223923525450239/2576530a_8668676.png "屏幕截图")
+
+DM-VIO是基于DSO的，DSOL也是基于DSO的，等于22年十大开源SLAM算法里面有两个基于DSO的
+![输入图片说明](https://foruda.gitee.com/images/1674224033939450340/b2cbf099_8668676.png "屏幕截图")
