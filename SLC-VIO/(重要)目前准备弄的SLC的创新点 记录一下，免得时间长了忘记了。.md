@@ -50,3 +50,6 @@ EDLine线特征提取+光流跟踪
 https://mp.weixin.qq.com/s?__biz=MzU2NjU3OTc5NA==&mid=2247544298&idx=3&sn=d2c5ae7072bc6be299ccb0bfd7a164d2&chksm=fca82ad7cbdfa3c1f3542247e651ac361b43a4e4a250fec7bc22e5430a5024bcfd7e89ad577a&scene=27
 ![输入图片说明](https://foruda.gitee.com/images/1674700479344530453/4287e37b_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1674700454345302757/7b10e497_8668676.png "屏幕截图")
+
+加个基于深度学习的回环我感觉也可以啊，这样解耦开来。
+![输入图片说明](https://foruda.gitee.com/images/1675011518683583081/a77b10be_8668676.png "屏幕截图")
