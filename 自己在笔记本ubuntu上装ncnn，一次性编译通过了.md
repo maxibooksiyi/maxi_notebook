@@ -4,3 +4,6 @@
 我就直接按照这个教程来的，装好一些依赖包之后，按照普通C++工程的方式去编译就可以了。
 https://blog.csdn.net/u010087338/article/details/126223494
 ![](https://foruda.gitee.com/images/1675090978855486943/9055db44_8668676.png "屏幕截图")
+
+最后sudo make install,文件都没有拷贝到系统目录下，这样不用担心有影响。
+![输入图片说明](https://foruda.gitee.com/images/1675091066367705459/84e03da8_8668676.png "屏幕截图")
