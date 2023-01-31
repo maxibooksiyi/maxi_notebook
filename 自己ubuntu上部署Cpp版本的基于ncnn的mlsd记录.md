@@ -40,3 +40,6 @@ https://www.codenong.com/9685377/
 ![输入图片说明](https://foruda.gitee.com/images/1675158220682734774/6d3b556f_8668676.png "屏幕截图")
 应该是那些文件路径不对，我把main可执行文件拷贝到根目录下再运行
 ![输入图片说明](https://foruda.gitee.com/images/1675158324305056588/8cd1fc1f_8668676.png "屏幕截图")
+
+我把images文件夹和里面的图片也拷贝过来了，现在再运行./main，就会把images文件夹里的所有的图片都进行处理，并生成新的图片在main所在目录，上面有线段检测好的效果图！！！！！
+![输入图片说明](https://foruda.gitee.com/images/1675159140106890520/62436df0_8668676.png "屏幕截图")
