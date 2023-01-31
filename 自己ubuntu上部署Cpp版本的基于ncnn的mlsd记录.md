@@ -28,3 +28,8 @@ https://blog.csdn.net/yangxinquan123/article/details/83471318
 会不会是我CPU不是Intel导致的
 https://www.codenong.com/9685377/
 ![输入图片说明](https://foruda.gitee.com/images/1675141173428441220/88f8d298_8668676.png "屏幕截图")
+
+
+
+我在我自己Intel笔记本的ubuntu上编译还是那样，看来可能跟CPU没什么关系
+![输入图片说明](https://foruda.gitee.com/images/1675146138310762846/4e634cc2_8668676.png "屏幕截图")
