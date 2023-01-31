@@ -7,3 +7,6 @@ https://blog.csdn.net/u010087338/article/details/126223494
 
 最后sudo make install,文件都没有拷贝到系统目录下，这样不用担心有影响。
 ![输入图片说明](https://foruda.gitee.com/images/1675091066367705459/84e03da8_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1675156213248603254/36dfd6cf_8668676.png "屏幕截图")
