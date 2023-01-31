@@ -16,3 +16,9 @@ https://blog.csdn.net/hy13684802853/article/details/86677633
 ![输入图片说明](https://foruda.gitee.com/images/1675138984680553546/47aa792b_8668676.png "屏幕截图")
 
 加-lpthread跟我加/usr/lib/x86_64-linux-gnu/libpthread.a应该意思是一样的。都是链接到这个库上，但是这两个函数没有定义。
+
+这两个的解决方法都一样
+https://blog.csdn.net/weixin_37477009/article/details/110499464
+![输入图片说明](https://foruda.gitee.com/images/1675139203409782079/b7140d49_8668676.png "屏幕截图")
+https://blog.csdn.net/yangxinquan123/article/details/83471318
+![输入图片说明](https://foruda.gitee.com/images/1675139232046174200/b9e75867_8668676.png "屏幕截图")
