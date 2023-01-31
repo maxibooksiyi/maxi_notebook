@@ -22,3 +22,5 @@ https://blog.csdn.net/weixin_37477009/article/details/110499464
 ![输入图片说明](https://foruda.gitee.com/images/1675139203409782079/b7140d49_8668676.png "屏幕截图")
 https://blog.csdn.net/yangxinquan123/article/details/83471318
 ![输入图片说明](https://foruda.gitee.com/images/1675139232046174200/b9e75867_8668676.png "屏幕截图")
+
+那如何在cmakelists里面加呢
