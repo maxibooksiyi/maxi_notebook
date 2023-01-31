@@ -6,3 +6,8 @@ https://blog.csdn.net/hy13684802853/article/details/86677633
 
 再编译出现这样的报错应该是opencv链接的问题
 ![输入图片说明](https://foruda.gitee.com/images/1675133709432127905/560fa3f7_8668676.png "屏幕截图")
+
+参考下面在cmakelists里面加上target_link_libraries(main ${OpenCV_LIBRARIES} ${NCNN_LIB})
+![输入图片说明](https://foruda.gitee.com/images/1675133829713593782/093081bf_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1675133810825141513/8aa7d437_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1675133821671318490/163db14e_8668676.png "屏幕截图")
