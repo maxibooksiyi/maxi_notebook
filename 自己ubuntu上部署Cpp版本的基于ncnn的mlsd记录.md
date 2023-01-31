@@ -24,3 +24,6 @@ https://blog.csdn.net/yangxinquan123/article/details/83471318
 ![输入图片说明](https://foruda.gitee.com/images/1675139232046174200/b9e75867_8668676.png "屏幕截图")
 
 那如何在cmakelists里面加呢
+
+会不会是我CPU不是Intel导致的
+![输入图片说明](https://foruda.gitee.com/images/1675141173428441220/88f8d298_8668676.png "屏幕截图")
