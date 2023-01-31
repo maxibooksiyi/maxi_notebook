@@ -44,3 +44,6 @@ https://www.codenong.com/9685377/
 我把images文件夹和里面的图片也拷贝过来了，现在再运行./main，就会把images文件夹里的所有的图片都进行处理，并生成新的图片在main所在目录，上面有线段检测好的效果图！！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1675159140106890520/62436df0_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1675160588083698035/c879cb19_8668676.png "屏幕截图")
+
+这是我自己找的一幅图，效果还是可以的。
+![输入图片说明](https://foruda.gitee.com/images/1675164526398023944/bd283dde_8668676.png "屏幕截图")
