@@ -33,3 +33,5 @@ https://www.codenong.com/9685377/
 
 我在我自己Intel笔记本的ubuntu上编译还是那样，看来可能跟CPU没什么关系
 ![输入图片说明](https://foruda.gitee.com/images/1675146138310762846/4e634cc2_8668676.png "屏幕截图")
+
+我现在怀疑是不是我ncnn编译选项不对，没有装好啊。
