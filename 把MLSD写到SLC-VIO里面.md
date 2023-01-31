@@ -1,6 +1,6 @@
 把MLSD写到SLC-VIO里面
 
-我看了下EDLines和MLSD是有可替代性的
+我看了下EDLines和MLSD是有可替代性的，两者最后得到的线段的数据结构大体相机，都含有线段两个端点，有这就够后面的光流跟踪了。
 
 ![输入图片说明](https://foruda.gitee.com/images/1675172648585989871/a5bc06eb_8668676.png "屏幕截图")
 
