@@ -14,3 +14,5 @@ https://blog.csdn.net/hy13684802853/article/details/86677633
 
 出现这么多其实就是那两个函数！！！！难道是库版本不对？
 ![输入图片说明](https://foruda.gitee.com/images/1675138984680553546/47aa792b_8668676.png "屏幕截图")
+
+加-lpthread跟我加/usr/lib/x86_64-linux-gnu/libpthread.a应该意思是一样的。都是链接到这个库上，但是这两个函数没有定义。
