@@ -38,3 +38,5 @@ https://www.codenong.com/9685377/
 
 我再运行了一下生成的可执行文件main
 ![输入图片说明](https://foruda.gitee.com/images/1675158220682734774/6d3b556f_8668676.png "屏幕截图")
+应该是那些文件路径不对，我把main可执行文件拷贝到根目录下再运行
+![输入图片说明](https://foruda.gitee.com/images/1675158324305056588/8cd1fc1f_8668676.png "屏幕截图")
