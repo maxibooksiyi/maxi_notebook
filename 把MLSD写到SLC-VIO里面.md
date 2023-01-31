@@ -5,3 +5,6 @@
 ![输入图片说明](https://foruda.gitee.com/images/1675172648585989871/a5bc06eb_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1675172660419513458/18496d3b_8668676.png "屏幕截图")
+
+MLSD检测图片得到的线段类型返回值是放在这里的，输入参数这里
+![输入图片说明](https://foruda.gitee.com/images/1675184674567767366/c4b6aaef_8668676.png "屏幕截图")
