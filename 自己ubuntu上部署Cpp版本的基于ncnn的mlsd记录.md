@@ -3,3 +3,6 @@
 百度了下glog正确的写法这样的，改过来，这个报错绕过去了，std::string改为cv::String，注意大小写
 https://blog.csdn.net/hy13684802853/article/details/86677633
 ![输入图片说明](https://foruda.gitee.com/images/1675133643241613916/54ea92a0_8668676.png "屏幕截图")
+
+再编译出现这样的报错应该是opencv链接的问题
+![输入图片说明](https://foruda.gitee.com/images/1675133709432127905/560fa3f7_8668676.png "屏幕截图")
