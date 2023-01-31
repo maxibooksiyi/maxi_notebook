@@ -35,3 +35,6 @@ https://www.codenong.com/9685377/
 ![输入图片说明](https://foruda.gitee.com/images/1675146138310762846/4e634cc2_8668676.png "屏幕截图")
 
 我现在怀疑是不是我ncnn编译选项不对，没有装好啊。
+
+我再运行了一下生成的可执行文件main
+![输入图片说明](https://foruda.gitee.com/images/1675158220682734774/6d3b556f_8668676.png "屏幕截图")
