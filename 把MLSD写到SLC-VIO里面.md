@@ -30,3 +30,5 @@ cv::Point2d和cv::Point的区别似乎就是类型不同。
 ![输入图片说明](https://foruda.gitee.com/images/1675238120990944261/1c3c5de1_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1675238211369632308/df50ebba_8668676.png "屏幕截图")
+
+看来我得把单纯的MLSD的报错解决掉先。
