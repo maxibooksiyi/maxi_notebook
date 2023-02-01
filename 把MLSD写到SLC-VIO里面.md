@@ -32,3 +32,6 @@ cv::Point2d和cv::Point的区别似乎就是类型不同。
 ![输入图片说明](https://foruda.gitee.com/images/1675238211369632308/df50ebba_8668676.png "屏幕截图")
 
 看来我得把单纯的MLSD的报错解决掉先。
+
+FATAL ERROR! unlocked pool allocator destroyed too early   是ncnn里的警告
+![输入图片说明](https://foruda.gitee.com/images/1675240727626584483/4c95d8b0_8668676.png "屏幕截图")
