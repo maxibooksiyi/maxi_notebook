@@ -117,3 +117,8 @@ target_size的大小是320
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1675291018920093043/552e918c_8668676.png "屏幕截图")
+
+我专门把euroc bag包里的图片保存出来用MLSD进行检测，也是没有问题！！！！！莫非是我转换成L类型的时候出问题了。
+![输入图片说明](https://foruda.gitee.com/images/1675291672758954033/0bca6008_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1675291648338769995/c17354f6_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1675291662382219642/40b87451_8668676.png "屏幕截图")
