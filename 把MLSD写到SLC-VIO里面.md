@@ -40,3 +40,7 @@ FATAL ERROR! unlocked pool allocator destroyed too early   是ncnn里的警告�
 
 ncnn的issue里面也有这个问题
 ![输入图片说明](https://foruda.gitee.com/images/1675242035084386024/e1b4e380_8668676.png "屏幕截图")
+
+https://github.com/Tencent/ncnn/issues/3582
+![输入图片说明](https://foruda.gitee.com/images/1675242171959408870/5d411723_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1675242191366877472/8bf1d6f6_8668676.png "屏幕截图")
