@@ -37,3 +37,6 @@ FATAL ERROR! unlocked pool allocator destroyed too early   是ncnn里的警告�
 ![输入图片说明](https://foruda.gitee.com/images/1675240727626584483/4c95d8b0_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1675241261414369711/0ade733f_8668676.png "屏幕截图")
+
+ncnn的issue里面也有这个问题
+![输入图片说明](https://foruda.gitee.com/images/1675242035084386024/e1b4e380_8668676.png "屏幕截图")
