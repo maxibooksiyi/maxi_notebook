@@ -35,3 +35,5 @@ cv::Point2d和cv::Point的区别似乎就是类型不同。
 
 FATAL ERROR! unlocked pool allocator destroyed too early   是ncnn里的警告，那后面很多行我估计可能也是的。
 ![输入图片说明](https://foruda.gitee.com/images/1675240727626584483/4c95d8b0_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1675241261414369711/0ade733f_8668676.png "屏幕截图")
