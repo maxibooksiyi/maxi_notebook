@@ -61,3 +61,6 @@ https://github.com/Tencent/ncnn/wiki/FAQ-ncnn-throw-error
 
 我建立了析构函数，似乎还是这样，是否要自己调用析构函数？
 ![输入图片说明](https://foruda.gitee.com/images/1675250869480093274/3992f940_8668676.png "屏幕截图")
+
+是可以主动调用析构函数的
+![输入图片说明](https://foruda.gitee.com/images/1675252111692343459/7d161e4c_8668676.png "屏幕截图")
