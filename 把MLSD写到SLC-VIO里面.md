@@ -83,6 +83,10 @@ https://blog.csdn.net/m0_37264397/article/details/124028431
 把两个的delete都注释掉之后这回没有段错误挂掉了
 ![输入图片说明](https://foruda.gitee.com/images/1675256100730187202/799a5150_8668676.png "屏幕截图")
 
+我完整记录下，对ncnn的修改就是总共注释了四句代码，里面核心真正起作用的是注释掉了两个析构函数~PoolAllocator和~UnlockedPoolAllocator里delete d; 报段错误就是因为这两个delete d;
+![输入图片说明](https://foruda.gitee.com/images/1675292276763894033/d2c2629a_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1675292294003829965/3a0a6b67_8668676.png "屏幕截图")
+
 再运行起来会跑几帧再挂掉，似乎不是内存原因挂掉的了，可能因为检测到的线太少了
 ![输入图片说明](https://foruda.gitee.com/images/1675256205551005301/ef22dca8_8668676.png "屏幕截图")
 这里都说没有足够的线去检测灭点了，然后挂掉了
