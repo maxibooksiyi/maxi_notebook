@@ -53,6 +53,8 @@ https://github.com/Tencent/ncnn/issues/2774
 https://gitee.com/maxibooksiyi/mlsd_cpp_someone/blob/maxitest/MLSD.h
 ![输入图片说明](https://foruda.gitee.com/images/1675249612988219306/3ef15c37_8668676.png "屏幕截图")
 
+![输入图片说明](https://foruda.gitee.com/images/1675249764598439194/32889fc9_8668676.png "屏幕截图")
+
 ncnn是有wiki的
 https://github.com/Tencent/ncnn/wiki/FAQ-ncnn-throw-error
 ![输入图片说明](https://foruda.gitee.com/images/1675248134120986760/1259eb9a_8668676.png "屏幕截图")
