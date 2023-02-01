@@ -44,3 +44,8 @@ ncnn的issue里面也有这个问题
 https://github.com/Tencent/ncnn/issues/3582
 ![输入图片说明](https://foruda.gitee.com/images/1675242171959408870/5d411723_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1675242191366877472/8bf1d6f6_8668676.png "屏幕截图")
+
+
+ncnn是有wiki的
+https://github.com/Tencent/ncnn/wiki/FAQ-ncnn-throw-error
+![输入图片说明](https://foruda.gitee.com/images/1675248134120986760/1259eb9a_8668676.png "屏幕截图")
