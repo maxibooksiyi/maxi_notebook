@@ -74,3 +74,6 @@ https://blog.csdn.net/m0_37264397/article/details/124028431
 ![输入图片说明](https://foruda.gitee.com/images/1675253769191708543/e5b6ea4d_8668676.png "屏幕截图")
 
 要么去改下这个析构函数的代码？
+
+
+![输入图片说明](https://foruda.gitee.com/images/1675254705538135840/2d1917e4_8668676.png "屏幕截图")
