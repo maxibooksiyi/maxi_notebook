@@ -111,3 +111,6 @@ https://blog.csdn.net/m0_37264397/article/details/124028431
 是否跟这乘了一个比例有关
 ![输入图片说明](https://foruda.gitee.com/images/1675285663603556955/e826e45f_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1675285633723859244/330fe044_8668676.png "屏幕截图")
+target_size的大小是320
+![输入图片说明](https://foruda.gitee.com/images/1675285841904211604/a3943ac8_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1675285800816644154/1fc57535_8668676.png "屏幕截图")
