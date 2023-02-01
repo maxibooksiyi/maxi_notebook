@@ -82,3 +82,6 @@ https://blog.csdn.net/m0_37264397/article/details/124028431
 
 把两个的delete都注释掉之后这回没有段错误挂掉了
 ![输入图片说明](https://foruda.gitee.com/images/1675256100730187202/799a5150_8668676.png "屏幕截图")
+
+再运行起来会跑几帧再挂掉，似乎不是内存原因挂掉的了，可能因为检测到的线太少了
+![输入图片说明](https://foruda.gitee.com/images/1675256205551005301/ef22dca8_8668676.png "屏幕截图")
