@@ -107,3 +107,7 @@ https://blog.csdn.net/m0_37264397/article/details/124028431
 但是我给MLSD灰度图进行检测，发现没有问题呀
 ![输入图片说明](https://foruda.gitee.com/images/1675282004820800597/e1db6324_8668676.png "屏幕截图")
 可以每张都调试打印出来看看，都imshow看看，一步步调试看问题出在哪里了。
+
+是否跟这乘了一个比例有关
+![输入图片说明](https://foruda.gitee.com/images/1675285663603556955/e826e45f_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1675285633723859244/330fe044_8668676.png "屏幕截图")
