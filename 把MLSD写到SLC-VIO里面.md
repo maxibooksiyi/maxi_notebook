@@ -66,4 +66,5 @@ https://github.com/Tencent/ncnn/wiki/FAQ-ncnn-throw-error
 ![输入图片说明](https://foruda.gitee.com/images/1675252111692343459/7d161e4c_8668676.png "屏幕截图")
 
 用gdb会显示是这个函数这里出的问题
+ncnn::UnlockedPoolAllocator::fastFree(void*)，看来是有自己调用析构函数的呀。
 ![输入图片说明](https://foruda.gitee.com/images/1675253559826312719/9b60a559_8668676.png "屏幕截图")
