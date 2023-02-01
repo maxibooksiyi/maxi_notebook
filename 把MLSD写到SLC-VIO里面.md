@@ -49,6 +49,7 @@ https://github.com/Tencent/ncnn/issues/2774
 ![输入图片说明](https://foruda.gitee.com/images/1675249463538867090/17630c7e_8668676.png "屏幕截图")
 
 我看他写的MLSD这里有ncnn的析构函数！！！！是不是没有调用还是什么
+还是说我没有专门定义MSLD的析构函数
 https://gitee.com/maxibooksiyi/mlsd_cpp_someone/blob/maxitest/MLSD.h
 ![输入图片说明](https://foruda.gitee.com/images/1675249612988219306/3ef15c37_8668676.png "屏幕截图")
 
