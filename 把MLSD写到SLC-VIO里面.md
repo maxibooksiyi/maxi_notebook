@@ -89,3 +89,6 @@ https://blog.csdn.net/m0_37264397/article/details/124028431
 ![输入图片说明](https://foruda.gitee.com/images/1675256276010613949/e19d7d08_8668676.png "屏幕截图")
 
 是不是一些检测参数需要改改。
+
+这里的阈值是不是可以改改
+![输入图片说明](https://foruda.gitee.com/images/1675257984525358226/9619d687_8668676.png "屏幕截图")
