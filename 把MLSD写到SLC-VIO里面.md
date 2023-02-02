@@ -184,3 +184,5 @@ https://blog.csdn.net/weixin_46624734/article/details/120086916?spm=1001.2101.30
 
 换了个V1_01数据集，按理结构线够，但是跑一段时间还是挂了，难道是因为我把析构函数里的delete注释掉哦，没有回收机制？
 ![输入图片说明](https://foruda.gitee.com/images/1675332133767731240/26b90891_8668676.png "屏幕截图")
+用gdb看，没有说在哪句代码挂掉的，显示no stack，是不是说没有堆栈了。
+![输入图片说明](https://foruda.gitee.com/images/1675332310136567415/f69cf35c_8668676.png "屏幕截图")
