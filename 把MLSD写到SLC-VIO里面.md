@@ -159,3 +159,6 @@ https://blog.csdn.net/weixin_46624734/article/details/120086916?spm=1001.2101.30
 ![输入图片说明](https://foruda.gitee.com/images/1675328536700991621/cf88c441_8668676.png "屏幕截图")
 
 是否图像输入变了
+
+我改为没有去畸变的原图，又是检测成这样，感觉输入变了。
+![输入图片说明](https://foruda.gitee.com/images/1675329265809866622/94b346d3_8668676.png "屏幕截图")
