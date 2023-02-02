@@ -145,3 +145,6 @@ https://blog.csdn.net/weixin_46624734/article/details/120086916?spm=1001.2101.30
 ![输入图片说明](https://foruda.gitee.com/images/1675313961118371929/4e860d1c_8668676.png "屏幕截图")
 
 感觉没有道理呀，这些图，单独在MLSD做线段检测的时候是没有问题的，为什么现在出现问题了。
+
+我在原始的MLSD线段检测打印显示看没有问题啊。
+![输入图片说明](https://foruda.gitee.com/images/1675322072117726669/90f73cb0_8668676.png "屏幕截图")
