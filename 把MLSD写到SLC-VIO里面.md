@@ -148,3 +148,5 @@ https://blog.csdn.net/weixin_46624734/article/details/120086916?spm=1001.2101.30
 
 我在原始的MLSD线段检测打印显示看没有问题啊。
 ![输入图片说明](https://foruda.gitee.com/images/1675322072117726669/90f73cb0_8668676.png "屏幕截图")
+
+现在就有点乱和奇怪了。
