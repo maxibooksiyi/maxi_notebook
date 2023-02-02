@@ -167,3 +167,5 @@ https://blog.csdn.net/weixin_46624734/article/details/120086916?spm=1001.2101.30
 ![输入图片说明](https://foruda.gitee.com/images/1675329606907740031/b60d3c1a_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1675329923094682985/7bd8a1f5_8668676.png "屏幕截图")
+改为ncnn::Mat::PIXEL_GRAY试试？
+![输入图片说明](https://foruda.gitee.com/images/1675329950149170437/bcd39e61_8668676.png "屏幕截图")
