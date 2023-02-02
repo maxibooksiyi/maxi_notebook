@@ -139,3 +139,7 @@ https://blog.csdn.net/weixin_43042467/article/details/106146097
 ![输入图片说明](https://foruda.gitee.com/images/1675310892941587454/49ff6d3b_8668676.png "屏幕截图")
 https://blog.csdn.net/weixin_46624734/article/details/120086916?spm=1001.2101.3001.6661.1&utm_medium=distribute.pc_relevant_t0.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-120086916-blog-106146097.pc_relevant_3mothn_strategy_and_data_recovery&depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-120086916-blog-106146097.pc_relevant_3mothn_strategy_and_data_recovery&utm_relevant_index=1
 ![输入图片说明](https://foruda.gitee.com/images/1675311012430348056/7e338041_8668676.png "屏幕截图")
+
+我这么一显示，发现问题了，原始的就有问题。
+![输入图片说明](https://foruda.gitee.com/images/1675313980330944074/d97d3da8_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1675313961118371929/4e860d1c_8668676.png "屏幕截图")
