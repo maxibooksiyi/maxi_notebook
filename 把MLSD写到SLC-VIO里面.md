@@ -190,3 +190,8 @@ https://blog.csdn.net/weixin_46624734/article/details/120086916?spm=1001.2101.30
 确实就是的，没有堆栈了
 https://qa.1r1g.com/sf/ask/2908471331/
 ![输入图片说明](https://foruda.gitee.com/images/1675332881508229352/c88c558a_8668676.png "屏幕截图")
+
+
+我刚发现，都是nihui大神在回答，说已经修复了，但是我没有这种感觉啊。
+![输入图片说明](https://foruda.gitee.com/images/1675344339370699130/b9f2e8ba_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1675344312297447435/5730638d_8668676.png "屏幕截图")
