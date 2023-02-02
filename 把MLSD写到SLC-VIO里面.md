@@ -157,3 +157,5 @@ https://blog.csdn.net/weixin_46624734/article/details/120086916?spm=1001.2101.30
 
 再改回这样，连显示的线段的颜色都不是彩色的了，是白色的了，为啥
 ![输入图片说明](https://foruda.gitee.com/images/1675328536700991621/cf88c441_8668676.png "屏幕截图")
+
+是否图像输入变了
