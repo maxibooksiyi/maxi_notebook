@@ -143,3 +143,5 @@ https://blog.csdn.net/weixin_46624734/article/details/120086916?spm=1001.2101.30
 我这么一显示，发现问题了，原始的就有问题。waitKey(0)是个好东西，类似于断点，可以暂停下来。
 ![输入图片说明](https://foruda.gitee.com/images/1675313980330944074/d97d3da8_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1675313961118371929/4e860d1c_8668676.png "屏幕截图")
+
+感觉没有道理呀，这些图，单独在MLSD做线段检测的时候是没有问题的，为什么现在出现问题了。
