@@ -150,3 +150,7 @@ https://blog.csdn.net/weixin_46624734/article/details/120086916?spm=1001.2101.30
 ![输入图片说明](https://foruda.gitee.com/images/1675322072117726669/90f73cb0_8668676.png "屏幕截图")
 
 现在就有点乱和奇怪了。
+
+在那里加个读取图片的，看看检测后什么结果
+这么也没有问题，在SLC-VIO里面加个读取图片再MLSD检测，是OK的。
+![输入图片说明](https://foruda.gitee.com/images/1675328247565561509/a9b1505d_8668676.png "屏幕截图")
