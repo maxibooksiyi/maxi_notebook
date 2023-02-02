@@ -173,3 +173,6 @@ https://blog.csdn.net/weixin_46624734/article/details/120086916?spm=1001.2101.30
 ![](https://foruda.gitee.com/images/1675330067124101063/32fb05ce_8668676.png "屏幕截图")
 我在ncnn代码搜了下有ncnn::Mat::PIXEL_GRAY2BGRA
 ![输入图片说明](https://foruda.gitee.com/images/1675330189043580231/83683306_8668676.png "屏幕截图")
+
+这么改后这回OK了！！！！！！后面跑起来也OK！！！！！！！！！！！！！！！！！！！！！！！！！！！！
+![输入图片说明](https://foruda.gitee.com/images/1675330354094856312/6a889072_8668676.png "屏幕截图")
