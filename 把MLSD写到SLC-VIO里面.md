@@ -169,3 +169,5 @@ https://blog.csdn.net/weixin_46624734/article/details/120086916?spm=1001.2101.30
 ![输入图片说明](https://foruda.gitee.com/images/1675329923094682985/7bd8a1f5_8668676.png "屏幕截图")
 改为ncnn::Mat::PIXEL_GRAY试试？
 ![输入图片说明](https://foruda.gitee.com/images/1675329950149170437/bcd39e61_8668676.png "屏幕截图")
+这么改后运行就挂掉了，那我GRAY转BGR试试？
+![](https://foruda.gitee.com/images/1675330067124101063/32fb05ce_8668676.png "屏幕截图")
