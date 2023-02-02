@@ -154,3 +154,6 @@ https://blog.csdn.net/weixin_46624734/article/details/120086916?spm=1001.2101.30
 在那里加个读取图片的，看看检测后什么结果
 这么也没有问题，在SLC-VIO里面加个读取图片再MLSD检测，是OK的。
 ![输入图片说明](https://foruda.gitee.com/images/1675328247565561509/a9b1505d_8668676.png "屏幕截图")
+
+再改回这样，连显示的线段的颜色都不是彩色的了，是白色的了，为啥
+![输入图片说明](https://foruda.gitee.com/images/1675328536700991621/cf88c441_8668676.png "屏幕截图")
