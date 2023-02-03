@@ -228,3 +228,6 @@ https://github.com/Tencent/ncnn/issues/3229
 
 刚才跑SLC-VIO挂掉应该就是因为这里第二次没有重新创建对象
 ![输入图片说明](https://foruda.gitee.com/images/1675425662769141339/2462cb6e_8668676.png "屏幕截图")
+
+
+现在基于MLSD的前端完整把MLSD跑完了。
