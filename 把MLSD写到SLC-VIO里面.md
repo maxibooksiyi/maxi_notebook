@@ -243,3 +243,7 @@ https://github.com/Tencent/ncnn/issues/3229
 基于MH_01  前端MLSD 跑录的line feature包跑后端也跑完了
 ![输入图片说明](https://foruda.gitee.com/images/1675433456461692393/7d27c3a8_8668676.png "屏幕截图")
 感觉rviz似乎没有结构线建图诶，一个都没有。
+
+后端实际跑的情况来看，线的效果也没有那么好
+RMSE也不容乐观
+![输入图片说明](https://foruda.gitee.com/images/1675433849437917276/9e7b8a23_8668676.png "屏幕截图")
