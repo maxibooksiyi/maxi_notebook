@@ -5,3 +5,7 @@ https://gitee.com/maxibooksiyi/mlsd_cpp_someone/blob/maxitest/MLSD.cpp#
 ![输入图片说明](https://foruda.gitee.com/images/1675394403479443835/584a09e5_8668676.png "屏幕截图")
 https://gitee.com/maxibooksiyi/ncnn/blob/master/examples/simplepose.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1675394432179468610/277488d3_8668676.png "屏幕截图")
+
+然后会有一个out
+https://gitee.com/maxibooksiyi/ncnn/blob/master/examples/simplepose.cpp
+![输入图片说明](https://foruda.gitee.com/images/1675394507033931599/661969cd_8668676.png "屏幕截图")
