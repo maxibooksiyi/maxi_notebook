@@ -198,3 +198,6 @@ https://github.com/nihui
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1675347521602244712/1ccb5d03_8668676.png "屏幕截图")
+
+这个要删掉的d到底是什么，有没有其他方式删掉？
+![输入图片说明](https://foruda.gitee.com/images/1675397356100670284/c7e53e04_8668676.png "屏幕截图")
