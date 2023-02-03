@@ -18,3 +18,5 @@ https://gitee.com/maxibooksiyi/ncnn/blob/master/examples/simplepose.cpp
 
 
 所以用ncnn核心就那么几句！！！！！！并不复杂，还挺快的。
+输入 提取 输出
+输入一般是一张图片嘛，输出也是Mat定义的矩阵类型。
