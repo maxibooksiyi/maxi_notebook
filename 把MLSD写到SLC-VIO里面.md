@@ -208,3 +208,4 @@ https://github.com/nihui
 我用这个也会出现段错误核心转存储，
 ![输入图片说明](https://foruda.gitee.com/images/1675417783993622020/6e324515_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1675417792789363249/e124e614_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1675417870035422287/8552b131_8668676.png "屏幕截图")
