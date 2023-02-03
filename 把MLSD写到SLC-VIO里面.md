@@ -232,3 +232,5 @@ https://github.com/Tencent/ncnn/issues/3229
 
 现在基于MLSD的前端完整把MLSD跑完了。
 ![输入图片说明](https://foruda.gitee.com/images/1675426525771941389/b4388e52_8668676.png "屏幕截图")
+
+目前基于这里https://github.com/Tencent/ncnn/issues/3229的提示，把段错误的问题解决了，确实还是得多到issue里面去找，这次我在issue里面搜delete关键词搜出来的，相当于要自己加几句代码手动把那些依次清空，而且得有顺序，out需要在net实例析构前先析构(之前也在https://github.com/Tencent/ncnn/issues/2774这个issue里面看到别人这么说了但是没有说得很具体)，如调用out.clear()，加上今天上午对ncnn的使用有了大体的了解，也看得明白他们在说什么，知道in,out,net,Extractor这些概念了，弄下来能解决关键还是在于不放弃，真的原本很难相信自己可以解决的，但就是不放弃各种想办法。加的那几句代码是依次把out把Extractor和把net清空，我是放在MLSD::detect函数里面写的，因为out还有Extractor是在这里实例化的，具体你是这几句max_map.release();center_map.release();org_disp_map.release();ex.clear();lsdnet.clear();，因为它这里有三个out所以先release()了三个，这么加上后，ncnn在我没有改代码的情况下没有再报段错误了，也没有一大堆in use的打印了，注意在我没有注释掉ncnn两个析构函数里的delete d;的情况下，但是这么弄有个问题，执行完一次MLSD::detect之后下次要再执行MLSD::detect就得重新创建MLSD的实例化对象，所以可以看到在单纯的MLSD检测C++工程代码里main函数里面我把MLSD lsd和lsd.loadModel移动到循环的里面去了，不然进行第二次MLSD::detect就会报错了，SLC-VIO里面也是一样的，我也保证了在每次detect之前重新创建MLSD的实例化对象，这样之后再基于MLSD的前端跑V1_01数据集，完整跑完了，没有说跑了比较短时间因为no stack挂掉了，没有了现在。当然还可以明显感受到一点，基于MLSD的前端确实耗时比较长...
