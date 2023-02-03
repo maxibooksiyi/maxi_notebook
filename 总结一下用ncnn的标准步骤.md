@@ -6,6 +6,12 @@ https://gitee.com/maxibooksiyi/mlsd_cpp_someone/blob/maxitest/MLSD.cpp#
 https://gitee.com/maxibooksiyi/ncnn/blob/master/examples/simplepose.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1675394432179468610/277488d3_8668676.png "屏幕截图")
 
+要定义一个Extractor,out是从Extractor输出出来的
+https://gitee.com/maxibooksiyi/mlsd_cpp_someone/blob/maxitest/MLSD.cpp#
+![输入图片说明](https://foruda.gitee.com/images/1675394628209550783/4f0b3223_8668676.png "屏幕截图")
+https://gitee.com/maxibooksiyi/ncnn/blob/master/examples/simplepose.cpp
+![输入图片说明](https://foruda.gitee.com/images/1675394654314840669/e8107af8_8668676.png "屏幕截图")
+
 然后会有一个out
 https://gitee.com/maxibooksiyi/ncnn/blob/master/examples/simplepose.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1675394507033931599/661969cd_8668676.png "屏幕截图")
