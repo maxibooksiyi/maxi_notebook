@@ -231,3 +231,4 @@ https://github.com/Tencent/ncnn/issues/3229
 
 
 现在基于MLSD的前端完整把MLSD跑完了。
+![输入图片说明](https://foruda.gitee.com/images/1675426525771941389/b4388e52_8668676.png "屏幕截图")
