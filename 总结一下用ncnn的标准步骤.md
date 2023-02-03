@@ -15,3 +15,6 @@ https://gitee.com/maxibooksiyi/ncnn/blob/master/examples/simplepose.cpp
 然后会有一个out
 https://gitee.com/maxibooksiyi/ncnn/blob/master/examples/simplepose.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1675394507033931599/661969cd_8668676.png "屏幕截图")
+
+
+所以用ncnn核心就那么几句！！！！！！并不复杂，还挺快的。
