@@ -213,7 +213,7 @@ https://github.com/nihui
 payouts是这个类型
 ![输入图片说明](https://foruda.gitee.com/images/1675418236900815336/677a5ba1_8668676.png "屏幕截图")
 
-
+现在可以理解之前有人说output放到前面什么意思了
 ![输入图片说明](https://foruda.gitee.com/images/1675423327112397945/8522bd0b_8668676.png "屏幕截图")
 https://github.com/Tencent/ncnn/issues/3229
 ![输入图片说明](https://foruda.gitee.com/images/1675422240819169927/7b4920ba_8668676.png "屏幕截图")
