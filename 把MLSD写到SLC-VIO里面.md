@@ -201,3 +201,6 @@ https://github.com/nihui
 
 这个要删掉的d到底是什么，有没有其他方式删掉？
 ![输入图片说明](https://foruda.gitee.com/images/1675397356100670284/c7e53e04_8668676.png "屏幕截图")
+
+清楚了ncnn的用法之后，再看这个说把output定义放前面也明白什么意思了
+![输入图片说明](https://foruda.gitee.com/images/1675397465471271716/1a761c7b_8668676.png "屏幕截图")
