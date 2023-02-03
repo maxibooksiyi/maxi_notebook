@@ -221,3 +221,7 @@ https://github.com/Tencent/ncnn/issues/3229
 ![输入图片说明](https://foruda.gitee.com/images/1675423497584382654/3bbf9529_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1675423654446420340/e28bcc5a_8668676.png "屏幕截图")
+
+我改成每次循环都重新创建对象，就OK了！！！！！！现在也不会出现段错误了，ncnn里面改过的代码都恢复回去了的
+![输入图片说明](https://foruda.gitee.com/images/1675425444106390334/367cfd56_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1675425454568954348/e7113ecf_8668676.png "屏幕截图")
