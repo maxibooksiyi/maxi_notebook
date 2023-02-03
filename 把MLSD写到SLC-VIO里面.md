@@ -204,3 +204,7 @@ https://github.com/nihui
 
 清楚了ncnn的用法之后，再看这个说把output定义放前面也明白什么意思了
 ![输入图片说明](https://foruda.gitee.com/images/1675397465471271716/1a761c7b_8668676.png "屏幕截图")
+
+我用这个也会出现段错误核心转存储，
+![输入图片说明](https://foruda.gitee.com/images/1675417783993622020/6e324515_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1675417792789363249/e124e614_8668676.png "屏幕截图")
