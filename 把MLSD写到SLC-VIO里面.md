@@ -225,3 +225,6 @@ https://github.com/Tencent/ncnn/issues/3229
 我改成每次循环都重新创建对象，就OK了！！！！！！现在也不会出现段错误了，ncnn里面改过的代码都恢复回去了的，也就是那个delete d;没有注释掉。
 ![输入图片说明](https://foruda.gitee.com/images/1675425444106390334/367cfd56_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1675425454568954348/e7113ecf_8668676.png "屏幕截图")
+
+刚才跑SLC-VIO挂掉应该就是因为这里第二次没有重新创建对象
+![输入图片说明](https://foruda.gitee.com/images/1675425662769141339/2462cb6e_8668676.png "屏幕截图")
