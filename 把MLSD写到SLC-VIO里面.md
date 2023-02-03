@@ -247,3 +247,6 @@ https://github.com/Tencent/ncnn/issues/3229
 后端实际跑的情况来看，线的效果也没有那么好
 RMSE也不容乐观
 ![输入图片说明](https://foruda.gitee.com/images/1675433849437917276/9e7b8a23_8668676.png "屏幕截图")
+
+
+弄半天，耗时增加了，准确率还降低了，做科研确实不容易啊。
