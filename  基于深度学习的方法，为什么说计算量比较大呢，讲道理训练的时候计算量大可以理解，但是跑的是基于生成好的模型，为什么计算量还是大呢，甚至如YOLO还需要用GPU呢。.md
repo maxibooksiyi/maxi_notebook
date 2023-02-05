@@ -5,3 +5,7 @@ ncnn也有GPU的选项对吧。
 https://zhuanlan.zhihu.com/p/440116883
 ![输入图片说明](https://foruda.gitee.com/images/1675567168815838040/92c4520d_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1675567180846724412/61b2b858_8668676.png "屏幕截图")
+
+像那个DROID SLAM，对吧实际跑的时候要什么好几块3060显卡，这很明显不是训练的消耗，就是实时跑的消耗。
+
+MLSD话说改为GPU会不会好些？
