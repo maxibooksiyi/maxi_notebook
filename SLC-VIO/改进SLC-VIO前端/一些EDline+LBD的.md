@@ -87,3 +87,7 @@ https://github.com/jiamen/D-PL-VINS/blob/403a8f4406acdbed32c51c8076110d1a904a83e
 ![输入图片说明](https://foruda.gitee.com/images/1672309520761946917/590ae78f_8668676.png "屏幕截图")
 看看这还有专门的左右目匹配的逻辑。
 ![输入图片说明](https://foruda.gitee.com/images/1672309584798005909/8efaeba2_8668676.png "屏幕截图")
+
+又找到一个EDLines+LBD的代码实现，TP-LSD有用到
+https://github.com/Siyuada7/TP-LSD/tree/master/lbdmod
+![输入图片说明](https://foruda.gitee.com/images/1675398044633214288/a3967d4f_8668676.png "屏幕截图")
