@@ -6,3 +6,8 @@ https://www.cnblogs.com/yunkaiL/p/11611020.html
 搜到这里也有NFA的代码
 https://gitee.com/hanlipjz/ED_Lib/blob/master/NFA.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1675684726361115371/18590c5c_8668676.png "屏幕截图")
+
+https://www.cnblogs.com/Jessica-jie/p/7512152.html#:~:text=NFA%E8%AE%A1%E7%AE%97%EF%BC%9A%20%E8%8B%A5NFA%20%28r%29%20%E2%89%A4%20%CE%B5%EF%BC%8C%E9%82%A3%E4%B9%88%E5%8F%AF%E4%BB%A5%E8%AE%A4%E4%B8%BA%E7%BB%93%E6%9E%9C%E6%9C%89%E6%95%88%E3%80%82%20As%20stated%20before%2Cwe,%3D%201.%20%E5%85%B6%E4%B8%AD%EF%BC%8CE%E6%98%AF%E6%9C%9F%E6%9C%9B%E7%AE%97%E5%AD%90%EF%BC%8C1%E6%98%AF%E6%8C%87%E7%A4%BA%E7%AC%A6%E5%87%BD%E6%95%B0%EF%BC%8Cr%E6%98%AF%E8%80%83%E8%99%91%E7%9A%84%E7%9F%A9%E5%BD%A2%E9%9B%86%E5%90%88%EF%BC%8C%E8%80%8CI%E6%98%AFH0%E4%B8%8A%E7%9A%84%E9%9A%8F%E6%9C%BA%E5%9B%BE%E5%83%8F%E3%80%82%20%E8%AF%A5%E5%AE%9A%E7%90%86%E6%8C%87%E5%87%BA%E5%9C%A8%20contrario%20model%20H0%E4%B8%8A%E7%9A%84%CE%B5-meaningful%20%E7%9F%A9%E5%BD%A2%E7%9A%84%E5%B9%B3%E5%9D%87%E6%95%B0%E9%87%8F%E5%B0%8F%E4%BA%8E%CE%B5%E3%80%82
+![输入图片说明](https://foruda.gitee.com/images/1675684875748932394/078a20ca_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1675684859951091143/384033ea_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1675684829139892255/7c9d8fc6_8668676.png "屏幕截图")
