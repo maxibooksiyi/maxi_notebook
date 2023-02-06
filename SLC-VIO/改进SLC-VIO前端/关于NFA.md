@@ -12,3 +12,9 @@ https://www.cnblogs.com/Jessica-jie/p/7512152.html#:~:text=NFA%E8%AE%A1%E7%AE%97
 ![输入图片说明](https://foruda.gitee.com/images/1675684859951091143/384033ea_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1675684829139892255/7c9d8fc6_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1675684958223079508/832ae5db_8668676.png "屏幕截图")
+
+
+NFA计算看来是LSD论文里面给出来的啊。
+https://www.cnblogs.com/yunkaiL/p/11611020.html
+![输入图片说明](https://foruda.gitee.com/images/1675685282084242099/69b7eb52_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1675685270803559091/6643fc4f_8668676.png "屏幕截图")
