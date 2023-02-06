@@ -22,3 +22,7 @@ https://www.cnblogs.com/yunkaiL/p/11611020.html
 https://blog.csdn.net/weixin_38258767/article/details/106190126
 ![输入图片说明](https://foruda.gitee.com/images/1675685441908182145/afc8f7dd_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1675685432993990056/ab4eac80_8668676.png "屏幕截图")
+
+
+光流跟踪这里用NFA剔除掉一些跟踪后觉得无效的线
+![输入图片说明](https://foruda.gitee.com/images/1675685928574302670/da1cba6d_8668676.png "屏幕截图")
