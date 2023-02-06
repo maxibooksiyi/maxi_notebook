@@ -18,3 +18,7 @@ NFA计算看来是LSD论文里面给出来的啊。
 https://www.cnblogs.com/yunkaiL/p/11611020.html
 ![输入图片说明](https://foruda.gitee.com/images/1675685282084242099/69b7eb52_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1675685270803559091/6643fc4f_8668676.png "屏幕截图")
+
+https://blog.csdn.net/weixin_38258767/article/details/106190126
+![输入图片说明](https://foruda.gitee.com/images/1675685441908182145/afc8f7dd_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1675685432993990056/ab4eac80_8668676.png "屏幕截图")
