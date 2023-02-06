@@ -32,3 +32,9 @@ EDLines的论文里面好像就有NFA
 http://www.manongjc.com/detail/32-hevszjvrscmumue.html
 ![输入图片说明](https://foruda.gitee.com/images/1675688115387087387/df2b3168_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1675688101005414491/59152fcf_8668676.png "屏幕截图")
+
+
+EDLines的NFA好像也是学习LSD的
+https://blog.csdn.net/West_brook/article/details/103086927
+![输入图片说明](https://foruda.gitee.com/images/1675688212930719290/a8af6343_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1675688202193273981/cfbd5cec_8668676.png "屏幕截图")
