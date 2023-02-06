@@ -7,3 +7,6 @@ https://www.jianshu.com/p/03f358002291
 ![输入图片说明](https://foruda.gitee.com/images/1675655766597920395/e14a4ee4_8668676.png "屏幕截图")
 确实我的理解是对的，我这种得用稀疏光流，稠密光流没法用。
 ![输入图片说明](https://foruda.gitee.com/images/1675655835394723369/6e349cbc_8668676.png "屏幕截图")
+opencv的稀疏光流函数确实就是这个了
+https://blog.csdn.net/RayChiu757374816/article/details/120414810
+![输入图片说明](https://foruda.gitee.com/images/1675655973748880759/9fc7efb0_8668676.png "屏幕截图")
