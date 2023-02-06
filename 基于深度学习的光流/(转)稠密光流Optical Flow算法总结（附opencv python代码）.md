@@ -12,3 +12,5 @@ https://blog.csdn.net/RayChiu757374816/article/details/120414810
 ![输入图片说明](https://foruda.gitee.com/images/1675655973748880759/9fc7efb0_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1675666545468291587/fdad0611_8668676.png "屏幕截图")
+稀疏光流看来还是得用LK啊。。
+![输入图片说明](https://foruda.gitee.com/images/1675667494253253895/290e4d47_8668676.png "屏幕截图")
