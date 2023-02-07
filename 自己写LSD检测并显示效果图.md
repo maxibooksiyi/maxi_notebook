@@ -4,5 +4,5 @@
 ![输入图片说明](https://foruda.gitee.com/images/1675769235357132268/099abd94_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1675769272274953399/bb73c83d_8668676.png "屏幕截图")
 
-MLSD里面是这么画的
+MLSD里面是这么画的，这个auto的用法之前也见到了啊，SLC-VIO里面遍历特征管理器里面某个东西的时候也是的啊
 ![输入图片说明](https://foruda.gitee.com/images/1675769360515690378/11fc6778_8668676.png "屏幕截图")
