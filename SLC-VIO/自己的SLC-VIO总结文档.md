@@ -586,6 +586,8 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_
 线是在三角化的时候变成整齐的和曼哈顿世界平行的结构线的
 
 
+### 曼哈顿世界的初始化
+曼哈顿世界旋转Rws的初始估计
 
 ### 结构线重投影误差
 结构线重投影误差的相关ceres接口的定义在这两个文件里(我后来为了方便把共面线残差也直接写在这里面了)
