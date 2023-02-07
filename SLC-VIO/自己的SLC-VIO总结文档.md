@@ -601,6 +601,8 @@ is_stereo参数
 ready_use_line参数
 if_use_line参数
 
+具体怎么改可以见
+![输入图片说明](https://foruda.gitee.com/images/1675741961512089317/7a927f53_8668676.png "屏幕截图")
 
 
 
