@@ -11,3 +11,6 @@ MLSD和LSD的对比效果图我给弄出来了，效果可以说非常明显
 ![输入图片说明](https://foruda.gitee.com/images/1675773048451237401/8b076f71_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1675773110518229882/5f55d5d3_8668676.png "屏幕截图")
 ![](https://foruda.gitee.com/images/1675773138238768162/e90d98bc_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1675775052644207356/18631a71_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1675775045693036930/0d840597_8668676.png "屏幕截图")
