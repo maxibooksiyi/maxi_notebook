@@ -31,3 +31,4 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/estima
 
 可以看下带有注释版本的vins
 https://gitee.com/maxibooksiyi/VINS-Mono-noted/blob/master/vins_estimator/src/estimator.cpp
+![输入图片说明](https://foruda.gitee.com/images/1675875309448824915/5ecead17_8668676.png "屏幕截图")
