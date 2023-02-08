@@ -28,3 +28,6 @@ https://gitee.com/maxibooksiyi/PL-VIO/blob/master/vins_estimator/src/estimator.c
 你看普通的vins的marginalization也是有这些残差项添加的，你好好理解一下。
 https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/estimator/estimator.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1675874451100424664/fb8c773b_8668676.png "屏幕截图")
+
+可以看下带有注释版本的vins
+https://gitee.com/maxibooksiyi/VINS-Mono-noted/blob/master/vins_estimator/src/estimator.cpp
