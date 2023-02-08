@@ -58,3 +58,7 @@ https://www.bilibili.com/video/av44472237/?vd_source=7485d91e473ff9c14cdf7554a8a
 2023.1.13
 这里也说初值由IMU提供
 ![输入图片说明](https://foruda.gitee.com/images/1673624549370440989/7e33ea45_8668676.png "屏幕截图")
+
+2023.2.8
+SLC-VIO这里也说IMU预积分得到相机位姿初值
+![输入图片说明](https://foruda.gitee.com/images/1675840457107649128/54bfc0d6_8668676.png "屏幕截图")
