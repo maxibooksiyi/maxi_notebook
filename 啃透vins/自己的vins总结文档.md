@@ -38,6 +38,20 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/featur
 https://zhuanlan.zhihu.com/p/492125536
 ![输入图片说明](https://foruda.gitee.com/images/1672567703976070872/d3f1a650_8668676.png "屏幕截图")
 
+
+初始化也可以理解，最开始是没有滑窗的最开始总得现有一些初始位姿才能开始滑窗吧，这个阶段就叫初始化。初始化就是给滑窗优化做好准备，所以可见后端的核心就是维护好这个滑窗优化。如果你是一个SLAM的作者，叫你去写后端的滑窗优化，那就绕不开这些东西对吧。
+
+不知道这里的初始化和他们讲的初始化是不是一个初始化，但是这里的初始化符合我的意思，先把滑窗填满。后来确认了，就是一个初始化，vins的初始化就包含把滑窗填满！！！这是我自己推出来的！！！
+https://blog.csdn.net/weixin_43849505/article/details/126424570
+![输入图片说明](https://foruda.gitee.com/images/1675865567891556224/7565bbd2_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1675865709365306076/243b8e05_8668676.png "屏幕截图")
+https://blog.csdn.net/qq_44991021/article/details/124229488
+![输入图片说明](https://foruda.gitee.com/images/1675865821692541578/39a8731d_8668676.png "屏幕截图")
+
+solver_flag == NON_LINEAR的时候就是进行滑窗优化了
+![输入图片说明](https://foruda.gitee.com/images/1675866635764551912/4cf4e0c2_8668676.png "屏幕截图")
+
 ### IMU残差
 
 ### 边缘化残差项
