@@ -14,3 +14,5 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio
 ![输入图片说明](https://foruda.gitee.com/images/1675830409463688705/932cc05f_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1675830995720118095/7b61cf00_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1675831041451596337/8c2cac91_8668676.png "屏幕截图")
