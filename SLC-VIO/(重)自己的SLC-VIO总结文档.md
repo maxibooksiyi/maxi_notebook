@@ -602,6 +602,9 @@ https://blog.csdn.net/weixin_43849505/article/details/126424570
 https://blog.csdn.net/qq_44991021/article/details/124229488
 ![输入图片说明](https://foruda.gitee.com/images/1675865821692541578/39a8731d_8668676.png "屏幕截图")
 
+solver_flag == NON_LINEAR的时候就是进行滑窗优化了
+![输入图片说明](https://foruda.gitee.com/images/1675866635764551912/4cf4e0c2_8668676.png "屏幕截图")
+
 
 ## 后端
 核心函数，estimator.cpp里的  processImage
