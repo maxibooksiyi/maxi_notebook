@@ -599,6 +599,7 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_
 (1)IMU预积分得到相机位姿初值
 (2)IMU预积分残差参与到后端联合优化
 (3)初始化的时候和相机联合初始优化，得到尺度信息
+感觉SLC-VIO的作者对vins啃得还是非常透彻的
 ![输入图片说明](https://foruda.gitee.com/images/1675840981290834757/e19520e0_8668676.png "屏幕截图")
 
 ### 线特征的三角化
