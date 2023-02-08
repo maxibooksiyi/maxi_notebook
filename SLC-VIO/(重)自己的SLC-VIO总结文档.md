@@ -593,6 +593,9 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_
 
 理论上也是有线特征的初始化的，你要滑窗的话，所以代码里面应该是有先算出滑窗大小的线特征的三角化之后才开始加入滑窗优化，主要的一些初始化工作应该是由点特征初始化完成了，有些人是写了点线联合初始化的对吧，那相当于把初始化的优化里面加入线的残差项就可以了应该，初始化本身是一个优化嘛。只不过所有的都拿去优。现在你清楚了原理，也可以自己写个点线联合初始化呀。所以真正透彻地理解了这些概念，你就能灵活改动了。
 
+https://blog.csdn.net/weixin_43849505/article/details/126424570
+![输入图片说明](https://foruda.gitee.com/images/1675865567891556224/7565bbd2_8668676.png "屏幕截图")
+
 
 ## 后端
 核心函数，estimator.cpp里的  processImage
