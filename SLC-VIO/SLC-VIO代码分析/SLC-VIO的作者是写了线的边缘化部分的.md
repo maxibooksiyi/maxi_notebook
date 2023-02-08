@@ -10,3 +10,5 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio
 
 这块代码好好研究一下，似乎直接像原本的边缘化优化里面添加线相关的残差块了啊。没有什么复杂操作。
 ![输入图片说明](https://foruda.gitee.com/images/1675830157073860220/f9ec59a1_8668676.png "屏幕截图")
+添加的是点线距离重投影误差？
+![输入图片说明](https://foruda.gitee.com/images/1675830409463688705/932cc05f_8668676.png "屏幕截图")
