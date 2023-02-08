@@ -21,4 +21,4 @@
 ![输入图片说明](https://foruda.gitee.com/images/1675788960501883877/1e6ed2f6_8668676.png "屏幕截图")
 
 
-PL-VIO有没有相应的增删策略？
+PL-VIO有没有相应的增删策略？![输入图片说明](https://foruda.gitee.com/images/1675826418794858026/d44f2389_8668676.png "屏幕截图")
