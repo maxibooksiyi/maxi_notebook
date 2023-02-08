@@ -18,4 +18,9 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio
 ![输入图片说明](https://foruda.gitee.com/images/1675831041451596337/8c2cac91_8668676.png "屏幕截图")
 
 PL-VIO里面边缘化部分的代码里面也有线特征的边缘化
+https://gitee.com/maxibooksiyi/PL-VIO/blob/master/vins_estimator/src/estimator.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1675831335188265024/3c2209f1_8668676.png "屏幕截图")
+
+你看看marge里面点的残差也是添加的重投影的，应该是模仿点这么写的。所以你需要再好好弄清楚marg里残差项怎么弄的是，你还没有完全弄清楚。
+https://gitee.com/maxibooksiyi/PL-VIO/blob/master/vins_estimator/src/estimator.cpp
+![输入图片说明](https://foruda.gitee.com/images/1675872140520748039/99824e70_8668676.png "屏幕截图")
