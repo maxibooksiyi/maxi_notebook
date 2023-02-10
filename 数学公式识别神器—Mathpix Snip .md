@@ -7,3 +7,6 @@ https://www.xiaohongshu.com/explore/625cb411000000000102dadf
 
 https://mathpix.com/
 ![输入图片说明](https://foruda.gitee.com/images/1676048273990060560/f38ffa87_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1676050232298395034/e0e8a873_8668676.png "屏幕截图")
