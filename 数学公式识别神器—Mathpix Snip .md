@@ -10,3 +10,6 @@ https://mathpix.com/
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1676050232298395034/e0e8a873_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1676050400873446218/338d4bac_8668676.png "屏幕截图")
