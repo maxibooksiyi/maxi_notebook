@@ -99,6 +99,9 @@ https://zhuanlan.zhihu.com/p/158907147
 3D视觉工坊的vins课程
 ![输入图片说明](https://foruda.gitee.com/images/1676086160354816353/55acb42f_8668676.png "屏幕截图")
 ![](https://foruda.gitee.com/images/1676086167561047257/bd46ab19_8668676.png "屏幕截图")
+再进一步看计算机视觉life的vins课程发现vins代码里面就是按照这个步骤算雅可比的
+https://appafc4omci9700.h5.xiaoeknow.com/p/course/video/v_61d3187ee4b05006f9c4b3e6?product_id=term_61809f630fbb4_kdvntH
+![输入图片说明](https://foruda.gitee.com/images/1676115338227646320/e0f8ce2c_8668676.png "屏幕截图")
 
 
 
