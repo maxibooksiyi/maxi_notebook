@@ -629,6 +629,12 @@ https://blog.csdn.net/weixin_45626706/article/details/119252843
 线是在三角化的时候变成整齐的和曼哈顿世界平行的结构线的
 
 
+
+![输入图片说明](https://foruda.gitee.com/images/1675840645104326198/9e9c20b8_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1675841031086946830/65caad5e_8668676.png "屏幕截图")
+
+
 ### 曼哈顿世界的初始化
 曼哈顿世界旋转Rws的初始估计
 
