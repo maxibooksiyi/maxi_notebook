@@ -5,3 +5,7 @@ https://www.easck.com/cos/2022/0911/1020203.shtml
 
 https://game.xhlks.cn/jc/73115.html
 ![输入图片说明](https://foruda.gitee.com/images/1676369079213595507/424f9fb5_8668676.png "屏幕截图")
+
+我在这里下了一个并安装
+https://www.jb51.net/office/621952.html
+![输入图片说明](https://foruda.gitee.com/images/1676372532658668674/1dab66a2_8668676.png "屏幕截图")
