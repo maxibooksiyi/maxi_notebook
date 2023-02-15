@@ -10,3 +10,6 @@
 看了下PL-VIO，SLC-VIO那弄那么多IMU状态量似乎是模仿PL-VIO来的！！！！！！！！！！！！！！！！也是15维，PL-VIO为什么这么弄呢
 看来SLC-VIO的作者没有瞎弄。
 ![输入图片说明](https://foruda.gitee.com/images/1676452165211268963/df93ece3_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1676454169563722533/3c5c9c4a_8668676.png "屏幕截图")
