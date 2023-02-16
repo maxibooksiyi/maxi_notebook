@@ -48,3 +48,10 @@ PL-VIO点重投影误差雅可比和vins的区别就是，vins是对i j帧的p q
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1676532267013315975/601c9c0b_8668676.png "屏幕截图")
+
+
+
+
+多次看到对位姿求导的时候分母是，我感觉这个情况不能无视了。
+![输入图片说明](https://foruda.gitee.com/images/1676541559654071184/b660f6ff_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1676541578808207425/369acc9f_8668676.png "屏幕截图")
