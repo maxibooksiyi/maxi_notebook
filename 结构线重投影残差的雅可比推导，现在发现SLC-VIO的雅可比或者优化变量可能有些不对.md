@@ -39,3 +39,6 @@ PL-VIO点重投影误差雅可比和vins的区别就是，vins是对i j帧的p q
 
 这里也说清楚了这个关系
 ![输入图片说明](https://foruda.gitee.com/images/1676526207168664916/2cf3ffcd_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1676530921973571041/83f017cc_8668676.png "屏幕截图")
