@@ -91,3 +91,6 @@ https://blog.csdn.net/qq_37394634/article/details/124282337
 这里有推导
 https://gitee.com/maxibooksiyi/CUGB_kaitibaogao/wikis/SLAM%E4%B8%AD%E7%9A%84%E7%BA%BF%E7%89%B9%E5%BE%81/%E6%9C%89%E8%AF%A6%E7%BB%86%E7%90%86%E8%AE%BA%E5%85%AC%E5%BC%8F%E7%9A%84/(%E8%BD%AC%E8%BD%BD)SLAM%E4%B8%AD%E7%BA%BF%E7%89%B9%E5%BE%81%E7%9A%84%E5%8F%82%E6%95%B0%E5%8C%96%E5%92%8C%E6%B1%82%E5%AF%BC
 ![输入图片说明](https://foruda.gitee.com/images/1676631657691334510/0ee70c33_8668676.png "屏幕截图")
+
+这个也可以看看
+https://zhuanlan.zhihu.com/p/60844446
