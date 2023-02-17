@@ -97,3 +97,8 @@ https://zhuanlan.zhihu.com/p/60844446
 
 这个红线部分是扰动求导
 ![输入图片说明](https://foruda.gitee.com/images/1676633331184981757/2dbb2bec_8668676.png "屏幕截图")
+
+
+
+吴毅红这里也有详细的结构线的雅可比
+![输入图片说明](https://foruda.gitee.com/images/1676646548896241734/e919c552_8668676.png "屏幕截图")
