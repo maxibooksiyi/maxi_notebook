@@ -94,3 +94,6 @@ https://gitee.com/maxibooksiyi/CUGB_kaitibaogao/wikis/SLAM%E4%B8%AD%E7%9A%84%E7%
 
 这个也可以看看
 https://zhuanlan.zhihu.com/p/60844446
+
+这个红线部分是扰动求导
+![输入图片说明](https://foruda.gitee.com/images/1676633331184981757/2dbb2bec_8668676.png "屏幕截图")
