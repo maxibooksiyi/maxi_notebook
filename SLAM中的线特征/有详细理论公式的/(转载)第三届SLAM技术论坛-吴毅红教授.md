@@ -4,6 +4,7 @@
 他们的效果似乎比PL-VINS structVIO还要好，论文里面这么说的，但是他们没有开源代码，他们基于openVINS做的。
 
 https://blog.csdn.net/qq_27399933/article/details/102614873
+https://blog.csdn.net/weixin_50508111/article/details/125857158
 ![输入图片说明](https://foruda.gitee.com/images/1665158232421173143/2e68b2cf_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665158240473261301/5783ccbf_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1665158247968056080/83da9047_8668676.png "屏幕截图")
