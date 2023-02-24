@@ -10,3 +10,5 @@ https://blog.csdn.net/u013341645/article/details/78668316
 PL-SLAM里面的EPNPL就是指这篇论文
 https://www.eccv2016.org/files/posters/P-3B-24.pdf
 ![输入图片说明](https://foruda.gitee.com/images/1677228837740265460/65b9e627_8668676.png "屏幕截图")
+file:///D:/software/%E5%AE%89%E8%A3%85%E5%8C%85/1824-Accurate-and-Linear-Time-Pose-Estimation-from-Points-and-Lines-.pdf
+![输入图片说明](https://foruda.gitee.com/images/1677228878383779533/c936161b_8668676.png "屏幕截图")
