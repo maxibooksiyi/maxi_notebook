@@ -135,7 +135,7 @@ vins-fusion中的回环部分和VIO部分解耦，即回环结构不参与到VIO
 ![输入图片说明](https://foruda.gitee.com/images/1672567931883277415/aa488ed9_8668676.png "屏幕截图")
 位姿图优化用在了回环里面，就是回环优化的时候只优化了位姿，没有用优化路标点位置，因为全部都优化太多了。因为回环优化是要对过去所有时间段的都优化，这个相比于滑窗量还是比较大的。
 ![输入图片说明](https://foruda.gitee.com/images/1677232127230395177/9a0df5a6_8668676.png "屏幕截图")
-![输入图片说明](https://foruda.gitee.com/images/1677232362021358010/cb8a377e_8668676.png "屏幕截图")
+
 
 ### 重定位（地图加载和保存）
 https://cvlife.net/detail/v_61f1541be4b02b82584711f3/3?from=term_61809f630fbb4_kdvntH&type=25&parent_pro_id=
