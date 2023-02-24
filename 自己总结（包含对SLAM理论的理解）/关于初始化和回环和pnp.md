@@ -20,3 +20,4 @@ pnp真的是SLAM里面一个很重要的环节诶，初始化，单目VIO的前�
 
 ORBSLAM3里面的重定位也是靠的PNP
 ![输入图片说明](https://foruda.gitee.com/images/1677210124989845404/58bc7d56_8668676.png "屏幕截图")
+
