@@ -18,3 +18,5 @@ file:///D:/software/%E5%AE%89%E8%A3%85%E5%8C%85/1824-Accurate-and-Linear-Time-Po
 
 EPNPL似乎还是最小化线的重投影误差。
 ![输入图片说明](https://foruda.gitee.com/images/1677230994821486758/c999f3c8_8668676.png "屏幕截图")
+
+一种是初始化用，一种是单目IMU的时候，每新来一帧可以用，SLC-VIO，它是双目IMU的，所以可以不用它。它也没有介绍这方面。地大那篇点线SLAM是单目IMU的，所以得说一下。
