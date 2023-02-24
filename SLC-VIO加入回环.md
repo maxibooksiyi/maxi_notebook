@@ -16,3 +16,6 @@ SLC-VIO加入回环
 ![输入图片说明](https://foruda.gitee.com/images/1677242014955289740/b310c251_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1677242049118911468/203c23e8_8668676.png "屏幕截图")
+
+
+我感觉有点类似于textSLAM
