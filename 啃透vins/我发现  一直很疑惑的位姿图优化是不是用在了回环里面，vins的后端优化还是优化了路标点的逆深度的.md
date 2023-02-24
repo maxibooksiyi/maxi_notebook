@@ -15,3 +15,7 @@ https://www.bilibili.com/video/BV183411E7m2?spm_id_from=333.337.search-card.all.
 所谓位姿图优化就是只优化相机位姿了，不优化路标点了。
 ![输入图片说明](https://foruda.gitee.com/images/1663268325740636911/71946abe_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1663268358316775810/3b9d83ab_8668676.png "屏幕截图")
+
+
+是的，位姿图优化用在了回环里面
+![输入图片说明](https://foruda.gitee.com/images/1677232036966417725/56f48461_8668676.png "屏幕截图")
