@@ -15,3 +15,6 @@ file:///D:/software/%E5%AE%89%E8%A3%85%E5%8C%85/1824-Accurate-and-Linear-Time-Po
 
 有对应pnpl的实现代码
 ![输入图片说明](https://foruda.gitee.com/images/1677230419609203371/6b797c55_8668676.png "屏幕截图")
+
+EPNPL似乎还是最小化线的重投影误差。
+![输入图片说明](https://foruda.gitee.com/images/1677230994821486758/c999f3c8_8668676.png "屏幕截图")
