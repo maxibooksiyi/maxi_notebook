@@ -28,3 +28,8 @@ PlanarSLAM里面也用了EPNPL似乎
 
 PNP+RANSAC是有这种操作的，opencv自带的就是的！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1677403484552128160/e1d00273_8668676.png "屏幕截图")
+
+这是vins和SLC-VIO的代码
+![输入图片说明](https://foruda.gitee.com/images/1677411384241428051/741ae016_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1677411408122616907/9fcd0caa_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1677411428615584175/2a596001_8668676.png "屏幕截图")
