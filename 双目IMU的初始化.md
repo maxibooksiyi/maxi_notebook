@@ -11,3 +11,7 @@
 这是vins-fusion里面双目IMU的初始化代码
 https://www.codenong.com/cs106471575/
 ![输入图片说明](https://foruda.gitee.com/images/1677381151487118588/94bd8df1_8668676.png "屏幕截图")
+
+
+而且我发现SLC-VIO里面做了点线联合初始化，初始化代码里面加上了线的三角化和线的优化，真的是越来越佩服这个SLC-VIO的作者，功力很深厚啊。
+![输入图片说明](https://foruda.gitee.com/images/1677382503632376839/0eb748f5_8668676.png "屏幕截图")
