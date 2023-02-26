@@ -40,6 +40,8 @@ https://blog.csdn.net/weixin_43849505/article/details/126424570
 从这个IMU的系统图也可以看出初始化和滑窗优化的关系，初始化完成就可以进行滑窗优化了。
 ![输入图片说明](https://foruda.gitee.com/images/1677435770873719904/4728cf29_8668676.png "屏幕截图")
 
+![输入图片说明](https://foruda.gitee.com/images/1677435897368259994/660b13ff_8668676.png "屏幕截图")
+
 ![输入图片说明](https://foruda.gitee.com/images/1675865709365306076/243b8e05_8668676.png "屏幕截图")
 https://blog.csdn.net/qq_44991021/article/details/124229488
 ![输入图片说明](https://foruda.gitee.com/images/1675865821692541578/39a8731d_8668676.png "屏幕截图")
