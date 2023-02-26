@@ -5,3 +5,6 @@ https://www.cnblogs.com/feifanrensheng/p/10484368.html
 
 ORBSLAM里的关键帧选取策略，拍自《视觉惯性SLAM 理论与源码解析》
 ![输入图片说明](https://foruda.gitee.com/images/1677425736111589251/912eec1c_8668676.png "屏幕截图")
+
+
+所以估计相机位姿的时候是否是估计的关键帧的呢？还是说就关键帧的参与优化？
