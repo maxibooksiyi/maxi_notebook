@@ -1,0 +1,4 @@
+
+vins的关键帧选取策略感觉和ORBSLAM的关键帧选取策略差不多。
+https://www.cnblogs.com/feifanrensheng/p/10484368.html
+![输入图片说明](https://foruda.gitee.com/images/1677425536123478019/9c7bc6ab_8668676.png "屏幕截图")
