@@ -5,6 +5,6 @@ https://www.ngui.cc/article/show-656996.html?action=onClick
 ![输入图片说明](https://foruda.gitee.com/images/1677426363992931374/cd2fcf1d_8668676.png "屏幕截图")
 
 
-前端有控制发送给后端的频率
+前端有控制这个图像处理频率
 https://www.likecs.com/show-204104495.html#sc=444
 ![输入图片说明](https://foruda.gitee.com/images/1677426333236346747/73b5a447_8668676.png "屏幕截图")
