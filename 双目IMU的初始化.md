@@ -6,6 +6,8 @@
 
 看代码很清晰，先三角化，再滑窗优化，只是这里的滑窗大小和总帧数是一样的。
 
+初始化完成就可以看到那句熟悉的代码  inilllll finish。
+
 这是vins-fusion里面双目IMU的初始化代码
 https://www.codenong.com/cs106471575/
 ![输入图片说明](https://foruda.gitee.com/images/1677381151487118588/94bd8df1_8668676.png "屏幕截图")
