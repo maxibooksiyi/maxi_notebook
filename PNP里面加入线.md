@@ -25,3 +25,6 @@ EPNPL似乎还是最小化线的重投影误差。
 
 PlanarSLAM里面也用了EPNPL似乎
 ![输入图片说明](https://foruda.gitee.com/images/1677403279700459658/afff4173_8668676.png "屏幕截图")
+
+PNP+RANSAC是有这种操作的，opencv自带的就是的！！！！
+![输入图片说明](https://foruda.gitee.com/images/1677403484552128160/e1d00273_8668676.png "屏幕截图")
