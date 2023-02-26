@@ -6,6 +6,9 @@ https://www.cnblogs.com/feifanrensheng/p/10484368.html
 https://www.zhihu.com/question/374484959
 ![输入图片说明](https://foruda.gitee.com/images/1677426197289335753/97edee70_8668676.png "屏幕截图")
 
+https://www.likecs.com/show-204104495.html
+![输入图片说明](https://foruda.gitee.com/images/1677426277022167833/b80fbce6_8668676.png "屏幕截图")
+
 ORBSLAM里的关键帧选取策略，拍自《视觉惯性SLAM 理论与源码解析》
 ![输入图片说明](https://foruda.gitee.com/images/1677425736111589251/912eec1c_8668676.png "屏幕截图")
 
