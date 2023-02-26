@@ -37,3 +37,10 @@ PNP+RANSAC是有这种操作的，opencv自带的就是的！！！！
 
 vins里面有solvepnpransanc这个函数，有没有用就不清楚了，似乎主要用的还是solvepnp
 ![输入图片说明](https://foruda.gitee.com/images/1677411710420743140/cde85c8e_8668676.png "屏幕截图")
+
+
+我在Github搜epnpl，发现一个cvxpnpl
+![输入图片说明](https://foruda.gitee.com/images/1677416396952046825/7aefe58b_8668676.png "屏幕截图")
+https://github.com/SergioRAgostinho/cvxpnpl
+![输入图片说明](https://foruda.gitee.com/images/1677416375963934609/9f737ef6_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1677416414650501440/396d16e0_8668676.png "屏幕截图")
