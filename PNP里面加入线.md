@@ -44,3 +44,5 @@ vins里面有solvepnpransanc这个函数，有没有用就不清楚了，似乎�
 https://github.com/SergioRAgostinho/cvxpnpl
 ![输入图片说明](https://foruda.gitee.com/images/1677416375963934609/9f737ef6_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1677416414650501440/396d16e0_8668676.png "屏幕截图")
+https://arxiv.org/abs/1907.10545
+![输入图片说明](https://foruda.gitee.com/images/1677416515512665960/a7f0ab48_8668676.png "屏幕截图")
