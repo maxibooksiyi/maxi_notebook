@@ -53,3 +53,7 @@ https://arxiv.org/abs/1907.10545
 确实这里说要么是核函数，要么是Pnp
 https://zhuanlan.zhihu.com/p/79386524
 ![输入图片说明](https://foruda.gitee.com/images/1677556637279283828/22d8d2d7_8668676.png "屏幕截图")
+
+
+这里确实说清楚了基于RANSAC的PNP，现在也明白为什么要用RANSAC了，用RANSAC我感觉这个场景和灭点检测的场景一样，都是很多个点，但是只用先选几个点，那么这几个点会有随机性，这个时候就需要RANSAC了。
+![输入图片说明](https://foruda.gitee.com/images/1677557036876611338/5c4f5b66_8668676.png "屏幕截图")
