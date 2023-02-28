@@ -16,3 +16,6 @@ ubuntu端用这个sh脚本可以搞定，windows端就是正常起vins-ego传图
 
 bag包录完了有八百多兆，我的天，讲道理一分钟都没有。。
 ![输入图片说明](https://foruda.gitee.com/images/1677588867710699944/ff665af6_8668676.png "屏幕截图")
+
+所用的配置文件我当初备份在这里，也是郭定给的配置文件。
+https://gitee.com/maxibooksiyi/maxitest_ws/tree/for_rflysim_vinsfusiongpu_ego_on_NX/src/vins-fusion-gpu-speed_opti/config/maxidroneyee_simulation_camera_with_imu
