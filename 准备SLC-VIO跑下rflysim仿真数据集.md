@@ -40,3 +40,9 @@ rosbag record -O rflysim_stereo_imu_20230228_1_line.bag /linefeature_tracker/lin
 rflysim仿真数据集跑完了，感觉建出的地图也不理想，压根没有几条线。。。。当然位姿没有飘。理想和显示差得挺大，我要么试试把那个红线标准降低？
 ![输入图片说明](https://foruda.gitee.com/images/1677598489053727450/7dfe98be_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1677598564107955654/817e60b7_8668676.png "屏幕截图")
+
+我看基本是在一个平面的，位置估计得应该是OK的
+![输入图片说明](https://foruda.gitee.com/images/1677599692548430127/e0f7b484_8668676.png "屏幕截图")
+
+
+要不试试。让无人机停的时间长一点，是不是好点？
