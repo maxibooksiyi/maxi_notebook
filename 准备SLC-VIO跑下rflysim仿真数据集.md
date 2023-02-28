@@ -52,3 +52,6 @@ rflysim仿真数据集跑完了，感觉建出的地图也不理想，压根没�
 ![输入图片说明](https://foruda.gitee.com/images/1677606388617877518/6d1aa0df_8668676.png "屏幕截图")
 我把8改为2之后确实红线多了，但是还是没有那么整齐，没能很好体现轮廓特征。
 ![输入图片说明](https://foruda.gitee.com/images/1677606664111551083/40146e04_8668676.png "屏幕截图")
+
+可以跑rflysim路的双目IMU bag包的SLC-VIO已经上传git了
+https://gitee.com/maxibooksiyi/slc-vio_ws/commit/f54bf9ccb418206c4a3ca653b94283f0e73a76c3
