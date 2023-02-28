@@ -49,3 +49,7 @@ https://arxiv.org/abs/1907.10545
 
 
 似乎vins还是用了ransac+pnp的
+
+确实这里说要么是核函数，要么是Pnp
+https://zhuanlan.zhihu.com/p/79386524
+![输入图片说明](https://foruda.gitee.com/images/1677556637279283828/22d8d2d7_8668676.png "屏幕截图")
