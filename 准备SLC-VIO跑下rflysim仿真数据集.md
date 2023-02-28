@@ -32,4 +32,4 @@ line_feature改话题名
 ![输入图片说明](https://foruda.gitee.com/images/1677597274396724360/13d28042_8668676.png "屏幕截图")
 
 
-rosbag record -O maxi_rflysim_20230228_1_line.bag /linefeature_tracker/linefeature_1 /linefeature_tracker/linefeature_2 /linefeature_tracker/linefeature_3
+rosbag record -O rflysim_stereo_imu_20230228_1_line.bag /linefeature_tracker/linefeature_1 /linefeature_tracker/linefeature_2 /linefeature_tracker/linefeature_3
