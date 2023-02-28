@@ -24,5 +24,7 @@ https://gitee.com/maxibooksiyi/maxitest_ws/tree/for_rflysim_vinsfusiongpu_ego_on
 line_feature改话题名
 ![输入图片说明](https://foruda.gitee.com/images/1677594192739463155/a13fa05a_8668676.png "屏幕截图")
 
-
+时间戳不能从bag包的时间开始，得按照话题里面实际的，是从0，所以....
 ![输入图片说明](https://foruda.gitee.com/images/1677596971456758144/832275d4_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1677597038697777781/9f997aed_8668676.png "屏幕截图")
