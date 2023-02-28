@@ -13,3 +13,6 @@ yaml文件的话应该找到那个主yaml文件就可以了，主yaml文件有�
 
 ubuntu端用这个sh脚本可以搞定
 ![输入图片说明](https://foruda.gitee.com/images/1677588836208985521/bbaa8f05_8668676.png "屏幕截图")
+
+bag包录完了有八百多兆，我的天，讲道理一分钟都没有。。
+![输入图片说明](https://foruda.gitee.com/images/1677588867710699944/ff665af6_8668676.png "屏幕截图")
