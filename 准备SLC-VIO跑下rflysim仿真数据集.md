@@ -33,3 +33,6 @@ line_feature改话题名
 
 
 rosbag record -O rflysim_stereo_imu_20230228_1_line.bag /linefeature_tracker/linefeature_1 /linefeature_tracker/linefeature_2 /linefeature_tracker/linefeature_3
+
+rflysim仿真数据集跑完了，感觉建出的地图也不理想，压根没有几条线。。。。当然位姿没有飘。
+![输入图片说明](https://foruda.gitee.com/images/1677598489053727450/7dfe98be_8668676.png "屏幕截图")
