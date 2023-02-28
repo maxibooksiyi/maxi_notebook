@@ -34,6 +34,9 @@ line_feature改话题名
 
 rosbag record -O rflysim_stereo_imu_20230228_1_line.bag /linefeature_tracker/linefeature_1 /linefeature_tracker/linefeature_2 /linefeature_tracker/linefeature_3
 
+
+![输入图片说明](https://foruda.gitee.com/images/1677598882413174668/30b69f14_8668676.png "屏幕截图")
+
 rflysim仿真数据集跑完了，感觉建出的地图也不理想，压根没有几条线。。。。当然位姿没有飘。理想和显示差得挺大，我要么试试把那个红线标准降低？
 ![输入图片说明](https://foruda.gitee.com/images/1677598489053727450/7dfe98be_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1677598564107955654/817e60b7_8668676.png "屏幕截图")
