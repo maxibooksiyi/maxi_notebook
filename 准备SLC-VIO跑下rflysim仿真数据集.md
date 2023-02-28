@@ -30,3 +30,6 @@ line_feature改话题名
 ![输入图片说明](https://foruda.gitee.com/images/1677597038697777781/9f997aed_8668676.png "屏幕截图")
 而且这如果是60，实际只能跑几秒钟，我改为600就能跑完了，应该是可能他们仿真时间跑得比实际时间快些。
 ![输入图片说明](https://foruda.gitee.com/images/1677597274396724360/13d28042_8668676.png "屏幕截图")
+
+
+rosbag record -O maxi_rflysim_20230228_1_line.bag /linefeature_tracker/linefeature_1 /linefeature_tracker/linefeature_2 /linefeature_tracker/linefeature_3
