@@ -11,3 +11,10 @@ https://zhuanlan.zhihu.com/p/88223106
 
 https://blog.csdn.net/wangbuhu/article/details/125344563
 ![输入图片说明](https://foruda.gitee.com/images/1677640216922877863/43b71a27_8668676.png "屏幕截图")
+
+
+
+
+
+输出路径写在yaml文件里面的
+![输入图片说明](https://foruda.gitee.com/images/1677660923105380096/d356c2b6_8668676.png "屏幕截图")
