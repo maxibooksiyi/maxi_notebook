@@ -16,5 +16,3 @@ https://blog.csdn.net/wangbuhu/article/details/125344563
 
 
 
-输出路径写在yaml文件里面的
-![输入图片说明](https://foruda.gitee.com/images/1677660923105380096/d356c2b6_8668676.png "屏幕截图")
