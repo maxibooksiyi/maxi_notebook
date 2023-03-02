@@ -33,3 +33,6 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_
 
 原来的终端应该是默认有打印LBD的计算时间的
 ![输入图片说明](https://foruda.gitee.com/images/1677743173610253198/b88cac55_8668676.png "屏幕截图")
+
+可以看到之前作者写的LSD检测的耗时
+![输入图片说明](https://foruda.gitee.com/images/1677744606342405915/9c1457ba_8668676.png "屏幕截图")
