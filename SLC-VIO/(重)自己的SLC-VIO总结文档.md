@@ -645,6 +645,9 @@ https://blog.csdn.net/weixin_45626706/article/details/119252843
 https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/VINS-Fusion/structural_vio/src/factor/line_projection_factor.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1672667833804467936/d4d0ad54_8668676.png "屏幕截图")
 
+结构线残差的构建和雅可比的推导我后来都亲自推了，包括旋转矩阵的李代数求导！其实不难，具体计算过程我放在这里了！！！
+![输入图片说明](https://foruda.gitee.com/images/1677738940078132872/38195b8f_8668676.png "屏幕截图")
+
 
 #### 如何只用单目IMU
 is_stereo参数
