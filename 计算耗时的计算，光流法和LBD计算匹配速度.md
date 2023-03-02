@@ -36,3 +36,11 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_
 
 可以看到之前作者写的LSD检测的耗时
 ![输入图片说明](https://foruda.gitee.com/images/1677744606342405915/9c1457ba_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1677745418721225081/4670f8f2_8668676.png "屏幕截图")
+你看看它单单LBD的计算就用了20毫秒，加上匹配用下来28毫秒。我多来几组，取平均
+跑的V2_02数据集
+![输入图片说明](https://foruda.gitee.com/images/1677745461088989138/2f55345c_8668676.png "屏幕截图")
+[图片上传中…(image-hyFIz5uwOONgN3idKSFl)]
+![输入图片说明](https://foruda.gitee.com/images/1677745545329077239/77992a10_8668676.png "屏幕截图")
