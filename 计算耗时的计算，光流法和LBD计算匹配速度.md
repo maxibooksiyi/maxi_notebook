@@ -27,3 +27,9 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_
 ![输入图片说明](https://foruda.gitee.com/images/1675786775232337008/4cc0079b_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1675786963471124345/e3cef018_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1675786981794405838/3eb6b479_8668676.png "屏幕截图")
+
+
+20230302
+
+原来的终端应该是默认有打印LBD的计算时间的
+![输入图片说明](https://foruda.gitee.com/images/1677743173610253198/b88cac55_8668676.png "屏幕截图")
