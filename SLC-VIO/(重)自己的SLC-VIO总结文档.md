@@ -651,7 +651,8 @@ is_stereo参数
 #### 不如不加结构线残差来跑SLC-VIO
 ready_use_line参数
 if_use_line参数
-
+https://gitee.com/maxibooksiyi/slc-vio_ws/commit/b7eb1852b95b6df91f532ad35e619e5bc382ee36
+![输入图片说明](https://foruda.gitee.com/images/1677737547797531210/dc02a50b_8668676.png "屏幕截图")
 具体怎么改可以见，更改记录在这里面。
 ![输入图片说明](https://foruda.gitee.com/images/1675741961512089317/7a927f53_8668676.png "屏幕截图")
 
