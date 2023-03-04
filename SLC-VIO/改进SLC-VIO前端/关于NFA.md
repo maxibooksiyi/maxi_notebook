@@ -38,3 +38,95 @@ EDLines的NFA好像也是学习LSD的
 https://blog.csdn.net/West_brook/article/details/103086927
 ![输入图片说明](https://foruda.gitee.com/images/1675688212930719290/a8af6343_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1675688202193273981/cfbd5cec_8668676.png "屏幕截图")
+
+
+NFA检验里的一些关键函数
+[图片上传中…(image-hWSqIcYbDBigZKyHasai)]
+
+
+```
+double NFALUT::nfa(int n, int k)
+{
+	static double inv[TABSIZE];   /* table to keep computed inverse values */
+	double tolerance = 0.1;       /* an error of 10% in the result is accepted */
+	double log1term, term, bin_term, mult_term, bin_tail, err, p_term;
+	int i;
+
+	/* check parameters */
+	if (n<0 || k<0 || k>n || prob <= 0.0 || prob >= 1.0) return -1.0;
+
+	/* trivial cases */
+	if (n == 0 || k == 0) return -logNT;
+	if (n == k) return -logNT - (double)n * log10(prob);
+
+	/* probability term */
+	p_term = prob / (1.0 - prob);
+
+	/* compute the first term of the series */
+	/*
+	binomial_tail(n,k,p) = sum_{i=k}^n bincoef(n,i) * p^i * (1-p)^{n-i}
+	where bincoef(n,i) are the binomial coefficients.
+	But
+	bincoef(n,k) = gamma(n+1) / ( gamma(k+1) * gamma(n-k+1) ).
+	We use this to compute the first term. Actually the log of it.
+	*/
+	log1term = log_gamma2((double)n + 1.0) - log_gamma2((double)k + 1.0)
+		- log_gamma2((double)(n - k) + 1.0)
+		+ (double)k * log(prob) + (double)(n - k) * log(1.0 - prob);
+	term = exp(log1term);
+
+	/* in some cases no more computations are needed */
+	if (double_equal(term, 0.0)) {              /* the first term is almost zero */
+		if ((double)k > (double)n * prob)     /* at begin or end of the tail?  */
+			return -log1term / M_LN10 - logNT;  /* end: use just the first term  */
+		else
+			return -logNT;                      /* begin: the tail is roughly 1  */
+	} //end-if
+
+	  /* compute more terms if needed */
+	bin_tail = term;
+	for (i = k + 1; i <= n; i++) {
+		/*
+		As
+		term_i = bincoef(n,i) * p^i * (1-p)^(n-i)
+		and
+		bincoef(n,i)/bincoef(n,i-1) = n-1+1 / i,
+		then,
+		term_i / term_i-1 = (n-i+1)/i * p/(1-p)
+		and
+		term_i = term_i-1 * (n-i+1)/i * p/(1-p).
+		1/i is stored in a table as they are computed,
+		because divisions are expensive.
+		p/(1-p) is computed only once and stored in 'p_term'.
+		*/
+		bin_term = (double)(n - i + 1) * (i<TABSIZE ?
+			(inv[i] != 0.0 ? inv[i] : (inv[i] = 1.0 / (double)i)) :
+			1.0 / (double)i);
+
+		mult_term = bin_term * p_term;
+		term *= mult_term;
+		bin_tail += term;
+
+		if (bin_term<1.0) {
+			/* When bin_term<1 then mult_term_j<mult_term_i for j>i.
+			Then, the error on the binomial tail when truncated at
+			the i term can be bounded by a geometric series of form
+			term_i * sum mult_term_i^j.                            */
+			err = term * ((1.0 - pow(mult_term, (double)(n - i + 1))) /
+				(1.0 - mult_term) - 1.0);
+
+			/* One wants an error at most of tolerance*final_result, or:
+			tolerance * abs(-log10(bin_tail)-logNT).
+			Now, the error that can be accepted on bin_tail is
+			given by tolerance*final_result divided by the derivative
+			of -log10(x) when x=bin_tail. that is:
+			tolerance * abs(-log10(bin_tail)-logNT) / (1/bin_tail)
+			Finally, we truncate the tail if the error is less than:
+			tolerance * abs(-log10(bin_tail)-logNT) * bin_tail        */
+			if (err < tolerance * fabs(-log10(bin_tail) - logNT) * bin_tail) break;
+		} //end-if
+	} //end-for
+
+	return -log10(bin_tail) - logNT;
+}
+```
