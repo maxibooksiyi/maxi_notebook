@@ -144,3 +144,11 @@ https://blog.csdn.net/weixin_42647783/article/details/81200534
 
 这里其实已经把NFA说得很详细了
 ![输入图片说明](https://foruda.gitee.com/images/1677917529162904770/1329c314_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1677917978907077189/c56d32f0_8668676.png "屏幕截图")
+
+这里对NFA也说得非常细致。
+https://blog.csdn.net/hola_tom/article/details/113816535
+[图片上传中…(image-BQu6cBibZdNldnRmPomt)]
+
+RTPL-VIO作者光流跟踪后用NFA，思想应该是把跟踪后的当做一个像LSD或者EDlines初步做好线段检测的，用NFA筛选一下。
