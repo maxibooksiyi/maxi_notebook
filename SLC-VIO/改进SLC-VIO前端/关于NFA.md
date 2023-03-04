@@ -130,3 +130,17 @@ double NFALUT::nfa(int n, int k)
 	return -log10(bin_tail) - logNT;
 }
 ```
+
+
+
+https://www.zhihu.com/question/539089644
+![输入图片说明](https://foruda.gitee.com/images/1677907581924316657/9ba84132_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1677917457965380737/6aa3b175_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1677917434593587798/5eb2dd8c_8668676.png "屏幕截图")
+https://blog.csdn.net/weixin_42647783/article/details/81200534
+![输入图片说明](https://foruda.gitee.com/images/1677917421840212526/8b1493d5_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1677917416393167566/3615eca8_8668676.png "屏幕截图")
+
+这里其实已经把NFA说得很详细了
+![输入图片说明](https://foruda.gitee.com/images/1677917529162904770/1329c314_8668676.png "屏幕截图")
