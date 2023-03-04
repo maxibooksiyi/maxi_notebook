@@ -13,3 +13,6 @@ vins里面点特征的跟踪是有用RANSAC剔除外点的
 
 
 那么如果用ransac筛选如何筛选呢？
+https://blog.csdn.net/qq_21830903/article/details/105217717
+![输入图片说明](https://foruda.gitee.com/images/1677903167041189341/d8273693_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1677903177774828815/d4e01cfc_8668676.png "屏幕截图")
