@@ -7,3 +7,6 @@
 ![输入图片说明](https://foruda.gitee.com/images/1677123810481395265/edec2ecb_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1677123879148840851/c3fa594d_8668676.png "屏幕截图")
+
+图里的符号和残差公式里的是对应的
+![输入图片说明](https://foruda.gitee.com/images/1678521661996032402/55b66afb_8668676.png "屏幕截图")
