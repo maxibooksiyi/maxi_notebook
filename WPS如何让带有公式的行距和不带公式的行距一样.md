@@ -8,3 +8,5 @@ https://www.jianshu.com/p/bff0bbec2e28
 
 http://tc.wangchao.net.cn/bbs/detail_1883609.html
 ![输入图片说明](https://foruda.gitee.com/images/1678804506942030171/72526cd6_8668676.png "屏幕截图")
+https://blog.csdn.net/sinat_23971513/article/details/104299923?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_baidulandingword~default-0-104299923-blog-118469129.pc_relevant_3mothn_strategy_and_data_recovery&spm=1001.2101.3001.4242.1&utm_relevant_index=3
+![输入图片说明](https://foruda.gitee.com/images/1678804970970480981/a4e92076_8668676.png "屏幕截图")
