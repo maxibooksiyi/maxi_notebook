@@ -17,3 +17,6 @@ https://www.zhihu.com/question/55040949/answer/2639434012
 行距设为固定值
 ![输入图片说明](https://foruda.gitee.com/images/1678807219417308615/c18ab2bc_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1678841478218879775/e95dab37_8668676.png "屏幕截图")
+
+我听别人的把行距设为固定值23，确实看着和小四的 1.5倍行距差不多。
+![输入图片说明](https://foruda.gitee.com/images/1678842062287226687/16cdfbbf_8668676.png "屏幕截图")
