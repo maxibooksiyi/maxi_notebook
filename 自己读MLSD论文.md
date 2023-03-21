@@ -1,0 +1,4 @@
+
+SOL是Segments of Line segment
+所以Segments of Line segment (SoL) augmentation是指线段分段增多，就是线段分成很多段增加线段。
+![输入图片说明](https://foruda.gitee.com/images/1679409625377716850/42e590b0_8668676.png "屏幕截图")
