@@ -6,3 +6,7 @@ SOL是Segments of Line segment
 
 论文之所以用line generation process，也就是线段生成过程这个词，是因为，这是基于深度学习的，提供图像经过一层一层的网络最后生成线段，确实可以这么说！！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1679488046287233292/23ab0e56_8668676.png "屏幕截图")
+
+再看这就渐渐有点意思有点感觉了。
+![输入图片说明](https://foruda.gitee.com/images/1679488410671885808/81ef65f2_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1679488425580505907/566dd5e8_8668676.png "屏幕截图")
