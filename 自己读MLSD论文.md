@@ -10,3 +10,6 @@ SOL是Segments of Line segment
 再看这就渐渐有点意思有点感觉了。
 ![输入图片说明](https://foruda.gitee.com/images/1679488410671885808/81ef65f2_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1679488425580505907/566dd5e8_8668676.png "屏幕截图")
+
+
+非常核心的关键点就是   中心点和位移向量，都是围绕这个展开的。
