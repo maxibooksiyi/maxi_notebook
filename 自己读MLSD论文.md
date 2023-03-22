@@ -16,3 +16,6 @@ SOL是Segments of Line segment
 
 损失函数包含匹配损失和几何损失，匹配损失和几何损失对应下面两张图，很好理解。
 ![输入图片说明](https://foruda.gitee.com/images/1679494635244883489/ff18d4aa_8668676.png "屏幕截图")
+
+
+我感觉还是你总结提炼出来，把MLSD的特点说清楚就可以了。
