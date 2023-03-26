@@ -10,3 +10,4 @@
 
 跑MH_03的截图
 ![输入图片说明](https://foruda.gitee.com/images/1679835388629079753/861ac77d_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1679835885603455924/9f66962f_8668676.png "屏幕截图")
