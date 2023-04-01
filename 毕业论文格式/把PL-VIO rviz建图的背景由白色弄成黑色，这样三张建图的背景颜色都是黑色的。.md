@@ -3,3 +3,4 @@
 
 我发现把放bag包的速度变慢之后（PL-VIO播放bag包给的命令是五分之一的速度播放），PL-VIO的建图效果还是可以了，
 ![输入图片说明](https://foruda.gitee.com/images/1680354198719669462/b971f3dc_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1680354293919668190/2c56037f_8668676.png "屏幕截图")
