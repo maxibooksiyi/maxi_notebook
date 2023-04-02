@@ -22,3 +22,8 @@ SOL是Segments of Line segment
 
 
 匹配损失  SOL增多  几何信息学习，简略地讲讲就可以了，不用每个都细讲一遍，大体思路逻辑讲清楚就可以了。
+
+
+
+
+![输入图片说明](https://foruda.gitee.com/images/1680411583908491827/fd1e5b19_8668676.png "屏幕截图")
