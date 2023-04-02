@@ -25,5 +25,5 @@ SOL是Segments of Line segment
 
 
 
-
+把四个点介绍到位就可以把MLSD说清楚了。
 ![输入图片说明](https://foruda.gitee.com/images/1680411583908491827/fd1e5b19_8668676.png "屏幕截图")
