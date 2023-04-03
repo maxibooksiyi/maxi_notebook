@@ -12,3 +12,6 @@ visio
 
 https://wlzx.cug.edu.cn/info/1317/5129.htm
 ![输入图片说明](https://foruda.gitee.com/images/1680532936088793090/8d7787ef_8668676.png "屏幕截图")
+
+https://mp.weixin.qq.com/s?__biz=MzAwMjI4NTg4Mw==&mid=2652373948&idx=2&sn=cf592195dad28d63204228e71b9f2d34&chksm=81206be8b657e2fe1978b22b5c2ad2dd2a87e576d1727fd43b9246fc20f724cc5b904602172f&scene=27
+![输入图片说明](https://foruda.gitee.com/images/1680533000224842238/86eae1bc_8668676.png "屏幕截图")
