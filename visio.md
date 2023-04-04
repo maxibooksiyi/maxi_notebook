@@ -78,3 +78,7 @@ https://www.xiaocifang.com/Item/found/t/e/1680784243/k/50204378cc5b6c767b9a031ba
 我今天装的visio就是这里面的
 ![输入图片说明](https://foruda.gitee.com/images/1680620497189330253/ac05b2ff_8668676.png "屏幕截图")、
 ![输入图片说明](https://foruda.gitee.com/images/1680620972910137772/31ff8a28_8668676.png "屏幕截图")
+
+
+visio画的图确实可以直接复制粘贴到word里！！！！！看来我之前还是太年轻了。
+![输入图片说明](https://foruda.gitee.com/images/1680623024950242133/268241b1_8668676.png "屏幕截图")
