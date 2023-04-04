@@ -51,3 +51,9 @@ https://www.xiaocifang.com/Item/found/t/e/1680784243/k/50204378cc5b6c767b9a031ba
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1680612269226184931/f4c6fdc0_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1680612296040900447/9ece4d79_8668676.png "屏幕截图")
+
+激活过程需要把病毒防护关掉
+![输入图片说明](https://foruda.gitee.com/images/1680612318758253073/34d2327f_8668676.png "屏幕截图")
