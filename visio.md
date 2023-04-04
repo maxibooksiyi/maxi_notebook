@@ -57,3 +57,8 @@ https://www.xiaocifang.com/Item/found/t/e/1680784243/k/50204378cc5b6c767b9a031ba
 
 激活过程需要把病毒防护关掉
 ![输入图片说明](https://foruda.gitee.com/images/1680612318758253073/34d2327f_8668676.png "屏幕截图")
+
+
+
+目前感觉visio的画图体验也不怎么样啊。。。。
+![输入图片说明](https://foruda.gitee.com/images/1680612689642242488/51b8b518_8668676.png "屏幕截图")
