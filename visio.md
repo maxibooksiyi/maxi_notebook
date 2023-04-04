@@ -83,3 +83,6 @@ https://www.xiaocifang.com/Item/found/t/e/1680784243/k/50204378cc5b6c767b9a031ba
 visio画的图确实可以直接复制粘贴到word里！！！！！看来我之前还是太年轻了。
 这样你任意拉大缩小都不用担心分辨率的问题。
 ![输入图片说明](https://foruda.gitee.com/images/1680623024950242133/268241b1_8668676.png "屏幕截图")
+
+确实舒服好多。。。
+![输入图片说明](https://foruda.gitee.com/images/1680623878578220612/d5b5cda0_8668676.png "屏幕截图")
