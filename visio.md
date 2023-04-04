@@ -68,3 +68,6 @@ https://www.xiaocifang.com/Item/found/t/e/1680784243/k/50204378cc5b6c767b9a031ba
 
 确实还是visio的公式看着合适一些
 ![输入图片说明](https://foruda.gitee.com/images/1680615651274786575/ac57bded_8668676.png "屏幕截图")
+
+
+现在可以感受到亿图是模仿visio的，所以上手起来比较快
