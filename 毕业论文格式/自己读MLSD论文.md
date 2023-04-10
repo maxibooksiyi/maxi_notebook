@@ -45,3 +45,5 @@ https://blog.csdn.net/qq_41318914/article/details/124890092
 
 huber损失函数这个很熟悉啊
 ![输入图片说明](https://foruda.gitee.com/images/1681114297508826078/7f05716e_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1681114344843904125/f45b0016_8668676.png "屏幕截图")
