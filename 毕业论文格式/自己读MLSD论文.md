@@ -37,3 +37,11 @@ MLSD可以精简地归纳成下面这些
 
 
 损失函数是神经网络训练的基础概念吧 loss function
+
+MLSD里面提到的L1不就是这个么
+https://blog.csdn.net/qq_41318914/article/details/124890092
+![输入图片说明](https://foruda.gitee.com/images/1681114189141924492/eecf0bfd_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1681114270402315412/0d4ca818_8668676.png "屏幕截图")
+
+huber损失函数这个很熟悉啊
+![输入图片说明](https://foruda.gitee.com/images/1681114297508826078/7f05716e_8668676.png "屏幕截图")
