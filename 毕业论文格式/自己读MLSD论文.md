@@ -31,3 +31,9 @@ SOL是Segments of Line segment
 
 MLSD可以精简地归纳成下面这些
 ![输入图片说明](https://foruda.gitee.com/images/1680441466218053641/d145e538_8668676.png "屏幕截图")
+
+
+
+
+
+损失函数是神经网络训练的基础概念吧 loss function
