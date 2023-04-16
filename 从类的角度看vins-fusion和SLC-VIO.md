@@ -13,3 +13,7 @@ https://gitee.com/maxibooksiyi/slc-vio_ws/blob/master/line_feature/line_feature_
 
 
 残差也有残差专门的类
+
+
+我这么简单地整理一下。从类的角度去看vins-fusion就会比较清晰。
+![输入图片说明](https://foruda.gitee.com/images/1681618099110505670/975bce52_8668676.png "屏幕截图")
