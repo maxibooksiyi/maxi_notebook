@@ -20,3 +20,6 @@
 
 
 别人笔试面试考察类这些基础知识是有道理的啊。
+
+
+不管是vins-fusion 还是ego-planner 还是prometheus，都是这样的。
