@@ -8,3 +8,10 @@ https://bm.cugb.edu.cn/vis/vis/pptmb2020/610286.shtml
 ![输入图片说明](https://foruda.gitee.com/images/1682926198769643245/b2bb7c24_8668676.png "屏幕截图")
 模板3
 ![输入图片说明](https://foruda.gitee.com/images/1682926295826108812/33701f48_8668676.png "屏幕截图")
+模板5
+![输入图片说明](https://foruda.gitee.com/images/1682926349924020033/f0f40e4c_8668676.png "屏幕截图")
+模板6
+![输入图片说明](https://foruda.gitee.com/images/1682926370232121015/8e127455_8668676.png "屏幕截图")
+
+这是他们去年中期答辩的
+![输入图片说明](https://foruda.gitee.com/images/1682926411982671241/dac15b0b_8668676.png "屏幕截图")
