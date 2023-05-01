@@ -23,3 +23,10 @@ https://bm.cugb.edu.cn/vis/vis/pptmb2020/610286.shtml
 https://bm.cugb.edu.cn/vis/
 ![输入图片说明](https://foruda.gitee.com/images/1682926639089724557/f763cc31_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1682926630180871943/9086c6ad_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1682926701748282779/f3f21080_8668676.png "屏幕截图")
+这个火车的见胡鑫犇用过
+![输入图片说明](https://foruda.gitee.com/images/1682926749294080745/34119485_8668676.png "屏幕截图")
+这两个也熟悉了
+![输入图片说明](https://foruda.gitee.com/images/1682926810635829178/0d4e2e94_8668676.png "屏幕截图")
