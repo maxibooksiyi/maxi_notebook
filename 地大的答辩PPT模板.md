@@ -13,5 +13,10 @@ https://bm.cugb.edu.cn/vis/vis/pptmb2020/610286.shtml
 模板6
 ![输入图片说明](https://foruda.gitee.com/images/1682926370232121015/8e127455_8668676.png "屏幕截图")
 
+感觉上面北地图标不是最新的啊
+
 这是他们去年中期答辩的
 ![输入图片说明](https://foruda.gitee.com/images/1682926411982671241/dac15b0b_8668676.png "屏幕截图")
+
+
+https://bm.cugb.edu.cn/vis/
