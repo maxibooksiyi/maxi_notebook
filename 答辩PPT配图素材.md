@@ -1,0 +1,2 @@
+答辩PPT配图素材
+![输入图片说明](https://foruda.gitee.com/images/1682998638306122648/7db822a3_8668676.png "屏幕截图")
