@@ -1,0 +1,9 @@
+https://www.shenlanxueyuan.com/open/course/185/lesson/169/liveToVideoPreview
+由于VIO的非线性，有一个好的初始值是它稳定运行的基础
+因此如何快速，准确，高效地完成VIO的初始化是一个难点
+
+![输入图片说明](https://foruda.gitee.com/images/1683179497499995822/c98fc2db_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1683179522779026549/27189dd8_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1683179543148085601/8499aae4_8668676.png "屏幕截图")
+
+需要估计重力方向，并把重力从总的加速度里面移除出去
