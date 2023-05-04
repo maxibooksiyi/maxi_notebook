@@ -24,6 +24,8 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/featur
 
 
 
+
+
 ## 初始化
 
 ![输入图片说明](https://foruda.gitee.com/images/1672567534925217248/23532c7d_8668676.png "屏幕截图")
@@ -55,6 +57,9 @@ https://blog.csdn.net/weixin_45626706/article/details/119252843
 ## 2 后端
 后端感觉一个核心就是在维护滑窗这个特征管理器。
 
+特征管理器里面几个类之间的关系   FeatureManager   FeaturePerId   FeaturePerFrame
+![输入图片说明](https://foruda.gitee.com/images/1683186169683129506/c264dc18_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1683186312604523780/ca12d2dc_8668676.png "屏幕截图")
 
 ### 三角化
 特征点的位置初值是通过三角化得到的，得到位置初始后，有了初值才能送到后端去优化，当然优化的是逆深度。为什么只优化逆深度而不是优化特征点位置x y z也好理解了，因为另外两个值有观测值了，就是投影点的u和v，这个是观测值不用优化，确实只用优化逆深度就可以了！
