@@ -17,3 +17,5 @@ https://www.shenlanxueyuan.com/open/course/185/lesson/169/liveToVideoPreview
 ![输入图片说明](https://foruda.gitee.com/images/1683180768059577983/4ecb6367_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1683180990985346064/798aa722_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1683181223835358816/ffe43401_8668676.png "屏幕截图")
