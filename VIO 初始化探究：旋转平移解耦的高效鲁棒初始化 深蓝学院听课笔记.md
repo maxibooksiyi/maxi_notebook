@@ -12,3 +12,6 @@ https://www.shenlanxueyuan.com/open/course/185/lesson/169/liveToVideoPreview
 确实有痛点，比如你bag包放一半的时候运行vins有时候就会初始化不好直接飞了
 
 ![输入图片说明](https://foruda.gitee.com/images/1683179946864726091/fceb5231_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1683180768059577983/4ecb6367_8668676.png "屏幕截图")
