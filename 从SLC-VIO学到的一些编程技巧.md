@@ -10,3 +10,4 @@ gdb
 
 ceres
 
+用eigen做坐标系变换，旋转等
