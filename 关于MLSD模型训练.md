@@ -28,3 +28,6 @@ https://zhuanlan.zhihu.com/p/408866225?utm_id=0
 原始的mobileNetV2也就是用tensorflow训练的。
 https://zhuanlan.zhihu.com/p/408866225?utm_id=0
 ![输入图片说明](https://foruda.gitee.com/images/1683341053204966038/f2252167_8668676.png "屏幕截图")
+
+
+YOLOv2的同时，计算高效是YOLOv2的二十分之一，模型大小是YOLOv2的十分之一。
