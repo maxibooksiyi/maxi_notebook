@@ -61,3 +61,6 @@ https://blog.csdn.net/MengYa_Dream/article/details/123705503
 
 block是块的意思。
 ![输入图片说明](https://foruda.gitee.com/images/1683353456184012534/a17b69e6_8668676.png "屏幕截图")
+
+其实损失函数和里面的特征图是对应的。
+![输入图片说明](https://foruda.gitee.com/images/1683353591941497738/fd58b1e2_8668676.png "屏幕截图")
