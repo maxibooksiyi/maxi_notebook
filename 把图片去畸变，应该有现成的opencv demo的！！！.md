@@ -14,3 +14,6 @@ https://blog.csdn.net/qq_33898609/article/details/107591302?utm_medium=distribut
 ![输入图片说明](https://foruda.gitee.com/images/1683378780560676381/7196839a_8668676.png "屏幕截图")
 编译是在每章的文件夹里面新建一个build文件夹，按照普通C++工程编译
 ![输入图片说明](https://foruda.gitee.com/images/1683379413553248457/163a0fa9_8668676.png "屏幕截图")
+
+编译完成后把可执行文件拷贝到这个文件夹下，运行即可，之所以是这个文件夹下是因为代码里写的图片的相对路径决定的。
+![输入图片说明](https://foruda.gitee.com/images/1683379504158233946/223448e1_8668676.png "屏幕截图")
