@@ -31,3 +31,5 @@ https://zhuanlan.zhihu.com/p/408866225?utm_id=0
 
 
 YOLOv2的同时，计算高效是YOLOv2的二十分之一，模型大小是YOLOv2的十分之一。
+
+![输入图片说明](https://foruda.gitee.com/images/1683344069145096662/e1e354e3_8668676.png "屏幕截图")
