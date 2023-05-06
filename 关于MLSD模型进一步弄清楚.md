@@ -70,3 +70,5 @@ block是块的意思。
 
 1-14层取自mobileNetV2
 ![输入图片说明](https://foruda.gitee.com/images/1683360405512794614/7633bbfc_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1683360716163409509/bec0eab4_8668676.png "屏幕截图")
