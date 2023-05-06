@@ -126,3 +126,6 @@ int main(int argc, char **argv) {
   return 0;
 }
 ```
+
+去畸变后的MSLD检测图
+![输入图片说明](https://foruda.gitee.com/images/1683381233607781288/266e5103_8668676.png "屏幕截图")
