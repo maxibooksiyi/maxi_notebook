@@ -15,6 +15,6 @@ https://github.com/huangkuns/wireframe
 https://blog.csdn.net/weixin_46838716/article/details/125492966
 ![输入图片说明](https://foruda.gitee.com/images/1683008162345887992/2134b983_8668676.png "屏幕截图")
 
-wireframe数据集下载
+wireframe数据集下载，似乎不是，下下来就是个一百多兆的json文件，也不知道怎么打开
 https://blog.csdn.net/jiaoyangwm/article/details/118765646
 ![输入图片说明](https://foruda.gitee.com/images/1683388548106311629/3f771725_8668676.png "屏幕截图")
