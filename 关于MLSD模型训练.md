@@ -10,3 +10,12 @@ adam优化器
 
 非线性确实会损失一些信息
 ![输入图片说明](https://foruda.gitee.com/images/1683340697067135176/8367a08e_8668676.png "屏幕截图")
+
+
+monileNetV2关键点两个，一个倒残差结构，一个线性层
+
+看了两篇讲mobileNetV2的文章，似乎都是这么说的。
+https://blog.csdn.net/weixin_44751294/article/details/116886660
+![输入图片说明](https://foruda.gitee.com/images/1683340782607426798/a8e9488f_8668676.png "屏幕截图")
+https://zhuanlan.zhihu.com/p/408866225?utm_id=0
+![输入图片说明](https://foruda.gitee.com/images/1683340822274417913/852b188e_8668676.png "屏幕截图")
