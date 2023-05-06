@@ -84,3 +84,5 @@ block是块的意思。
 
 https://www.slideshare.net/ByungSooKo1/towards-lightweight-and-realtime-line-segment-detection
 ![输入图片说明](https://foruda.gitee.com/images/1683365061458850827/2caf16b5_8668676.png "屏幕截图")
+从PPT可以看出MLSD用的是更改过的mobileNetV2
+![输入图片说明](https://foruda.gitee.com/images/1683365374774665284/d07d4af8_8668676.png "屏幕截图")
