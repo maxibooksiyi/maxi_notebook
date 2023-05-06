@@ -48,4 +48,10 @@ mobileNetV2里面就有map的概念了！！！！！所以有必要把mobileNet
 
 
 map似乎就是指特征图，feature map
+https://blog.csdn.net/MengYa_Dream/article/details/123705503
 ![输入图片说明](https://foruda.gitee.com/images/1683352875440171953/159144a1_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1683353046162597928/bd8c6ba4_8668676.png "屏幕截图")
+
+其实每一层都是map
+![输入图片说明](https://foruda.gitee.com/images/1683353076739568236/7b2511de_8668676.png "屏幕截图")
