@@ -69,3 +69,6 @@ int main(int argc, char **argv) {
 
 
 我还想加上一个去畸变后保存的代码
+保存的代码可以参考这个的来写
+https://gitee.com/maxibooksiyi/Camera-Undistortion/blob/master/src/camera_calibration.cpp
+![输入图片说明](https://foruda.gitee.com/images/1683379645581650457/9c3f003c_8668676.png "屏幕截图")
