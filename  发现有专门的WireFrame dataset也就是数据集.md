@@ -27,3 +27,6 @@ https://blog.csdn.net/jiaoyangwm/article/details/118765646
 似乎还有另一个线的数据集
 https://blog.csdn.net/jiaoyangwm/article/details/118765646
 ![输入图片说明](https://foruda.gitee.com/images/1683392942851555906/24045aee_8668676.png "屏幕截图")
+
+这里有教你怎么用WireFrame数据集训练，当然是用的WireFrame自己的网络模型应该，之前看到伴随着这个WireFrame数据集也提出了一个线段检测方法WireFrame的
+![输入图片说明](https://foruda.gitee.com/images/1683401551023698898/987025c4_8668676.png "屏幕截图")
