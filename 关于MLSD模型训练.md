@@ -5,3 +5,7 @@
 
 adam优化器
 ![输入图片说明](https://foruda.gitee.com/images/1683340196337405767/7f391ac8_8668676.png "屏幕截图")
+
+
+非线性确实会损失一些信息
+![输入图片说明](https://foruda.gitee.com/images/1683340697067135176/8367a08e_8668676.png "屏幕截图")
