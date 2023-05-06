@@ -75,3 +75,8 @@ block是块的意思。
 
 似乎写个网络也不难啊
 ![输入图片说明](https://foruda.gitee.com/images/1683360810840003795/a7bb00f6_8668676.png "屏幕截图")
+
+
+我在一本讲卷积神经网络的书里面发现有讲mobileNet的
+![输入图片说明](https://foruda.gitee.com/images/1683361623235236503/2c3210b2_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1683361629869064071/f8eb0f93_8668676.png "屏幕截图")
