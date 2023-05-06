@@ -12,3 +12,5 @@ https://blog.csdn.net/qq_33898609/article/details/107591302?utm_medium=distribut
 
 用高翔的代码实现了去畸变，而且它给的例子正好是euroc数据集的例子！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1683378780560676381/7196839a_8668676.png "屏幕截图")
+编译是在每章的文件夹里面新建一个build文件夹，按照普通C++工程编译
+![输入图片说明](https://foruda.gitee.com/images/1683379413553248457/163a0fa9_8668676.png "屏幕截图")
