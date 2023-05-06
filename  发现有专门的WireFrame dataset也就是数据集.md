@@ -22,3 +22,8 @@ https://blog.csdn.net/jiaoyangwm/article/details/118765646
 确实用来训练的图片有5000张!!!!!然后还有一个test文件夹用来放测试的图片，但是数量少得多。
 ![输入图片说明](https://foruda.gitee.com/images/1683392398003927779/0573f988_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1683392441049924476/f5c153b5_8668676.png "屏幕截图")
+
+
+似乎还有另一个线的数据集
+https://blog.csdn.net/jiaoyangwm/article/details/118765646
+![输入图片说明](https://foruda.gitee.com/images/1683392942851555906/24045aee_8668676.png "屏幕截图")
