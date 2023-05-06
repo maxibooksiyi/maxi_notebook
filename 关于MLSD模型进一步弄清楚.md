@@ -67,3 +67,6 @@ block是块的意思。
 
 使用升维的原因是这个。
 ![输入图片说明](https://foruda.gitee.com/images/1683359638277269913/d6d9413a_8668676.png "屏幕截图")
+
+1-14层取自mobileNetV2
+![输入图片说明](https://foruda.gitee.com/images/1683360405512794614/7633bbfc_8668676.png "屏幕截图")
