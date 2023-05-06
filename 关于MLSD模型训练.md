@@ -19,6 +19,7 @@ https://blog.csdn.net/weixin_44751294/article/details/116886660
 ![输入图片说明](https://foruda.gitee.com/images/1683340782607426798/a8e9488f_8668676.png "屏幕截图")
 https://zhuanlan.zhihu.com/p/408866225?utm_id=0
 ![输入图片说明](https://foruda.gitee.com/images/1683340822274417913/852b188e_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1683342998176939714/2861e69b_8668676.png "屏幕截图")
 
 反向残差的设计内存更高效（详见第5节），同时准确率略高
 
