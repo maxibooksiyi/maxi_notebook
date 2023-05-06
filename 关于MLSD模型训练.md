@@ -39,3 +39,6 @@ YOLOv2的同时，计算高效是YOLOv2的二十分之一，模型大小是YOLOv
 ![输入图片说明](https://foruda.gitee.com/images/1683346251480755067/b59572a6_8668676.png "屏幕截图")
 所以它中间的要厚一些
 ![输入图片说明](https://foruda.gitee.com/images/1683346325131396715/fee0fd38_8668676.png "屏幕截图")
+
+mobileNetV2里面就有map的概念了！！！！！所以有必要把mobileNetV2弄清楚，看MLSD才会清晰。
+![输入图片说明](https://foruda.gitee.com/images/1683346758419543933/7eea3822_8668676.png "屏幕截图")
