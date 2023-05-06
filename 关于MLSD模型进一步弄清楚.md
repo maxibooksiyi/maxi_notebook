@@ -72,3 +72,6 @@ block是块的意思。
 ![输入图片说明](https://foruda.gitee.com/images/1683360405512794614/7633bbfc_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1683360716163409509/bec0eab4_8668676.png "屏幕截图")
+
+似乎写个网络也不难啊
+![输入图片说明](https://foruda.gitee.com/images/1683360810840003795/a7bb00f6_8668676.png "屏幕截图")
