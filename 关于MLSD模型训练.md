@@ -23,3 +23,7 @@ https://zhuanlan.zhihu.com/p/408866225?utm_id=0
 反向残差的设计内存更高效（详见第5节），同时准确率略高
 
 看来不管是反向残差还是线性层，都是为了更高的效率！！！！
+
+原始的mobileNetV2也就是用tensorflow训练的。
+https://zhuanlan.zhihu.com/p/408866225?utm_id=0
+![输入图片说明](https://foruda.gitee.com/images/1683341053204966038/f2252167_8668676.png "屏幕截图")
