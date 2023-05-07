@@ -92,3 +92,7 @@ https://www.slideshare.net/ByungSooKo1/towards-lightweight-and-realtime-line-seg
 ![输入图片说明](https://foruda.gitee.com/images/1683448683117345618/e23fff78_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1683448695792153506/25851abb_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1683448705343061178/c6373aee_8668676.png "屏幕截图")
+
+预训练模型就是迁移学习，那本书讲得没错。
+https://blog.csdn.net/ZhangJingHuaJYO/article/details/124617277
+![输入图片说明](https://foruda.gitee.com/images/1683466005995503022/60241d9b_8668676.png "屏幕截图")
