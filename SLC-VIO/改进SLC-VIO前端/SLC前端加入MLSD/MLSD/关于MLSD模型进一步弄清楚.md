@@ -86,3 +86,9 @@ https://www.slideshare.net/ByungSooKo1/towards-lightweight-and-realtime-line-seg
 ![输入图片说明](https://foruda.gitee.com/images/1683365061458850827/2caf16b5_8668676.png "屏幕截图")
 从PPT可以看出MLSD用的是更改过的mobileNetV2
 ![输入图片说明](https://foruda.gitee.com/images/1683365374774665284/d07d4af8_8668676.png "屏幕截图")
+
+
+现在清楚在MLSD中使用ImageNet[59]对MobileNetV2[35]部分的预训练权重。这句话什么意思了，迁移学习。
+![输入图片说明](https://foruda.gitee.com/images/1683448683117345618/e23fff78_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1683448695792153506/25851abb_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1683448705343061178/c6373aee_8668676.png "屏幕截图")
