@@ -9,4 +9,5 @@ MobileNetV3都出来了
 ![输入图片说明](https://foruda.gitee.com/images/1675928231016877329/6e858f61_8668676.png "屏幕截图")
 
 视频还有教你怎么用tensorflow搭建MobileNet网络
+https://www.bilibili.com/video/BV1yE411p7L7/?vd_source=7485d91e473ff9c14cdf7554a8a9b6d1
 ![输入图片说明](https://foruda.gitee.com/images/1683645235889656575/f57490bb_8668676.png "屏幕截图")
