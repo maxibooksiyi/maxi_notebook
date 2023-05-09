@@ -114,3 +114,14 @@ tum plvio_result.txt --ref=result.csv -p --plot_mode=xy`
 2.2928  0.2418  0.0826
 
 5.2569 0.0585 0.0068 =5.3222 再取根号 2.3070  居然比我加上共面线还好了几厘米，惭愧惭愧。
+
+
+
+20230509
+用这个命令可以让轨迹这么对齐
+就是多加个-va
+```
+evo_traj tum vins-fusion.csv PL-VIO.txt --ref=ours.tum -va -p --plot_mode=xy
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1683624214343304583/753fba08_8668676.png "屏幕截图")
