@@ -20,3 +20,6 @@ Conv是卷积的意思，现在你再看MLSD的这就清楚了吧。
 
 mobilenetV2它的亮点其实就写在了论文题目上面。
 ![输入图片说明](https://foruda.gitee.com/images/1683650005177810239/c39ddb47_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1683650424570875565/a498ad60_8668676.png "屏幕截图")
