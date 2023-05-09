@@ -11,3 +11,6 @@ map又叫特征矩阵
 
 然后你再看别人说，mobilenet是深度可分离卷积神经网络，就知道是什么意思了。
 ![输入图片说明](https://foruda.gitee.com/images/1683649510889381752/763e82f4_8668676.png "屏幕截图")
+
+Conv是卷积的意思，现在你再看MLSD的这就清楚了吧。
+![输入图片说明](https://foruda.gitee.com/images/1683649691620712935/cc4ec90d_8668676.png "屏幕截图")
