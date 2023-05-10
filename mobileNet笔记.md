@@ -26,3 +26,6 @@ mobilenetV2它的亮点其实就写在了论文题目上面。
 
 
 google提出这个mobilenet也是为了能在它的手机上跑图片检测，实时地跑。
+
+神经网络训练流程
+![输入图片说明](https://foruda.gitee.com/images/1683680298110558652/bec3a95f_8668676.png "屏幕截图")
