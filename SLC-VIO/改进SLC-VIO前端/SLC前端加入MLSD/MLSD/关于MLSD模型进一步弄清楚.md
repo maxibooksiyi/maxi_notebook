@@ -59,6 +59,9 @@ https://blog.csdn.net/MengYa_Dream/article/details/123705503
 确实就是特征地图，最终的特征地图。
 ![输入图片说明](https://foruda.gitee.com/images/1683353161768123970/4b941f4d_8668676.png "屏幕截图")
 
+确实叫特征图，拍自《深度学习 卷积神经网络技术与实践》
+![输入图片说明](https://foruda.gitee.com/images/1683683100574959098/8aef8741_8668676.png "屏幕截图")
+
 block是块的意思。
 ![输入图片说明](https://foruda.gitee.com/images/1683353456184012534/a17b69e6_8668676.png "屏幕截图")
 
