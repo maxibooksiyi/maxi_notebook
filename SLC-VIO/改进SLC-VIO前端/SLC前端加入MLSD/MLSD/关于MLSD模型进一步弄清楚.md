@@ -96,3 +96,9 @@ https://www.slideshare.net/ByungSooKo1/towards-lightweight-and-realtime-line-seg
 预训练模型就是迁移学习，那本书讲得没错。
 https://blog.csdn.net/ZhangJingHuaJYO/article/details/124617277
 ![输入图片说明](https://foruda.gitee.com/images/1683466005995503022/60241d9b_8668676.png "屏幕截图")
+
+
+
+神经网络训练流程
+拍自《深度学习 卷积神经网络技术与实践》 P46  损失值相当于计算残差！！！！！ 再去优化！！！！
+![输入图片说明](https://foruda.gitee.com/images/1683680298110558652/bec3a95f_8668676.png "屏幕截图")
