@@ -106,6 +106,10 @@ https://blog.csdn.net/ZhangJingHuaJYO/article/details/124617277
 拍自《深度学习 卷积神经网络技术与实践》 P46  损失值相当于计算残差！！！！！ 再去优化！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1683680298110558652/bec3a95f_8668676.png "屏幕截图")
 
+
+https://zhuanlan.zhihu.com/p/408866225?utm_id=0
+![输入图片说明](https://foruda.gitee.com/images/1684034487666895858/8e03e1bd_8668676.png "屏幕截图")
+
 https://blog.csdn.net/qq_43307074/article/details/127516414
 ![输入图片说明](https://foruda.gitee.com/images/1684056605964902409/83eac2fd_8668676.png "屏幕截图")
 https://zhuanlan.zhihu.com/p/385272490?utm_id=0
