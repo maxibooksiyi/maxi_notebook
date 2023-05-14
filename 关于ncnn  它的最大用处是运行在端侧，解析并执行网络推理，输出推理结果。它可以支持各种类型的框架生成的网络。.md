@@ -1,0 +1,3 @@
+关于ncnn  它的最大用处是运行在端侧，解析并执行网络推理，输出推理结果。它可以支持各种类型的框架生成的网络。
+https://blog.csdn.net/tugouxp/article/details/118484125
+![输入图片说明](https://foruda.gitee.com/images/1684070935060954340/3e8e93cb_8668676.png "屏幕截图")
