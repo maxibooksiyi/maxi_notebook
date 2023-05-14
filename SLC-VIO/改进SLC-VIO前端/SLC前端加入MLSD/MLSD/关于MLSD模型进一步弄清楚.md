@@ -120,6 +120,8 @@ https://zhuanlan.zhihu.com/p/385272490?utm_id=0
 https://zhuanlan.zhihu.com/p/408866225?utm_id=0
 ![输入图片说明](https://foruda.gitee.com/images/1684056722334726280/2f58dcee_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1684056824825904339/1d57b5e2_8668676.png "屏幕截图")
+https://www.zhihu.com/question/265709710/answer/2555919539
+![输入图片说明](https://foruda.gitee.com/images/1684073722454778934/56c55fa6_8668676.png "屏幕截图")
 
 
 看了这个图之后，我目前可以比较好地理解 特征图和卷积神经网络了！！！！！！！！！！！！！卷积的概念清晰了！！！！
