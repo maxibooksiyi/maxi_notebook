@@ -128,3 +128,6 @@ https://www.zhihu.com/question/265709710/answer/2555919539
 ![输入图片说明](https://foruda.gitee.com/images/1684073306228601237/f54d14ec_8668676.png "屏幕截图")
 
 那你看能不能再进一步把深度可分离的卷积也理解了，不同的卷积核，最后提取出不同的特征图出来。
+
+https://blog.csdn.net/zml194849/article/details/117021815
+![输入图片说明](https://foruda.gitee.com/images/1684074105714628575/53d1da86_8668676.png "屏幕截图")
