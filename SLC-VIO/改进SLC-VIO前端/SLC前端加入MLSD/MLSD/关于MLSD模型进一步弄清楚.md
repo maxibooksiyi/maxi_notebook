@@ -114,3 +114,4 @@ https://zhuanlan.zhihu.com/p/385272490?utm_id=0
 使用深度可分离卷积的MobileNetV2准确率略微下降,但其计算量为使用标准卷积的网络的1/9至1/8。
 https://zhuanlan.zhihu.com/p/408866225?utm_id=0
 ![输入图片说明](https://foruda.gitee.com/images/1684056722334726280/2f58dcee_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1684056824825904339/1d57b5e2_8668676.png "屏幕截图")
