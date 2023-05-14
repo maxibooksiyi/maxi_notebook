@@ -33,5 +33,5 @@ google提出这个mobilenet也是为了能在它的手机上跑图片检测，�
 
 
 
-
+https://zhuanlan.zhihu.com/p/408866225?utm_id=0
 ![输入图片说明](https://foruda.gitee.com/images/1684034487666895858/8e03e1bd_8668676.png "屏幕截图")
