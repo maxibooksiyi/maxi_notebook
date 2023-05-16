@@ -1,0 +1,2 @@
+
+initialStructure函数调用了visualInitialAlign函数，visualInitialAlign函数调用VisualIMUAlignment函数，VisualIMUAlignment函数调用了solveGyroscopeBias函数(求陀螺仪偏置)和LinearAlignment函数，LinearAlignment函数里面有调用修正重力矢量的RefineGravity()函数。
