@@ -23,3 +23,6 @@ https://blog.csdn.net/iwanderu/article/details/104672579
 
 ![输入图片说明](https://foruda.gitee.com/images/1684254797705577880/0e772a29_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1684254775405825999/19335bb0_8668676.png "屏幕截图")
+
+这从vins代码中直接明确了， 优化变量就这几个，速度 重力 尺度           还有一个陀螺仪偏置没有放在这里
+![输入图片说明](https://foruda.gitee.com/images/1684257725944565912/0da6f31a_8668676.png "屏幕截图")
