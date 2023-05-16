@@ -166,3 +166,6 @@ if_use_line  指初始化加入线的优化！！！！
 单纯双目的初始化居然还调用了两次优化函数，每次优化一次最后再总的优化一次。
 https://www.codenong.com/cs106471575/
 ![输入图片说明](https://foruda.gitee.com/images/1677390039426493021/f48acf5a_8668676.png "屏幕截图")
+
+https://blog.csdn.net/iwanderu/article/details/104672579
+![输入图片说明](https://foruda.gitee.com/images/1684250526210089937/297762c3_8668676.png "屏幕截图")
