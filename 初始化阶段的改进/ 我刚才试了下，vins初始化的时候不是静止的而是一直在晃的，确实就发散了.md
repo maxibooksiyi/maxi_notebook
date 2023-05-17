@@ -3,3 +3,5 @@
 ![输入图片说明](https://foruda.gitee.com/images/1684314534328537357/cb3acd0f_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1684314581176378437/4e0e7030_8668676.png "屏幕截图")
+
+那我觉得我的这个还是很有意义的。
