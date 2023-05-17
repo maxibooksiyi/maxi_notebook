@@ -26,3 +26,6 @@ solveGyroscopeBias函数在单目IMU初始化也有被调用，只是双目IMU�
 ![输入图片说明](https://foruda.gitee.com/images/1684295066285741231/bc71d5dc_8668676.png "屏幕截图")
 
 他也说双目IMU的初始化比单目IMU的要简单很多。
+
+确实双目IMU初始化不需要估计尺度了！！！
+![输入图片说明](https://foruda.gitee.com/images/1684327084330324098/a30b11f2_8668676.png "屏幕截图")
