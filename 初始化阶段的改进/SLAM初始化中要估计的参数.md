@@ -29,3 +29,7 @@ https://blog.csdn.net/iwanderu/article/details/104672579
 
 https://mp.weixin.qq.com/s/qZzWz-ZMXiOhU2L7Kpy78g
 ![输入图片说明](https://foruda.gitee.com/images/1684289364712229609/40c34f19_8668676.png "屏幕截图")
+
+为什么有的优化加速度的偏置有的不优化加速度的偏置
+https://mp.weixin.qq.com/s/qZzWz-ZMXiOhU2L7Kpy78g
+![输入图片说明](https://foruda.gitee.com/images/1684289458362133752/9ec95124_8668676.png "屏幕截图")
