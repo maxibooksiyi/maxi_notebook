@@ -8,3 +8,6 @@ initialStructure函数调用了visualInitialAlign函数，visualInitialAlign函�
 
 这似乎是个很重要的初始化cpp文件，除了陀螺仪偏置函数，重力的函数也在里面，但是我发现这个重力相关的函数，层层往上找，最终也是只在单目IMU初始化的时候被调用了，双目IMU初始化的时候，没有估计重力了是？从代码层面看似乎是这样的，但是实际应该是有基于重力方向确定世界坐标系的啊。莫非初始静止的时候直接采集了？
 ![](https://foruda.gitee.com/images/1684292611259116006/c857b737_8668676.png "屏幕截图")
+
+
+solveGyroscopeBias函数在单目IMU初始化也有被调用，只是双目IMU初始化时只单独调用了这个。
