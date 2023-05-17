@@ -33,3 +33,7 @@ https://mp.weixin.qq.com/s/qZzWz-ZMXiOhU2L7Kpy78g
 为什么有的优化加速度的偏置有的不优化加速度的偏置
 https://mp.weixin.qq.com/s/qZzWz-ZMXiOhU2L7Kpy78g
 ![输入图片说明](https://foruda.gitee.com/images/1684289458362133752/9ec95124_8668676.png "屏幕截图")
+
+
+需要知道图像帧的初始速度的原因是，加速度积分是基于图像帧初始速度来的，加速度积分是测的加速度。
+![输入图片说明](https://foruda.gitee.com/images/1684327848728731067/e4ec993d_8668676.png "屏幕截图")
