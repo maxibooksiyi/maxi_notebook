@@ -35,6 +35,9 @@ IMU的预积分也是可以得到相对旋转关系的，预积分不光光是�
 
 ![输入图片说明](https://foruda.gitee.com/images/1683181302439688069/01b34935_8668676.png "屏幕截图")
 
+原本vins-mono是通过求解这个最小二乘来求速度 尺度 和重力的。现在你怎么去优化这个求解形式呢？
+![输入图片说明](https://foruda.gitee.com/images/1684336761892068256/8288acd5_8668676.png "屏幕截图")
+
 ![输入图片说明](https://foruda.gitee.com/images/1683182836038649245/aadb7aae_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1683182877497136130/10e799d3_8668676.png "屏幕截图")
