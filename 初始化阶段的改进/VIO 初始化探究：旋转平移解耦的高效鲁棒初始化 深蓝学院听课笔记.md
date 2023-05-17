@@ -25,6 +25,9 @@ https://www.shenlanxueyuan.com/open/course/185/lesson/169/liveToVideoPreview
 
 ![输入图片说明](https://foruda.gitee.com/images/1683180768059577983/4ecb6367_8668676.png "屏幕截图")
 
+看这个公式就好理解了，为什么要估计bias和重力。噪声可能没法避免就不估计了，IMU的偏置影响不大就不估计了，所以最后就只剩下估计陀螺仪的bias和重力了，为了得到准确的角速度和不包含重力的机体加速度。
+![输入图片说明](https://foruda.gitee.com/images/1684334859189340852/3afdca93_8668676.png "屏幕截图")
+
 ![输入图片说明](https://foruda.gitee.com/images/1683180990985346064/798aa722_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1683181223835358816/ffe43401_8668676.png "屏幕截图")
