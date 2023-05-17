@@ -11,6 +11,8 @@ https://www.shenlanxueyuan.com/open/course/185/lesson/169/liveToVideoPreview
 需要估计重力方向，并把重力从总的加速度里面移除出去，这样才能得到真正相机的加速度
 ![输入图片说明](https://foruda.gitee.com/images/1683179733992833324/7c92f5f2_8668676.png "屏幕截图")
 
+加速度有bias，起始初始值可能不是零，我们也需要进行一个有效的估计
+
 确实有痛点，比如你bag包放一半的时候运行vins有时候就会初始化不好直接飞了
 
 ![输入图片说明](https://foruda.gitee.com/images/1683179946864726091/fceb5231_8668676.png "屏幕截图")
