@@ -13,6 +13,8 @@ https://www.shenlanxueyuan.com/open/course/185/lesson/169/liveToVideoPreview
 
 加速度有bias，起始初始值可能不是零，我们也需要进行一个有效的估计
 
+把无人机抛到空中完成一个初始化，也需要这么一个比较强的初始化的能力
+
 很清晰地解释了为什么需要这几个量。
 ![输入图片说明](https://foruda.gitee.com/images/1684328129695237079/d796d4d4_8668676.png "屏幕截图")
 
