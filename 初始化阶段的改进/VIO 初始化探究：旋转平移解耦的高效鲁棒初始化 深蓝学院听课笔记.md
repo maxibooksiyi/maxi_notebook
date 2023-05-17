@@ -30,7 +30,7 @@ https://www.shenlanxueyuan.com/open/course/185/lesson/169/liveToVideoPreview
 
 得到重力方向另一个作用就是进行世界坐标系的对齐。
 ![输入图片说明](https://foruda.gitee.com/images/1683180990985346064/798aa722_8668676.png "屏幕截图")
-
+IMU的预积分也是可以得到相对旋转关系的，预积分不光光是平移注意。
 ![输入图片说明](https://foruda.gitee.com/images/1683181223835358816/ffe43401_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1683181302439688069/01b34935_8668676.png "屏幕截图")
