@@ -1,2 +1,5 @@
 
 initialStructure函数调用了visualInitialAlign函数，visualInitialAlign函数调用VisualIMUAlignment函数，VisualIMUAlignment函数调用了solveGyroscopeBias函数(求陀螺仪偏置)和LinearAlignment函数，LinearAlignment函数里面有调用修正重力矢量的RefineGravity()函数。
+
+我发现initialStructure函数是原始vinsfusion就有的代码。
+![输入图片说明](https://foruda.gitee.com/images/1684292378993546988/08b90718_8668676.png "屏幕截图")
