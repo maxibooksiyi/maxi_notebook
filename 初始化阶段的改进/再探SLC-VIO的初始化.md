@@ -13,3 +13,7 @@ initialStructure函数调用了visualInitialAlign函数，visualInitialAlign函�
 solveGyroscopeBias函数在单目IMU初始化也有被调用，只是双目IMU初始化时只单独调用了这个。也就是尺度和速度，完全靠双目去弄了？重力方向，单独靠IMU了？
 
 看看Vins-fusion课程里面讲初始化的部分。
+
+
+
+![输入图片说明](https://foruda.gitee.com/images/1684294959785528556/0dbc30eb_8668676.png "屏幕截图")
