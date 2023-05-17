@@ -7,3 +7,6 @@ https://www.ngui.cc/el/2967435.html?action=onClick
 这篇论文里面也是写的粗略的重力估计和重力改善
 ![输入图片说明](https://foruda.gitee.com/images/1684343361204981737/5ffb9513_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1684343374686651788/f609aa03_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1684343559440704754/5ff076f3_8668676.png "屏幕截图")
