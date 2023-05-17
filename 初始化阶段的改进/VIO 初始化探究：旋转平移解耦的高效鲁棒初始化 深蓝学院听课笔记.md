@@ -27,6 +27,9 @@ https://www.shenlanxueyuan.com/open/course/185/lesson/169/liveToVideoPreview
 
 看这个公式就好理解了，为什么要估计bias和重力。噪声可能没法避免就不估计了，IMU的偏置影响不大就不估计了，所以最后就只剩下估计陀螺仪的bias和重力了，为了得到准确的角速度和不包含重力的机体加速度。
 ![输入图片说明](https://foruda.gitee.com/images/1684334859189340852/3afdca93_8668676.png "屏幕截图")
+现在对IMU的数学模型很清晰了  真实值+确定性误差+随机误差
+https://www.ngui.cc/el/2967435.html?action=onClick
+![输入图片说明](https://foruda.gitee.com/images/1684342611631027011/25d8ea29_8668676.png "屏幕截图")
 
 得到重力方向另一个作用就是进行世界坐标系的对齐。
 ![输入图片说明](https://foruda.gitee.com/images/1683180990985346064/798aa722_8668676.png "屏幕截图")
