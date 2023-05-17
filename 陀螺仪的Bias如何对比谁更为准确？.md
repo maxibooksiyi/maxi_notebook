@@ -4,3 +4,6 @@
 
 所以它陀螺仪的偏置真值如何得到的？
 ![输入图片说明](https://foruda.gitee.com/images/1684345155994052933/fadeb83a_8668676.png "屏幕截图")
+
+euroc官方似乎是有给IMU标定出的陀螺仪的bias的
+![输入图片说明](https://foruda.gitee.com/images/1684345875299324193/006e7edb_8668676.png "屏幕截图")
