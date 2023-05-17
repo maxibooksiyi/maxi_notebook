@@ -6,5 +6,5 @@ initialStructure函数调用了visualInitialAlign函数，visualInitialAlign函�
 在原始vinsfusion里面initialStructure函数只在单目IMU初始化的时候被调用了
 ![输入图片说明](https://foruda.gitee.com/images/1684292451292230349/227925f4_8668676.png "屏幕截图")
 
-这似乎是个很重要的初始化cpp文件，除了陀螺仪偏置函数，重力的函数也在里面
+这似乎是个很重要的初始化cpp文件，除了陀螺仪偏置函数，重力的函数也在里面，但是我发现这个重力相关的函数，层层往上找，最终也是只在单目IMU初始化的时候被调用了，双目IMU初始化的时候，没有估计重力了是？
 ![](https://foruda.gitee.com/images/1684292611259116006/c857b737_8668676.png "屏幕截图")
