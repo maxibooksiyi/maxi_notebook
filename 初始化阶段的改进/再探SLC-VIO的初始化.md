@@ -17,3 +17,6 @@ solveGyroscopeBias函数在单目IMU初始化也有被调用，只是双目IMU�
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1684294959785528556/0dbc30eb_8668676.png "屏幕截图")
+
+这里应该是确定一帧位姿态，也就是世界系的代码，双目IMU的时候，这个有个缺点，那就是一旦初始状态不是0，可能导致初始化失败。导致位姿发散。
+![输入图片说明](https://foruda.gitee.com/images/1684295066285741231/bc71d5dc_8668676.png "屏幕截图")
