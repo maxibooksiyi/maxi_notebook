@@ -9,3 +9,6 @@ euroc官方似乎是有给IMU标定出的陀螺仪的bias的
 ![输入图片说明](https://foruda.gitee.com/images/1684345875299324193/006e7edb_8668676.png "屏幕截图")
 vins里的配置文件似乎也是有填写陀螺仪的偏置的？
 ![输入图片说明](https://foruda.gitee.com/images/1684345970649987406/4fdc9df9_8668676.png "屏幕截图")
+
+两者的差就是陀螺仪的偏置，那么视觉旋转越准确，陀螺仪偏置的估计自然就越准确了。
+![输入图片说明](https://foruda.gitee.com/images/1684346078452962003/7ea974ac_8668676.png "屏幕截图")
