@@ -191,3 +191,5 @@ https://blog.csdn.net/iwanderu/article/details/104672579
 
 
 双目IMU初始化，静止初始化的时候就有尺度  速度 信息了，不用再估计   重力方向  陀螺仪偏置需要估计
+
+那确实好理解了
