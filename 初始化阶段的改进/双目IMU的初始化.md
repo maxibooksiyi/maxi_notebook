@@ -188,3 +188,6 @@ https://blog.csdn.net/iwanderu/article/details/104672579
 
 确实双目IMU初始化不需要估计尺度了！！！
 ![输入图片说明](https://foruda.gitee.com/images/1684327084330324098/a30b11f2_8668676.png "屏幕截图")
+
+
+双目IMU初始化，静止初始化的时候就有尺度  速度 信息了，不用再估计   重力方向  陀螺仪偏置需要估计
