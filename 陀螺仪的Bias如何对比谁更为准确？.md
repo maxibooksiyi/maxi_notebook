@@ -16,3 +16,11 @@ https://zhuanlan.zhihu.com/p/145932714
 
 贺一家说他们的这个准是因为求的旋转准，所以估计的陀螺仪的bias就准，确实是这样的。
 ![输入图片说明](https://foruda.gitee.com/images/1684350096542451372/d4b0df82_8668676.png "屏幕截图")
+
+
+陀螺仪的偏置确实是可以标定出来的
+
+相当于每次运行都对IMU进行一次标定！！！IMU每次使用前都进行一次校准。
+![输入图片说明](https://foruda.gitee.com/images/1684350322046498855/6e76361e_8668676.png "屏幕截图")
+https://blog.csdn.net/weixin_40224537/article/details/106179944
+![输入图片说明](https://foruda.gitee.com/images/1684350377448733220/fad13e25_8668676.png "屏幕截图")
