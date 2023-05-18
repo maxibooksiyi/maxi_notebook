@@ -45,7 +45,7 @@ https://mp.weixin.qq.com/s/qZzWz-ZMXiOhU2L7Kpy78g
 https://zhuanlan.zhihu.com/p/590537683
 ![输入图片说明](https://foruda.gitee.com/images/1684338884222962004/05f4b05b_8668676.png "屏幕截图")
 
-这里也说了，不进行IMU初始化，无法消除重力对IMU预积分的影响
+这里也说了，不进行IMU初始化，无法消除重力对IMU预积分的影响。IMU预积分用的加速度是自身实际的加速度，不包含重力加速度的加速度。
 ![输入图片说明](https://foruda.gitee.com/images/1684379997322605056/c29e40bc_8668676.png "屏幕截图")
 
 你看IMU预积分的时候，加速度上的积分都得先减去重力！！！！！现在从公式层面理解了吧！！！！，估计出的重力用在了哪里，并如何减去！！！！
