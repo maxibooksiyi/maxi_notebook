@@ -167,3 +167,6 @@ http://www.javashuo.com/article/p-ubpevvtn-hs.html
 
 
 四元数和旋转矩阵，到底是用的哪个。。。ceres优化还是用四元数吧，好求雅可比。
+
+https://blog.zyuzhi.me/2019/03/23/derivitive-of-rotation-matrix-product.html
+![输入图片说明](https://foruda.gitee.com/images/1684448416067603810/249cabd6_8668676.png "屏幕截图")
