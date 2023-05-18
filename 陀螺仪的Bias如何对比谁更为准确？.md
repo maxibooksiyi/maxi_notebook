@@ -35,3 +35,5 @@ https://blog.csdn.net/weixin_40224537/article/details/106179944
 
 其实vins的终端有打印估计出的陀螺仪的零偏！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1684378049558867097/2e0c2e60_8668676.png "屏幕截图")
+
+那剩下就是如何和euroc的官方的零偏进行比对了？
