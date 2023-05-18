@@ -24,3 +24,11 @@ https://zhuanlan.zhihu.com/p/145932714
 ![输入图片说明](https://foruda.gitee.com/images/1684350322046498855/6e76361e_8668676.png "屏幕截图")
 https://blog.csdn.net/weixin_40224537/article/details/106179944
 ![输入图片说明](https://foruda.gitee.com/images/1684350377448733220/fad13e25_8668676.png "屏幕截图")
+
+
+ 3:09:12
+自己打印一下vins优化出的陀螺仪偏置，看看是不是实际误差那么小
+
+ 3:09:42
+看看是不是跟那个官方提供的偏置比的
+
