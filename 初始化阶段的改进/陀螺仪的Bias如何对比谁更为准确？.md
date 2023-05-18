@@ -154,3 +154,6 @@ https://zhuanlan.zhihu.com/p/282875390
 ![输入图片说明](https://foruda.gitee.com/images/1684429703373718197/0c36b722_8668676.png "屏幕截图")
 http://www.javashuo.com/article/p-ubpevvtn-hs.html
 ![输入图片说明](https://foruda.gitee.com/images/1684429821950082358/d0bb4679_8668676.png "屏幕截图")
+
+真正euroc陀螺仪零偏的真值应该是这个文件里的，就是标定出来的值我们称为真值，vins里面相当于通过视觉自己对IMU进行一次标定，这么理解就好理解了！！！！！相当于在线标定。你呢就是改进这个在线标定结果使得其标定得更准。
+![输入图片说明](https://foruda.gitee.com/images/1684429898760066387/b8e72aac_8668676.png "屏幕截图")
