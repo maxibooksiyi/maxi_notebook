@@ -170,3 +170,5 @@ http://www.javashuo.com/article/p-ubpevvtn-hs.html
 
 https://blog.zyuzhi.me/2019/03/23/derivitive-of-rotation-matrix-product.html
 ![输入图片说明](https://foruda.gitee.com/images/1684448416067603810/249cabd6_8668676.png "屏幕截图")
+上面的矩阵I是单位阵
+![输入图片说明](https://foruda.gitee.com/images/1684448530295206969/66e9229b_8668676.png "屏幕截图")
