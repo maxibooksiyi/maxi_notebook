@@ -77,5 +77,6 @@ https://zhuanlan.zhihu.com/p/465689538
 
 ![输入图片说明](https://foruda.gitee.com/images/1684383810822824841/56c9b419_8668676.png "屏幕截图")
 
-增量式SFM就是一边三角化一边pnp，再进行局部BA。
+增量式SFM就是一边三角化一边pnp，再进行局部BA。增量式pnp也是有BA的，思考如何改进这个BA。或者说PNPL？
+https://blog.csdn.net/weixin_44120025/article/details/126575828
 ![输入图片说明](https://foruda.gitee.com/images/1684383849814997322/0305df03_8668676.png "屏幕截图")
