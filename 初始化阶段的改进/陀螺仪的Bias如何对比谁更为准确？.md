@@ -94,3 +94,7 @@ https://www.codenong.com/cs106471575/
 ![输入图片说明](https://foruda.gitee.com/images/1684387448306986259/62ec28f9_8668676.png "屏幕截图")
 
 你实在不会就写个残差项和雅可比就行了。
+
+旋转矩阵做差似乎看着也挺简单
+https://zhuanlan.zhihu.com/p/50352718
+![输入图片说明](https://foruda.gitee.com/images/1684387601085289087/ed1c8018_8668676.png "屏幕截图")
