@@ -140,3 +140,4 @@ https://zhuanlan.zhihu.com/p/50352718
 
 这一步是把旋转预积分和陀螺仪的bias的联系建立起来，这样才能对陀螺仪的bias进行求解。
 ![输入图片说明](https://foruda.gitee.com/images/1684426824088940442/083e9642_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1684427050252346640/787f7512_8668676.png "屏幕截图")
