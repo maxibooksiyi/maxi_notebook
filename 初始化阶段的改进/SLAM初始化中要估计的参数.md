@@ -47,3 +47,5 @@ https://zhuanlan.zhihu.com/p/590537683
 
 这里也说了，不进行IMU初始化，无法消除重力对IMU预积分的影响
 ![输入图片说明](https://foruda.gitee.com/images/1684379997322605056/c29e40bc_8668676.png "屏幕截图")
+
+你看IMU预积分的时候
