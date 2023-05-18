@@ -160,3 +160,7 @@ http://www.javashuo.com/article/p-ubpevvtn-hs.html
 
 真正euroc陀螺仪零偏的真值应该是这个文件里的，就是标定出来的值我们称为真值，vins里面相当于通过视觉自己对IMU进行一次标定，这么理解就好理解了！！！！！相当于在线标定。你呢就是改进这个在线标定结果使得其标定得更准。借助于曼哈顿世界进行更精确的标定。
 ![输入图片说明](https://foruda.gitee.com/images/1684429898760066387/b8e72aac_8668676.png "屏幕截图")
+
+
+写R不写q应该也是可以的
+![输入图片说明](https://foruda.gitee.com/images/1684445622054767418/b3611bec_8668676.png "屏幕截图")
