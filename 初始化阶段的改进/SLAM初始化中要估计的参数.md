@@ -44,3 +44,6 @@ https://mp.weixin.qq.com/s/qZzWz-ZMXiOhU2L7Kpy78g
 这里也解释了我什么要估计速度。
 https://zhuanlan.zhihu.com/p/590537683
 ![输入图片说明](https://foruda.gitee.com/images/1684338884222962004/05f4b05b_8668676.png "屏幕截图")
+
+这里也说了，不进行IMU初始化，无法消除重力对IMU预积分的影响
+![输入图片说明](https://foruda.gitee.com/images/1684379997322605056/c29e40bc_8668676.png "屏幕截图")
