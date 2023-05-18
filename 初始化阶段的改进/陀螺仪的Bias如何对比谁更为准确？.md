@@ -98,3 +98,8 @@ https://www.codenong.com/cs106471575/
 旋转矩阵做差似乎看着也挺简单，确实，角度减去角度还是个角度嘛，那就旋转矩阵相乘就可以了呀。
 https://zhuanlan.zhihu.com/p/50352718
 ![输入图片说明](https://foruda.gitee.com/images/1684387601085289087/ed1c8018_8668676.png "屏幕截图")
+
+我看了下vins的单目IMU的初始化，是有进行一次全局SFM的，在估计陀螺仪偏置前！！
+![输入图片说明](https://foruda.gitee.com/images/1684389259695536505/19d7d3e9_8668676.png "屏幕截图")
+这个课程讲课也是这个放在求陀螺仪偏置前的，所以，我们就可以优化那个全局SFM。
+![输入图片说明](https://foruda.gitee.com/images/1684389319033899716/f7cb37c2_8668676.png "屏幕截图")
