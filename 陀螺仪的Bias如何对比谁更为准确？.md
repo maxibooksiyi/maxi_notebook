@@ -45,3 +45,6 @@ https://blog.csdn.net/qq_41883714/article/details/111665537
 
 https://blog.csdn.net/qq_43526137/article/details/127486111
 ![输入图片说明](https://foruda.gitee.com/images/1684380423620772198/13dbced9_8668676.png "屏幕截图")
+我对了下那这个三个就是euroc给出的陀螺仪的bias了，单位是弧度/s  对陀螺仪给的角速度！！！
+![输入图片说明](https://foruda.gitee.com/images/1684380534480007856/ed42cfc0_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1684380520117648329/4286ef16_8668676.png "屏幕截图")
