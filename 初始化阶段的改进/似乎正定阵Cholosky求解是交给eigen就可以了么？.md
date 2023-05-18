@@ -38,3 +38,7 @@ BA  边缘化 ，似乎都是算Hx=b。
 
 似乎这是求解最小二乘问题的标准形式，最小二乘问题最后可以化为 Hx=b的形式，然后求解。
 ![输入图片说明](https://foruda.gitee.com/images/1684410535633807459/689b12dd_8668676.png "屏幕截图")
+
+最小二乘本质就是个超定方程！！！！！
+https://www.zhihu.com/question/37031188/answer/2041682439
+![输入图片说明](https://foruda.gitee.com/images/1684410661655382986/9efd053d_8668676.png "屏幕截图")
