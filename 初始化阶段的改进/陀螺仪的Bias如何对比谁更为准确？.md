@@ -80,3 +80,6 @@ https://zhuanlan.zhihu.com/p/465689538
 增量式SFM就是一边三角化一边pnp，再进行局部BA。增量式pnp也是有BA的，思考如何改进这个BA。或者说PNPL？
 https://blog.csdn.net/weixin_44120025/article/details/126575828
 ![输入图片说明](https://foruda.gitee.com/images/1684383849814997322/0305df03_8668676.png "屏幕截图")
+
+还有双目IMU初始化的时候，也是有PNP和三角化的，对，看代码就是的，是有的。
+不如我改变一下，在计算陀螺仪偏置前，和曼哈顿世界初始化之后，加一个全局优化。
