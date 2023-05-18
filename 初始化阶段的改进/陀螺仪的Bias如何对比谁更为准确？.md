@@ -88,3 +88,7 @@ https://blog.csdn.net/weixin_44120025/article/details/126575828
 
 这本质也是设置优化目标，设置雅可比，只是不通过ceres优化了。但是这块你得写出来。好像ceres优化本质也是求Hx=b这个方程。你要是看不懂去看下深蓝学院视觉SLAM的课。
 ![输入图片说明](https://foruda.gitee.com/images/1684386136972072313/65bf10a3_8668676.png "屏幕截图")
+
+看这也没有完全看懂
+https://www.codenong.com/cs106471575/
+![输入图片说明](https://foruda.gitee.com/images/1684387448306986259/62ec28f9_8668676.png "屏幕截图")
