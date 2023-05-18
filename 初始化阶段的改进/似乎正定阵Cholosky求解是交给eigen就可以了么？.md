@@ -17,3 +17,6 @@ https://zhuanlan.zhihu.com/p/465689538
 
 https://zhuanlan.zhihu.com/p/606564397
 ![输入图片说明](https://foruda.gitee.com/images/1684402480414616752/16d18e16_8668676.png "屏幕截图")
+
+
+它和优化以及边缘化的本质是一样的么
