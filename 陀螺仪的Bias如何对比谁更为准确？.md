@@ -52,3 +52,5 @@ https://blog.csdn.net/qq_43526137/article/details/127486111
 ![输入图片说明](https://foruda.gitee.com/images/1684380603388049653/a8d2e0ff_8668676.png "屏幕截图")
 
 vins确实是把初始化的一些结果都在终端打印出来了
+跑单目IMU的情况最后也会有一个
+![输入图片说明](https://foruda.gitee.com/images/1684380972559100198/10338e0e_8668676.png "屏幕截图")
