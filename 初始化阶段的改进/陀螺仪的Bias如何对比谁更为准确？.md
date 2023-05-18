@@ -71,3 +71,6 @@ https://zhuanlan.zhihu.com/p/465689538
 ![输入图片说明](https://foruda.gitee.com/images/1684382169126271893/75518518_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1684382491873537948/4bc267ec_8668676.png "屏幕截图")
+
+确实用的SFM得到的旋转去约束求的陀螺仪的bias。还没有经过全局优化。我这里想SFM后，结合曼哈顿世界系再对旋转做一次优化。再去估计bias。
+![输入图片说明](https://foruda.gitee.com/images/1684383662344072190/8cb67e49_8668676.png "屏幕截图")
