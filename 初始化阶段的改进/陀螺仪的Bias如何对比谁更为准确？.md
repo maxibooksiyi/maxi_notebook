@@ -68,3 +68,5 @@ vins确实是把初始化的一些结果都在终端打印出来了
 陀螺仪零偏估计的完整过程在这
 https://zhuanlan.zhihu.com/p/465689538
 ![输入图片说明](https://foruda.gitee.com/images/1684382169126271893/75518518_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1684382491873537948/4bc267ec_8668676.png "屏幕截图")
