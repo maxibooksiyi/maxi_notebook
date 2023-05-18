@@ -14,3 +14,6 @@ https://blog.csdn.net/qq_24884193/article/details/119240584
 求陀螺仪零偏的代码看到过这个啊
 https://zhuanlan.zhihu.com/p/465689538
 ![输入图片说明](https://foruda.gitee.com/images/1684402292298536723/992ffe1c_8668676.png "屏幕截图")
+
+https://zhuanlan.zhihu.com/p/606564397
+![输入图片说明](https://foruda.gitee.com/images/1684402480414616752/16d18e16_8668676.png "屏幕截图")
