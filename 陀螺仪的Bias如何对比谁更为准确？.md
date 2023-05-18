@@ -35,5 +35,7 @@ https://blog.csdn.net/weixin_40224537/article/details/106179944
 
 其实vins的终端有打印估计出的陀螺仪的零偏！！！！打印三个值应该是欧拉角吧？单位是度还是弧度？
 ![输入图片说明](https://foruda.gitee.com/images/1684378049558867097/2e0c2e60_8668676.png "屏幕截图")
+https://zhuanlan.zhihu.com/p/465689538
+![输入图片说明](https://foruda.gitee.com/images/1684378555275445889/c9a60596_8668676.png "屏幕截图")
 
 那剩下就是如何和euroc的官方的零偏进行比对了？
