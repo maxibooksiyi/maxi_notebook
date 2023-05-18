@@ -16,3 +16,6 @@ https://zhuanlan.zhihu.com/p/109965927?utm_id=0
 
 重力画一个曲线图，就是加了我这个约束之后可以更快迭代到正确的方向上。
 ![输入图片说明](https://foruda.gitee.com/images/1684420296137390412/6e02efa4_8668676.png "屏幕截图")
+
+画出一个这样的图出来吧
+![输入图片说明](https://foruda.gitee.com/images/1684420411140250704/d34c0f13_8668676.png "屏幕截图")
