@@ -152,3 +152,5 @@ vins-fusion跑MH_03时候陀螺仪bias  0.591409133333333333
 从这看似乎euroc提供的陀螺仪的偏置就算是真值了？
 https://zhuanlan.zhihu.com/p/282875390
 ![输入图片说明](https://foruda.gitee.com/images/1684429703373718197/0c36b722_8668676.png "屏幕截图")
+http://www.javashuo.com/article/p-ubpevvtn-hs.html
+![输入图片说明](https://foruda.gitee.com/images/1684429821950082358/d0bb4679_8668676.png "屏幕截图")
