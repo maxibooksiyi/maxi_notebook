@@ -92,3 +92,5 @@ https://blog.csdn.net/weixin_44120025/article/details/126575828
 看这也没有完全看懂
 https://www.codenong.com/cs106471575/
 ![输入图片说明](https://foruda.gitee.com/images/1684387448306986259/62ec28f9_8668676.png "屏幕截图")
+
+你实在不会就写个残差项和雅可比就行了。
