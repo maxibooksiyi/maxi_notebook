@@ -166,4 +166,4 @@ http://www.javashuo.com/article/p-ubpevvtn-hs.html
 ![输入图片说明](https://foruda.gitee.com/images/1684445622054767418/b3611bec_8668676.png "屏幕截图")
 
 
-四元数和旋转矩阵，到底是用的哪个。。。
+四元数和旋转矩阵，到底是用的哪个。。。ceres优化还是用四元数吧，好求雅可比。
