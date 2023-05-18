@@ -42,3 +42,6 @@ https://blog.csdn.net/qq_41883714/article/details/111665537
 ![输入图片说明](https://foruda.gitee.com/images/1684378654581833030/f915b133_8668676.png "屏幕截图")
 
 那剩下就是如何和euroc的官方的零偏进行比对了？
+
+https://blog.csdn.net/qq_43526137/article/details/127486111
+![输入图片说明](https://foruda.gitee.com/images/1684380423620772198/13dbced9_8668676.png "屏幕截图")
