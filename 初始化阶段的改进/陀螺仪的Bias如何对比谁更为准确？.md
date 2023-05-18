@@ -103,3 +103,5 @@ https://zhuanlan.zhihu.com/p/50352718
 ![输入图片说明](https://foruda.gitee.com/images/1684389259695536505/19d7d3e9_8668676.png "屏幕截图")
 这个课程讲课也是这个放在求陀螺仪偏置前的，所以，我们就可以优化那个全局SFM。之前不是有加入线特征的SFM么
 ![输入图片说明](https://foruda.gitee.com/images/1684389319033899716/f7cb37c2_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1684389397022543571/2f05296b_8668676.png "屏幕截图")
