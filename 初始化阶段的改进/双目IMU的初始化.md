@@ -197,3 +197,6 @@ https://blog.csdn.net/iwanderu/article/details/104672579
 
 跑双目IMU的时候确实会初始化第一帧IMU的位姿
 ![输入图片说明](https://foruda.gitee.com/images/1684345007931537271/5d275466_8668676.png "屏幕截图")
+
+其实vins的终端有打印估计出的陀螺仪的零偏！！！！跑双目IMU时
+![输入图片说明](https://foruda.gitee.com/images/1684378049558867097/2e0c2e60_8668676.png "屏幕截图")
