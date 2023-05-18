@@ -50,3 +50,5 @@ https://blog.csdn.net/qq_43526137/article/details/127486111
 ![输入图片说明](https://foruda.gitee.com/images/1684380520117648329/4286ef16_8668676.png "屏幕截图")
 这数量级和vins估计出的差不多，那vins也应该是这个单位！！！！！剩下的就是如何计算对比了！！！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1684380603388049653/a8d2e0ff_8668676.png "屏幕截图")
+
+vins确实是把初始化的一些结果都在终端打印出来了
