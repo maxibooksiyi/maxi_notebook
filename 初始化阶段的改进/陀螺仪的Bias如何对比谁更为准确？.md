@@ -74,3 +74,8 @@ https://zhuanlan.zhihu.com/p/465689538
 
 确实用的SFM得到的旋转去约束求的陀螺仪的bias。还没有经过全局优化。我这里想SFM后，结合曼哈顿世界系再对旋转做一次优化。再去估计bias。
 ![输入图片说明](https://foruda.gitee.com/images/1684383662344072190/8cb67e49_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1684383810822824841/56c9b419_8668676.png "屏幕截图")
+
+增量式SFM就是一边三角化一边pnp，再进行局部BA。
+![输入图片说明](https://foruda.gitee.com/images/1684383849814997322/0305df03_8668676.png "屏幕截图")
