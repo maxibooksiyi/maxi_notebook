@@ -3,7 +3,7 @@
 
 ```
 MH_01
-Gyroscope bias initial calibration -0.00257247   0.0205992   0.0823817
+gyroscope bias initial calibration -0.00257247   0.0205992   0.0823817
 
 ```
 上面取平均是
@@ -18,4 +18,9 @@ euroc数据集给的值是  -0.003172,0.021267,0.078502
 
 
 这个是跑MH_02的
+
+```
+gyroscope bias initial calibration -0.00550696    0.025238   0.0765341
+```
+
 ![输入图片说明](https://foruda.gitee.com/images/1684486334756673928/cc5b2e8f_8668676.png "屏幕截图")
