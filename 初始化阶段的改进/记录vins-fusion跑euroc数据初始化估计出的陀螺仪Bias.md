@@ -113,3 +113,10 @@ gyroscope bias initial calibration  0.0058476 0.00256595  0.0902557
 第三个相差 0.0125574
 这总偏差加起来有0.04057395了，这样算着也感觉不对劲。
 ![输入图片说明](https://foruda.gitee.com/images/1684491088251243896/51f4f3d9_8668676.png "屏幕截图")
+我发现再运行一次，vins-mono估计出的陀螺仪的偏置又不完全一样了
+
+```
+gyroscope bias initial calibration -0.00109749   0.0135173    0.079055
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1684491544237409994/c312e3e3_8668676.png "屏幕截图")
