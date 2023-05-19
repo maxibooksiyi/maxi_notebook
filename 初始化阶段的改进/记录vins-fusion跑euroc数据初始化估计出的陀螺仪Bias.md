@@ -101,3 +101,11 @@ gyroscope bias initial calibration -0.00132095   0.0229289   0.0776983
 ![输入图片说明](https://foruda.gitee.com/images/1684489494410369929/97374e9b_8668676.png "屏幕截图")
 百分比 2.3411  这个也和贺一家的没有完全对上
 ![输入图片说明](https://foruda.gitee.com/images/1684489726210914322/b921d55b_8668676.png "屏幕截图")
+
+这是用真的vins-mono跑，估计出的陀螺仪的Bias，确实和单目IMU的vins-fusion估计出的不完全一样。
+```
+gyroscope bias initial calibration  0.0058476 0.00256595  0.0902557
+```
+绝对值平均是 0.03288975，但是这个算出的百分比更不对的...
+是否得单个轴去减，然后算总的百分比
+![输入图片说明](https://foruda.gitee.com/images/1684491088251243896/51f4f3d9_8668676.png "屏幕截图")
