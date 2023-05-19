@@ -32,3 +32,11 @@ euroc数据集给的是 -0.002535,0.021162,0.077170
 ![输入图片说明](https://foruda.gitee.com/images/1684487220805426510/db51e774_8668676.png "屏幕截图")
 按照绝对值相加后对比结果是百分之6.357 似乎和贺一家的有点对不上了，是不是因为他跑的vins-mono,对，他是vins-mono,我是vins-fusion，不对等啊。
 ![输入图片说明](https://foruda.gitee.com/images/1684487920186696200/80ff2645_8668676.png "屏幕截图")
+
+那我再用单目IMU的vins-fusion跑一遍
+
+```
+gyroscope bias initial calibration -0.000487972    0.0138243    0.0826478
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1684488075708534425/af171d3d_8668676.png "屏幕截图")
