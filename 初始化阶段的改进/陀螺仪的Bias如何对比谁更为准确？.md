@@ -181,4 +181,4 @@ https://blog.zyuzhi.me/2019/03/23/derivitive-of-rotation-matrix-product.html
 
 按理vins输出第一帧位姿的时候就是已经完成初始化了，所以可以直接拿第一帧时的陀螺仪bias进行对比。
 
-话说运行的时候陀螺仪的bias是一直在优化在变的么
+话说运行的时候陀螺仪的bias是一直在优化在变的么，是哪个残差项对其优化
