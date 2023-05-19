@@ -183,4 +183,6 @@ https://blog.zyuzhi.me/2019/03/23/derivitive-of-rotation-matrix-product.html
 
 话说运行的时候陀螺仪的bias是一直在优化在变的么，是哪个残差项对其优化
 
+是的，确实是优化变量，所以你可以看到不管是euroc提供的陀螺仪的Bias还是Vins估计的bias都会随着时间而变化的。
 ![输入图片说明](https://foruda.gitee.com/images/1684469365823183909/15a18d6d_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1684469496583715606/04c8dd58_8668676.png "屏幕截图")
