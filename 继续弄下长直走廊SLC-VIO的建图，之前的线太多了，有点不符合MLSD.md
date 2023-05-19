@@ -3,3 +3,6 @@
 我把这里的8改为15基本没有红线了...
 ![输入图片说明](https://foruda.gitee.com/images/1684479029738787337/b1acd7eb_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1684479013194423278/1f7321d5_8668676.png "屏幕截图")
+
+然后我改为10再跑下
+![输入图片说明](https://foruda.gitee.com/images/1684479319138811195/e25b27f2_8668676.png "屏幕截图")
