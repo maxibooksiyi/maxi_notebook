@@ -25,3 +25,7 @@ gyroscope bias initial calibration -0.00550696    0.025238   0.0765341
 上面去平均值是 0.03208838
 
 ![输入图片说明](https://foruda.gitee.com/images/1684486334756673928/cc5b2e8f_8668676.png "屏幕截图")
+euroc数据集给的是 -0.002535,0.021162,0.077170
+平均值0.03193233333
+可以看出
+![输入图片说明](https://foruda.gitee.com/images/1684487220805426510/db51e774_8668676.png "屏幕截图")
