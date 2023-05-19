@@ -10,3 +10,6 @@
 
 ![输入图片说明](https://foruda.gitee.com/images/1684479530218968947/c801d4f1_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1684479547701379397/6d87b146_8668676.png "屏幕截图")
+
+这是之前的建图
+![输入图片说明](https://foruda.gitee.com/images/1684479620036171451/2a8288bf_8668676.png "屏幕截图")
