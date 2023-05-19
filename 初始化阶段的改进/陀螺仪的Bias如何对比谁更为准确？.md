@@ -175,3 +175,6 @@ https://blog.zyuzhi.me/2019/03/23/derivitive-of-rotation-matrix-product.html
 
 我发现之前跑SLC-VIO时就有生成输出文件，里面包含实时估计出的陀螺仪Bias
 ![输入图片说明](https://foruda.gitee.com/images/1684468500317225062/b4125916_8668676.png "屏幕截图")
+
+这是原始SLC-VIO跑MH_01时
+![输入图片说明](https://foruda.gitee.com/images/1684468621300472716/56efe2e9_8668676.png "屏幕截图")
