@@ -88,3 +88,11 @@ euroc给的陀螺仪偏置的值
 ```
 -0.001806,0.020940,0.076870
 ```
+
+跑单目IMU的vins-fusion估计出的陀螺仪零偏
+
+```
+gyroscope bias initial calibration -0.00132095   0.0229289   0.0776983
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1684489494410369929/97374e9b_8668676.png "屏幕截图")
