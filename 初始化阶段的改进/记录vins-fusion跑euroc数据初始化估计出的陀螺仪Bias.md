@@ -59,3 +59,13 @@ gyroscope bias initial calibration 0.000807465   0.0238408   0.0830754
 ![输入图片说明](https://foruda.gitee.com/images/1684488523269417752/1f9e1e6f_8668676.png "屏幕截图")
 百分比是百分之6.9729  这个和贺一家的图对得上。。
 ![输入图片说明](https://foruda.gitee.com/images/1684488759865759433/99ddc953_8668676.png "屏幕截图")
+
+
+MH_04 
+euroc提供的陀螺仪bias真值
+
+```
+-0.002133,0.021059,0.076659
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1684488872855482683/368caad1_8668676.png "屏幕截图")
