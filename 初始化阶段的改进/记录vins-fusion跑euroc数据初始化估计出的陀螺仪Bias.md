@@ -67,5 +67,12 @@ euroc提供的陀螺仪bias真值
 ```
 -0.002133,0.021059,0.076659
 ```
-
+绝对值平均值
 ![输入图片说明](https://foruda.gitee.com/images/1684488872855482683/368caad1_8668676.png "屏幕截图")
+
+跑单目IMU的vins-fusion估计出的陀螺仪零偏
+```
+gyroscope bias initial calibration -0.000535899    0.0275763     0.078914
+```
+绝对值平均值
+![输入图片说明](https://foruda.gitee.com/images/1684488975024307494/9550620d_8668676.png "屏幕截图")
