@@ -48,3 +48,11 @@ gyroscope bias initial calibration -0.000487972    0.0138243    0.0826478
 这是MH_03的陀螺仪旋转真值
 -0.002571,0.021269,0.076861
 ![输入图片说明](https://foruda.gitee.com/images/1684488392972153081/450881b6_8668676.png "屏幕截图")
+
+跑单目IMU的vins-fusion估计出的
+
+```
+gyroscope bias initial calibration 0.000807465   0.0238408   0.0830754
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1684488523269417752/1f9e1e6f_8668676.png "屏幕截图")
