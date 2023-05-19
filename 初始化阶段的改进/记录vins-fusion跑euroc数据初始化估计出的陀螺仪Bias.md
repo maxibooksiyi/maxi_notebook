@@ -22,5 +22,6 @@ euroc数据集给的值是  -0.003172,0.021267,0.078502
 ```
 gyroscope bias initial calibration -0.00550696    0.025238   0.0765341
 ```
+上面去平均值是 0.03208838
 
 ![输入图片说明](https://foruda.gitee.com/images/1684486334756673928/cc5b2e8f_8668676.png "屏幕截图")
