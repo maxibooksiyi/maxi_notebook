@@ -16,3 +16,5 @@ mAP是平均精度
 
 https://blog.csdn.net/hnsdgxylh/article/details/128796716
 ![输入图片说明](https://foruda.gitee.com/images/1684630108608981478/b195c709_8668676.png "屏幕截图")
+
+平均精度只能达到百分之六十多。
