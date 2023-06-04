@@ -16,3 +16,5 @@ roslaunch ov_plane serial.launch config:=euroc_mav dataset:=V1_02_medium bag:=/h
 
 rviz可以这么打开
 ![输入图片说明](https://foruda.gitee.com/images/1685851127885815910/2a850b86_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1685851210362965945/1bc1b579_8668676.png "屏幕截图")
