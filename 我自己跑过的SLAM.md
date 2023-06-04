@@ -34,6 +34,8 @@ MSC-VO 一个RGBD SLAM，结合点线特征，曼哈顿世界，部署了，也�
 
 Real-Time-PL-VIO  https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/tree/master   ，在部署过vins-fusion的ubuntu上一次性编译通过，一次性运行起来，实时性OK。20221224
 
+ov_plane  https://gitee.com/maxibooksiyi/ov_plane 带有面特征，部署完成了，也基于euroc数据集跑起来了。在部署过vins-fusion的ubuntu上一次性编译通过，一次性运行起来，实时性OK。20230604
+
 准备要弄的：
 rp-vio
 Dynamic-VINS
