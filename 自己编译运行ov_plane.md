@@ -6,3 +6,10 @@
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1685846820491971277/f2441284_8668676.png "屏幕截图")
+
+用这个命令跑euroc数据集跑起来了
+```
+roslaunch ov_plane serial.launch config:=euroc_mav dataset:=V1_02_medium bag:=/home/maxi/V1_02_medium.bag
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1685851001783039015/173112a7_8668676.png "屏幕截图")
