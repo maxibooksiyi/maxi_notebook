@@ -42,3 +42,6 @@ BA  边缘化 ，似乎都是算Hx=b。
 最小二乘本质就是个超定方程！！！！！
 https://www.zhihu.com/question/37031188/answer/2041682439
 ![输入图片说明](https://foruda.gitee.com/images/1684410661655382986/9efd053d_8668676.png "屏幕截图")
+
+拍自《视觉惯性SLAM理论与源码解析》P59
+![输入图片说明](https://foruda.gitee.com/images/1686473322996007477/ae1863d8_8668676.png "屏幕截图")
