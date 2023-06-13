@@ -36,3 +36,6 @@ https://d.wanfangdata.com.cn/patent/CN202310013414.7
 ![输入图片说明](https://foruda.gitee.com/images/1686628337496975758/39951f4d_8668676.png "屏幕截图")
 https://d.wanfangdata.com.cn/patent/CN202310013414.7
 ![输入图片说明](https://foruda.gitee.com/images/1686628363961551136/f641dfb7_8668676.png "屏幕截图")
+
+
+好像之前就看到有人把YOLO融合进了vins。
