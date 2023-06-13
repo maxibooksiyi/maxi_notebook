@@ -40,3 +40,6 @@ https://d.wanfangdata.com.cn/patent/CN202310013414.7
 
 好像之前就看到有本科生把YOLO融合进了vins，想作为毕设练手。
 
+
+
+问了下她用的YOLOv5
