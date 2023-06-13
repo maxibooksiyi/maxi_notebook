@@ -11,7 +11,7 @@
 综合通过 YOLO+极线约束 来进行动态特征点判断
 
 参考过哈工大的Dynamic vins
-但是哈工大的Dynamic vins是基于RGBD SLAM的，他们这个是基于双目灰度vins的。
+但是哈工大的Dynamic vins是基于RGBD vins的，他们这个是基于双目灰度vins的。
 
 在TUM数据集跑过，精度和原始vins有一点点提升。
 
