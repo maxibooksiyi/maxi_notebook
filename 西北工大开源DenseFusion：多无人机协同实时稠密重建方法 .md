@@ -1,0 +1,9 @@
+董逸飞，西北工业大学飞行器智能感知与控制实验室在读硕士，主要研究方向为多传感器融合SLAM，大尺度三维重建。
+
+讲解论文的地址：https://arxiv.org/pdf/2304.04943.pdf
+
+开源数据集地址：https://github.com/npupilab/cluster-fusion-dataset
+
+https://mp.weixin.qq.com/s/S6sC7hk_CV9XUi9_bBglYg
+
+![输入图片说明](https://foruda.gitee.com/images/1687221716879810328/22eaa248_8668676.png "屏幕截图")
