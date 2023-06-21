@@ -3,6 +3,8 @@
 讲解论文的地址：https://arxiv.org/pdf/2304.04943.pdf
 
 开源数据集地址：https://github.com/npupilab/cluster-fusion-dataset
+看了下github其实并没有开源
+![输入图片说明](https://foruda.gitee.com/images/1687309739844845716/b4902e59_8668676.png "屏幕截图")
 
 https://mp.weixin.qq.com/s/S6sC7hk_CV9XUi9_bBglYg
 
