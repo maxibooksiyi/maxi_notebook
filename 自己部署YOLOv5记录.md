@@ -76,3 +76,6 @@ https://www.saoniuhuo.com/question/detail-2480917.html
 
 我自己试着装了下conda
 ![](https://foruda.gitee.com/images/1687437103679419135/0d39988f_8668676.png "屏幕截图")
+
+https://zhuanlan.zhihu.com/p/266632285
+![输入图片说明](https://foruda.gitee.com/images/1687442087407867480/cea3f8a1_8668676.png "屏幕截图")
