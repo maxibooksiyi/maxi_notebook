@@ -67,3 +67,6 @@ setuptools>=65.5.1 # Snyk vulnerability fix
 
 压根找不到这个东西，是不是我的源太过时了。
 ![输入图片说明](https://foruda.gitee.com/images/1687435087040593044/5cfcd92d_8668676.png "屏幕截图")
+
+https://blog.csdn.net/scanf_you/article/details/130760000
+![输入图片说明](https://foruda.gitee.com/images/1687436789384724390/a59af634_8668676.png "屏幕截图")
