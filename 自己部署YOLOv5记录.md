@@ -70,3 +70,6 @@ setuptools>=65.5.1 # Snyk vulnerability fix
 
 https://blog.csdn.net/scanf_you/article/details/130760000
 ![输入图片说明](https://foruda.gitee.com/images/1687436789384724390/a59af634_8668676.png "屏幕截图")
+
+https://www.saoniuhuo.com/question/detail-2480917.html
+![输入图片说明](https://foruda.gitee.com/images/1687436848824975884/221b2990_8668676.png "屏幕截图")
