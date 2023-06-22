@@ -64,3 +64,6 @@ setuptools>=65.5.1 # Snyk vulnerability fix
 我把 gitpython>=3.1.30 改为 gitpython>=3.1.20 先下着
 到ultralytics这里卡住了
 ![输入图片说明](https://foruda.gitee.com/images/1687433315781827482/c0a10422_8668676.png "屏幕截图")
+
+压根找不到这个东西，是不是我的源太过时了。
+![输入图片说明](https://foruda.gitee.com/images/1687435087040593044/5cfcd92d_8668676.png "屏幕截图")
