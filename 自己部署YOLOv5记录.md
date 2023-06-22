@@ -60,3 +60,7 @@ setuptools>=65.5.1 # Snyk vulnerability fix
 版权声明：本文为CSDN博主「weixin_39424706」的原创文章，遵循CC 4.0 BY-SA版权协议，转载请附上原文出处链接及本声明。
 原文链接：https://blog.csdn.net/weixin_39424706/article/details/128152481
 ![输入图片说明](https://foruda.gitee.com/images/1687433142285452150/3622af2f_8668676.png "屏幕截图")
+
+我把 gitpython>=3.1.30 改为 gitpython>=3.1.20 先下着
+到ultralytics这里卡住了
+![输入图片说明](https://foruda.gitee.com/images/1687433315781827482/c0a10422_8668676.png "屏幕截图")
