@@ -54,3 +54,9 @@ setuptools>=65.5.1 # Snyk vulnerability fix
 # albumentations>=1.0.3
 # pycocotools>=2.0.6  # COCO mAP
 ```
+
+发现一个神奇的方法，如果直接pip install -r requirements.txt下载太慢了，可以在后边加上国内的镜像源pip install -r requirements.txt -i http://mirrors.aliyun.com/pypi/simple/ --trusted-host mirrors.aliyun.com，下载速度嗖嗖的！
+————————————————
+版权声明：本文为CSDN博主「weixin_39424706」的原创文章，遵循CC 4.0 BY-SA版权协议，转载请附上原文出处链接及本声明。
+原文链接：https://blog.csdn.net/weixin_39424706/article/details/128152481
+![输入图片说明](https://foruda.gitee.com/images/1687433142285452150/3622af2f_8668676.png "屏幕截图")
