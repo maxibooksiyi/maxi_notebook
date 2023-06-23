@@ -125,3 +125,11 @@ python detect.py --source=“data/images/bus.jpg” --weights="weights/yolov5m.p
 ```
 
 ![输入图片说明](https://foruda.gitee.com/images/1687497418712241946/05ce12ae_8668676.png "屏幕截图")
+
+
+后来发现是上面图像路径名称的引号打错了导致找不到图片所以报错
+```
+python detect.py --source="data/images/bus.jpg" --weights="weights/yolov5m.pt"
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1687497603643653237/5f48b256_8668676.png "屏幕截图")
