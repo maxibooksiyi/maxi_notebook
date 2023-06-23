@@ -115,3 +115,12 @@ https://github.com/ultralytics/ultralytics/issues/1337
 ![输入图片说明](https://foruda.gitee.com/images/1687496830053923915/ecaaf9b2_8668676.png "屏幕截图")
 https://github.com/ultralytics/yolov5/releases
 ![输入图片说明](https://foruda.gitee.com/images/1687496983863977078/d5f2a74b_8668676.png "屏幕截图")
+
+
+然后我用这个命令起，我发现这个权重文件具体放哪完全可以根据这个命令里面的路径进行变动
+![输入图片说明](https://foruda.gitee.com/images/1687497452139921945/07a9f024_8668676.png "屏幕截图")
+```
+python detect.py --source=“data/images/bus.jpg” --weights="weights/yolov5m.pt"
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1687497418712241946/05ce12ae_8668676.png "屏幕截图")
