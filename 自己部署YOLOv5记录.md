@@ -201,9 +201,10 @@ anaconda安装好了之后
 pip install -r requirements.txt
 ```
 
-下载权重文件
+下载权重文件,并在yolov5文件夹下新建一个weights文件夹，把权重文件放到这个文件夹下
 
 运行测试按理
 ```
 python detect.py --source="data/images/bus.jpg" --weights="weights/yolov5s.pt"
 ```
+测试结果图片会存放在终端提示的文件夹内
