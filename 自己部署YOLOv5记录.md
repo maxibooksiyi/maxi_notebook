@@ -110,6 +110,9 @@ https://github.com/ultralytics/ultralytics/issues/1337
 ![输入图片说明](https://foruda.gitee.com/images/1687492939601004981/45f70557_8668676.png "屏幕截图")
 
 下一步好像就是下权重文件
+我参考这里的教程
+https://mp.weixin.qq.com/s/iePS37myVd5ATYMANHe6UQ
+![输入图片说明](https://foruda.gitee.com/images/1687497835463856068/c30e9905_8668676.png "屏幕截图")
 
 问了下chatgpt下下来的权重文件要放在哪
 ![输入图片说明](https://foruda.gitee.com/images/1687496830053923915/ecaaf9b2_8668676.png "屏幕截图")
