@@ -136,3 +136,5 @@ python detect.py --source="data/images/bus.jpg" --weights="weights/yolov5m.pt"
 
 检测结果是保存到 runs/detect/exp2 这个文件夹下面了
 ![输入图片说明](https://foruda.gitee.com/images/1687497718768341126/aa0da6bc_8668676.png "屏幕截图")
+
+那这算初步运行成了yolov5了，在虚拟机里面。
