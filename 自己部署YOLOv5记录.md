@@ -79,3 +79,7 @@ https://www.saoniuhuo.com/question/detail-2480917.html
 
 https://zhuanlan.zhihu.com/p/266632285
 ![输入图片说明](https://foruda.gitee.com/images/1687442087407867480/cea3f8a1_8668676.png "屏幕截图")
+
+这里也是说Python版本需要大于3.7
+https://github.com/ultralytics/ultralytics/issues/503
+![输入图片说明](https://foruda.gitee.com/images/1687486031372670360/a1e4f297_8668676.png "屏幕截图")
