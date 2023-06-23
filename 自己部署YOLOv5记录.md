@@ -106,5 +106,7 @@ https://github.com/ultralytics/ultralytics/issues/1337
 
 在anaconda的python3.10下面把pip install -r requirements.txt运行完了
 ![输入图片说明](https://foruda.gitee.com/images/1687492603586458650/029705d9_8668676.png "屏幕截图")
+从这看用pip3 install -r requirements.txt也是可以的
+![输入图片说明](https://foruda.gitee.com/images/1687492939601004981/45f70557_8668676.png "屏幕截图")
 
 下一步好像就是下权重文件
