@@ -113,3 +113,5 @@ https://github.com/ultralytics/ultralytics/issues/1337
 
 问了下chatgpt下下来的权重文件要放在哪
 ![输入图片说明](https://foruda.gitee.com/images/1687496830053923915/ecaaf9b2_8668676.png "屏幕截图")
+https://github.com/ultralytics/yolov5/releases
+![输入图片说明](https://foruda.gitee.com/images/1687496983863977078/d5f2a74b_8668676.png "屏幕截图")
