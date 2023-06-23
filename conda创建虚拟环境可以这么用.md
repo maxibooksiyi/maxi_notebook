@@ -11,3 +11,11 @@ https://mp.weixin.qq.com/s/VVoCcAL-82VYZFzN4BDCog
 
 ![输入图片说明](https://foruda.gitee.com/images/1687490922447694061/805bb739_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1687490942891808746/fad6d97c_8668676.png "屏幕截图")
+
+https://blog.csdn.net/xiaocuicui520/article/details/127589682
+![输入图片说明](https://foruda.gitee.com/images/1687493862968659086/33e42896_8668676.png "屏幕截图")
+
+```
+conda create -n YOLO5 python=3.7  #python3.7改成自己python的版本
+conda activate YOLO5 #如果想退出YOLO环境输入：conda deactivate
+```
