@@ -102,4 +102,4 @@ https://github.com/ultralytics/ultralytics/issues/1337
 ![输入图片说明](https://foruda.gitee.com/images/1687491235147842559/8dd11292_8668676.png "屏幕截图")
 如果输入python对应的就是3.10.那么pip对应的也是3.10了不是Python2了
 
-所以之前那些问题还是pip对应的python版本太老了导致的，这是下了个python3.10的anaconda解决的。
+所以之前那些问题还是pip对应的python版本太老了导致的，这是下了个python3.10的anaconda解决的。真自己去装个python3.10，估计也繁琐，要改一下默认的python版本。
