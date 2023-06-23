@@ -192,3 +192,18 @@ python detect.py --source="data/images/bus.jpg" --weights="weights/yolov5m.pt"
 
 现在您已经成功在 Ubuntu 18.04 上安装了 Anaconda。您可以使用 conda 命令来管理和创建 Python 环境，并安装所需的包和库。请注意，在使用 Anaconda 进行开发时，建议使用 conda 创建和管理环境，以隔离项目的依赖关系并确保环境的一致性。
 ```
+我实际下的红框里的
+![输入图片说明](https://foruda.gitee.com/images/1687500163117229370/b7de5615_8668676.png "屏幕截图")
+
+anaconda安装好了之后
+
+```
+pip install -r requirements.txt
+```
+
+下载权重文件
+
+运行测试按理
+```
+python detect.py --source="data/images/bus.jpg" --weights="weights/yolov5s.pt"
+```
