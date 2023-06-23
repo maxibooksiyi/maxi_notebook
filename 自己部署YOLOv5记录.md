@@ -101,3 +101,5 @@ https://github.com/ultralytics/ultralytics/issues/1337
 确实在3.10的python下pip install -r requirements.txt就没有gitpython版本找不到的问题
 ![输入图片说明](https://foruda.gitee.com/images/1687491235147842559/8dd11292_8668676.png "屏幕截图")
 如果输入python对应的就是3.10.那么pip对应的也是3.10了不是Python2了
+
+所以之前那些问题还是pip对应的python版本太老了导致的，这是下了个python3.10的anaconda解决的。
