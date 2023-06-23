@@ -141,3 +141,5 @@ python detect.py --source="data/images/bus.jpg" --weights="weights/yolov5m.pt"
 ![输入图片说明](https://foruda.gitee.com/images/1687497718768341126/aa0da6bc_8668676.png "屏幕截图")
 
 那这算初步运行成了yolov5了，在虚拟机里面。
+
+下一步要自己训练模型了，构建自己的训练测试集。
