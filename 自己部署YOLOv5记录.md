@@ -86,3 +86,5 @@ https://github.com/ultralytics/ultralytics/issues/503
 ![输入图片说明](https://foruda.gitee.com/images/1687486031372670360/a1e4f297_8668676.png "屏幕截图")
 https://github.com/ultralytics/ultralytics/issues/1337
 ![输入图片说明](https://foruda.gitee.com/images/1687486333934090546/c888efa3_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1687487017376268001/9a46c25e_8668676.png "屏幕截图")
