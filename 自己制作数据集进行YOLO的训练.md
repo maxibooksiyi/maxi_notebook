@@ -39,3 +39,7 @@ https://zhuanlan.zhihu.com/p/572155709
 
 这里可以选择成YOLO
 ![输入图片说明](https://foruda.gitee.com/images/1687579674816485866/791a3997_8668676.png "屏幕截图")
+
+我试着标了一个文件，就在对应的save文件夹里面生成了一个xml文件
+![输入图片说明](https://foruda.gitee.com/images/1687593403065069457/3494c9c4_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1687593452296824894/3fc7cc10_8668676.png "屏幕截图")
