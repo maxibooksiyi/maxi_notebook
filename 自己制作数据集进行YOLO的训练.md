@@ -23,3 +23,8 @@ https://blog.csdn.net/fjlaym/article/details/124036920
 
 试了下pip install labelimg，似乎出了点问题
 ![输入图片说明](https://foruda.gitee.com/images/1687574652757120758/d9d12d85_8668676.png "屏幕截图")
+
+
+我搜了下，似乎ubuntu下安装labelimg和windows下的不一样，不能直接pip install
+https://blog.csdn.net/threestooegs/article/details/123422665
+![输入图片说明](https://foruda.gitee.com/images/1687574927711230731/a315807f_8668676.png "屏幕截图")
