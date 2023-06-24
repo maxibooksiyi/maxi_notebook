@@ -28,3 +28,6 @@ https://blog.csdn.net/fjlaym/article/details/124036920
 我搜了下，似乎ubuntu下安装labelimg和windows下的不一样，不能直接pip install
 https://blog.csdn.net/threestooegs/article/details/123422665
 ![输入图片说明](https://foruda.gitee.com/images/1687574927711230731/a315807f_8668676.png "屏幕截图")
+
+在python3.10下装labelimg还有这样的问题
+![输入图片说明](https://foruda.gitee.com/images/1687578017364861736/f9a03922_8668676.png "屏幕截图")
