@@ -33,3 +33,6 @@ https://zhuanlan.zhihu.com/p/572155709
 
 在python3.10下装labelimg还有这样的问题
 ![输入图片说明](https://foruda.gitee.com/images/1687578017364861736/f9a03922_8668676.png "屏幕截图")
+
+我用conda创建了个python3.7的环境，把lebalimg的依赖装完并且运行起来了。
+![输入图片说明](https://foruda.gitee.com/images/1687579556886195883/9b737eb3_8668676.png "屏幕截图")
