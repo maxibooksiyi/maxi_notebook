@@ -43,3 +43,6 @@ https://zhuanlan.zhihu.com/p/572155709
 我试着标了一个文件，就在对应的save文件夹里面生成了一个xml文件
 ![输入图片说明](https://foruda.gitee.com/images/1687593403065069457/3494c9c4_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1687593452296824894/3fc7cc10_8668676.png "屏幕截图")
+要生成txt需要这里选择成yolo
+https://blog.csdn.net/qq_52859223/article/details/123701798
+![输入图片说明](https://foruda.gitee.com/images/1687593526682802174/abd6e6d5_8668676.png "屏幕截图")
