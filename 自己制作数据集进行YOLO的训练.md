@@ -12,4 +12,6 @@ https://blog.csdn.net/qq_52859223/article/details/123701798
 
 这个数据集是不是仿真场景下好弄点，各个视角大量截图。
 
-图片的分辨率要求一样么。
+图片的分辨率要求一样么。应该不用
+
+https://blog.csdn.net/fjlaym/article/details/123992962
