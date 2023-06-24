@@ -211,3 +211,7 @@ pip install -r requirements.txt
 python detect.py --source="data/images/bus.jpg" --weights="weights/yolov5s.pt"
 ```
 测试结果图片会存放在终端提示的文件夹内
+
+detect.py里面也有教你detect.py的使用方法
+https://gitee.com/maxibooksiyi/yolov5/blob/master/detect.py
+![输入图片说明](https://foruda.gitee.com/images/1687568656923522253/3c2b310e_8668676.png "屏幕截图")
