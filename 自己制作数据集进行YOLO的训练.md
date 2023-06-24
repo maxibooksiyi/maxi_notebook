@@ -7,3 +7,5 @@ https://mp.weixin.qq.com/s/iePS37myVd5ATYMANHe6UQ
 https://blog.csdn.net/qq_52859223/article/details/123701798
 
 可以看到都是有一个标注软件的
+
+这让我想起，那些检测线段的，检测平面的，是不是也需要大量的标注，有专门的标注软件么。
