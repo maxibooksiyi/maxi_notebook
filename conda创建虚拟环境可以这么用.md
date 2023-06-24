@@ -23,3 +23,14 @@ conda activate YOLO5 #如果想退出YOLO环境输入：conda deactivate
 这是我第一次用conda创建成虚拟环境，昨天python=3.8没有建成，是不是得系统里有的python版本才行啊
 ![输入图片说明](https://foruda.gitee.com/images/1687579361072150336/e0908b68_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1687579377788740096/30db781f_8668676.png "屏幕截图")
+
+进入和退出对应虚拟环境用下面命令就可以了
+```
+# To activate this environment, use                                             
+#                                                                               
+#     $ conda activate lebalimg                                                 
+#                                                                               
+# To deactivate an active environment, use                                      
+#
+#     $ conda deactivate
+```
