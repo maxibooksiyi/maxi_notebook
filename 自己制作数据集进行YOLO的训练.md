@@ -36,3 +36,6 @@ https://zhuanlan.zhihu.com/p/572155709
 
 我用conda创建了个python3.7的环境，把lebalimg的依赖装完并且运行起来了。
 ![输入图片说明](https://foruda.gitee.com/images/1687579556886195883/9b737eb3_8668676.png "屏幕截图")
+
+这里可以选择成YOLO
+![输入图片说明](https://foruda.gitee.com/images/1687579674816485866/791a3997_8668676.png "屏幕截图")
