@@ -50,3 +50,6 @@ https://blog.csdn.net/qq_52859223/article/details/123701798
 这么改后再标注就有两个txt文件了
 ![输入图片说明](https://foruda.gitee.com/images/1687593640322003954/334eae11_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1687593616413927853/6a00d429_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1687593682016524686/44f50a1e_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1687593697905150362/842b7ead_8668676.png "屏幕截图")
