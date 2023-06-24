@@ -3,3 +3,7 @@
 可以参考这个教程
 https://mp.weixin.qq.com/s/iePS37myVd5ATYMANHe6UQ
 ![输入图片说明](https://foruda.gitee.com/images/1687570419005469722/1e9660a9_8668676.png "屏幕截图")
+
+https://blog.csdn.net/qq_52859223/article/details/123701798
+
+可以看到都是有一个标注软件的
