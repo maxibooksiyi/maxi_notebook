@@ -1,0 +1,5 @@
+自己制作数据集进行YOLO的训练
+
+可以参考这个教程
+https://mp.weixin.qq.com/s/iePS37myVd5ATYMANHe6UQ
+![输入图片说明](https://foruda.gitee.com/images/1687570419005469722/1e9660a9_8668676.png "屏幕截图")
