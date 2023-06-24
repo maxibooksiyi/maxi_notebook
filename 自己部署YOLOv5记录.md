@@ -202,8 +202,11 @@ pip install -r requirements.txt
 ```
 
 下载权重文件,并在yolov5文件夹下新建一个weights文件夹，把权重文件放到这个文件夹下
+权重文件在 https://github.com/ultralytics/yolov5/releases 下载
+后缀是.pt的就是权重文件
+![输入图片说明](https://foruda.gitee.com/images/1687564721492006383/3c98d3dc_8668676.png "屏幕截图")
 
-运行测试按理
+运行测试案例，你下的哪个权重文件或者想用哪个权重文件，命令里--weights=后面跟的就是具体的权重文件路径和名称，注意这个命令是在yolov5的目录下打开终端运行的，路径也就是相对于yolov5根目录的路径。
 ```
 python detect.py --source="data/images/bus.jpg" --weights="weights/yolov5s.pt"
 ```
