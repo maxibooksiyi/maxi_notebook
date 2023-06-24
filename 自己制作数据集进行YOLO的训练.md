@@ -15,3 +15,8 @@ https://blog.csdn.net/qq_52859223/article/details/123701798
 图片的分辨率要求一样么。应该不用
 
 https://blog.csdn.net/fjlaym/article/details/123992962
+
+
+是可以在train.py里面设置选择CPU还是GPU训练的
+https://blog.csdn.net/fjlaym/article/details/124036920
+![输入图片说明](https://foruda.gitee.com/images/1687572900306899444/6dd3c8b5_8668676.png "屏幕截图")
