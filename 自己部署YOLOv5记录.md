@@ -215,3 +215,5 @@ python detect.py --source="data/images/bus.jpg" --weights="weights/yolov5s.pt"
 detect.py里面也有教你detect.py的使用方法
 https://gitee.com/maxibooksiyi/yolov5/blob/master/detect.py
 ![输入图片说明](https://foruda.gitee.com/images/1687568656923522253/3c2b310e_8668676.png "屏幕截图")
+实际真正运行似乎调用个run函数就可以了
+![输入图片说明](https://foruda.gitee.com/images/1687568901881720910/dae42bc7_8668676.png "屏幕截图")
