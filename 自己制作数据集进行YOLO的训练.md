@@ -46,3 +46,7 @@ https://zhuanlan.zhihu.com/p/572155709
 要生成txt需要这里选择成yolo
 https://blog.csdn.net/qq_52859223/article/details/123701798
 ![输入图片说明](https://foruda.gitee.com/images/1687593526682802174/abd6e6d5_8668676.png "屏幕截图")
+
+这么改后再标注就有两个txt文件了
+![输入图片说明](https://foruda.gitee.com/images/1687593640322003954/334eae11_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1687593616413927853/6a00d429_8668676.png "屏幕截图")
