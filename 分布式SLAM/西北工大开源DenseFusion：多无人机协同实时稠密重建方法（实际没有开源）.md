@@ -9,3 +9,7 @@
 https://mp.weixin.qq.com/s/S6sC7hk_CV9XUi9_bBglYg
 
 ![输入图片说明](https://foruda.gitee.com/images/1687221716879810328/22eaa248_8668676.png "屏幕截图")
+
+有一集讲的公开课，在计算机视觉life
+https://mp.weixin.qq.com/s/djmlI1ETUxk-_EgHMm4pbQ
+![输入图片说明](https://foruda.gitee.com/images/1687862946719039967/ba46a109_8668676.png "屏幕截图")
