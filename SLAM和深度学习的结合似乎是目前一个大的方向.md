@@ -18,3 +18,8 @@ SLAM和深度学习的结合似乎是目前一个大的方向
 
 
 还有听  物理里面用深度学习发论文了。
+
+https://gitee.com/pi-lab/pilab_research_fields
+![输入图片说明](https://foruda.gitee.com/images/1688271314826377162/c06aa80c_8668676.png "屏幕截图")
+http://www.adv-ci.com/blog/
+![输入图片说明](https://foruda.gitee.com/images/1688271346635922761/7469e531_8668676.png "屏幕截图")
