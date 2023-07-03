@@ -38,5 +38,5 @@ sudo apt-get install libcanberra-gtk-module
 
 ![输入图片说明](https://foruda.gitee.com/images/1688394177762845466/df362af0_8668676.png "屏幕截图")
 
-而且我感觉这有个可以一帧一帧点着前进运行的很实用
+而且我感觉这有个可以一帧一帧点着前进运行的很实用，真正调试SLAM确实应该这样调试。
 ![输入图片说明](https://foruda.gitee.com/images/1688394345475098649/fb81b997_8668676.png "屏幕截图")
