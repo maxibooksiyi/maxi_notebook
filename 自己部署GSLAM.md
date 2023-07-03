@@ -22,3 +22,9 @@ cmake的时候就没有找到QT5！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1688392997798986224/054293ac_8668676.png "屏幕截图")
 这回再sudo make install 是这样了
 ![输入图片说明](https://foruda.gitee.com/images/1688393491835445709/55772080_8668676.png "屏幕截图")
+
+这回再运行```gslam qviz play -dataset /home/maxi/MH_01_easy/mav0/.euroc```弹出这样，但是似乎还是缺模块
+![输入图片说明](https://foruda.gitee.com/images/1688393544936922635/1feeeae6_8668676.png "屏幕截图")
+https://blog.csdn.net/footrip/article/details/103639958
+![输入图片说明](https://foruda.gitee.com/images/1688393625890209398/1daac991_8668676.png "屏幕截图")
+sudo apt-get install libcanberra-gtk-module
