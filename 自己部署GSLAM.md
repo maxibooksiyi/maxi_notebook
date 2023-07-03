@@ -30,3 +30,5 @@ https://blog.csdn.net/footrip/article/details/103639958
 sudo apt-get install libcanberra-gtk-module
 再运行```gslam qviz play -dataset /home/maxi/MH_01_easy/mav0/.euroc```就没有说缺那个包了
 ![输入图片说明](https://foruda.gitee.com/images/1688393747594457041/360ea22b_8668676.png "屏幕截图")
+
+我这虽然跑起来了，但是没有显示轨迹
