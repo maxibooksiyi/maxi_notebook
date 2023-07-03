@@ -32,3 +32,6 @@ sudo apt-get install libcanberra-gtk-module
 ![输入图片说明](https://foruda.gitee.com/images/1688393747594457041/360ea22b_8668676.png "屏幕截图")
 
 我这虽然跑起来了，但是没有显示轨迹
+
+运行的时候你想查看ROS话题其实是没有的
+![输入图片说明](https://foruda.gitee.com/images/1688393886071255557/a86923d8_8668676.png "屏幕截图")
