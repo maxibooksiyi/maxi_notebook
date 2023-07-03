@@ -20,3 +20,5 @@ cmake的时候就没有找到QT5！！！！
 
 这回再cmake ..   QT是找到了的
 ![输入图片说明](https://foruda.gitee.com/images/1688392997798986224/054293ac_8668676.png "屏幕截图")
+这回再sudo make install 是这样了
+![输入图片说明](https://foruda.gitee.com/images/1688393491835445709/55772080_8668676.png "屏幕截图")
