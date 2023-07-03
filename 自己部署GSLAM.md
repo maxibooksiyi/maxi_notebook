@@ -17,3 +17,6 @@ cmake的时候就没有找到QT5！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1688392802201316551/fbabbf1e_8668676.png "屏幕截图")
 运行了下确实没装
 ![输入图片说明](https://foruda.gitee.com/images/1688392917596459372/e05bab18_8668676.png "屏幕截图")
+
+这回再cmake ..   QT是找到了的
+![输入图片说明](https://foruda.gitee.com/images/1688392997798986224/054293ac_8668676.png "屏幕截图")
