@@ -9,3 +9,9 @@ https://github.com/zdzhaoyong/GSLAM
 
 这里确实没有单纯叫qrviz的
 ![输入图片说明](https://foruda.gitee.com/images/1688392693919338588/c407f8c0_8668676.png "屏幕截图")
+
+cmake的时候就没有找到QT5！！！！
+![输入图片说明](https://foruda.gitee.com/images/1688392764913882059/0f02c0e6_8668676.png "屏幕截图")
+
+应该是这步我没有运行
+![输入图片说明](https://foruda.gitee.com/images/1688392802201316551/fbabbf1e_8668676.png "屏幕截图")
