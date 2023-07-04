@@ -41,3 +41,6 @@ https://gitee.com/Immortalqx/pi-slam/tree/master/GSLAM
 
 
 就像裴丹把运维庖丁解牛，分成各个细小问题再单独解决。
+
+https://www.cnblogs.com/luyb/p/9124950.html
+![输入图片说明](https://foruda.gitee.com/images/1688444524407003641/c5b30d5e_8668676.png "屏幕截图")
