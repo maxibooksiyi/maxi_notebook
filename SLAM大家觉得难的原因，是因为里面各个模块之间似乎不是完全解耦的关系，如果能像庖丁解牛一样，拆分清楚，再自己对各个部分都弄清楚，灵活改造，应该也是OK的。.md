@@ -38,3 +38,6 @@ GSLAM的文档在这里
 https://gitee.com/Immortalqx/pi-slam/tree/master/GSLAM
 ![输入图片说明](https://foruda.gitee.com/images/1688289863979892169/e1604e2a_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1688289839856781717/46bb995f_8668676.png "屏幕截图")
+
+
+就像裴丹把运维庖丁解牛，分成各个细小问题再单独解决。
