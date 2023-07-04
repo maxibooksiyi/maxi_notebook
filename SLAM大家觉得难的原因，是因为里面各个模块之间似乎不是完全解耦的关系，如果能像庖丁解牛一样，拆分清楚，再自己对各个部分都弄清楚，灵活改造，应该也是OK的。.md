@@ -44,3 +44,6 @@ https://gitee.com/Immortalqx/pi-slam/tree/master/GSLAM
 
 https://www.cnblogs.com/luyb/p/9124950.html
 ![输入图片说明](https://foruda.gitee.com/images/1688444524407003641/c5b30d5e_8668676.png "屏幕截图")
+
+https://blog.csdn.net/Yong_Qi2015/article/details/126900141
+![输入图片说明](https://foruda.gitee.com/images/1688452938246394647/1ff4f0d6_8668676.png "屏幕截图")
