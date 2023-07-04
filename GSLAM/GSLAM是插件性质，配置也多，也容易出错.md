@@ -9,3 +9,6 @@ https://github.com/xdspacelab/openvslam
 
 https://blog.csdn.net/wujianing_110117/article/details/106363478
 ![输入图片说明](https://foruda.gitee.com/images/1688450796345344056/5e456d95_8668676.png "屏幕截图")
+
+https://blog.csdn.net/sinat_42674663/article/details/104520300
+![输入图片说明](https://foruda.gitee.com/images/1688474991765535673/590f7546_8668676.png "屏幕截图")
