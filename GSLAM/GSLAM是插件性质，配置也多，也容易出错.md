@@ -6,3 +6,6 @@ https://www.zhihu.com/question/328879321/answer/712816305?utm_id=0
 openvslam可以已经中止了
 https://github.com/xdspacelab/openvslam
 ![输入图片说明](https://foruda.gitee.com/images/1688436787536998482/9cbfe6c1_8668676.png "屏幕截图")
+
+https://blog.csdn.net/wujianing_110117/article/details/106363478
+![输入图片说明](https://foruda.gitee.com/images/1688450796345344056/5e456d95_8668676.png "屏幕截图")
