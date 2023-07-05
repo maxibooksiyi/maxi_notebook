@@ -3,3 +3,6 @@
 块匹配估计深度？
 https://www.bilibili.com/read/cv24113718/
 ![输入图片说明](https://foruda.gitee.com/images/1688565493393675310/8c78f025_8668676.png "屏幕截图")
+
+直接法相对于其它两种方法在速度上有着巨大优势，同时在建立稠密地图上也比另外两种方法更有优势 作者：这个橙子好辣 https://www.bilibili.com/read/cv24113718/ 出处：bilibili
+![输入图片说明](https://foruda.gitee.com/images/1688565998670831367/1827ee9d_8668676.png "屏幕截图")
