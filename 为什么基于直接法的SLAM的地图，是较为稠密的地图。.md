@@ -10,3 +10,5 @@ https://www.bilibili.com/read/cv24113718/
 基于直接法的SVO里面还有深度滤波
 https://zhuanlan.zhihu.com/p/505521734
 ![输入图片说明](https://foruda.gitee.com/images/1688568044665455833/9317085e_8668676.png "屏幕截图")
+
+而块匹配和深度滤波，都是立体视觉里的内容（视觉SLAM十四讲里面有讲到）
