@@ -36,6 +36,8 @@ Real-Time-PL-VIO  https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/tree/master   
 
 ov_plane  https://gitee.com/maxibooksiyi/ov_plane 带有面特征，部署完成了，也基于euroc数据集跑起来了。在部署过vins-fusion的ubuntu上一次性编译通过，一次性运行起来，实时性OK。20230604
 
+GSLAM  https://github.com/zdzhaoyong/GSLAM 西工大的，部署完成，跑起来了，但是QT窗口显示有些问题，这个还没有解决。20230703
+
 准备要弄的：
 rp-vio
 Dynamic-VINS
