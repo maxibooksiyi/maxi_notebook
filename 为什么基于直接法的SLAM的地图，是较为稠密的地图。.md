@@ -17,3 +17,8 @@ https://zhuanlan.zhihu.com/p/505521734
 
 回看这，它可能就是立体匹配产生深度，稠密点云，再基于稠密点云+vins位姿就可以直接得到八叉树地图了呀。
 ![输入图片说明](https://foruda.gitee.com/images/1688568507465167096/45c96fbd_8668676.png "屏幕截图")
+
+SVO的运行速度甚至可以达到400帧每秒
+https://www.zhihu.com/question/39904950
+![输入图片说明](https://foruda.gitee.com/images/1688571245785881631/6e0feb2d_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1688571236911487382/2d3bd7b8_8668676.png "屏幕截图")
