@@ -9,3 +9,6 @@ https://www.bilibili.com/video/BV1EZ4y1873k/?from=seopage&vd_source=7485d91e473f
 https://github.com/lnexenl/PPCA-VINS
 https://lnexenl.github.io/PPCA-VINS/
 ![输入图片说明](https://foruda.gitee.com/images/1688603399182456319/2fb8c098_8668676.png "屏幕截图")
+
+它那课确实也叫基于vins-fusion的双目稠密点云重建！！！！！没错，就是vins fusion 稠密建图。
+![输入图片说明](https://foruda.gitee.com/images/1688603852006539076/45a03ce2_8668676.png "屏幕截图")
