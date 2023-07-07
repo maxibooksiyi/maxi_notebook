@@ -10,3 +10,7 @@ https://blog.csdn.net/Darlingqiang/article/details/121485175
 
 https://zhuanlan.zhihu.com/p/415302133
 ![输入图片说明](https://foruda.gitee.com/images/1688639658619669380/1af0e384_8668676.png "屏幕截图")
+
+这里居然说SVO适合纹理少  而且动态场景
+https://wenku.csdn.net/answer/29f633313aa94bb98e8f7da1f00a576a?spm=1001.2101.3001.6650.19&utm_medium=distribute.pc_relevant.none-task-chatgpt-2%7Edefault%7EOPENSEARCH%7EPosition-19-29f633313aa94bb98e8f7da1f00a576a-blog-127470106.235%5Ev38%5Epc_relevant_sort_base1&depth_1-utm_source=distribute.pc_relevant.none-task-chatgpt-2%7Edefault%7EOPENSEARCH%7EPosition-19-29f633313aa94bb98e8f7da1f00a576a-blog-127470106.235%5Ev38%5Epc_relevant_sort_base1&utm_relevant_index=24
+![输入图片说明](https://foruda.gitee.com/images/1688694133893036958/041f38fd_8668676.png "屏幕截图")
