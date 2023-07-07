@@ -9,3 +9,6 @@ sudo apt-get install python-catkin-tools python-vcstool
 sudo apt-get install libglew-dev libopencv-dev libyaml-cpp-dev 
 sudo apt-get install libblas-dev liblapack-dev libsuitesparse-dev
 ```
+
+
+![输入图片说明](https://foruda.gitee.com/images/1688735645621308033/8aa512f6_8668676.png "屏幕截图")
