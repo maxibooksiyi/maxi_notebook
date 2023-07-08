@@ -21,3 +21,7 @@ https://www.yii666.com/blog/501731.html?action=onAll
 
 他们说的其实就是指这个文件，现在知道他们所说的改是改什么了
 ![输入图片说明](https://foruda.gitee.com/images/1688794910976971879/06ba54a3_8668676.png "屏幕截图")
+
+注意这些依赖库和SVO是平级关系，都放在src文件夹下
+https://blog.csdn.net/iwanderu/article/details/126557733
+![输入图片说明](https://foruda.gitee.com/images/1688795168355146079/f333477c_8668676.png "屏幕截图")
