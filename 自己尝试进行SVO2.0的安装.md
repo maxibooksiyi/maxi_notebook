@@ -33,3 +33,8 @@ https://blog.csdn.net/qq_43111963/article/details/119786538?spm=1001.2101.3001.6
 还真有个catkin/catkin_simple的仓库
 https://github.com/catkin/catkin_simple
 ![输入图片说明](https://foruda.gitee.com/images/1688830659755834465/5a0a5639_8668676.png "屏幕截图")
+
+用xiyou把ubuntu端的V 配好，现在git clone OK了
+![输入图片说明](https://foruda.gitee.com/images/1688833270875563534/0a25e81b_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1688833307102711696/1c3aa14a_8668676.png "屏幕截图")
