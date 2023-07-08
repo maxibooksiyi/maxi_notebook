@@ -38,3 +38,16 @@ https://github.com/catkin/catkin_simple
 ![输入图片说明](https://foruda.gitee.com/images/1688833270875563534/0a25e81b_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1688833307102711696/1c3aa14a_8668676.png "屏幕截图")
+
+这样我就很快把yaml文件里面要下的仓库都下完了
+![输入图片说明](https://foruda.gitee.com/images/1688833980907268714/09bb2dc9_8668676.png "屏幕截图")
+
+然后安装官方文档以及其他人的教程，再运行一个这个 touch minkindr/minkindr_python/CATKIN_IGNORE  虽然我也不知道做什么用的
+![输入图片说明](https://foruda.gitee.com/images/1688834138053681920/193bfc53_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1688834147145600333/e693b71f_8668676.png "屏幕截图")
+
+再接着是这步下载词袋，也是官方教程里的步骤，我看别人挺顺利的，
+https://blog.csdn.net/qq_43111963/article/details/119786538?spm=1001.2101.3001.6650.7&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-7-119786538-blog-126557733.235%5Ev38%5Epc_relevant_sort_base1&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-7-119786538-blog-126557733.235%5Ev38%5Epc_relevant_sort_base1&utm_relevant_index=8
+![输入图片说明](https://foruda.gitee.com/images/1688834217104074575/ce3f14a1_8668676.png "屏幕截图")
+https://github.com/uzh-rpg/rpg_svo_pro_open/tree/master
+![输入图片说明](https://foruda.gitee.com/images/1688834224071367469/67c2cdcd_8668676.png "屏幕截图")
