@@ -15,3 +15,9 @@ sudo apt-get install libblas-dev liblapack-dev libsuitesparse-dev
 
 我发现这就是SVO2.0官方给的部署步骤
 ![输入图片说明](https://foruda.gitee.com/images/1688787837465502625/fe2438cd_8668676.png "屏幕截图")
+
+https://www.yii666.com/blog/501731.html?action=onAll
+![输入图片说明](https://foruda.gitee.com/images/1688794879743341653/6be5fa3c_8668676.png "屏幕截图")
+
+他们说的其实就是指这个文件
+![输入图片说明](https://foruda.gitee.com/images/1688794910976971879/06ba54a3_8668676.png "屏幕截图")
