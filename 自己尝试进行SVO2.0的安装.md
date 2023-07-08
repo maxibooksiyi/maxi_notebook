@@ -19,5 +19,5 @@ sudo apt-get install libblas-dev liblapack-dev libsuitesparse-dev
 https://www.yii666.com/blog/501731.html?action=onAll
 ![输入图片说明](https://foruda.gitee.com/images/1688794879743341653/6be5fa3c_8668676.png "屏幕截图")
 
-他们说的其实就是指这个文件
+他们说的其实就是指这个文件，现在知道他们所说的改是改什么了
 ![输入图片说明](https://foruda.gitee.com/images/1688794910976971879/06ba54a3_8668676.png "屏幕截图")
