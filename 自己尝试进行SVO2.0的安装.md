@@ -29,6 +29,7 @@ https://blog.csdn.net/iwanderu/article/details/126557733
 https://blog.csdn.net/qq_43111963/article/details/119786538?spm=1001.2101.3001.6650.7&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-7-119786538-blog-126557733.235%5Ev38%5Epc_relevant_sort_base1&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-7-119786538-blog-126557733.235%5Ev38%5Epc_relevant_sort_base1&utm_relevant_index=8
 ![输入图片说明](https://foruda.gitee.com/images/1688795264160337320/3d339509_8668676.png "屏幕截图")
 
+看yaml文件里面第一个要下载的
 还真有个catkin/catkin_simple的仓库
 https://github.com/catkin/catkin_simple
 ![输入图片说明](https://foruda.gitee.com/images/1688830659755834465/5a0a5639_8668676.png "屏幕截图")
