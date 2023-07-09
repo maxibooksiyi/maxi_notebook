@@ -76,5 +76,5 @@ https://blog.csdn.net/qq_43111963/article/details/119786538?spm=1001.2101.3001.6
 https://github.com/uzh-rpg/rpg_svo_pro_open/tree/master
 ![输入图片说明](https://foruda.gitee.com/images/1688904376056241562/e250168c_8668676.png "屏幕截图")
 
-出现了一个fail
+出现了一个fail，细看发现这是内存不够卡死报的错。
 ![输入图片说明](https://foruda.gitee.com/images/1688904740912567897/dfbcf1c3_8668676.png "屏幕截图")
