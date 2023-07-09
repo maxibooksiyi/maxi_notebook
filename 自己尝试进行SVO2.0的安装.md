@@ -75,3 +75,6 @@ https://blog.csdn.net/qq_43111963/article/details/119786538?spm=1001.2101.3001.6
 那我就下一步是进入到编译环节了。都说有两种编译方式，再看官方github里的readme，原来是readme里面就这么说的有两种编译方式，那我就先试一下简单的第一种catkin build
 https://github.com/uzh-rpg/rpg_svo_pro_open/tree/master
 ![输入图片说明](https://foruda.gitee.com/images/1688904376056241562/e250168c_8668676.png "屏幕截图")
+
+出现了一个fail
+![输入图片说明](https://foruda.gitee.com/images/1688904740912567897/dfbcf1c3_8668676.png "屏幕截图")
