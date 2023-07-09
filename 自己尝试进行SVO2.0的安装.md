@@ -78,3 +78,4 @@ https://github.com/uzh-rpg/rpg_svo_pro_open/tree/master
 
 出现了一个fail，细看发现这是内存不够卡死报的错。
 ![输入图片说明](https://foruda.gitee.com/images/1688904740912567897/dfbcf1c3_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1688905015425738677/696053c9_8668676.png "屏幕截图")
