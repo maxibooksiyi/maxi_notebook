@@ -94,3 +94,13 @@ https://blog.csdn.net/qq_43111963/article/details/119786538?spm=1001.2101.3001.6
 https://blog.csdn.net/iwanderu/article/details/126557733
 ![输入图片说明](https://foruda.gitee.com/images/1688908227598638093/6e220005_8668676.png "屏幕截图")
 那我帮个euroc的bag包进去跑试试。
+
+
+![输入图片说明](https://foruda.gitee.com/images/1688909059244511187/29391d10_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1688909188484118597/cda1b7fd_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1688909171257210070/839ebe7a_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1688909236571355913/7c6e8fa0_8668676.png "屏幕截图")
+MH_01整个跑完
+![输入图片说明](https://foruda.gitee.com/images/1688909251917145851/82fc64b6_8668676.png "屏幕截图")
+
+之前看到一篇博客说SVO是他装过的最难装的SLAM，差点把我吓到了。
