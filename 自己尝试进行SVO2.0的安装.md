@@ -96,6 +96,12 @@ https://blog.csdn.net/iwanderu/article/details/126557733
 那我帮个euroc的bag包进去跑试试。
 
 
+```
+roslaunch svo_ros euroc_vio_stereo.launch
+rosbag play MH_01_easy.bag
+```
+
+
 ![输入图片说明](https://foruda.gitee.com/images/1688909059244511187/29391d10_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1688909188484118597/cda1b7fd_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1688909171257210070/839ebe7a_8668676.png "屏幕截图")
