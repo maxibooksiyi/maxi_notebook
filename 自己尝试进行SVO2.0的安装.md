@@ -90,4 +90,7 @@ https://blog.csdn.net/qq_43111963/article/details/119786538?spm=1001.2101.3001.6
 ![输入图片说明](https://foruda.gitee.com/images/1688908058632307151/fce2e393_8668676.png "屏幕截图")
 
 
-那下一步是不是可以运行bag包了？
+那下一步是不是可以运行bag包了？官方readme 没有找到运行命令，看下面博客说运行命令是这个
+https://blog.csdn.net/iwanderu/article/details/126557733
+![输入图片说明](https://foruda.gitee.com/images/1688908227598638093/6e220005_8668676.png "屏幕截图")
+那我帮个euroc的bag包进去跑试试。
