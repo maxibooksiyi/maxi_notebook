@@ -56,3 +56,9 @@ https://github.com/uzh-rpg/rpg_svo_pro_open/tree/master
 ![输入图片说明](https://foruda.gitee.com/images/1688834332554202676/87d0ac2b_8668676.png "屏幕截图")
 这个现在也下完了
 ![输入图片说明](https://foruda.gitee.com/images/1688900250964947740/8b550d6d_8668676.png "屏幕截图")
+
+接着我看有两篇博客都说到了这个
+https://blog.csdn.net/iwanderu/article/details/126557733
+![输入图片说明](https://foruda.gitee.com/images/1688900511925660935/f8c134e0_8668676.png "屏幕截图")
+https://blog.csdn.net/qq_43111963/article/details/119786538?spm=1001.2101.3001.6650.7&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-7-119786538-blog-126557733.235%5Ev38%5Epc_relevant_sort_base1&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-7-119786538-blog-126557733.235%5Ev38%5Epc_relevant_sort_base1&utm_relevant_index=8
+![输入图片说明](https://foruda.gitee.com/images/1688900551172893886/ab4161df_8668676.png "屏幕截图")
