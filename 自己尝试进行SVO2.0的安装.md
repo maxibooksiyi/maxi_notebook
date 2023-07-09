@@ -82,3 +82,9 @@ https://github.com/uzh-rpg/rpg_svo_pro_open/tree/master
 
 之前虚拟机分配的内存是4G，我现在分为8G看看
 ![输入图片说明](https://foruda.gitee.com/images/1688907405745498524/898e3fb5_8668676.png "屏幕截图")
+
+这回看着似乎全编译完了，总共34个包
+![输入图片说明](https://foruda.gitee.com/images/1688908021813687780/cf3ff59c_8668676.png "屏幕截图")
+在下面这个人的博客里说是38个包
+https://blog.csdn.net/qq_43111963/article/details/119786538?spm=1001.2101.3001.6650.7&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-7-119786538-blog-126557733.235%5Ev38%5Epc_relevant_sort_base1&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-7-119786538-blog-126557733.235%5Ev38%5Epc_relevant_sort_base1&utm_relevant_index=8
+![输入图片说明](https://foruda.gitee.com/images/1688908058632307151/fce2e393_8668676.png "屏幕截图")
