@@ -97,7 +97,7 @@ https://blog.csdn.net/iwanderu/article/details/126557733
 
 
 ```
-roslaunch svo_ros euroc_vio_stereo.launch
+roslaunch svo_ros euroc_vio_stereo.launch    //注意先source
 rosbag play MH_01_easy.bag
 ```
 
@@ -122,7 +122,7 @@ svo_ros/param/calib/realsense_stereo.yaml
 
 
 ```
-roslaunch svo_ros d435i_office_stereo.launch
+roslaunch svo_ros d435i_office_stereo.launch    //注意先source
 rosbag play maxi_d435i_20221017_1.bag
 ```
 
