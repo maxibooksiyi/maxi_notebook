@@ -136,3 +136,8 @@ rosbag play maxi_d435i_20221017_1.bag
 
 确实好像就是用/svo/pose_imu话题作为最终输出的位姿的，也是rviz里面那个蓝色的大箭头，
 ![输入图片说明](https://foruda.gitee.com/images/1688953000468255041/3adb4177_8668676.png "屏幕截图")
+
+
+感觉基本按照官方readme走就没有问题应该
+我这个虚拟机ubuntu18.04上的opencv版本是3.2.0
+![输入图片说明](https://foruda.gitee.com/images/1688954420457387806/65fce5b5_8668676.png "屏幕截图")
