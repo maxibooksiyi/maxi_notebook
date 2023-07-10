@@ -130,3 +130,6 @@ rosbag play maxi_d435i_20221017_1.bag
 ![输入图片说明](https://foruda.gitee.com/images/1688948071956001820/8ca3aeb6_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1688948190444129140/a2af00d3_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1688948281644982572/57539e24_8668676.png "屏幕截图")
+
+跑D435i的bag包的时候，图像话题频率30hz,输出位姿频率15hz。
+![输入图片说明](https://foruda.gitee.com/images/1688952706222796164/6d6a9aeb_8668676.png "屏幕截图")
