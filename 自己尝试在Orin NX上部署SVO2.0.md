@@ -18,3 +18,9 @@ catkin_build
 ![输入图片说明](https://foruda.gitee.com/images/1688994546680006744/77f96bc1_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1688994852601617560/353bf8f7_8668676.png "屏幕截图")
+https://blog.csdn.net/weixin_41821317/article/details/122439795
+![输入图片说明](https://foruda.gitee.com/images/1688994919066208310/988aff3a_8668676.png "屏幕截图")
+
+这里说可以在非x86系统上移除掉这些
+https://github.com/koide3/ndt_omp/issues/15
+![输入图片说明](https://foruda.gitee.com/images/1688994951454456056/1f05839d_8668676.png "屏幕截图")
