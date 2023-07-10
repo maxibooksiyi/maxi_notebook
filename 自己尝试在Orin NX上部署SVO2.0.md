@@ -41,3 +41,6 @@ https://github.com/uzh-rpg/fast_neon/issues/2
 
 第12个包感觉编译的时间好长
 ![输入图片说明](https://foruda.gitee.com/images/1688998744934531308/c61e5297_8668676.png "屏幕截图")
+
+时间太长，我暂时先中止，明天再弄
+![输入图片说明](https://foruda.gitee.com/images/1689000612793681980/9fb3cc98_8668676.png "屏幕截图")
