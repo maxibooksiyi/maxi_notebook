@@ -24,3 +24,5 @@ https://blog.csdn.net/weixin_41821317/article/details/122439795
 这里说可以在非x86系统上移除掉这些
 https://github.com/koide3/ndt_omp/issues/15
 ![输入图片说明](https://foruda.gitee.com/images/1688994951454456056/1f05839d_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1688995020474617345/24af2ef7_8668676.png "屏幕截图")
