@@ -124,3 +124,4 @@ svo_ros/param/calib/realsense_stereo.yaml
 真的基于我录的D435i的bag包跑起来了！！！！！！！！！！！！！！！！！！效果还不错看着。
 ![输入图片说明](https://foruda.gitee.com/images/1688948071956001820/8ca3aeb6_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1688948190444129140/a2af00d3_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1688948281644982572/57539e24_8668676.png "屏幕截图")
