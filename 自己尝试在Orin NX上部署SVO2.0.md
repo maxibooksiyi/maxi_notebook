@@ -16,3 +16,5 @@ catkin config --init --mkdirs --extend /opt/ros/<ROS-DISTRO> --cmake-args -DCMAK
 
 catkin_build
 ![输入图片说明](https://foruda.gitee.com/images/1688994546680006744/77f96bc1_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1688994852601617560/353bf8f7_8668676.png "屏幕截图")
