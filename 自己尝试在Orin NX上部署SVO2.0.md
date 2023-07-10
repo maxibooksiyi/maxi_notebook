@@ -29,3 +29,6 @@ https://github.com/koide3/ndt_omp/issues/15
 
 把那几个去掉再编译又有这几个报红。
 ![输入图片说明](https://foruda.gitee.com/images/1688995119943929219/c227518e_8668676.png "屏幕截图")
+
+这有个报红Git下载失败，这个好说，连个xi you
+![输入图片说明](https://foruda.gitee.com/images/1688995198335636776/79ec0424_8668676.png "屏幕截图")
