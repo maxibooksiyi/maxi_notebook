@@ -115,3 +115,12 @@ https://blog.csdn.net/iwanderu/article/details/126557733
 
 
 我再试着跑个D435i的包
+参考这个仓库 https://gitee.com/maxibooksiyi/SvoPro4Realsense
+我再svo_ros对应文件夹下新建了下面两个文件
+svo_ros/launch/d435i_office_stereo.launch
+svo_ros/param/calib/realsense_stereo.yaml
+
+
+真的基于我录的D435i的bag包跑起来了！！！！！！！！！！！！！！！！！！效果还不错看着。
+![输入图片说明](https://foruda.gitee.com/images/1688948071956001820/8ca3aeb6_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1688948190444129140/a2af00d3_8668676.png "屏幕截图")
