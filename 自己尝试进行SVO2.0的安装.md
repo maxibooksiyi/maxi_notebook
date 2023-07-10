@@ -121,6 +121,11 @@ svo_ros/launch/d435i_office_stereo.launch
 svo_ros/param/calib/realsense_stereo.yaml
 
 
+```
+roslaunch svo_ros d435i_office_stereo.launch
+rosbag play maxi_d435i_20221017_1.bag
+```
+
 真的基于我录的D435i的bag包跑起来了！！！！！！！！！！！！！！！！！！效果还不错看着。
 ![输入图片说明](https://foruda.gitee.com/images/1688948071956001820/8ca3aeb6_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1688948190444129140/a2af00d3_8668676.png "屏幕截图")
