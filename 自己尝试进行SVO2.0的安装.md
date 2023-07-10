@@ -133,3 +133,6 @@ rosbag play maxi_d435i_20221017_1.bag
 
 跑D435i的bag包的时候，图像话题频率30hz,输出位姿频率15hz。
 ![输入图片说明](https://foruda.gitee.com/images/1688952706222796164/6d6a9aeb_8668676.png "屏幕截图")
+
+确实好像就是用/svo/pose_imu话题作为最终输出的位姿的，也是rviz里面那个蓝色的大箭头，
+![输入图片说明](https://foruda.gitee.com/images/1688953000468255041/3adb4177_8668676.png "屏幕截图")
