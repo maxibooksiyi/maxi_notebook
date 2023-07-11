@@ -1,1 +1,5 @@
 对比一下vins-fusion-gpu和vins-fusion相比改动了哪些地方
+
+确实就是光流法这里改为了GPU运行，你清楚了vins的原理之后，基本一下子就找到了改动的地方了。
+https://gitee.com/maxibooksiyi/vins-fusion-gpu-speed_opti/blob/master/vins_estimator/src/featureTracker/feature_tracker.cpp
+![输入图片说明](https://foruda.gitee.com/images/1689037090209613097/22631f14_8668676.png "屏幕截图")
