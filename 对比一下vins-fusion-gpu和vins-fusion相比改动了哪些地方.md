@@ -15,3 +15,5 @@ GPU同时运算的时候，它的数据存取是如何并行操作的呢。
 似乎直接法也适合用GPU跑
 https://zhuanlan.zhihu.com/p/377482228
 ![输入图片说明](https://foruda.gitee.com/images/1689037833245569432/3697c6ce_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1689038034240962207/e5b1d49f_8668676.png "屏幕截图")
