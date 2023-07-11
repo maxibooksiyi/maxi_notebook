@@ -60,3 +60,7 @@ fast_neon的编译应该是没有报错了，但是这里编译了三个多小�
 
 SVO似乎是有在TX1上部署的
 ![输入图片说明](https://foruda.gitee.com/images/1689082775067245046/f4bf4842_8668676.png "屏幕截图")
+
+从这可以看出有人在NX上部署了SVO2.0
+https://github.com/uzh-rpg/rpg_svo_pro_open/pull/23
+![输入图片说明](https://foruda.gitee.com/images/1689083284395572482/aec514f8_8668676.png "屏幕截图")
