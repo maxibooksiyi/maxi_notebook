@@ -36,6 +36,9 @@ https://github.com/koide3/ndt_omp/issues/15
 我看有人在fast_neon仓库说在arm编译不通过的问题
 https://github.com/uzh-rpg/fast_neon/issues/2
 ![输入图片说明](https://foruda.gitee.com/images/1688996959646561511/55f1d30c_8668676.png "屏幕截图")
+确实有人在NX上编译SVO2.0 也是遇到fast_neon的编译报错，看来之前有人尝试在NX上装SVO2.0
+https://github.com/uzh-rpg/rpg_svo_pro_open/issues/9
+![输入图片说明](https://foruda.gitee.com/images/1689082625271824715/14796adb_8668676.png "屏幕截图")
 我看有这么一个分支到时候试试
 ![输入图片说明](https://foruda.gitee.com/images/1688997072395408293/f23376e5_8668676.png "屏幕截图")
 
@@ -54,3 +57,6 @@ fast_neon的编译应该是没有报错了，但是这里编译了三个多小�
 
 应该还在编译，因为我看CPU还在占用
 ![输入图片说明](https://foruda.gitee.com/images/1689076221931384454/faeed206_8668676.png "屏幕截图")
+
+SVO似乎是有在TX1上部署的
+![输入图片说明](https://foruda.gitee.com/images/1689082775067245046/f4bf4842_8668676.png "屏幕截图")
