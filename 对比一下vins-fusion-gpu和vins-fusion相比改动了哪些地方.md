@@ -5,3 +5,6 @@ https://gitee.com/maxibooksiyi/vins-fusion-gpu-speed_opti/blob/master/vins_estim
 ![输入图片说明](https://foruda.gitee.com/images/1689037090209613097/22631f14_8668676.png "屏幕截图")
 
 GPU同时运算的时候，它的数据存取是如何并行操作的呢。
+
+确实就是用GPU加速光流，你看看有这个标志位  USE_GPU_ACC_FLOW
+![输入图片说明](https://foruda.gitee.com/images/1689037293513348110/9ba24342_8668676.png "屏幕截图")
