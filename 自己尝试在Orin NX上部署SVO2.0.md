@@ -44,3 +44,6 @@ https://github.com/uzh-rpg/fast_neon/issues/2
 
 时间太长，我暂时先中止，明天再弄
 ![输入图片说明](https://foruda.gitee.com/images/1689000612793681980/9fb3cc98_8668676.png "屏幕截图")
+
+fast_neon替换为test/aarch64-compilation分支后重新编译
+![输入图片说明](https://foruda.gitee.com/images/1689055151656279664/9de00258_8668676.png "屏幕截图")
