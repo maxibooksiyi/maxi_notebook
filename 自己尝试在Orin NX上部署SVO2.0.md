@@ -47,3 +47,5 @@ https://github.com/uzh-rpg/fast_neon/issues/2
 
 fast_neon替换为test/aarch64-compilation分支后重新编译
 ![输入图片说明](https://foruda.gitee.com/images/1689055151656279664/9de00258_8668676.png "屏幕截图")
+这个是连不上Github出现的报错
+![输入图片说明](https://foruda.gitee.com/images/1689055232371522562/b2731169_8668676.png "屏幕截图")
