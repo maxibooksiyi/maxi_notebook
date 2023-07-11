@@ -51,3 +51,6 @@ fast_neon替换为test/aarch64-compilation分支后重新编译
 ![输入图片说明](https://foruda.gitee.com/images/1689055232371522562/b2731169_8668676.png "屏幕截图")
 fast_neon的编译应该是没有报错了，但是这里编译了三个多小时还没有编译完
 ![](https://foruda.gitee.com/images/1689068654833609848/c3664f76_8668676.png "屏幕截图")
+
+应该还在编译，因为我看CPU还在占用
+![输入图片说明](https://foruda.gitee.com/images/1689076221931384454/faeed206_8668676.png "屏幕截图")
