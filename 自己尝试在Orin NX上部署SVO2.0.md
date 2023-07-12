@@ -85,4 +85,4 @@ ctrl c掉了
 ![输入图片说明](https://foruda.gitee.com/images/1689171645841886894/1faac361_8668676.png "屏幕截图")
 
 
-实在搞不定要么换个思路，改,github地址为gitee
+实在搞不定要么换个思路，改,github地址为gitee,还得是公开仓库的Gitee
