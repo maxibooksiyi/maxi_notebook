@@ -80,3 +80,6 @@ ctrl c掉了
 
 他们这些仓库确实是奇怪，克隆下来里面没什么东西，cmakelists里面反而还有个Github链接。
 ![输入图片说明](https://foruda.gitee.com/images/1689147175061499401/4b16e42d_8668676.png "屏幕截图")
+
+现在再Orin NX上配好V P N之后，现在是连得上，但是没有权限。这个问题Ubuntu电脑上也有
+![输入图片说明](https://foruda.gitee.com/images/1689171645841886894/1faac361_8668676.png "屏幕截图")
