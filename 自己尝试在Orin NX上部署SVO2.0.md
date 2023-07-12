@@ -76,3 +76,7 @@ ctrl c掉了
 
 编译失败基本都是因为这个github下不下来
 ![输入图片说明](https://foruda.gitee.com/images/1689131017138321670/8b3ae545_8668676.png "屏幕截图")
+
+
+他们这些仓库确实是奇怪，克隆下来里面没什么东西，cmakelists里面反而还有个Github链接。
+![输入图片说明](https://foruda.gitee.com/images/1689147175061499401/4b16e42d_8668676.png "屏幕截图")
