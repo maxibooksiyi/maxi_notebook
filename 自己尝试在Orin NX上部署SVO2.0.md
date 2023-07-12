@@ -64,3 +64,6 @@ SVO似乎是有在TX1上部署的
 从这可以看出有人在NX上部署了SVO2.0
 https://github.com/uzh-rpg/rpg_svo_pro_open/pull/23
 ![输入图片说明](https://foruda.gitee.com/images/1689083284395572482/aec514f8_8668676.png "屏幕截图")
+
+编译了20个小时还是没有结束，不管了
+![输入图片说明](https://foruda.gitee.com/images/1689129855489005498/646e06c8_8668676.png "屏幕截图")
