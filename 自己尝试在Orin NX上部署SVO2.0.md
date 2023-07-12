@@ -70,3 +70,6 @@ https://github.com/uzh-rpg/rpg_svo_pro_open/pull/23
 
 ctrl c掉了
 ![输入图片说明](https://foruda.gitee.com/images/1689129991257847051/67d7e21c_8668676.png "屏幕截图")
+
+编译失败基本都是因为这个github下不下来
+![输入图片说明](https://foruda.gitee.com/images/1689131017138321670/8b3ae545_8668676.png "屏幕截图")
