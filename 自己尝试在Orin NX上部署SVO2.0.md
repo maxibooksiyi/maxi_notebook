@@ -42,6 +42,9 @@ https://github.com/uzh-rpg/rpg_svo_pro_open/issues/9
 我看有这么一个分支到时候试试
 ![输入图片说明](https://foruda.gitee.com/images/1688997072395408293/f23376e5_8668676.png "屏幕截图")
 
+https://www.zhihu.com/question/21381796
+![输入图片说明](https://foruda.gitee.com/images/1689132492292870205/9eaa5005_8668676.png "屏幕截图")
+
 第12个包感觉编译的时间好长
 ![输入图片说明](https://foruda.gitee.com/images/1688998744934531308/c61e5297_8668676.png "屏幕截图")
 
