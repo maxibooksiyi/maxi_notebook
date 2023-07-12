@@ -83,3 +83,6 @@ ctrl c掉了
 
 现在再Orin NX上配好V P N之后，现在是连得上，但是没有权限。这个问题Ubuntu电脑上也有
 ![输入图片说明](https://foruda.gitee.com/images/1689171645841886894/1faac361_8668676.png "屏幕截图")
+
+
+实在搞不定要么换个思路，改,github地址为gitee
