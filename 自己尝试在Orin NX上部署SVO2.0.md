@@ -67,3 +67,6 @@ https://github.com/uzh-rpg/rpg_svo_pro_open/pull/23
 
 编译了20个小时还是没有结束，不管了
 ![输入图片说明](https://foruda.gitee.com/images/1689129855489005498/646e06c8_8668676.png "屏幕截图")
+
+ctrl c掉了
+![输入图片说明](https://foruda.gitee.com/images/1689129991257847051/67d7e21c_8668676.png "屏幕截图")
