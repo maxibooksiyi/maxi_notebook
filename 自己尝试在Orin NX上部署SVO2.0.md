@@ -164,3 +164,7 @@ set(cv_bridge_DIR /home/nvidia/cv_bridge_ws/devel/share/cv_bridge/cmake)
 ![输入图片说明](https://foruda.gitee.com/images/1689237799528477078/82a5148e_8668676.png "屏幕截图")
 这么改回再catkin build有这个报错
 ![输入图片说明](https://foruda.gitee.com/images/1689238111756996783/a7513ece_8668676.png "屏幕截图")
+
+那就不加试试？
+https://blog.csdn.net/weixin_34296641/article/details/93516748
+![输入图片说明](https://foruda.gitee.com/images/1689238194751012358/598fb97f_8668676.png "屏幕截图")
