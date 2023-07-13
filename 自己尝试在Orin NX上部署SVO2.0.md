@@ -144,3 +144,7 @@ set(cv_bridge_DIR /home/nvidia/cv_bridge_ws/devel/share/cv_bridge/cmake)
 
 我这应该算是按照他提的要求做了呀
 ![输入图片说明](https://foruda.gitee.com/images/1689236208582371270/a8e08183_8668676.png "屏幕截图")
+
+
+这也加一句试试看
+![输入图片说明](https://foruda.gitee.com/images/1689236786343849296/2966d645_8668676.png "屏幕截图")
