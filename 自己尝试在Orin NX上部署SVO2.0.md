@@ -197,3 +197,42 @@ https://bbs.csdn.net/topics/392137961
 https://blog.csdn.net/bandaoyu/article/details/115165199
 ![输入图片说明](https://foruda.gitee.com/images/1689252800676551235/4f85d2f5_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1689252790362433236/33804f6a_8668676.png "屏幕截图")
+
+
+```
+Errors     << vikit_common:make /home/nvidia/svo_ws/logs/vikit_common/build.make.000.log
+In file included from /home/nvidia/opencv341/opencv/modules/core/include/opencv2/core/core_c.h:48,
+                 from /home/nvidia/opencv341/opencv/modules/core/include/opencv2/core/utility.hpp:1237,
+                 from /home/nvidia/opencv341/opencv/modules/core/include/opencv2/core.hpp:3261,
+                 from /home/nvidia/opencv341/opencv/modules/core/include/opencv2/core/core.hpp:48,
+                 from /home/nvidia/svo_ws/src/rpg_svo_pro_open/vikit/vikit_common/include/vikit/homography_decomp.h:50,
+                 from /home/nvidia/svo_ws/src/rpg_svo_pro_open/vikit/vikit_common/src/homography.cpp:11:
+/home/nvidia/opencv341/opencv/modules/core/include/opencv2/core/types_c.h: In copy constructor ‘CvMat::CvMat(const CvMat&)’:
+/home/nvidia/opencv341/opencv/modules/core/include/opencv2/core/types_c.h:461:59: error: ‘void* memcpy(void*, const void*, size_t)’ writing to an object of non-trivially copyable type ‘struct CvMat’; use copy-assignment or copy-initialization instead [-Werror=class-memaccess]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |                                                           ^
+/home/nvidia/opencv341/opencv/modules/core/include/opencv2/core/types_c.h:423:16: note: ‘struct CvMat’ declared here
+  423 | typedef struct CvMat
+      |                ^~~~~
+In file included from /home/nvidia/opencv341/opencv/modules/core/include/opencv2/core/core_c.h:48,
+                 from /home/nvidia/opencv341/opencv/modules/core/include/opencv2/core/utility.hpp:1237,
+                 from /home/nvidia/opencv341/opencv/modules/core/include/opencv2/core.hpp:3261,
+                 from /home/nvidia/opencv341/opencv/modules/core/include/opencv2/core/core.hpp:48,
+                 from /home/nvidia/svo_ws/src/rpg_svo_pro_open/vikit/vikit_common/include/vikit/vision.h:13,
+                 from /home/nvidia/svo_ws/src/rpg_svo_pro_open/vikit/vikit_common/src/vision.cpp:8:
+/home/nvidia/opencv341/opencv/modules/core/include/opencv2/core/types_c.h: In copy constructor ‘CvMat::CvMat(const CvMat&)’:
+/home/nvidia/opencv341/opencv/modules/core/include/opencv2/core/types_c.h:461:59: error: ‘void* memcpy(void*, const void*, size_t)’ writing to an object of non-trivially copyable type ‘struct CvMat’; use copy-assignment or copy-initialization instead [-Werror=class-memaccess]
+  461 |     CvMat(const CvMat& m) { memcpy(this, &m, sizeof(CvMat));}
+      |                                                           ^
+/home/nvidia/opencv341/opencv/modules/core/include/opencv2/core/types_c.h:423:16: note: ‘struct CvMat’ declared here
+  423 | typedef struct CvMat
+      |                ^~~~~
+cc1plus: all warnings being treated as errors
+make[2]: *** [CMakeFiles/vikit_common.dir/build.make:146: CMakeFiles/vikit_common.dir/src/vision.cpp.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+cc1plus: all warnings being treated as errors
+make[2]: *** [CMakeFiles/vikit_common.dir/build.make:76: CMakeFiles/vikit_common.dir/src/homography.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:600: CMakeFiles/vikit_common.dir/all] Error 2
+make: *** [Makefile:146: all] Error 2
+
+```
