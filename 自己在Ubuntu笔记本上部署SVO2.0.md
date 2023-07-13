@@ -38,3 +38,8 @@ catkin build 一下子遇到一个，那就装xi you
 roslaunch svo_ros euroc_vio_stereo.launch    //注意先source
 rosbag play MH_01_easy.bag
 ```
+
+```
+roslaunch svo_ros d435i_office_stereo.launch    //注意先source
+rosbag play maxi_d435i_20221017_1.bag
+```
