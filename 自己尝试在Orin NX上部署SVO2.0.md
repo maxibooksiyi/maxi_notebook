@@ -115,3 +115,8 @@ https://github.com/gflags/gflags/archive/v2.2.1.zip
 https://gitee.com/maxibooksiyi/gflags/archive/v2.2.1.zip
 这个似乎还不太好处理，还没法gitee替换掉
 ![输入图片说明](https://foruda.gitee.com/images/1689229987754907253/83d9f1c3_8668676.png "屏幕截图")
+
+我发现可以用Github镜像网站的形式去下载
+https://developer.aliyun.com/article/1178146
+![输入图片说明](https://foruda.gitee.com/images/1689234156647251554/1da16c0b_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1689234145593313046/d41bb255_8668676.png "屏幕截图")
