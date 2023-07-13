@@ -22,3 +22,6 @@ catkin build 一下子遇到一个，那就装xi you
 ![输入图片说明](https://foruda.gitee.com/images/1689262086156065884/6ba60b87_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1689262116664290096/bd8b5dfb_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1689262144183358437/cd9ac75c_8668676.png "屏幕截图")
+
+然后catkin build  居然还是出现了一个和Github相关的报错
+![输入图片说明](https://foruda.gitee.com/images/1689262930629169322/2f337155_8668676.png "屏幕截图")
