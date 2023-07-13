@@ -89,3 +89,7 @@ ctrl c掉了
 
 既然git clone https://github.com和 git clone git@github.com 本质差不多，没有多克隆什么东西，要么就改为Gitee的吧
 ![输入图片说明](https://foruda.gitee.com/images/1689221395106737409/292d0fc1_8668676.png "屏幕截图")
+
+https://github.com/uzh-rpg/rpg_svo_pro_open
+![输入图片说明](https://foruda.gitee.com/images/1689221833691357287/51e2f441_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1689221825792135022/b8e99e98_8668676.png "屏幕截图")
