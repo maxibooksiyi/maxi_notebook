@@ -175,3 +175,4 @@ https://blog.csdn.net/weixin_34296641/article/details/93516748
 再catkin build没有出现上面的报错，但是出现这样的报错
 ![输入图片说明](https://foruda.gitee.com/images/1689238589173745344/b102dd9a_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1689238633107543216/f7e802f8_8668676.png "屏幕截图")
+难道是OPENCV版本不对？
