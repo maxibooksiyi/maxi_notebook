@@ -160,3 +160,7 @@ set(cv_bridge_DIR /home/nvidia/cv_bridge_ws/devel/share/cv_bridge/cmake)
 
 是可以通过一个宏定义来选的
 ![输入图片说明](https://foruda.gitee.com/images/1689237635565217877/266ae265_8668676.png "屏幕截图")
+我干脆先把那个ELSE注释掉把，不选择了，直接运行ARM选项里面的
+![输入图片说明](https://foruda.gitee.com/images/1689237799528477078/82a5148e_8668676.png "屏幕截图")
+这么改回再catkin build有这个报错
+![输入图片说明](https://foruda.gitee.com/images/1689238111756996783/a7513ece_8668676.png "屏幕截图")
