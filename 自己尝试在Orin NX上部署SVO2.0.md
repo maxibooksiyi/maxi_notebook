@@ -107,4 +107,9 @@ https://github.com/ceres-solver/ceres-solver.git
 git@github.com:dorian3d/DBoW2.git
 https://github.com/gflags/gflags/archive/v2.2.1.zip
 https://github.com/google/glog/archive/v${VERSION}.zip
-https://github.com/ceres-solver/ceres-solver.git
+https://github.com/ceres-solver/ceres-solver.git、
+
+
+
+https://github.com/gflags/gflags/archive/v2.2.1.zip
+https://gitee.com/maxibooksiyi/gflags/archive/v2.2.1.zip
