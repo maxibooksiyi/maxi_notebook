@@ -86,3 +86,6 @@ ctrl c掉了
 
 
 实在搞不定要么换个思路，改,github地址为gitee,还得是公开仓库的Gitee
+
+既然git clone https://github.com和 git clone git@github.com 本质差不多，没有多克隆什么东西，要么就改为Gitee的吧
+![输入图片说明](https://foruda.gitee.com/images/1689221395106737409/292d0fc1_8668676.png "屏幕截图")
