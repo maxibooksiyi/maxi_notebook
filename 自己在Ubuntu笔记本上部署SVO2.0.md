@@ -16,3 +16,9 @@ catkin build 一下子遇到一个，那就装xi you
 
 
 为什么SVO在编译的时候还要下东西呢。
+
+把四处里面的Github地址改为Github克隆地址
+![输入图片说明](https://foruda.gitee.com/images/1689262032597493954/e51b5c37_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1689262086156065884/6ba60b87_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1689262116664290096/bd8b5dfb_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1689262144183358437/cd9ac75c_8668676.png "屏幕截图")
