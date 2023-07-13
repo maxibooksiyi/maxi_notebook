@@ -132,3 +132,5 @@ https://developer.aliyun.com/article/1178146
 现在似乎没有出现和Github相关的爆红的，出现了cv_brigde相关的报红，有两个
 ![输入图片说明](https://foruda.gitee.com/images/1689234864396361424/c49fdc5f_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1689234853309839958/c27245da_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1689234995620843102/eee6bde5_8668676.png "屏幕截图")
