@@ -134,3 +134,7 @@ https://developer.aliyun.com/article/1178146
 ![输入图片说明](https://foruda.gitee.com/images/1689234853309839958/c27245da_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1689234995620843102/eee6bde5_8668676.png "屏幕截图")
+
+我在catkin_simple功能包的cmakelists里面加上这一句看看
+set(cv_bridge_DIR /home/nvidia/cv_bridge_ws/devel/share/cv_bridge/cmake)
+![输入图片说明](https://foruda.gitee.com/images/1689235794810892195/f39e621e_8668676.png "屏幕截图")
