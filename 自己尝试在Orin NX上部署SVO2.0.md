@@ -93,9 +93,18 @@ ctrl c掉了
 https://github.com/uzh-rpg/rpg_svo_pro_open
 ![输入图片说明](https://foruda.gitee.com/images/1689221833691357287/51e2f441_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1689221825792135022/b8e99e98_8668676.png "屏幕截图")
-
+git@github.com:dorian3d/DBoW2.git
 ![输入图片说明](https://foruda.gitee.com/images/1689227522513583081/86dc13e1_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1689227679445728125/c4112d82_8668676.png "屏幕截图")
-
+https://github.com/gflags/gflags/archive/v2.2.1.zip
+https://github.com/google/glog/archive/v${VERSION}.zip
 ![输入图片说明](https://foruda.gitee.com/images/1689227730473624722/1206aa0f_8668676.png "屏幕截图")
+https://github.com/ceres-solver/ceres-solver.git
+![输入图片说明](https://foruda.gitee.com/images/1689228306719901017/5f0fba4d_8668676.png "屏幕截图")
+
+应该就是这几个要替换
+git@github.com:dorian3d/DBoW2.git
+https://github.com/gflags/gflags/archive/v2.2.1.zip
+https://github.com/google/glog/archive/v${VERSION}.zip
+https://github.com/ceres-solver/ceres-solver.git
