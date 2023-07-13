@@ -184,3 +184,5 @@ https://www.cnblogs.com/saikaimei/p/14396369.html
 
 https://blog.csdn.net/llm_hao/article/details/124315503
 ![输入图片说明](https://foruda.gitee.com/images/1689245199901829142/785c24e8_8668676.png "屏幕截图")
+
+我想先粗暴解决下这个，那如何加这个编译选项呢？在哪里加呢？
