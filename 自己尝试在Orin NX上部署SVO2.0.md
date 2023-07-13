@@ -157,3 +157,6 @@ set(cv_bridge_DIR /home/nvidia/cv_bridge_ws/devel/share/cv_bridge/cmake)
 
 但是我看对应cmakelists里面有区分吧，ARM不运行那个
 ![输入图片说明](https://foruda.gitee.com/images/1689237530469239610/c2265d9e_8668676.png "屏幕截图")
+
+是可以通过一个宏定义来选的
+![输入图片说明](https://foruda.gitee.com/images/1689237635565217877/266ae265_8668676.png "屏幕截图")
