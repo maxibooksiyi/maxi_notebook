@@ -141,3 +141,6 @@ set(cv_bridge_DIR /home/nvidia/cv_bridge_ws/devel/share/cv_bridge/cmake)
 
 再catkin build还是出现了
 ![输入图片说明](https://foruda.gitee.com/images/1689236088745504269/59df1234_8668676.png "屏幕截图")
+
+我这应该算是按照他提的要求做了呀
+![输入图片说明](https://foruda.gitee.com/images/1689236208582371270/a8e08183_8668676.png "屏幕截图")
