@@ -25,3 +25,6 @@ catkin build 一下子遇到一个，那就装xi you
 
 然后catkin build  居然还是出现了一个和Github相关的报错
 ![输入图片说明](https://foruda.gitee.com/images/1689262930629169322/2f337155_8668676.png "屏幕截图")
+
+检查了下感觉地址没有错呀
+![输入图片说明](https://foruda.gitee.com/images/1689263046305293129/a1606cd1_8668676.png "屏幕截图")
