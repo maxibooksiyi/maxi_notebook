@@ -176,5 +176,8 @@ https://blog.csdn.net/weixin_34296641/article/details/93516748
 ![输入图片说明](https://foruda.gitee.com/images/1689238589173745344/b102dd9a_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1689238633107543216/f7e802f8_8668676.png "屏幕截图")
 
+use copy-assignment or copy-initialization instead [-Werror=class-memaccess]
 https://blog.csdn.net/llm_hao/article/details/124592044
 ![输入图片说明](https://foruda.gitee.com/images/1689244482014717181/09f9c418_8668676.png "屏幕截图")
+https://www.cnblogs.com/saikaimei/p/14396369.html
+![输入图片说明](https://foruda.gitee.com/images/1689244633573331379/600d2a56_8668676.png "屏幕截图")
