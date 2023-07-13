@@ -122,3 +122,13 @@ https://developer.aliyun.com/article/1178146
 ![输入图片说明](https://foruda.gitee.com/images/1689234145593313046/d41bb255_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1689234371368736070/ea0f0d86_8668676.png "屏幕截图")
+
+四处cmakelists里带有Github地址的改为这样
+![输入图片说明](https://foruda.gitee.com/images/1689234954107087789/00e07e1a_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1689234938853349530/f1d41107_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1689234925621288642/783d9beb_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1689234915882854544/8df53523_8668676.png "屏幕截图")
+
+现在似乎没有出现和Github相关的爆红的，出现了cv_brigde相关的报红，有两个
+![输入图片说明](https://foruda.gitee.com/images/1689234864396361424/c49fdc5f_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1689234853309839958/c27245da_8668676.png "屏幕截图")
