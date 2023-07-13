@@ -28,3 +28,6 @@ catkin build 一下子遇到一个，那就装xi you
 
 检查了下感觉地址没有错呀
 ![输入图片说明](https://foruda.gitee.com/images/1689263046305293129/a1606cd1_8668676.png "屏幕截图")
+
+可能是网络问题，我再重新catkin build一遍就完全通过OK了！！！！
+![输入图片说明](https://foruda.gitee.com/images/1689263400449353249/1b50b525_8668676.png "屏幕截图")
