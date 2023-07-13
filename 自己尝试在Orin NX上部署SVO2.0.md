@@ -148,3 +148,6 @@ set(cv_bridge_DIR /home/nvidia/cv_bridge_ws/devel/share/cv_bridge/cmake)
 
 这也加一句试试看
 ![输入图片说明](https://foruda.gitee.com/images/1689236786343849296/2966d645_8668676.png "屏幕截图")
+
+再catkin build 这回好像就没有报cv_bridge的错了，现在报这个了，这个之前编译fast遇到过
+![输入图片说明](https://foruda.gitee.com/images/1689237114612133844/38c4e5ae_8668676.png "屏幕截图")
