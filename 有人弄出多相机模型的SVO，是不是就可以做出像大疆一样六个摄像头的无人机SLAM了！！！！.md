@@ -8,3 +8,6 @@
 
 https://blog.csdn.net/CV_Autobot/article/details/128261075
 ![输入图片说明](https://foruda.gitee.com/images/1689349079895255355/1656be62_8668676.png "屏幕截图")
+多相机 鱼眼 稠密建图 都有了。
+https://www.bilibili.com/video/av627208772/?vd_source=7485d91e473ff9c14cdf7554a8a9b6d1
+![输入图片说明](https://foruda.gitee.com/images/1689349248394898566/990dfc4c_8668676.png "屏幕截图")
