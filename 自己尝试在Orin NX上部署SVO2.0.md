@@ -300,3 +300,7 @@ CPPFLAGS 是makefile的编译选项  cmakelists和makefile又是什么关系
 这回是 svo_ceres_backend 功能包
 ![输入图片说明](https://foruda.gitee.com/images/1689488215511715437/93b6d218_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1689488256835970509/853feff2_8668676.png "屏幕截图")
+
+这回是svo_ros包
+![输入图片说明](https://foruda.gitee.com/images/1689488674602130256/d084a31b_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1689488708814431083/e886c736_8668676.png "屏幕截图")
