@@ -239,3 +239,6 @@ make: *** [Makefile:146: all] Error 2
 
 CPPFLAGS 是makefile的编译选项  cmakelists和makefile又是什么关系
 ![输入图片说明](https://foruda.gitee.com/images/1689482813304596642/2463f7a6_8668676.png "屏幕截图")
+
+就是基于cmakelists生成的makefile
+![输入图片说明](https://foruda.gitee.com/images/1689482892189989789/22f8b544_8668676.png "屏幕截图")
