@@ -27,3 +27,6 @@ mkdir svo_ws && cd svo_ws
 # see below for the reason for specifying the eigen path
 catkin config --init --mkdirs --extend /opt/ros/<ROS-DISTRO> --cmake-args -DCMAKE_BUILD_TYPE=Release -DEIGEN3_INCLUDE_DIR=/usr/include/eigen3
 ```
+
+然后catkin build，花了22分钟，一次性编译通过
+![输入图片说明](https://foruda.gitee.com/images/1689498837915713660/18a70359_8668676.png "屏幕截图")
