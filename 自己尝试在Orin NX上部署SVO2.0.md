@@ -286,3 +286,6 @@ CPPFLAGS 是makefile的编译选项  cmakelists和makefile又是什么关系
 然后是svo_online_loopclosing功能包
 ![输入图片说明](https://foruda.gitee.com/images/1689487359478317435/c7fc233b_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1689487402806701964/8f33171a_8668676.png "屏幕截图")
+
+然后是svo_tracker功能包和svo_img_align功能包
+![输入图片说明](https://foruda.gitee.com/images/1689487520696831995/80457404_8668676.png "屏幕截图")
