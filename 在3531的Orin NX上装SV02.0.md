@@ -30,3 +30,11 @@ catkin config --init --mkdirs --extend /opt/ros/<ROS-DISTRO> --cmake-args -DCMAK
 
 然后catkin build，花了22分钟，一次性编译通过
 ![输入图片说明](https://foruda.gitee.com/images/1689498837915713660/18a70359_8668676.png "屏幕截图")
+
+
+```
+roslaunch svo_ros euroc_vio_stereo.launch    //注意先source
+rosbag play MH_01_easy.bag
+```
+然后跑了长直走廊的D435i bag包，看着OK，效果和在3521上的一样
+![输入图片说明](https://foruda.gitee.com/images/1689499164670878529/e28ce844_8668676.png "屏幕截图")
