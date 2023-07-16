@@ -11,3 +11,19 @@ sudo apt-get install libblas-dev liblapack-dev libsuitesparse-dev
 注意运行 sudo apt-get install libglew-dev libopencv-dev libyaml-cpp-dev 这步时，实际上是什么也没有装的，因为都装过了，所以这步没有对opencv造成影响，之前3521上也是的，之前不敢在3531上直接试就是怕这些二进制安装弄乱了环境，源码装不怕。
 ![输入图片说明](https://foruda.gitee.com/images/1689497106298584654/7853ace5_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1689497159024625995/d075db5e_8668676.png "屏幕截图")
+
+运行 sudo apt-get install libblas-dev liblapack-dev libsuitesparse-dev 这一步实际也什么都没装
+![输入图片说明](https://foruda.gitee.com/images/1689497249305429316/43f22ae7_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1689497261924008365/af006603_8668676.png "屏幕截图")
+
+也就是上面三行命令，实际就运行第一行命令的时候装了一些东西，装的东西有下面这些，也就是弄SVO2.0，在OrinNX上就二进制安装了这些包。
+![输入图片说明](https://foruda.gitee.com/images/1689497302297852194/a7000a45_8668676.png "屏幕截图")
+
+
+下面继续
+按理应该是这些，但是我直接拷贝在3521上编译通过的整个工作空间了，暂时不新建工作空间了。
+```
+mkdir svo_ws && cd svo_ws
+# see below for the reason for specifying the eigen path
+catkin config --init --mkdirs --extend /opt/ros/<ROS-DISTRO> --cmake-args -DCMAKE_BUILD_TYPE=Release -DEIGEN3_INCLUDE_DIR=/usr/include/eigen3
+```
