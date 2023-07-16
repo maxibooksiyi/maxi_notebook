@@ -273,6 +273,8 @@ CPPFLAGS 是makefile的编译选项  cmakelists和makefile又是什么关系
 
 ![输入图片说明](https://foruda.gitee.com/images/1689486858264983738/e209ea4e_8668676.png "屏幕截图")
 
-接着轮到svo_test_utils功能包
+接着轮到svo_test_utils功能包和svo_pgo功能包
 ![输入图片说明](https://foruda.gitee.com/images/1689486972661494501/8f9a4d9f_8668676.png "屏幕截图")
+![](https://foruda.gitee.com/images/1689487065303398497/38ff65d6_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1689487029974497184/c9c402da_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1689487097264832038/f060f6d4_8668676.png "屏幕截图")
