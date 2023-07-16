@@ -43,5 +43,5 @@ rosbag play MH_01_easy.bag
 
 基于真实D435i跑
 ![输入图片说明](https://foruda.gitee.com/images/1689500781054050462/7074a0db_8668676.png "屏幕截图")
-是因为这个挂的，但是基于D435i bag包跑是没有问题的呀
+是因为这个挂的，但是基于D435i bag包跑是没有问题的呀，是的，换为bag包立马没有问题了
 ![输入图片说明](https://foruda.gitee.com/images/1689500884561683726/9867248a_8668676.png "屏幕截图")
