@@ -246,3 +246,6 @@ CPPFLAGS 是makefile的编译选项  cmakelists和makefile又是什么关系
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1689484848341101012/16035ac2_8668676.png "屏幕截图")
+
+加个这个看看
+![输入图片说明](https://foruda.gitee.com/images/1689485314306924714/ddc0516c_8668676.png "屏幕截图")
