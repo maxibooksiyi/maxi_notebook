@@ -53,3 +53,5 @@ rosbag play MH_01_easy.bag
 ![输入图片说明](https://foruda.gitee.com/images/1689502920422712089/4f8f2f42_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1689503066977923865/30554a89_8668676.png "屏幕截图")
+
+一种，也可能我这个D435i发出的图像分辨率就不是640*480！！！
