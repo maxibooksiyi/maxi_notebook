@@ -314,3 +314,6 @@ CPPFLAGS 是makefile的编译选项  cmakelists和makefile又是什么关系
 而且我发现SVO2.0似乎是带有一些线特征的检测的
 ![输入图片说明](https://foruda.gitee.com/images/1689489764901141445/096726fe_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1689489862340664709/7f96147d_8668676.png "屏幕截图")
+
+
+上面那些操作都是我先在3521系统上进行尝试部署先的，后面再在3531系统上去部署。
