@@ -38,3 +38,5 @@ rosbag play MH_01_easy.bag
 ```
 然后跑了长直走廊的D435i bag包，看着OK，效果和在3521上的一样
 ![输入图片说明](https://foruda.gitee.com/images/1689499164670878529/e28ce844_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1689499231465337972/08fd2fec_8668676.png "屏幕截图")
