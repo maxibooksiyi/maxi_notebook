@@ -33,7 +33,7 @@ catkin config --init --mkdirs --extend /opt/ros/<ROS-DISTRO> --cmake-args -DCMAK
 
 
 ```
-roslaunch svo_ros euroc_vio_stereo.launch    //注意先source
+roslaunch svo_ros d435i_office_stereo.launch    //注意先source
 rosbag play MH_01_easy.bag
 ```
 然后跑了长直走廊的D435i bag包，看着OK，效果和在3521上的一样
