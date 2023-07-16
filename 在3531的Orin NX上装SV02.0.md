@@ -61,7 +61,9 @@ rosbag play MH_01_easy.bag
 这可能就是二进制安装realsense2_camera的坑，最新的rs_camera.launch默认分辨率可能是这样了！！！
 ![输入图片说明](https://foruda.gitee.com/images/1689503487227930090/e11bb793_8668676.png "屏幕截图")
 
-办公室走一圈下来，似乎也没有那么理想
+办公室走一圈下来，似乎也没有那么理想，但是也没有发散
 ![输入图片说明](https://foruda.gitee.com/images/1689503649576386620/8f108d81_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1689503661998691453/f0ba8852_8668676.png "屏幕截图")
+
+之前分辨率不对，对应相机内参不匹配，怪不得飞机飞成那样子！！！！
