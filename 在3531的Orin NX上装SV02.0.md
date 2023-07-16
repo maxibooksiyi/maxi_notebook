@@ -48,3 +48,6 @@ rosbag play MH_01_easy.bag
 
 我不发出深度图，还是有这个报错，说明不是深度图的原因，怀疑深度图是因为bag包里面没有深度图
 ![输入图片说明](https://foruda.gitee.com/images/1689502578614052139/89377877_8668676.png "屏幕截图")
+
+根据报错提示找到位置了，是frame.cpp的62行
+![输入图片说明](https://foruda.gitee.com/images/1689502920422712089/4f8f2f42_8668676.png "屏幕截图")
