@@ -307,3 +307,6 @@ CPPFLAGS 是makefile的编译选项  cmakelists和makefile又是什么关系
 
 这回真正完整编译完了！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1689488882713504765/ce1ebac8_8668676.png "屏幕截图")
+
+在Orin NX上基于euroc数据集跑了SVO是OK的
+![输入图片说明](https://foruda.gitee.com/images/1689489451708503767/a5720ed1_8668676.png "屏幕截图")
