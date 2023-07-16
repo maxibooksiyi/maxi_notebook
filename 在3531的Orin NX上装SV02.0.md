@@ -57,3 +57,6 @@ rosbag play MH_01_easy.bag
 一种，也可能我这个D435i发出的图像分辨率就不是640*480！！！
 看了下，果然！！！！！，我感感觉这可能是为什么vinsgpu跑得不好的原因！！！！！！！！！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1689503378354909812/b9ecba4c_8668676.png "屏幕截图")
+
+这可能就是二进制安装realsense2_camera的坑，最新的rs_camera.launch默认分辨率可能是这样了！！！
+![输入图片说明](https://foruda.gitee.com/images/1689503487227930090/e11bb793_8668676.png "屏幕截图")
