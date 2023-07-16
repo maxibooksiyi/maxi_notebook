@@ -51,3 +51,5 @@ rosbag play MH_01_easy.bag
 
 根据报错提示找到位置了，是frame.cpp的62行，感觉没有道理出错呀，但是实际它用的图像分辨率是euroc的图像的对吧
 ![输入图片说明](https://foruda.gitee.com/images/1689502920422712089/4f8f2f42_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1689503066977923865/30554a89_8668676.png "屏幕截图")
