@@ -236,3 +236,6 @@ make[1]: *** [CMakeFiles/Makefile2:600: CMakeFiles/vikit_common.dir/all] Error 2
 make: *** [Makefile:146: all] Error 2
 
 ```
+
+CPPFLAGS 是makefile的编译选项  cmakelists和makefile又是什么关系
+![输入图片说明](https://foruda.gitee.com/images/1689482813304596642/2463f7a6_8668676.png "屏幕截图")
