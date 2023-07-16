@@ -55,3 +55,5 @@ rosbag play MH_01_easy.bag
 ![输入图片说明](https://foruda.gitee.com/images/1689503066977923865/30554a89_8668676.png "屏幕截图")
 
 一种，也可能我这个D435i发出的图像分辨率就不是640*480！！！
+看了下，果然！！！！！，我感感觉这可能是为什么vinsgpu跑得不好的原因！！！！！！！！！！！！
+![输入图片说明](https://foruda.gitee.com/images/1689503378354909812/b9ecba4c_8668676.png "屏幕截图")
