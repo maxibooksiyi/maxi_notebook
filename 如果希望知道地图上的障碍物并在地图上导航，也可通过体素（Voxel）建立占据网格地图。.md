@@ -17,4 +17,5 @@ https://www.zhihu.com/question/58585356/answer/160183973
 
 高飞之前一个工作确实就是直接基于点云做路径规划。
 https://www.bilibili.com/video/BV1G4411P7cq/?spm_id_from=333.999.0.0&vd_source=7485d91e473ff9c14cdf7554a8a9b6d1
+![输入图片说明](https://foruda.gitee.com/images/1689693237114807657/c86f1867_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1689693091035494121/d4eabc3b_8668676.png "屏幕截图")
