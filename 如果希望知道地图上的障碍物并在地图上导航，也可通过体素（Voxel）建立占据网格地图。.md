@@ -14,3 +14,7 @@ https://www.zhihu.com/question/58585356/answer/160183973
 
 看来高飞做了这方面的工作！！！！
 直接基于无序点云（这是一种常用于mapping，却对planning 不直观的地图形式，因为点与点之间无序），可不可以作path finding呢？答案也是可以的。在3d space里（无人机）可以参见我主页里的第一篇paper。
+
+高飞之前一个工作确实就是直接基于点云做路径规划。
+https://www.bilibili.com/video/BV1G4411P7cq/?spm_id_from=333.999.0.0&vd_source=7485d91e473ff9c14cdf7554a8a9b6d1
+![输入图片说明](https://foruda.gitee.com/images/1689693091035494121/d4eabc3b_8668676.png "屏幕截图")
