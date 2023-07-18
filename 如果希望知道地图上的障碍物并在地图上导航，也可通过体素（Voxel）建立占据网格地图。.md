@@ -3,3 +3,11 @@
 ![输入图片说明](https://foruda.gitee.com/images/1689640063282286736/93ebf222_8668676.png "屏幕截图")
 视觉SLAM十四讲里面其实就有讲
 ![输入图片说明](https://foruda.gitee.com/images/1689640358428196465/139abded_8668676.png "屏幕截图")
+
+https://blog.51cto.com/u_13157605/6318627
+![输入图片说明](https://foruda.gitee.com/images/1689692064971418903/d80ad322_8668676.png "屏幕截图")
+
+高飞亲自的回答
+https://www.zhihu.com/question/58585356/answer/160183973
+![输入图片说明](https://foruda.gitee.com/images/1689692226856467912/ca8c1e9f_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1689692240449410563/3a66057c_8668676.png "屏幕截图")
