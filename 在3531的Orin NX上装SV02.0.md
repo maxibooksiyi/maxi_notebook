@@ -87,3 +87,19 @@ rosbag play MH_01_easy.bag
 
 改为飞控IMU之后，rivz里初始箭头的正方向和机头方向一致了！！！！移动了下/svo/pose_imu话题的位置变化符合东北天坐标系
 ![输入图片说明](https://foruda.gitee.com/images/1689758845274913637/e6fb4769_8668676.png "屏幕截图")
+
+```
+nvidia@nvidia-desktop:~$ rostopic info /svo/pose_imu
+Type: geometry_msgs/PoseWithCovarianceStamped
+
+Publishers: 
+ * /svo (http://nvidia-desktop:38691/)
+
+Subscribers: None
+
+
+nvidia@nvidia-desktop:~$ 
+
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1689758999624889434/e092fb61_8668676.png "屏幕截图")
