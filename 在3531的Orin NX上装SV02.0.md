@@ -71,3 +71,8 @@ rosbag play MH_01_easy.bag
 ![输入图片说明](https://foruda.gitee.com/images/1689503892725396763/956c4e1a_8668676.png "屏幕截图")
 
 不过我看vinscpu似乎影响得小一些,vinsgpu影响比较大，可能跟前端用GPU有关？
+
+20230719
+我怕红外光点有影响这回特地把红外遮住，走一圈下来累计误差确实不低，所以是不是有必要把SVO2.0的回环打开？
+![输入图片说明](https://foruda.gitee.com/images/1689756135224061682/0565a168_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1689756150787698154/c01ab5fc_8668676.png "屏幕截图")
