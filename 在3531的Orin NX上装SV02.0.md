@@ -124,3 +124,5 @@ https://blog.csdn.net/fana8010/article/details/24269867
 但是在SVO2.0上似乎没有看到稠密建图。
 
 虽然SVO2.0手拿着走一圈，累计误差比vins大，但是定点定得还是可以的。
+
+再看下CPU占用率。
