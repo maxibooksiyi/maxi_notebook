@@ -106,3 +106,6 @@ nvidia@nvidia-desktop:~$
 
 对于四元数部分，我对比了下起基于飞控Imu的vinsgpu时候发出的初始位姿以及发给飞控最后mavros local_position的四元数，是一致的，按这么弄SVO2.0的定点的位姿转发程序就好写了。就像t265_to_mavros。
 ![输入图片说明](https://foruda.gitee.com/images/1689759469878729515/2f235449_8668676.png "屏幕截图")
+
+https://blog.csdn.net/fana8010/article/details/24269867
+![输入图片说明](https://foruda.gitee.com/images/1689761609485996767/2ba31821_8668676.png "屏幕截图")
