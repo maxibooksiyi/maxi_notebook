@@ -76,3 +76,10 @@ rosbag play MH_01_easy.bag
 我怕红外光点有影响这回特地把红外遮住，走一圈下来累计误差确实不低，所以是不是有必要把SVO2.0的回环打开？
 ![输入图片说明](https://foruda.gitee.com/images/1689756135224061682/0565a168_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1689756150787698154/c01ab5fc_8668676.png "屏幕截图")
+
+改为飞控Imu走一圈
+![输入图片说明](https://foruda.gitee.com/images/1689758233501317982/406f32aa_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1689758603750333401/d4cc9378_8668676.png "屏幕截图")
+
+试了下快速运动的时候精度还可以
