@@ -111,3 +111,6 @@ https://blog.csdn.net/fana8010/article/details/24269867
 ![输入图片说明](https://foruda.gitee.com/images/1689761609485996767/2ba31821_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1689761727510803953/dbd8fee6_8668676.png "屏幕截图")
+
+
+刚才第一次实飞了基于SVO2.0的定点，基于飞控IMU的，刚开始定得还可以，后面不明原因往一个方向飘，但是它位姿也知道自己往一个方向飘。位姿还是准确的。
