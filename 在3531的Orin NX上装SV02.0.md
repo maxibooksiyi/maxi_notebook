@@ -83,3 +83,7 @@ rosbag play MH_01_easy.bag
 ![输入图片说明](https://foruda.gitee.com/images/1689758603750333401/d4cc9378_8668676.png "屏幕截图")
 
 试了下快速运动的时候精度还可以
+
+
+改为飞控IMU之后，rivz里初始箭头的正方向和机头方向一致了！！！！移动了下/svo/pose_imu话题的位置变化符合东北天坐标系
+![输入图片说明](https://foruda.gitee.com/images/1689758845274913637/e6fb4769_8668676.png "屏幕截图")
