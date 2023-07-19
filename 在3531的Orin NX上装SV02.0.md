@@ -109,3 +109,5 @@ nvidia@nvidia-desktop:~$
 
 https://blog.csdn.net/fana8010/article/details/24269867
 ![输入图片说明](https://foruda.gitee.com/images/1689761609485996767/2ba31821_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1689761727510803953/dbd8fee6_8668676.png "屏幕截图")
