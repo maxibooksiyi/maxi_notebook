@@ -143,6 +143,7 @@ SVO2.0定点都起起来的情况下，Orin NX的CPU GPU也提到最大的情况
 ![输入图片说明](https://foruda.gitee.com/images/1689844580950374815/9659b1b6_8668676.png "屏幕截图")
 我把rviz关掉，CPU使用率降低到了百分之五十，这时候nomachine远程着
 ![](https://foruda.gitee.com/images/1689844676669515193/77019b98_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1689844817786938440/dcd83f3a_8668676.png "屏幕截图")
 
 输出位姿话题/svo/pose_imu频率是10hz 
 ![输入图片说明](https://foruda.gitee.com/images/1689844755711041303/7e18927d_8668676.png "屏幕截图")
