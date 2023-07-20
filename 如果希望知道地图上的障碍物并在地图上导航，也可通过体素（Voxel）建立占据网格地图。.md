@@ -24,3 +24,9 @@ https://www.bilibili.com/video/BV1G4411P7cq/?spm_id_from=333.999.0.0&vd_source=7
 TSDF里面就有体素的概念
 https://bqleng.blog.csdn.net/article/details/108587958
 ![输入图片说明](https://foruda.gitee.com/images/1689821600945279085/f018af80_8668676.png "屏幕截图")
+ESDF也有体素的概念
+![输入图片说明](https://foruda.gitee.com/images/1689822372170052979/e68c5e4c_8668676.png "屏幕截图")
+
+ESDF地图和可以占据栅格地图相互转换，那高飞所说的那个就好理解了！！！！
+https://blog.csdn.net/qq_41035283/article/details/120650704
+![输入图片说明](https://foruda.gitee.com/images/1689822396032956329/9be42f47_8668676.png "屏幕截图")
