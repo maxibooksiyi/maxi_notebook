@@ -33,3 +33,7 @@ https://blog.csdn.net/qq_41035283/article/details/120650704
 
 
 可以看到，占据栅格地图，如果为了节省存储，可以转为八叉树地图，如果为了更好路径规划，可以转为ESDF地图。
+
+这个可以把TSDF转为ESDF
+https://www.sohu.com/a/336745141_715754
+![输入图片说明](https://foruda.gitee.com/images/1689823764554004371/2c66777b_8668676.png "屏幕截图")
