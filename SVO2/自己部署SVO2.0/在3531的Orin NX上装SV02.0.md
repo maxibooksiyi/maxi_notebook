@@ -137,3 +137,7 @@ https://blog.csdn.net/fana8010/article/details/24269867
 
 
 这个后续要不要再看看，是自己d435i标定参数的原因还是什么原因？按理SVO跑euroc数据集精度应该不低吧。
+
+
+SVO2.0定点都起起来的情况下，Orin NX的CPU GPU也提到最大的情况下，CPU占用率达到百分之八十，可能和我rviz也开了的原因
+![输入图片说明](https://foruda.gitee.com/images/1689844580950374815/9659b1b6_8668676.png "屏幕截图")
