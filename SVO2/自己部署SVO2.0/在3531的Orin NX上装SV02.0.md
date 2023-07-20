@@ -149,7 +149,7 @@ SVO2.0定点都起起来的情况下，Orin NX的CPU GPU也提到最大的情况
 ![输入图片说明](https://foruda.gitee.com/images/1689844755711041303/7e18927d_8668676.png "屏幕截图")
 
 
-我再把vinsgpu起起来，在cpu gpu频率最大，nomachine远程的情况下，CPU占用率都只有百分之四十多，如果没有nomachine,CPU占用率可能只要百分之三十-百分之二十多！！！！！！
+我再把vinsgpu起起来，Orin NX上在cpu gpu频率最大，nomachine远程的情况下，CPU占用率都只有百分之四十多，如果没有nomachine,CPU占用率可能只要百分之三十-百分之二十多！！！！！！看来SVO2.0这点也抵不过vinsgpu了。。。
 ![输入图片说明](https://foruda.gitee.com/images/1689845101223916381/aecb78ca_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1689845107842186471/7f847bd8_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1689845113780515545/f4cc0102_8668676.png "屏幕截图")
