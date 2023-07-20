@@ -27,6 +27,6 @@ https://bqleng.blog.csdn.net/article/details/108587958
 ESDF也有体素的概念
 ![输入图片说明](https://foruda.gitee.com/images/1689822372170052979/e68c5e4c_8668676.png "屏幕截图")
 
-ESDF地图和可以占据栅格地图相互转换，那高飞所说的那个就好理解了！！！！
+ESDF地图和可以占据栅格地图相互转换，那高翔所说的那个就好理解了！！！！如果希望知道地图上的障碍物并在地图上导航，也可通过体素（Voxel）建立占据网格地图。有了占据栅格地图，ESDF也就好说了。
 https://blog.csdn.net/qq_41035283/article/details/120650704
 ![输入图片说明](https://foruda.gitee.com/images/1689822396032956329/9be42f47_8668676.png "屏幕截图")
