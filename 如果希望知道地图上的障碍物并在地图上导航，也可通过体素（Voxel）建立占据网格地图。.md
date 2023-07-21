@@ -37,3 +37,7 @@ https://blog.csdn.net/qq_41035283/article/details/120650704
 这个可以把TSDF转为ESDF
 https://www.sohu.com/a/336745141_715754
 ![输入图片说明](https://foruda.gitee.com/images/1689823764554004371/2c66777b_8668676.png "屏幕截图")
+
+这里也可以看出，八叉树地图用来降低三维栅格地图或者体素地图的存储的！！！！高飞说的没错。
+https://zhuanlan.zhihu.com/p/597338459
+![输入图片说明](https://foruda.gitee.com/images/1689956765332222509/eba555a2_8668676.png "屏幕截图")
