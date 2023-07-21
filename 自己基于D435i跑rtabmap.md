@@ -48,3 +48,5 @@ rtabmap地图似乎自动保存到~/.ros/rtabmap.db里面就可以了
 确实可以用rtabmap-databaseViewer ~/.ros/rtabmap.db这个命令查看
 ![输入图片说明](https://foruda.gitee.com/images/1689915477931125331/d6214555_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1689915507748055484/bbd368a7_8668676.png "屏幕截图")
+
+时间放长了就卡住了我感觉可能是Orin NX的内存撑不住了。
