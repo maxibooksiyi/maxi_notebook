@@ -25,5 +25,5 @@ roslaunch realsense2_camera opensource_tracking.launch
 这是在Orin NX上跑opensource_tracking.launch时的CPU占用情况
 ![输入图片说明](https://foruda.gitee.com/images/1689913496363796655/194da987_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1689913658953111591/6393818d_8668676.png "屏幕截图")
-rtabmap是有输出位姿的
+rtabmap是有输出位姿的，还是没有怎么飘或者发散的
 ![输入图片说明](https://foruda.gitee.com/images/1689913727696137975/b9152dcd_8668676.png "屏幕截图")
