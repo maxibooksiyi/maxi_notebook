@@ -57,3 +57,4 @@ rtabmap地图似乎自动保存到~/.ros/rtabmap.db里面就可以了
 看这里rtabmap是可以输出八叉树地图的
 https://blog.csdn.net/qq_15536485/article/details/121783692?spm=1001.2101.3001.6650.16&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-16-121783692-blog-116404077.235%5Ev38%5Epc_relevant_sort_base1&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-16-121783692-blog-116404077.235%5Ev38%5Epc_relevant_sort_base1&utm_relevant_index=26
 ![输入图片说明](https://foruda.gitee.com/images/1689919375013207792/c756c781_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1689919511334739066/477fde2b_8668676.png "屏幕截图")
