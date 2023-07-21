@@ -29,3 +29,6 @@ rtabmap是有输出位姿的，还是没有怎么飘或者发散的
 ![输入图片说明](https://foruda.gitee.com/images/1689913727696137975/b9152dcd_8668676.png "屏幕截图")
 
 这样不依赖于T265，是真正的rtabmap
+看来RTABmap满足增量建图需求，有没有GPU加速的RTABMAP
+http://blog.75271.com/43856.html
+![输入图片说明](https://foruda.gitee.com/images/1689914137103353309/d3f46050_8668676.png "屏幕截图")
