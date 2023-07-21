@@ -35,3 +35,6 @@ http://blog.75271.com/43856.html
 
 甚至还有在nano上装跑rtabmap的
 ![输入图片说明](https://foruda.gitee.com/images/1689914282018155945/092006dc_8668676.png "屏幕截图")
+
+rtabmap地图似乎自动保存到~/.ros/rtabmap.db里面就可以了
+![输入图片说明](https://foruda.gitee.com/images/1689915052313546783/138b35a3_8668676.png "屏幕截图")
