@@ -7,3 +7,8 @@
 GPU的光流
 
 直接法
+
+
+不对，这个才是的
+https://mp.weixin.qq.com/s/X1OtSyrWb76vsq_7WltMOg
+![输入图片说明](https://foruda.gitee.com/images/1689903526190938610/713e1a6b_8668676.png "屏幕截图")
