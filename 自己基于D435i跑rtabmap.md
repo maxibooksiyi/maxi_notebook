@@ -50,3 +50,6 @@ rtabmap地图似乎自动保存到~/.ros/rtabmap.db里面就可以了
 ![输入图片说明](https://foruda.gitee.com/images/1689915507748055484/bbd368a7_8668676.png "屏幕截图")
 
 时间放长了就卡住了我感觉可能是Orin NX的内存撑不住了。
+
+
+![输入图片说明](https://foruda.gitee.com/images/1689918468932451108/abca3890_8668676.png "屏幕截图")
