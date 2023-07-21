@@ -38,7 +38,7 @@ ov_plane  https://gitee.com/maxibooksiyi/ov_plane 带有面特征，部署完成
 
 GSLAM  https://github.com/zdzhaoyong/GSLAM https://gitee.com/maxibooksiyi/GSLAM 西工大的，部署完成，不基于ROS，跑起来了，基于euroc数据集跑的，但是QT窗口显示有些问题，这个还没有解决。20230703
 
-SVO2.0 https://github.com/uzh-rpg/rpg_svo_pro_open  在18.04的ubuntu虚拟机上部署完了，并基于euroc 的bag包和 D435i的bag包运行起来了，效果目前看着挺OK。20230710   20230716基于真实D435i跑了，在Orin NX上部署起来了。
+SVO2.0 https://github.com/uzh-rpg/rpg_svo_pro_open  在18.04的ubuntu虚拟机上部署完了，并基于euroc 的bag包和 D435i的bag包运行起来了，效果目前看着挺OK。20230710   20230716基于真实D435i跑了，在Orin NX上部署起来了。后来在310无人机上实飞了SVO2.0的定点。
 
 准备要弄的：
 rp-vio
