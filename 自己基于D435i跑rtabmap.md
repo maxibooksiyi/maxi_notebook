@@ -38,3 +38,5 @@ http://blog.75271.com/43856.html
 
 rtabmap地图似乎自动保存到~/.ros/rtabmap.db里面就可以了
 ![输入图片说明](https://foruda.gitee.com/images/1689915052313546783/138b35a3_8668676.png "屏幕截图")
+我看rtabmap.db里面是可以保存地图的。
+![输入图片说明](https://foruda.gitee.com/images/1689915200842709481/a1cf8b33_8668676.png "屏幕截图")
