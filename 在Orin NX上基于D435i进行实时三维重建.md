@@ -6,3 +6,5 @@ TANDEM?
 
 要么跑个稠密直接法的？
 
+跑成了rtabmap
+
