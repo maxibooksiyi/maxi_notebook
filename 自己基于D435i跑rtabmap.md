@@ -21,3 +21,6 @@ roslaunch realsense2_camera opensource_tracking.launch
 ![输入图片说明](https://foruda.gitee.com/images/1689913299078781159/10e7defc_8668676.png "屏幕截图")
 这个确实本质还是rtabmap
 ![输入图片说明](https://foruda.gitee.com/images/1689913368110613003/31d0e51b_8668676.png "屏幕截图")
+
+这是在Orin NX上跑opensource_tracking.launch时的CPU占用情况
+![输入图片说明](https://foruda.gitee.com/images/1689913496363796655/194da987_8668676.png "屏幕截图")
