@@ -41,7 +41,7 @@ GSLAM  https://github.com/zdzhaoyong/GSLAM https://gitee.com/maxibooksiyi/GSLAM 
 SVO2.0 https://github.com/uzh-rpg/rpg_svo_pro_open  在18.04的ubuntu虚拟机上部署完了，并基于euroc 的bag包和 D435i的bag包运行起来了，效果目前看着挺OK。20230710   20230716基于真实D435i跑了，在Orin NX上部署起来了。后来在310无人机上实飞了SVO2.0的定点。
 
 
-rtabmap 在Orin NX上单用D435i跑的，D435i驱动里面就有这个launch文件，稠密建图，同时也有位姿输出，20230721
+rtabmap 在Orin NX上单用D435i跑的，D435i驱动里面就有这个launch文件，稠密建图，同时也有位姿输出，可能是我第一个跑的以建图为主的SLAM，20230721
 
 准备要弄的：
 rp-vio
