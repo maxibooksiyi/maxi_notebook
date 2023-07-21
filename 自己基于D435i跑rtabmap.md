@@ -10,3 +10,11 @@ roslaunch realsense2_camera rs_rtabmap.launch
 终端报红找不到t265
 ![输入图片说明](https://foruda.gitee.com/images/1689908265357199295/69a4ed8a_8668676.png "屏幕截图")
 它这rtabmap需要配合T265一起！！！！！
+
+
+我拿这个单靠一个D435i跑成了
+https://blog.csdn.net/rosfreshman/article/details/116404077?spm=1001.2101.3001.6650.17&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-17-116404077-blog-127528855.235%5Ev38%5Epc_relevant_sort_base1&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-17-116404077-blog-127528855.235%5Ev38%5Epc_relevant_sort_base1&utm_relevant_index=21
+![输入图片说明](https://foruda.gitee.com/images/1689913162521894498/4b864c70_8668676.png "屏幕截图")
+
+
+![](https://foruda.gitee.com/images/1689913208036766644/944a74b1_8668676.png "屏幕截图")
