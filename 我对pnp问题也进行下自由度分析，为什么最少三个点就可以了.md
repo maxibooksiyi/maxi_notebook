@@ -28,3 +28,9 @@ https://cloud.tencent.com/developer/article/1759587?areaSource=102001.14&traceId
 
 2D-2D  6自由度，5对点
 2D-3D  其中几个点的知道的信息变多了！！！！，所以降低到了3对？这么理解？
+
+
+![输入图片说明](https://foruda.gitee.com/images/1690034451061249624/3858607d_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1690034504894748697/20f63af3_8668676.png "屏幕截图")
+这回答就有点迷乱了。
+![输入图片说明](https://foruda.gitee.com/images/1690034617702171711/126fe17c_8668676.png "屏幕截图")
