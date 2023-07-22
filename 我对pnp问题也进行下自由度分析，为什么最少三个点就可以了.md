@@ -13,3 +13,5 @@ https://it.cha138.com/php/show-32734.html
 ![输入图片说明](https://foruda.gitee.com/images/1690019290122624105/b4e3fa40_8668676.png "屏幕截图")
 拍自《视觉SLAM十四讲》P182
 ![输入图片说明](https://foruda.gitee.com/images/1690019594983343168/6ce275be_8668676.png "屏幕截图")
+
+那8点法是8个点对还是8个点？
