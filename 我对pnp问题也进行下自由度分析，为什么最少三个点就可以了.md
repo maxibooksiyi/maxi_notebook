@@ -44,3 +44,7 @@ https://cloud.tencent.com/developer/article/1759587?areaSource=102001.14&traceId
 pnp本质还是需要四个点对才能真正解出来啊
 https://zhuanlan.zhihu.com/p/464174769
 ![输入图片说明](https://foruda.gitee.com/images/1690041033533979464/ffab881e_8668676.png "屏幕截图")
+
+p3p之所以可以3个点对，应该是除了三个点对之外，还有其他的约束关系，比如上面汇聚于一点。所以只用三个点对。
+https://zhuanlan.zhihu.com/p/464174769
+![输入图片说明](https://foruda.gitee.com/images/1690041280962915319/57e703bd_8668676.png "屏幕截图")
