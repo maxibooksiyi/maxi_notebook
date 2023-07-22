@@ -48,3 +48,8 @@ SFM用于基于图像的三维重建，可以在线或者离线，时序上可�
 ![输入图片说明](https://foruda.gitee.com/images/1690011007034208699/62d3d83d_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1690011192804138877/7a105fe8_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1690011303634354681/6e5f17bc_8668676.png "屏幕截图")
+
+好像讲的这个人就是双目DSO的作者或者作者之一？
+![输入图片说明](https://foruda.gitee.com/images/1690011389606705268/6c4c3b11_8668676.png "屏幕截图")
