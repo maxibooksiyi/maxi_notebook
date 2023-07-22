@@ -34,3 +34,5 @@ https://cloud.tencent.com/developer/article/1759587?areaSource=102001.14&traceId
 ![输入图片说明](https://foruda.gitee.com/images/1690034504894748697/20f63af3_8668676.png "屏幕截图")
 这回答就有点迷乱了。
 ![输入图片说明](https://foruda.gitee.com/images/1690034617702171711/126fe17c_8668676.png "屏幕截图")
+我再新建一个对话问就成这样了
+![输入图片说明](https://foruda.gitee.com/images/1690034711395380422/9cf0010d_8668676.png "屏幕截图")
