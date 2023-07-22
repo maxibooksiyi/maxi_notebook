@@ -20,3 +20,7 @@ https://it.cha138.com/php/show-32734.html
 或者这么看，pnp的6对点对应6个自由度？是不是好理解了。
 
 那p3p如何理解，为啥3个点对？
+https://cloud.tencent.com/developer/article/1759587?areaSource=102001.14&traceId=R05IrUD54pIY15jqjQHKb
+![输入图片说明](https://foruda.gitee.com/images/1690022347224101283/84843d9d_8668676.png "屏幕截图")
+
+那为啥对极几何需要8个点对，5个点对？
