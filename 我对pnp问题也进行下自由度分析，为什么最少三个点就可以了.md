@@ -24,3 +24,7 @@ https://cloud.tencent.com/developer/article/1759587?areaSource=102001.14&traceId
 ![输入图片说明](https://foruda.gitee.com/images/1690022347224101283/84843d9d_8668676.png "屏幕截图")
 
 那为啥对极几何需要8个点对，5个点对？
+
+
+2D-2D  6自由度，5对点
+2D-3D  其中几个点的知道的信息变多了！！！！，所以降低到了3对？这么理解？
