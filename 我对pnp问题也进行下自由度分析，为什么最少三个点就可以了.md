@@ -11,3 +11,5 @@ pnp按理是6个自由度
 这个直接构建一个变换阵，12个未知数，这个好理解啊！！！！！
 https://it.cha138.com/php/show-32734.html
 ![输入图片说明](https://foruda.gitee.com/images/1690019290122624105/b4e3fa40_8668676.png "屏幕截图")
+拍自《视觉SLAM十四讲》P182
+![输入图片说明](https://foruda.gitee.com/images/1690019594983343168/6ce275be_8668676.png "屏幕截图")
