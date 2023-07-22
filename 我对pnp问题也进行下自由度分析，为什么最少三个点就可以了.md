@@ -48,3 +48,7 @@ https://zhuanlan.zhihu.com/p/464174769
 p3p之所以可以3个点对，应该是除了三个点对之外，还有其他的约束关系，比如上面汇聚于一点。所以只用三个点对。
 https://zhuanlan.zhihu.com/p/464174769
 ![输入图片说明](https://foruda.gitee.com/images/1690041280962915319/57e703bd_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1690041795973576229/bb3a4ab7_8668676.png "屏幕截图")
+https://blog.csdn.net/hankerbit/article/details/82229587
+![输入图片说明](https://foruda.gitee.com/images/1690041811297722321/78f01f1f_8668676.png "屏幕截图")
