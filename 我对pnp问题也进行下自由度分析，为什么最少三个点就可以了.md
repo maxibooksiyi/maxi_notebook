@@ -37,3 +37,6 @@ https://cloud.tencent.com/developer/article/1759587?areaSource=102001.14&traceId
 我再新建一个对话问就成这样了
 ![输入图片说明](https://foruda.gitee.com/images/1690034711395380422/9cf0010d_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1690034855643775271/353dfdde_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1690040927251513773/f3724537_8668676.png "屏幕截图")
