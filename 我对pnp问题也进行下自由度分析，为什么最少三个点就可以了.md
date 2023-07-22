@@ -40,3 +40,7 @@ https://cloud.tencent.com/developer/article/1759587?areaSource=102001.14&traceId
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1690040927251513773/f3724537_8668676.png "屏幕截图")
+
+pnp本质还是需要四个点对才能真正解出来啊
+https://zhuanlan.zhihu.com/p/464174769
+![输入图片说明](https://foruda.gitee.com/images/1690041033533979464/ffab881e_8668676.png "屏幕截图")
