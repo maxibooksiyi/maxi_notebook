@@ -66,3 +66,6 @@ https://blog.csdn.net/hankerbit/article/details/82229587
 
 ICP最少需要三对点对
 ![输入图片说明](https://foruda.gitee.com/images/1690074627055076317/116e9b24_8668676.png "屏幕截图")
+
+pnp里面一个点对可以列的方程是这也，那么这就是对应的约束形式。
+![输入图片说明](https://foruda.gitee.com/images/1690123801309810145/fdabff34_8668676.png "屏幕截图")
