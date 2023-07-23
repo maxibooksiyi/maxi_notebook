@@ -56,6 +56,8 @@ https://zhuanlan.zhihu.com/p/464174769
 还是这说得清楚，一个点对可以确定两个约束关系，可能对极几何里面，一个点对只能确定一个约束关系
 https://blog.csdn.net/hankerbit/article/details/82229587
 ![输入图片说明](https://foruda.gitee.com/images/1690041811297722321/78f01f1f_8668676.png "屏幕截图")
+上面博文里面说可以立两个方程是把像素坐标两个值拆开了，所以立了两个，照这样，对极约束里面拆不开么？好像确实拆不开......
+![输入图片说明](https://foruda.gitee.com/images/1690124444689119489/fcdc8d7c_8668676.png "屏幕截图")
 
 关于为什么pnp求解里面一个点对可以提供两个约束chatgpt这么回答
 ![输入图片说明](https://foruda.gitee.com/images/1690073349847771594/dce32d25_8668676.png "屏幕截图")
