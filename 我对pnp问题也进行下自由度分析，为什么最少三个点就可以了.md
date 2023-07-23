@@ -61,6 +61,7 @@ https://blog.csdn.net/hankerbit/article/details/82229587
 ![输入图片说明](https://foruda.gitee.com/images/1690073349847771594/dce32d25_8668676.png "屏幕截图")
 
 对极几何里面一个点对提供一个约束！！！！！！！！！！！！！！！！！！！那这样好解释了！！！！！！！！！！！！！！！！
+这个约束就叫对极约束或者对极几何约束！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1690073427405982598/0ff525ee_8668676.png "屏幕截图")
 
 ICP最少需要三对点对
