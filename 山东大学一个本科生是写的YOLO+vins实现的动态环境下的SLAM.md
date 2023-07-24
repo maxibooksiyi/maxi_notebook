@@ -48,3 +48,9 @@ https://blog.csdn.net/ns2942826077/article/details/103961937
 ![输入图片说明](https://foruda.gitee.com/images/1687663836071349977/24b46140_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1687792618154010468/063cddce_8668676.png "屏幕截图")
+
+
+
+
+清楚了对极几何，对极约束之后，再看之前的基于极线约束判断是否为动态特征点原理也就清楚了。
+![输入图片说明](https://foruda.gitee.com/images/1690159376045492165/d0e660b7_8668676.png "屏幕截图")
