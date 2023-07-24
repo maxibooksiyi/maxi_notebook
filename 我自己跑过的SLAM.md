@@ -47,3 +47,4 @@ rtabmap 在Orin NX上单用D435i跑的，D435i驱动里面就有这个launch文�
 rp-vio
 Dynamic-VINS
 VINS-RGBD
+GCNv2_SLAM  好像可以在无人机上实时跑
