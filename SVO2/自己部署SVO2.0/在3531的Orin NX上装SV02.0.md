@@ -163,3 +163,5 @@ SVO2.0定点都起起来的情况下，Orin NX的CPU GPU也提到最大的情况
 ![输入图片说明](https://foruda.gitee.com/images/1690189573121806569/04960660_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1690189677943033586/e4ac0375_8668676.png "屏幕截图")
 
+chatgpt给的回答
+![输入图片说明](https://foruda.gitee.com/images/1690189828743154216/1a5ae5a0_8668676.png "屏幕截图")
