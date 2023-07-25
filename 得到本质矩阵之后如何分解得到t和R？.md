@@ -5,3 +5,6 @@
 ![输入图片说明](https://foruda.gitee.com/images/1690300643655937833/280fc5f1_8668676.png "屏幕截图")
 确实就是奇异值分解SVD，SVD我发现在ICP匹配里面也有用到。
 ![](https://foruda.gitee.com/images/1690300750084033226/8b4b0ffe_8668676.png "屏幕截图")
+
+奇异值分解似乎用处还挺多挺广的
+![输入图片说明](https://foruda.gitee.com/images/1690301989144749087/883e2ba0_8668676.png "屏幕截图")
