@@ -7,3 +7,4 @@
 minisnap把目标函数写成了半正定二次型，也是正定方程
 ![输入图片说明](https://foruda.gitee.com/images/1690252861178160993/670685d0_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1690252844777977585/afb4bbcf_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1690253147531517552/991374b6_8668676.png "屏幕截图")
