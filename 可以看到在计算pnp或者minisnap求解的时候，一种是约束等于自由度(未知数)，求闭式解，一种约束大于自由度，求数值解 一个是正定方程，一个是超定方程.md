@@ -18,3 +18,6 @@ minisnap把目标函数写成了半正定二次型，也是正定方程
 ![输入图片说明](https://foruda.gitee.com/images/1690285011387461653/7ed3707d_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1690285086776475658/a7131cea_8668676.png "屏幕截图")
+
+确实超定方程就是约束量大于自由度，找不到精确解！！！！
+![输入图片说明](https://foruda.gitee.com/images/1690285150159027830/a8dca0d7_8668676.png "屏幕截图")
