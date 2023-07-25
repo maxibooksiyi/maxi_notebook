@@ -165,3 +165,8 @@ SVO2.0定点都起起来的情况下，Orin NX的CPU GPU也提到最大的情况
 
 chatgpt给的回答
 ![输入图片说明](https://foruda.gitee.com/images/1690189828743154216/1a5ae5a0_8668676.png "屏幕截图")
+
+
+相机自动调整曝光也会使得灰度不变假设不成立，转偏航估计不稳定有没有可能是这个原因？
+https://www.cnblogs.com/gaoxiang12/p/5689927.html
+![输入图片说明](https://foruda.gitee.com/images/1690292641891385671/07a7fbf7_8668676.png "屏幕截图")
