@@ -175,3 +175,6 @@ https://www.cnblogs.com/gaoxiang12/p/5689927.html
 xy都还好，主要是高度。
 
 但是他们跑数据集应该是OK的吧？没有说转偏航出现这样的问题吧。
+
+激光SLAM里面似乎容易出现Z轴漂移的情况。
+![输入图片说明](https://foruda.gitee.com/images/1690293796927733956/78bd80bd_8668676.png "屏幕截图")
