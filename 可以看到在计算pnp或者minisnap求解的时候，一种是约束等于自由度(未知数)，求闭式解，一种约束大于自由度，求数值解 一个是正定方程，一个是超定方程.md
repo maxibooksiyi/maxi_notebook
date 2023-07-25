@@ -16,3 +16,5 @@ minisnap把目标函数写成了半正定二次型，也是正定方程
 
 确实是闭式解和数值解
 ![输入图片说明](https://foruda.gitee.com/images/1690285011387461653/7ed3707d_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1690285086776475658/a7131cea_8668676.png "屏幕截图")
