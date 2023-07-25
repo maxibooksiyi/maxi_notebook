@@ -10,3 +10,6 @@ minisnap把目标函数写成了半正定二次型，也是正定方程
 ![输入图片说明](https://foruda.gitee.com/images/1690253147531517552/991374b6_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1690272674661955717/950a727f_8668676.png "屏幕截图")
+
+还有什么叫解析解 数值解
+![输入图片说明](https://foruda.gitee.com/images/1690272803410045928/ba1db590_8668676.png "屏幕截图")
