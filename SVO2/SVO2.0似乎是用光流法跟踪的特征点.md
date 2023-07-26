@@ -3,3 +3,10 @@ SVO2.0似乎是用光流法跟踪的特征点
 https://zhuanlan.zhihu.com/p/28479156
 ![输入图片说明](https://foruda.gitee.com/images/1690390188929969363/999ebf52_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1690390246250218696/d768e4c6_8668676.png "屏幕截图")
+
+
+不对，第一步先直接法估计出相机位姿，这个直接法可能是针对的整张图片的，第二步，光流，第三步
+
+但是这又怎么理解呢？
+https://blog.csdn.net/weixin_41469272/article/details/121425415
+![输入图片说明](https://foruda.gitee.com/images/1690390724223474158/901bed70_8668676.png "屏幕截图")
