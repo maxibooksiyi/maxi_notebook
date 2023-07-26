@@ -8,3 +8,5 @@
 
 奇异值分解似乎用处还挺多挺广的
 ![输入图片说明](https://foruda.gitee.com/images/1690301989144749087/883e2ba0_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1690331937232831183/dfddd7b4_8668676.png "屏幕截图")
