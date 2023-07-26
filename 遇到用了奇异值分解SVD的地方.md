@@ -8,3 +8,5 @@ ICP的线性方法计算
 里面说，线性最小二乘问题，核心解法依旧是SVD或者特征值分解
 ![输入图片说明](https://foruda.gitee.com/images/1690387387251690526/eef883d5_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1690387407048707477/b16a4394_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1690388685275313832/714453c5_8668676.png "屏幕截图")
