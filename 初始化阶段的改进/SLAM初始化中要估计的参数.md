@@ -54,3 +54,7 @@ https://zhuanlan.zhihu.com/p/590537683
 
 这里也说了为什么不估计加速度计的bias
 ![输入图片说明](https://foruda.gitee.com/images/1690365610217264553/7fa299f5_8668676.png "屏幕截图")
+
+从这也可以看出这几个量是视觉惯性SLAM初始化里面通常要估计的几个量。
+https://mp.weixin.qq.com/s/7nnk8E7s7DMd2uJKJ4dS7A
+![输入图片说明](https://foruda.gitee.com/images/1690372519669712916/a1a2a0ce_8668676.png "屏幕截图")
