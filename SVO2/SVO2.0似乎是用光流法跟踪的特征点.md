@@ -15,3 +15,6 @@ https://blog.csdn.net/xiaoxiaowenqiang/article/details/80720767/
 ![输入图片说明](https://foruda.gitee.com/images/1690391238090402007/7c257aee_8668676.png "屏幕截图")
 
 特征点，光流跟踪，跟踪完不用重投影约束，而是最小光度误差约束！！！
+
+
+https://blog.csdn.net/heyijia0327/article/details/51649082/
