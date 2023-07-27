@@ -71,3 +71,4 @@ https://blog.csdn.net/aaronmorgan/article/details/80380810
 
 
 SVO点深度应该不是三角化，而是深度滤波
+似乎DSO和SVO都用到了深度滤波器，像素点的深度没有那么简单确定的。
