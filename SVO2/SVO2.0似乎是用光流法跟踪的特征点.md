@@ -18,3 +18,7 @@ https://blog.csdn.net/xiaoxiaowenqiang/article/details/80720767/
 
 
 https://blog.csdn.net/heyijia0327/article/details/51649082/
+
+这个似乎解释得清楚了一些
+https://www.zhihu.com/question/39904950
+![输入图片说明](https://foruda.gitee.com/images/1690420086884495646/3d42b746_8668676.png "屏幕截图")
