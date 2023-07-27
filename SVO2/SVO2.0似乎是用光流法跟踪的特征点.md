@@ -30,3 +30,6 @@ https://www.zhihu.com/question/39904950
 这个也是的
 https://www.zhihu.com/question/39904950
 ![输入图片说明](https://foruda.gitee.com/images/1690422815494640803/05f0ea32_8668676.png "屏幕截图")
+
+
+最开始用的稀疏直接法，稀疏直接法，选点怎么匹配的？两帧上面，还是说就固定位置？看来你稀疏直接法就没有弄明白啊。
