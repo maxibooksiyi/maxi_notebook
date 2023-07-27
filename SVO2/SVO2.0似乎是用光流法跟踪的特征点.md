@@ -54,3 +54,6 @@ https://www.zhihu.com/question/39904950
 
 SVO是画格子检测特征点
 ![输入图片说明](https://foruda.gitee.com/images/1690427393912096770/15faaad9_8668676.png "屏幕截图")
+
+
+可能SVO第一步的直接法优化结果里面没有得到像素匹配结果？和普通直接法有些差异？
