@@ -10,3 +10,7 @@ ICP的线性方法计算
 ![输入图片说明](https://foruda.gitee.com/images/1690387407048707477/b16a4394_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1690388685275313832/714453c5_8668676.png "屏幕截图")
+
+EPNP里面也用到了奇异值分解
+https://mp.weixin.qq.com/s/qg2H9TLliIw1h9BaDI69Bw
+![输入图片说明](https://foruda.gitee.com/images/1690470047968628301/a137d4be_8668676.png "屏幕截图")
