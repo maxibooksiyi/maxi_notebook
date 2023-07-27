@@ -19,6 +19,6 @@ https://blog.csdn.net/xiaoxiaowenqiang/article/details/80720767/
 
 https://blog.csdn.net/heyijia0327/article/details/51649082/
 
-这个似乎解释得清楚了一些
+这个似乎解释得清楚了一些，确实还是第一步先直接法，第二步用类似于光流的方法跟踪特征点，第三步基于跟踪的特征点做类似于BA的更进一步优化。但它是把pose和point分开优化的，速度更快。
 https://www.zhihu.com/question/39904950
 ![输入图片说明](https://foruda.gitee.com/images/1690420086884495646/3d42b746_8668676.png "屏幕截图")
