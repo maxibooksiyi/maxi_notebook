@@ -178,3 +178,13 @@ xy都还好，主要是高度。
 
 激光SLAM里面似乎容易出现Z轴漂移的情况。
 ![输入图片说明](https://foruda.gitee.com/images/1690293796927733956/78bd80bd_8668676.png "屏幕截图")
+
+
+直接法似乎需要全局曝光相机，对卷帘相机不太友好
+https://www.zhihu.com/question/39904950
+![输入图片说明](https://foruda.gitee.com/images/1690427473317642412/9751abbf_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1690427569488814757/a01b1803_8668676.png "屏幕截图")
+
+D435i是全局曝光的
+![输入图片说明](https://foruda.gitee.com/images/1690427709997258311/22c22735_8668676.png "屏幕截图")
