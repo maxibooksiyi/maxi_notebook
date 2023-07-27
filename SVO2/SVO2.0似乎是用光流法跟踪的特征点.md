@@ -64,3 +64,7 @@ https://zhuanlan.zhihu.com/p/538693724
 你求出相机位置其实就可以了对吧。
 
 稀疏直接法肯定要找到下一帧匹配的像素点啊。不然怎么计算
+
+看下DSO的原理
+https://blog.csdn.net/aaronmorgan/article/details/80380810
+![输入图片说明](https://foruda.gitee.com/images/1690431311770230413/f748dca7_8668676.png "屏幕截图")
