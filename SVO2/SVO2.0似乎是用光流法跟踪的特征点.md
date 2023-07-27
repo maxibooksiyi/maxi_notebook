@@ -51,3 +51,6 @@ https://www.zhihu.com/question/39904950
 https://www.zhihu.com/question/39904950
 ![输入图片说明](https://foruda.gitee.com/images/1690423814402768927/9609d236_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1690424069660967113/2177bfa7_8668676.png "屏幕截图")
+
+SVO是画格子检测特征点
+![输入图片说明](https://foruda.gitee.com/images/1690427393912096770/15faaad9_8668676.png "屏幕截图")
