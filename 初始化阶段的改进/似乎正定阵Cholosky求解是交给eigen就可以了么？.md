@@ -46,5 +46,5 @@ https://www.zhihu.com/question/37031188/answer/2041682439
 拍自《视觉惯性SLAM理论与源码解析》P59
 ![输入图片说明](https://foruda.gitee.com/images/1686473322996007477/ae1863d8_8668676.png "屏幕截图")
 
-现在知道为什么用Cholesky 分解了吧
+现在知道为什么用Cholesky 分解了吧，所以基于非线性优化估计陀螺仪零偏，就是求一个超定方程，用最小二乘的方式求，Cholesky 分解只是求超定方程的一个基础操作。
 ![输入图片说明](https://foruda.gitee.com/images/1690533322489991581/12803cc0_8668676.png "屏幕截图")
