@@ -46,3 +46,6 @@ SLAM后端中的增量方程就是超定方程，求解就是最小二乘求解�
 ![输入图片说明](https://foruda.gitee.com/images/1690531601776420267/eb761629_8668676.png "屏幕截图")
 https://blog.csdn.net/weixin_41394379/article/details/89975386
 ![输入图片说明](https://foruda.gitee.com/images/1690531684773321854/e552d36e_8668676.png "屏幕截图")
+
+
+那这样，后端优化里面的约束数量应该是等于增量线性方程的海森矩阵的秩吧？
