@@ -1,6 +1,10 @@
 BA求解就是不断求解增量方程
 ![输入图片说明](https://foruda.gitee.com/images/1690511229200681055/dba9d18d_8668676.png "屏幕截图")
 
+求解增量方程是整个优化问题的核心所在
+https://blog.csdn.net/weixin_41394379/article/details/89975386
+![输入图片说明](https://foruda.gitee.com/images/1690531714941674242/63de2980_8668676.png "屏幕截图")
+
 那是求解析解还是最小二乘解？
 
 约束应该远大于自由度吧？
@@ -37,3 +41,5 @@ SLAM后端中的增量方程就是超定方程，求解就是最小二乘求解�
 
 边缘化的关键就是不减少约束，现在清楚这个约束的意思了吧。
 ![输入图片说明](https://foruda.gitee.com/images/1690531601776420267/eb761629_8668676.png "屏幕截图")
+https://blog.csdn.net/weixin_41394379/article/details/89975386
+![输入图片说明](https://foruda.gitee.com/images/1690531684773321854/e552d36e_8668676.png "屏幕截图")
