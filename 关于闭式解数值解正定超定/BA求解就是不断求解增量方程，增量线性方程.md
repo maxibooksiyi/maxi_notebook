@@ -50,3 +50,7 @@ https://blog.csdn.net/weixin_41394379/article/details/89975386
 线性方程的约束等于系数矩阵的秩
 ![输入图片说明](https://foruda.gitee.com/images/1690532369029727019/d9ba1162_8668676.png "屏幕截图")
 那这样，后端优化里面的约束数量应该是等于增量线性方程的海森矩阵的秩吧？所以边缘化本质是不改变这个海森矩阵的秩对吧？
+
+
+https://zhuanlan.zhihu.com/p/412754415
+![输入图片说明](https://foruda.gitee.com/images/1690533246760239199/7040af77_8668676.png "屏幕截图")
