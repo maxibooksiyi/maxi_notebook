@@ -40,3 +40,10 @@ SLAM后端中的增量方程就是超定方程，求解就是最小二乘求解�
 ![输入图片说明](https://foruda.gitee.com/images/1690513818600979473/494fcef2_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1690514427120745035/18a48574_8668676.png "屏幕截图")
+
+
+线性优化和非线性优化的关键可能是，线性优化可以求出解析解，非线性优化只能求数值解或者近似解
+https://zhuanlan.zhihu.com/p/412754415
+![输入图片说明](https://foruda.gitee.com/images/1690532861674541778/d22fd751_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1690532936176446161/e40e1484_8668676.png "屏幕截图")
