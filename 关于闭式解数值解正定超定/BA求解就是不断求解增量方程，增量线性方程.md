@@ -67,3 +67,7 @@ https://zhuanlan.zhihu.com/p/412754415
 
 
 那边缘化的时候我抛弃旧帧添加新帧如何实现的呢
+
+根据视觉SLAM十四讲 第九讲的课后习题，舒尔补似乎并不影响优化结果
+https://zhuanlan.zhihu.com/p/394859739
+![输入图片说明](https://foruda.gitee.com/images/1690556403022041286/f10a57a4_8668676.png "屏幕截图")
