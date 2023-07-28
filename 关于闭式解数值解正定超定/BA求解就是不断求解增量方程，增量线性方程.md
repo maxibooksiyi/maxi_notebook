@@ -58,3 +58,6 @@ https://zhuanlan.zhihu.com/p/412754415
 
 ![输入图片说明](https://foruda.gitee.com/images/1690534266617540969/25eaa368_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1690534288883916552/48c6e4b4_8668676.png "屏幕截图")
+
+边缘化或许就可以理解为，求解增量线性方程的一个手段。下面取自视觉SLAM十四讲
+![输入图片说明](https://foruda.gitee.com/images/1690547788991844556/2f31ead6_8668676.png "屏幕截图")
