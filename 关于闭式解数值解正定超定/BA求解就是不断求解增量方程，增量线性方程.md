@@ -5,6 +5,9 @@ BA求解就是不断求解增量方程
 https://blog.csdn.net/weixin_41394379/article/details/89975386
 ![输入图片说明](https://foruda.gitee.com/images/1690531714941674242/63de2980_8668676.png "屏幕截图")
 
+增量线性方程
+![输入图片说明](https://foruda.gitee.com/images/1690531752273527184/acff10ba_8668676.png "屏幕截图")
+
 那是求解析解还是最小二乘解？
 
 约束应该远大于自由度吧？
