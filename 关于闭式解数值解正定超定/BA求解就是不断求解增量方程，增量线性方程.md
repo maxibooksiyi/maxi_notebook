@@ -87,3 +87,7 @@ https://zhuanlan.zhihu.com/p/394859739
 ![输入图片说明](https://foruda.gitee.com/images/1690598324674276868/bdf8bf88_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1690598390738580851/a578bebe_8668676.png "屏幕截图")
+
+
+拍自《视觉惯性SLAM理论与源码解析》P59
+![输入图片说明](https://foruda.gitee.com/images/1690639947538962141/596f92bb_8668676.png "屏幕截图")
