@@ -1,4 +1,4 @@
-SLAM后端约束的具有表现
+SLAM后端约束的具体表现
 ![输入图片说明](https://foruda.gitee.com/images/1690547668114029799/ff540e8a_8668676.png "屏幕截图")
 
 
