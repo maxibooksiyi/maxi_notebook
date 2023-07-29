@@ -11,6 +11,10 @@ https://blog.csdn.net/weixin_41394379/article/details/89975386
 到最后就是求解这个增量方程
 ![输入图片说明](https://foruda.gitee.com/images/1690551062097428029/dd20f08e_8668676.png "屏幕截图")
 
+无约束非线性最小二乘问题
+《视觉SLAM十四讲》P125
+![输入图片说明](https://foruda.gitee.com/images/1690617162947204525/c32d19b2_8668676.png "屏幕截图")
+
 那是求解析解还是最小二乘解？
 
 约束应该远大于自由度吧？
