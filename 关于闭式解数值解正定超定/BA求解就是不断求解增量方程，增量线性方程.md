@@ -71,3 +71,6 @@ https://zhuanlan.zhihu.com/p/412754415
 根据视觉SLAM十四讲 第九讲的课后习题，舒尔补似乎并不影响优化结果
 https://zhuanlan.zhihu.com/p/394859739
 ![输入图片说明](https://foruda.gitee.com/images/1690556403022041286/f10a57a4_8668676.png "屏幕截图")
+
+边缘化不一定要用舒尔补，还可以用cholesky分解。
+![](https://foruda.gitee.com/images/1690597728763750192/6330e18c_8668676.png "屏幕截图")
