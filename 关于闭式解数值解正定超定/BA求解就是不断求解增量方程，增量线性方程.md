@@ -76,3 +76,6 @@ https://zhuanlan.zhihu.com/p/394859739
 ![](https://foruda.gitee.com/images/1690597728763750192/6330e18c_8668676.png "屏幕截图")
 这些是不是都是求解线性方程组的一些常用方法
 ![输入图片说明](https://foruda.gitee.com/images/1690598144447546900/436cd4cf_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1690598243955640995/b414b2d5_8668676.png "屏幕截图")
