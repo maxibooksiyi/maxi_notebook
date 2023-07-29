@@ -5,5 +5,6 @@ https://mp.weixin.qq.com/s/BPGgbwJnYpC96qtKhyD_Nw
 
 
 高翔讲课也说了 解方程其实就是算这个矩阵的逆，下面这也是这么说了
-拍自《视觉惯性SLAM理论与源码解析》P59
+拍自《视觉惯性SLAM理论与源码解析》P57 P59
+![输入图片说明](https://foruda.gitee.com/images/1690640382816972613/4218de4d_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1690639947538962141/596f92bb_8668676.png "屏幕截图")
