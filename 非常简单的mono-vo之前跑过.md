@@ -64,3 +64,5 @@ camera info话题里面就会由有内参矩阵K
 
 github也有很多别人写的简单的双目VO
 ![输入图片说明](https://foruda.gitee.com/images/1690787449020174988/09a9dad4_8668676.png "屏幕截图")
+
+或者改为特征点匹配的方式是不是好一点？
