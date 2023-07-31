@@ -81,3 +81,5 @@ https://www.cvlibs.net/datasets/kitti/eval_odometry.php
 
 我下下来了，00.txt确实在这里面
 ![输入图片说明](https://foruda.gitee.com/images/1690810767981827670/0c16d6f4_8668676.png "屏幕截图")
+
+不过从理论上来看，对极几何本身就对纯旋转情形不太适应对吧。
