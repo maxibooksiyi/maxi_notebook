@@ -79,7 +79,7 @@ https://www.cvlibs.net/datasets/kitti/eval_odometry.php
 以前官方陈列的KITTI数据集和现在的目录似乎还不太一样
 ![输入图片说明](https://foruda.gitee.com/images/1690809365983889181/7a3653b7_8668676.png "屏幕截图")
 
-我下下来了，00.txt确实在这里面
+我下下来了，00.txt确实在这里面，我注册了才下到的，KITTI注册的邮箱是1372740910@qq.com  密码是1372740910
 ![输入图片说明](https://foruda.gitee.com/images/1690810767981827670/0c16d6f4_8668676.png "屏幕截图")
 
 不过从理论上来看，对极几何本身就对纯旋转情形不太适应对吧。
