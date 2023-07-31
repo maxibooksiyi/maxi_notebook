@@ -75,3 +75,6 @@ github也有很多别人写的简单的双目VO
 这个真值我估计没下
 https://www.cvlibs.net/datasets/kitti/eval_odometry.php
 ![输入图片说明](https://foruda.gitee.com/images/1690808416021397685/2fc5ceef_8668676.png "屏幕截图")
+
+以前官方陈列的KITTI数据集和现在的目录似乎还不太一样
+![输入图片说明](https://foruda.gitee.com/images/1690809365983889181/7a3653b7_8668676.png "屏幕截图")
