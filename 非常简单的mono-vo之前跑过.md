@@ -71,3 +71,7 @@ github也有很多别人写的简单的双目VO
 而且基本都是拐弯的时候高度出现问题，这点上和SVO有点相似。毕竟视觉里程计，累计误差嘛，越来越大。
 ![输入图片说明](https://foruda.gitee.com/images/1690799595284192557/cecdc8c2_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1690799617428843749/dba64a60_8668676.png "屏幕截图")
+
+这个真值我估计没下
+https://www.cvlibs.net/datasets/kitti/eval_odometry.php
+![输入图片说明](https://foruda.gitee.com/images/1690808416021397685/2fc5ceef_8668676.png "屏幕截图")
