@@ -11,3 +11,7 @@ https://gitee.com/maxibooksiyi/ros_mono_vo/blob/master/src/mono_vo.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1690773015249885276/f2359448_8668676.png "屏幕截图")
 
 我看它跑KIITI数据集还是不错的
+
+这几个参数的含义感觉还是有必要弄懂的
+https://gitee.com/maxibooksiyi/mono-vo/blob/master/src/visodo.cpp
+![输入图片说明](https://foruda.gitee.com/images/1690773600495957810/076ffe34_8668676.png "屏幕截图")
