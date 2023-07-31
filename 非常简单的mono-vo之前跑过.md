@@ -20,4 +20,8 @@ https://www.likecs.com/ask-1143456.html
 视觉SLAM十四讲里面也是用的这种形式，而且给出了那两个相机内参参数的说明
 ![输入图片说明](https://foruda.gitee.com/images/1690775664251089520/9f23e1ad_8668676.png "屏幕截图")
 
+已知相机内参似乎可以这么填
+https://blog.csdn.net/qq_38204686/article/details/115018686
+![输入图片说明](https://foruda.gitee.com/images/1690776139445775752/fb0064e8_8668676.png "屏幕截图")
+
 插了下是有多种用法，我不如改为直接给相机内参矩阵的用法
