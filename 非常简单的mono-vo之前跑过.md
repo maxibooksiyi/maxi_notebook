@@ -24,4 +24,8 @@ https://www.likecs.com/ask-1143456.html
 https://blog.csdn.net/qq_38204686/article/details/115018686
 ![输入图片说明](https://foruda.gitee.com/images/1690776139445775752/fb0064e8_8668676.png "屏幕截图")
 
+终于看到一个给相机内参矩阵K赋值的示例代码了
+https://stackoom.com/cn_en/question/3gcX4
+![输入图片说明](https://foruda.gitee.com/images/1690776354130206857/3e8f85a6_8668676.png "屏幕截图")
+
 插了下是有多种用法，我不如改为直接给相机内参矩阵的用法
