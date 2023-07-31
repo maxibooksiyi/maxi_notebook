@@ -39,5 +39,6 @@ https://blog.csdn.net/weixin_48592526/article/details/120393764
 
 如果是填f和pp的话，f是不是填fx或者fy就行了，因为两个一般值基本一样？
 然后pp两个数填相机内参矩阵里的cx和cy？
-实际也是f和pp从内参矩阵K里面9个值取的，f取的第一个，pp取的第三个和第六个
+实际也是f和pp从内参矩阵K里面9个值取的，f取的第一个，pp取的第三个和第六个，那不久是fx和cx cy么
+https://gitee.com/maxibooksiyi/ros_mono_vo-1/blob/main/src/mono_odom.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1690783194883320647/d6042ee0_8668676.png "屏幕截图")
