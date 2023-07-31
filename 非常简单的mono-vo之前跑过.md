@@ -15,3 +15,7 @@ https://gitee.com/maxibooksiyi/ros_mono_vo/blob/master/src/mono_vo.cpp
 这几个参数的含义感觉还是有必要弄懂的
 https://gitee.com/maxibooksiyi/mono-vo/blob/master/src/visodo.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1690773600495957810/076ffe34_8668676.png "屏幕截图")
+https://www.likecs.com/ask-1143456.html
+![输入图片说明](https://foruda.gitee.com/images/1690774770193731222/0b2f0023_8668676.png "屏幕截图")
+
+插了下是有多种用法，我不如改为直接给相机内参矩阵的用法
