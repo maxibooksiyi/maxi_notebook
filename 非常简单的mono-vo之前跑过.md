@@ -17,5 +17,7 @@ https://gitee.com/maxibooksiyi/mono-vo/blob/master/src/visodo.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1690773600495957810/076ffe34_8668676.png "屏幕截图")
 https://www.likecs.com/ask-1143456.html
 ![输入图片说明](https://foruda.gitee.com/images/1690774770193731222/0b2f0023_8668676.png "屏幕截图")
+视觉SLAM十四讲里面也是用的这种形式
+![输入图片说明](https://foruda.gitee.com/images/1690775664251089520/9f23e1ad_8668676.png "屏幕截图")
 
 插了下是有多种用法，我不如改为直接给相机内参矩阵的用法
