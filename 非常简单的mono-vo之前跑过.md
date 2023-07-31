@@ -7,4 +7,6 @@
 https://gitee.com/maxibooksiyi/ros_mono_vo/blob/master/src/mono_vo.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1690772517044515744/99bdd733_8668676.png "屏幕截图")
 
+![输入图片说明](https://foruda.gitee.com/images/1690773015249885276/f2359448_8668676.png "屏幕截图")
+
 我看它跑KIITI数据集还是不错的
