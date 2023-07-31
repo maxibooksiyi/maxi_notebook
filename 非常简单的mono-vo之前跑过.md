@@ -29,3 +29,10 @@ https://stackoom.com/cn_en/question/3gcX4
 ![输入图片说明](https://foruda.gitee.com/images/1690776354130206857/3e8f85a6_8668676.png "屏幕截图")
 
 插了下是有多种用法，我不如改为直接给相机内参矩阵的用法
+
+
+![输入图片说明](https://foruda.gitee.com/images/1690776573985797856/edfb784c_8668676.png "屏幕截图")
+
+终于可以确切找到一个相机矩阵的赋值了，就参考这里的！！！！！
+https://blog.csdn.net/weixin_48592526/article/details/120393764
+![输入图片说明](https://foruda.gitee.com/images/1690776830174080469/a00e0d5d_8668676.png "屏幕截图")
