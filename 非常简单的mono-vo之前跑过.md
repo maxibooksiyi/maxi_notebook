@@ -2,3 +2,7 @@
 
 效果不好，现在回想有没有可能是标定参数没有给对？
 ![输入图片说明](https://foruda.gitee.com/images/1690772034598114984/394332ea_8668676.png "屏幕截图")
+
+相机内参这块改下得
+https://gitee.com/maxibooksiyi/ros_mono_vo/blob/master/src/mono_vo.cpp
+![输入图片说明](https://foruda.gitee.com/images/1690772517044515744/99bdd733_8668676.png "屏幕截图")
