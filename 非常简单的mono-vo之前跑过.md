@@ -38,3 +38,4 @@ https://blog.csdn.net/weixin_48592526/article/details/120393764
 ![输入图片说明](https://foruda.gitee.com/images/1690776830174080469/a00e0d5d_8668676.png "屏幕截图")
 
 如果是填f和pp的话，f是不是填fx或者fy就行了，因为两个一般值基本一样？
+然后pp两个数填相机内参矩阵里的cx和cy？
