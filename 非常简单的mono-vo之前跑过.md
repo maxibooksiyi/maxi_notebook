@@ -78,3 +78,6 @@ https://www.cvlibs.net/datasets/kitti/eval_odometry.php
 
 以前官方陈列的KITTI数据集和现在的目录似乎还不太一样
 ![输入图片说明](https://foruda.gitee.com/images/1690809365983889181/7a3653b7_8668676.png "屏幕截图")
+
+我下下来了，00.txt确实在这里面
+![输入图片说明](https://foruda.gitee.com/images/1690810767981827670/0c16d6f4_8668676.png "屏幕截图")
