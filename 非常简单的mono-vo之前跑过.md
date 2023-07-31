@@ -47,3 +47,7 @@ https://gitee.com/maxibooksiyi/ros_mono_vo-1/blob/main/src/mono_odom.cpp
 
 camera info话题里面就会由有内参矩阵K
 ![输入图片说明](https://foruda.gitee.com/images/1690783872143185939/dca0343e_8668676.png "屏幕截图")
+
+
+确认了它读取的内参是OK的，基于D435i的RGB图跑了一遍，感觉还是一般
+![输入图片说明](https://foruda.gitee.com/images/1690785306296343413/8019f6f7_8668676.png "屏幕截图")
