@@ -198,3 +198,5 @@ D435i是全局曝光的
 ![输入图片说明](https://foruda.gitee.com/images/1690871349487163640/1dcca384_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1690871361508440290/cd85fb90_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1690871378911346211/17755d52_8668676.png "屏幕截图")
+
+感觉有可能这个有关，或者外参不太对。
