@@ -5,3 +5,5 @@
 
 https://github.com/avisingh599/mono-vo
 ![输入图片说明](https://foruda.gitee.com/images/1690899517922897638/db28e802_8668676.png "屏幕截图")
+
+实际遇到最多的问题是，KITTI的数据集没有下全。
