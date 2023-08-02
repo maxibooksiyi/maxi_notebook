@@ -59,3 +59,8 @@ https://blog.csdn.net/laoyoutiaozZ/article/details/131397082
 
 rviz也还是白的
 ![输入图片说明](https://foruda.gitee.com/images/1690967775953732612/091b0c67_8668676.png "屏幕截图")
+
+
+会不会是我当初卸载cv_bridge的时候把一些rviz组件给卸载了。
+https://blog.csdn.net/weixin_42237861/article/details/124197306
+![输入图片说明](https://foruda.gitee.com/images/1690968876762433691/0b14b075_8668676.png "屏幕截图")
