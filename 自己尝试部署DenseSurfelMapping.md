@@ -88,3 +88,5 @@ https://blog.csdn.net/weixin_42237861/article/details/124197306
 ![输入图片说明](https://foruda.gitee.com/images/1690971786234731781/d108b6ca_8668676.png "屏幕截图")
 
 看来只要话题给到位了应该没什么问题，但是目前确实D435i一次性发出不了那么多话题。
+
+没法基于灰度图和单纯的深度图么
