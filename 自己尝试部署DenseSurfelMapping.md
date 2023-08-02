@@ -46,3 +46,7 @@ gnome-terminal --window -e 'bash -c " roslaunch realsense2_camera rs_camera_ster
 
 换为下面这个launch，双目灰度没有发出来，imu没有发出来
 ![输入图片说明](https://foruda.gitee.com/images/1690965868164841268/a575deb2_8668676.png "屏幕截图")
+
+订阅哪些话题可以在launch文件中改
+https://blog.csdn.net/laoyoutiaozZ/article/details/131397082
+![输入图片说明](https://foruda.gitee.com/images/1690966089111883632/c73eca79_8668676.png "屏幕截图")
