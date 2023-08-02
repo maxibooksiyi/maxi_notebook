@@ -51,7 +51,11 @@ DenseSurfelMapping订阅哪些话题可以在对应启动的launch文件中改
 https://blog.csdn.net/laoyoutiaozZ/article/details/131397082
 ![输入图片说明](https://foruda.gitee.com/images/1690966089111883632/c73eca79_8668676.png "屏幕截图")
 
-暂时改为订阅灰度图和单纯的深度图，至少有图像话题可以订阅
+暂时改为DenseSurfelMapping订阅灰度图和单纯的深度图，至少有图像话题可以订阅
+![输入图片说明](https://foruda.gitee.com/images/1690967817089021768/3437fbdb_8668676.png "屏幕截图")
 现在这节点图看着靠谱一点了
 ![输入图片说明](https://foruda.gitee.com/images/1690967521100833498/0637339c_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1690967586084909557/42401470_8668676.png "屏幕截图")
+
+rviz也还是白的
+![输入图片说明](https://foruda.gitee.com/images/1690967775953732612/091b0c67_8668676.png "屏幕截图")
