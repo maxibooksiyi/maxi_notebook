@@ -93,3 +93,7 @@ https://blog.csdn.net/weixin_42237861/article/details/124197306
 ![输入图片说明](https://foruda.gitee.com/images/1690972879178383805/fdc34892_8668676.png "屏幕截图")
 
 没法基于灰度图和单纯的深度图么
+
+这里也看到别人有rviz的缺模块的问题，但是不影响运行
+https://blog.csdn.net/qq_40904854/article/details/124390629
+![输入图片说明](https://foruda.gitee.com/images/1690974370769419752/468b1864_8668676.png "屏幕截图")
