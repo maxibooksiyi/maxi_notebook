@@ -64,3 +64,10 @@ rviz也还是白的
 会不会是我当初卸载cv_bridge的时候把一些rviz组件给卸载了。
 https://blog.csdn.net/weixin_42237861/article/details/124197306
 ![输入图片说明](https://foruda.gitee.com/images/1690968876762433691/0b14b075_8668676.png "屏幕截图")
+
+我把这两个apt install了
+![输入图片说明](https://foruda.gitee.com/images/1690969358400161561/e1cd0fa6_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1690969442087733563/56a41aa0_8668676.png "屏幕截图")
+再起DenseSurfelMapping爆红说找不到的rviz组件少了些，只剩下两个了
+![输入图片说明](https://foruda.gitee.com/images/1690969369825837545/fa0046c7_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1690969469149256012/0e9304f6_8668676.png "屏幕截图")
