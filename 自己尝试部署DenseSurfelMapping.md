@@ -51,7 +51,7 @@ DenseSurfelMapping订阅哪些话题可以在对应启动的launch文件中改
 https://blog.csdn.net/laoyoutiaozZ/article/details/131397082
 ![输入图片说明](https://foruda.gitee.com/images/1690966089111883632/c73eca79_8668676.png "屏幕截图")
 
-
+暂时改为订阅灰度图和单纯的深度图，至少有图像话题可以订阅
 现在这节点图看着靠谱一点了
 ![输入图片说明](https://foruda.gitee.com/images/1690967521100833498/0637339c_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1690967586084909557/42401470_8668676.png "屏幕截图")
