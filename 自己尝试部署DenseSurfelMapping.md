@@ -71,3 +71,7 @@ https://blog.csdn.net/weixin_42237861/article/details/124197306
 再起DenseSurfelMapping爆红说找不到的rviz组件少了些，只剩下两个了
 ![输入图片说明](https://foruda.gitee.com/images/1690969369825837545/fa0046c7_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1690969469149256012/0e9304f6_8668676.png "屏幕截图")
+
+我干脆`sudo apt-get install ros-noetic-rviz-*`
+再起，还是有这两个报红，然后rviz里面白色变为黑色但是还是没有看到东西
+![输入图片说明](https://foruda.gitee.com/images/1690969626622291747/394bfb72_8668676.png "屏幕截图")
