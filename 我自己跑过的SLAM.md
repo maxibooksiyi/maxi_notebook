@@ -43,6 +43,8 @@ SVO2.0 https://github.com/uzh-rpg/rpg_svo_pro_open  在18.04的ubuntu虚拟机�
 
 rtabmap 在Orin NX上单用D435i跑的，D435i驱动里面就有这个launch文件，稠密建图，同时也有位姿输出，可能是我第一个跑的以建图为主的SLAM，在Orin NX上没法实时跑 20230721
 
+mono-vo https://github.com/avisingh599/mono-vo 很简单的一个视觉里程计，集团土KITTI跑过也自己基于D435i跑过，效果一般但是确实代码简单原理清晰，去年就跑过，最近又重新跑了下20230802
+
 准备要弄的：
 rp-vio
 Dynamic-VINS
