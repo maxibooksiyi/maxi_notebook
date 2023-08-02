@@ -40,3 +40,9 @@ gnome-terminal --window -e 'bash -c " roslaunch realsense2_camera rs_camera_ster
 
 ![输入图片说明](https://foruda.gitee.com/images/1690963589829010570/a6c6c46a_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1690963552027206022/42750de8_8668676.png "屏幕截图")
+
+
+需要D435i同时发出RGB 双目灰度  深度 深度RGB对齐图以及IMU，量太大了，两个深度图以及Imu话题没有发出来。
+
+换为下面这个launch，双目灰度没有发出来，imu没有发出来
+![输入图片说明](https://foruda.gitee.com/images/1690965868164841268/a575deb2_8668676.png "屏幕截图")
