@@ -78,3 +78,6 @@ https://blog.csdn.net/weixin_42237861/article/details/124197306
 
 我看了下官方有提供bag包，我先用bag包跑下看看。
 ![输入图片说明](https://foruda.gitee.com/images/1690970557732574953/b41e89d0_8668676.png "屏幕截图")
+
+基于他们给的bag包跑起来了
+![输入图片说明](https://foruda.gitee.com/images/1690971640642182902/3c8892f6_8668676.png "屏幕截图")
