@@ -16,3 +16,9 @@ https://blog.csdn.net/qq_44339029/article/details/123751466
 
 再catkin_make就编译通过了
 ![输入图片说明](https://foruda.gitee.com/images/1690961800741628188/f76849a6_8668676.png "屏幕截图")
+
+我按照这个，先起Vins-fusion，再起DenseSurfelMapping
+https://blog.csdn.net/zsy00100/article/details/126228841?spm=1001.2014.3001.5501
+![输入图片说明](https://foruda.gitee.com/images/1690962621239784852/46caa9e0_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1690962611823813044/719905f6_8668676.png "屏幕截图")
