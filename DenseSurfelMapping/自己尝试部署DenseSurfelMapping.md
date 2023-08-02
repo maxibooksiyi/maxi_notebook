@@ -100,3 +100,6 @@ https://blog.csdn.net/weixin_42237861/article/details/124197306
 这里也看到别人有rviz的缺模块的问题，但是不影响运行
 https://blog.csdn.net/qq_40904854/article/details/124390629
 ![输入图片说明](https://foruda.gitee.com/images/1690974370769419752/468b1864_8668676.png "屏幕截图")
+
+哪怕在之前双目灰度+深度的基础上，再加一个RGB图像都不行了。可能真的USB口传输有限。
+不能灰度图+深度么？我感觉这样挺合理的呀。
