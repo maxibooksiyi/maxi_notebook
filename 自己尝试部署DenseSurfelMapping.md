@@ -27,3 +27,7 @@ https://blog.csdn.net/zsy00100/article/details/126228841?spm=1001.2014.3001.5501
 
 我看了下surfel_fusion节点要订阅的话题，它要订阅彩色以及深度和彩色对齐的深度图！！！！但是我没有发彩色话题以及和彩色对齐的深度图话题，这可能是为什么它没有起的原因。好像还会订阅vins回环的话题么？
 ![输入图片说明](https://foruda.gitee.com/images/1690962756933133072/ac202cee_8668676.png "屏幕截图")
+
+我把vins的回环打开，这个话题也有了
+![输入图片说明](https://foruda.gitee.com/images/1690963589829010570/a6c6c46a_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1690963552027206022/42750de8_8668676.png "屏幕截图")
