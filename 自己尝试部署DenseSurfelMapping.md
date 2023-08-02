@@ -81,3 +81,6 @@ https://blog.csdn.net/weixin_42237861/article/details/124197306
 
 基于他们给的bag包跑起来了
 ![输入图片说明](https://foruda.gitee.com/images/1690971640642182902/3c8892f6_8668676.png "屏幕截图")
+
+有这些图像话题，其实vins没有跑起来，它录的vins的输出结果
+![输入图片说明](https://foruda.gitee.com/images/1690971719368831583/11f4a468_8668676.png "屏幕截图")
