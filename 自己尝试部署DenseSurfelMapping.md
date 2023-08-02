@@ -29,5 +29,14 @@ https://blog.csdn.net/zsy00100/article/details/126228841?spm=1001.2014.3001.5501
 ![输入图片说明](https://foruda.gitee.com/images/1690962756933133072/ac202cee_8668676.png "屏幕截图")
 
 我把vins的回环打开，这个话题也有了
+
+```
+gnome-terminal --window -e 'bash -c " roslaunch realsense2_camera rs_camera_stereogray_depth_imu.launch; exec bash"' \
+--tab -e 'bash -c "sleep 10; source ~/vinsfusion_ws/devel/setup.bash;roslaunch vins vins_rviz.launch; exec bash"' \
+--tab -e 'bash -c "sleep 20; source ~/vinsfusion_ws/devel/setup.bash;rosrun vins vins_node ~/vinsfusion_ws/src/VINS-Fusion/config/maxidroneyee_realsense_d435i/realsense_stereo_imu_config.yaml; exec bash"' \
+--tab -e 'bash -c "sleep 25; source ~/vinsfusion_ws/devel/setup.bash;rosrun loop_fusion loop_fusion_node ~/vinsfusion_ws/src/VINS-Fusion/config/maxidroneyee_realsense_d435i/realsense_stereo_imu_config.yaml; exec bash"' \
+--window -e 'bash -c "sleep 30; rostopic echo /vins_estimator/odometry; exec bash"' \
+```
+
 ![输入图片说明](https://foruda.gitee.com/images/1690963589829010570/a6c6c46a_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1690963552027206022/42750de8_8668676.png "屏幕截图")
