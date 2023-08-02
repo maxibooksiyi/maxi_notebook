@@ -50,3 +50,7 @@ gnome-terminal --window -e 'bash -c " roslaunch realsense2_camera rs_camera_ster
 DenseSurfelMapping订阅哪些话题可以在对应启动的launch文件中改
 https://blog.csdn.net/laoyoutiaozZ/article/details/131397082
 ![输入图片说明](https://foruda.gitee.com/images/1690966089111883632/c73eca79_8668676.png "屏幕截图")
+
+
+现在这节点图看着靠谱一点了
+![输入图片说明](https://foruda.gitee.com/images/1690967521100833498/0637339c_8668676.png "屏幕截图")
