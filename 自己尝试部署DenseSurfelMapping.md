@@ -21,7 +21,9 @@ https://blog.csdn.net/qq_44339029/article/details/123751466
 https://blog.csdn.net/zsy00100/article/details/126228841?spm=1001.2014.3001.5501
 ![输入图片说明](https://foruda.gitee.com/images/1690962621239784852/46caa9e0_8668676.png "屏幕截图")
 
+目前好像没有真正起起来
 ![输入图片说明](https://foruda.gitee.com/images/1690962611823813044/719905f6_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1690962814316619535/fd85a700_8668676.png "屏幕截图")
 
-我看了下surfel_fusion节点要订阅的话题，它要定点彩色以及深度和彩色对齐的深度图！！！！
+我看了下surfel_fusion节点要订阅的话题，它要订阅彩色以及深度和彩色对齐的深度图！！！！但是我没有发彩色话题以及和彩色对齐的深度图话题，这可能是为什么它没有起的原因。
 ![输入图片说明](https://foruda.gitee.com/images/1690962756933133072/ac202cee_8668676.png "屏幕截图")
