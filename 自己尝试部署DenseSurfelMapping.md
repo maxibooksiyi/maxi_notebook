@@ -75,3 +75,6 @@ https://blog.csdn.net/weixin_42237861/article/details/124197306
 我干脆`sudo apt-get install ros-noetic-rviz-*`
 再起，还是有这两个报红，然后rviz里面白色变为黑色但是还是没有看到东西
 ![输入图片说明](https://foruda.gitee.com/images/1690969626622291747/394bfb72_8668676.png "屏幕截图")
+
+我看了下官方有提供bag包，我先用bag包跑下看看。
+![输入图片说明](https://foruda.gitee.com/images/1690970557732574953/b41e89d0_8668676.png "屏幕截图")
