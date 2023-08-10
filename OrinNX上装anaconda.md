@@ -58,3 +58,8 @@ https://www.anaconda.com/download#downloads
 ![输入图片说明](https://foruda.gitee.com/images/1691651373134999125/646af778_8668676.png "屏幕截图")
 
 我发现这对应的python3.11
+
+
+![输入图片说明](https://foruda.gitee.com/images/1691653668924766081/fb90283a_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691653800179078284/77b40925_8668676.png "屏幕截图")\
+![输入图片说明](https://foruda.gitee.com/images/1691653822046003392/3ff3f4aa_8668676.png "屏幕截图")
