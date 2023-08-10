@@ -3,3 +3,9 @@ https://github.com/EryiXie/PlaneRecNet
 ![输入图片说明](https://foruda.gitee.com/images/1691647433046900613/0ce7c56d_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1691647619120145477/492311bb_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1691647831945160923/a3313ae6_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691648753594653975/de885e22_8668676.png "屏幕截图")
+
+python3 simple_inference.py --config=PlaneRecNet_101_config --trained_model=weights/PlaneRecNet_101_9_125000.pth  --image=data/example_nyu.jpg
+
+但是运行这句出现 cuda相关的报错，这个在虚拟机里面可能就不好弄了
+![输入图片说明](https://foruda.gitee.com/images/1691648813249840417/0e3e2e21_8668676.png "屏幕截图")
