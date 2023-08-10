@@ -14,3 +14,6 @@
 ![输入图片说明](https://foruda.gitee.com/images/1691658138664746053/f09b5b63_8668676.png "屏幕截图")
 https://www.sohu.com/a/637342451_121124366
 ![输入图片说明](https://foruda.gitee.com/images/1691658194605598673/17797119_8668676.png "屏幕截图")
+
+http://cdmd.cnki.com.cn/Article/CDMD-91002-1021828464.htm
+![输入图片说明](https://foruda.gitee.com/images/1691658371187784774/e7175c9b_8668676.png "屏幕截图")
