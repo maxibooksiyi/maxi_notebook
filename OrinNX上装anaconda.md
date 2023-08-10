@@ -54,3 +54,5 @@ https://www.anaconda.com/download#downloads
 ![输入图片说明](https://foruda.gitee.com/images/1691649316639175973/4e66ed93_8668676.png "屏幕截图")
 
 下下来就是一个.sh
+
+![输入图片说明](https://foruda.gitee.com/images/1691651373134999125/646af778_8668676.png "屏幕截图")
