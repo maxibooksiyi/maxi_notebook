@@ -9,3 +9,6 @@ https://github.com/EryiXie/PlaneRecNet
 YOLO什么的也类似对吧，环境搭建好了,权重文件下好，就可以直接运行了。
 
 借助于conda确实会方便许多。
+
+
+部署YOLO也是有个 pip install -r requirements.txt 
