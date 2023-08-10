@@ -2,7 +2,7 @@
 ![输入图片说明](https://foruda.gitee.com/images/1691649260301691946/cf1b809c_8668676.png "屏幕截图")
 
 
-```
+
 在 Ubuntu 18.04 上安装 Anaconda，您可以按照以下步骤进行操作：
 
 1. 在浏览器中打开 Anaconda 官方网站：https://www.anaconda.com/products/individual#linux。
@@ -42,7 +42,7 @@
    如果显示了 Conda 的版本号，则表示安装成功。
 
 现在您已经成功在 Ubuntu 18.04 上安装了 Anaconda。您可以使用 conda 命令来管理和创建 Python 环境，并安装所需的包和库。请注意，在使用 Anaconda 进行开发时，建议使用 conda 创建和管理环境，以隔离项目的依赖关系并确保环境的一致性。
-```
+
 
 https://www.anaconda.com/download#downloads
 ![输入图片说明](https://foruda.gitee.com/images/1691649316639175973/4e66ed93_8668676.png "屏幕截图")
