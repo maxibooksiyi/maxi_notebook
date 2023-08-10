@@ -146,3 +146,5 @@ NumberNet-1.1                        zsh_history
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1691654131857161760/3a556cc8_8668676.png "屏幕截图")
+我试了下直接这样后面不跟python版本也可以
+![输入图片说明](https://foruda.gitee.com/images/1691654454386033356/e59d6732_8668676.png "屏幕截图")
