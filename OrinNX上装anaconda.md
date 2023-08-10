@@ -43,6 +43,12 @@
 
 现在您已经成功在 Ubuntu 18.04 上安装了 Anaconda。您可以使用 conda 命令来管理和创建 Python 环境，并安装所需的包和库。请注意，在使用 Anaconda 进行开发时，建议使用 conda 创建和管理环境，以隔离项目的依赖关系并确保环境的一致性。
 
+https://blog.csdn.net/weixin_54251829/article/details/120672177
+![输入图片说明](https://foruda.gitee.com/images/1691651154185930604/8e61d513_8668676.png "屏幕截图")
+
+https://betheme.net/houduan/88845.html?action=onClick
+![输入图片说明](https://foruda.gitee.com/images/1691651240775842965/e938e525_8668676.png "屏幕截图")
+
 
 https://www.anaconda.com/download#downloads
 ![输入图片说明](https://foruda.gitee.com/images/1691649316639175973/4e66ed93_8668676.png "屏幕截图")
