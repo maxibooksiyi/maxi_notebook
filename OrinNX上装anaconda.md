@@ -56,3 +56,5 @@ https://www.anaconda.com/download#downloads
 下下来就是一个.sh
 
 ![输入图片说明](https://foruda.gitee.com/images/1691651373134999125/646af778_8668676.png "屏幕截图")
+
+我发现这对应的python3.11
