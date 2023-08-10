@@ -63,3 +63,5 @@ https://www.anaconda.com/download#downloads
 ![输入图片说明](https://foruda.gitee.com/images/1691653668924766081/fb90283a_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1691653800179078284/77b40925_8668676.png "屏幕截图")\
 ![输入图片说明](https://foruda.gitee.com/images/1691653822046003392/3ff3f4aa_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1691653873536976777/fdffec7f_8668676.png "屏幕截图")
