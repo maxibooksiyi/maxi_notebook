@@ -9,3 +9,5 @@ python3 simple_inference.py --config=PlaneRecNet_101_config --trained_model=weig
 
 但是运行这句出现 cuda相关的报错，这个在虚拟机里面可能就不好弄了
 ![输入图片说明](https://foruda.gitee.com/images/1691648813249840417/0e3e2e21_8668676.png "屏幕截图")
+
+要么去NX上跑跑？
