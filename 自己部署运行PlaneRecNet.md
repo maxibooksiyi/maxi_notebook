@@ -14,3 +14,5 @@ python3 simple_inference.py --config=PlaneRecNet_101_config --trained_model=weig
 
 ![输入图片说明](https://foruda.gitee.com/images/1691654855836085783/f9c0f5b4_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1691654863710794121/d7a04dbf_8668676.png "屏幕截图")
+居然没装pytorch?
+![输入图片说明](https://foruda.gitee.com/images/1691654914956116281/c386b1e3_8668676.png "屏幕截图")
