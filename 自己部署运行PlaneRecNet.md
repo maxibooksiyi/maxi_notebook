@@ -49,3 +49,6 @@ https://blog.csdn.net/hhhhhhhhhhwwwwwwwwww/article/details/128031135
 
 
 ![输入图片说明](https://foruda.gitee.com/images/1691720409154273893/8e9eea24_8668676.png "屏幕截图")
+
+安装torchvision可以参考这里，关键是版本要确定好
+![输入图片说明](https://foruda.gitee.com/images/1691721864026884349/247fb94a_8668676.png "屏幕截图")
