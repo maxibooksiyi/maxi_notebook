@@ -1,6 +1,9 @@
 PlaneRecNet环境部署运行步骤整理
 
 因为需要CUDA,所以选择在OrinNX上运行
+我的这个OrinNX对应的jetpack版本和python版本如下，这个会影响到后面安装torch和torchvision的版本。以及anaconda创建虚拟环境时候对应的Python版本。
+![输入图片说明](https://foruda.gitee.com/images/1691733949804560027/4df55adf_8668676.png "屏幕截图")
+
 
 先装anaconda
 先去anaconda官网下对应的sh文件，OrinNX是arm平台，对应选择红框所示的。
@@ -28,9 +31,32 @@ conda --version
 
 基于anaconda创建虚拟环境
 
+```
+conda create -n PlaneRecNet1 python=3.8
+```
+激活进入对应虚拟环境，注意后面python相关的环境组件安装需要在这个虚拟环境内进行,以及运行对应PlaneRecNet的脚本时
+
+```
+conda activate PlaneRecNet1
+```
+
+
 下PlaneRecNet
 
+```
+git clone https://gitee.com/maxibooksiyi/PlaneRecNet
+cd PlaneRecNet
+```
+
+
 装环境
+首先装PlaneRecNet指定的一些东西
+运行PlaneRecNet的readme里所说的
+
+```
+conda env create -f environment.yml
+```
+运行完这个，其实还是有一些包没有装的，因为现在直接运行`python3 simple_inference.py --config=PlaneRecNet_101_config --trained_model=weights/PlaneRecNet_101_9_125000.pth --image=data/example_nyu.jpg`这个命令还跑不起来。会出现缺包的情况。
 
 装pytorch torchversion
 
