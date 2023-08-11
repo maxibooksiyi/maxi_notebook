@@ -8,6 +8,10 @@ https://zhuanlan.zhihu.com/p/526811246?utm_id=0
 fusion就是融合的意思
 ![输入图片说明](https://foruda.gitee.com/images/1691741745255347562/96ee6668_8668676.png "屏幕截图")
 
+![输入图片说明](https://foruda.gitee.com/images/1691741802457622889/30f50977_8668676.png "屏幕截图")
+https://github.com/andyzeng/tsdf-fusion-python
+![输入图片说明](https://foruda.gitee.com/images/1691741832331793280/666f1592_8668676.png "屏幕截图")
+
 我看TANDEM稠密建图的步骤就是依靠MVSNET得到深度图，再用TSDF-FUSION融合深度图，感觉是个独立的模块，而且TANDEM就是直接把MVSNET的代码放进来的
 https://gitee.com/maxibooksiyi/tandem/tree/master
 ![输入图片说明](https://foruda.gitee.com/images/1691739534189817625/28dcf042_8668676.png "屏幕截图")
