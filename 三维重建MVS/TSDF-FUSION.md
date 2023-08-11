@@ -55,3 +55,6 @@ https://gitee.com/maxibooksiyi/MVSNet_pytorch
 
 
 现在算是对这些fusion   MVSNet   DenseSurfelMapping  TANDEM 等有点清晰的认识了
+
+PointMVSNet也是最后一步融合深度图，感觉这些MVSNet的变种都步骤差不多。
+![输入图片说明](https://foruda.gitee.com/images/1691744472120819607/59b42e2d_8668676.png "屏幕截图")
