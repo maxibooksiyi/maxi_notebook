@@ -98,3 +98,9 @@ https://blog.csdn.net/DHB1289752316/article/details/117849618
 ![输入图片说明](https://foruda.gitee.com/images/1691726790305815778/64aa1f29_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1691727172697979165/82d004ac_8668676.png "屏幕截图")
+
+然后再运行python3 simple_inference.py --config=PlaneRecNet_101_config --trained_model=weights/PlaneRecNet_101_9_125000.pth  --image=data/example_nyu.jpg
+![输入图片说明](https://foruda.gitee.com/images/1691727777222457252/3460bda5_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691727809284411132/996c72a7_8668676.png "屏幕截图")
+这个似乎是刚生成的结果
+![输入图片说明](https://foruda.gitee.com/images/1691727831670531489/47170218_8668676.png "屏幕截图")
