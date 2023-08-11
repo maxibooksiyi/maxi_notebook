@@ -54,4 +54,4 @@ https://gitee.com/maxibooksiyi/MVSNet_pytorch
 ![输入图片说明](https://foruda.gitee.com/images/1691744001296969925/b23d874a_8668676.png "屏幕截图")
 
 
-现在算是对这些fusion   MVSNet   TANDEM 等有点清晰的认识了
+现在算是对这些fusion   MVSNet   DenseSurfelMapping  TANDEM 等有点清晰的认识了
