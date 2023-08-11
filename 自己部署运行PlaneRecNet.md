@@ -110,3 +110,6 @@ https://blog.csdn.net/DHB1289752316/article/details/117849618
 ![输入图片说明](https://foruda.gitee.com/images/1691728030990368682/1ad46446_8668676.png "屏幕截图")
 原来仓库里面是没有深度图和检测结果的！！！！！看来它平面检测是建立在深度图的基础之上的？
 ![输入图片说明](https://foruda.gitee.com/images/1691727904606713730/2b6639c7_8668676.png "屏幕截图")
+
+是否这种深度学习网络对图像分辨率都很敏感。
+![输入图片说明](https://foruda.gitee.com/images/1691728125317760245/bbbd1345_8668676.png "屏幕截图")
