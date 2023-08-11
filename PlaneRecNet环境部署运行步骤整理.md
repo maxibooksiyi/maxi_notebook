@@ -61,5 +61,7 @@ conda env create -f environment.yml
 装pytorch torchversion
 
 下权重文件
+![输入图片说明](https://foruda.gitee.com/images/1691734320090541262/9f38d535_8668676.png "屏幕截图")
 
 运行
+`python3 simple_inference.py --config=PlaneRecNet_101_config --trained_model=weights/PlaneRecNet_101_9_125000.pth --image=data/example_nyu.jpg`
