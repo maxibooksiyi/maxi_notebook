@@ -17,3 +17,9 @@ conda activate MVSNet
 ![输入图片说明](https://foruda.gitee.com/images/1691736198284213715/78b9fd76_8668676.png "屏幕截图")
 
 装pythorch
+
+```
+pip install torch-2.0.0+nv23.05-cp38-cp38-linux_aarch64.whl
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1691736475500194361/e0052d65_8668676.png "屏幕截图")
