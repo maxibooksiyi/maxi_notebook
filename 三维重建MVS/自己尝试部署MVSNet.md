@@ -3,3 +3,7 @@ https://blog.csdn.net/qq_43307074/article/details/128011842
 ![输入图片说明](https://foruda.gitee.com/images/1691590084836024592/836ca869_8668676.png "屏幕截图")
 碰到磁盘空间不够。
 ![输入图片说明](https://foruda.gitee.com/images/1691590858258663370/f22a21d8_8668676.png "屏幕截图")
+
+
+虽然看到了这个，但是我还是想在OrinNX上试一下
+![输入图片说明](https://foruda.gitee.com/images/1691736045566932491/7c9ce7eb_8668676.png "屏幕截图")
