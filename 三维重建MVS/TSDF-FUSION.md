@@ -47,3 +47,8 @@ https://blog.csdn.net/double_ZZZ/article/details/122617236?spm=1001.2101.3001.66
 
 从这也可以看出，MVSNet里面也有 depthfusion
 ![输入图片说明](https://foruda.gitee.com/images/1691743915694657233/dccacc5a_8668676.png "屏幕截图")
+
+MVSNet里面也是有深度图融合的，最后一步，似乎作者是简单写的一个融合？
+MVSNet的关键创新点应该是基于深度学习得到深度图吧？
+https://gitee.com/maxibooksiyi/MVSNet_pytorch
+![输入图片说明](https://foruda.gitee.com/images/1691744001296969925/b23d874a_8668676.png "屏幕截图")
