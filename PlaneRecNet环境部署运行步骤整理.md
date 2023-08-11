@@ -58,9 +58,25 @@ conda env create -f environment.yml
 ```
 运行完这个，其实还是有一些包没有装的，因为现在直接运行`python3 simple_inference.py --config=PlaneRecNet_101_config --trained_model=weights/PlaneRecNet_101_9_125000.pth --image=data/example_nyu.jpg`这个命令还跑不起来。会出现缺包的情况。
 
-装pytorch torchversion
+装pytorch，装pytorch其实就是装pytorch和torchversion
+参照这篇博客即可：https://blog.csdn.net/hhhhhhhhhhwwwwwwwwww/article/details/128031135
+![输入图片说明](https://foruda.gitee.com/images/1691734683911881794/19de45b0_8668676.png "屏幕截图")
+
+把对应版本的whl文件下下来，拷贝到OrinNX上，在对应虚拟环境的终端下pip install torch-2.0.0+nv23.05-cp38-cp38-linux_aarch64.whl即可。
+![输入图片说明](https://foruda.gitee.com/images/1691734724015928698/5a315470_8668676.png "屏幕截图")
+
+装torchversion，关键是确定好版本，
+然后直接
+
+```
+git clone --branch  v0.15.2 https://github.com/pytorch/vision torchvision
+cd torchvision
+python setup.py install --user 
+```
+
 
 下权重文件
+https://gitee.com/maxibooksiyi/PlaneRecNet
 ![输入图片说明](https://foruda.gitee.com/images/1691734320090541262/9f38d535_8668676.png "屏幕截图")
 
 运行
