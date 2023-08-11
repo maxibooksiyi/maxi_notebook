@@ -61,7 +61,7 @@ conda env create -f environment.yml
 装pytorch，装pytorch其实就是装pytorch和torchversion
 参照这篇博客即可：https://blog.csdn.net/hhhhhhhhhhwwwwwwwwww/article/details/128031135
 ![输入图片说明](https://foruda.gitee.com/images/1691734683911881794/19de45b0_8668676.png "屏幕截图")
-
+因为我的OrinNX是jetpack5.1.1和python3.8，所以下的torch-2.0.0+nv23.05-cp38-cp38-linux_aarch64.whl
 把对应版本的whl文件下下来，拷贝到OrinNX上，在对应虚拟环境的终端下pip install torch-2.0.0+nv23.05-cp38-cp38-linux_aarch64.whl即可。
 ![输入图片说明](https://foruda.gitee.com/images/1691734724015928698/5a315470_8668676.png "屏幕截图")
 
