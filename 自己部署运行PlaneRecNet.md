@@ -96,3 +96,5 @@ https://blog.csdn.net/DHB1289752316/article/details/117849618
 权重文件好像得专门在这下
 ![输入图片说明](https://foruda.gitee.com/images/1691726777946019618/71cfeff5_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1691726790305815778/64aa1f29_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1691727172697979165/82d004ac_8668676.png "屏幕截图")
