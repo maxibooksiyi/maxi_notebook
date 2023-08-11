@@ -32,3 +32,6 @@ conda create -n PlaneRecNet1 python=3.8
 
 现在成缺cv2了
 ![输入图片说明](https://foruda.gitee.com/images/1691719479533165499/1ea08164_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691719575004697837/92c653e5_8668676.png "屏幕截图")
+现在又回到说缺torch了
+![输入图片说明](https://foruda.gitee.com/images/1691719588590235399/65fcf528_8668676.png "屏幕截图")
