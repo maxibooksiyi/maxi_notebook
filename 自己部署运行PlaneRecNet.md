@@ -61,3 +61,11 @@ https://github.com/pytorch/vision
 
 torchvision的0.15版本又分好多....
 ![输入图片说明](https://foruda.gitee.com/images/1691722885791941201/9b379bcc_8668676.png "屏幕截图")
+
+
+我把torch-2.0.0+nv23.05-cp38-cp38-linux_aarch64.whl下下来了
+```
+pip install torch-2.0.0+nv23.05-cp38-cp38-linux_aarch64.whl
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1691723887835178691/38b432ea_8668676.png "屏幕截图")
