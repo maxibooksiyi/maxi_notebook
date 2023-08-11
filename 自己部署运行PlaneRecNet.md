@@ -19,3 +19,13 @@ python3 simple_inference.py --config=PlaneRecNet_101_config --trained_model=weig
 可能pytorch没法二进制安装
 https://blog.csdn.net/weixin_54251829/article/details/120672177
 ![输入图片说明](https://foruda.gitee.com/images/1691654998787017829/c1fbc4bc_8668676.png "屏幕截图")
+
+
+之前没有指定python版本创建时给我默认的python2.7的，现在我重新创建一个
+
+```
+conda create -n PlaneRecNet1 python=3.8
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1691719172570273235/cd3fbf09_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691719227286816629/8ad4bf9f_8668676.png "屏幕截图")
