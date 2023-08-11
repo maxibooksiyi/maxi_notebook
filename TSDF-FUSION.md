@@ -7,3 +7,8 @@ https://gitee.com/maxibooksiyi/tandem/tree/master
 ![输入图片说明](https://foruda.gitee.com/images/1691739534189817625/28dcf042_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1691739817954704289/037b1615_8668676.png "屏幕截图")
+
+
+所以那些想要稠密建图的SLAM的关键是，有深度图，同时做深度图融合。
+RGBDSLAM是已经有深度图了，就直接做深度图融合了！！！！！！！！！TSDF也用用到，所以现在清楚那些fusion系列为什么叫fusion了吧！！！！！
+他们就主要干这些事情。
