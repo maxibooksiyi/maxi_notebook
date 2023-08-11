@@ -56,7 +56,7 @@ cd PlaneRecNet
 ```
 conda env create -f environment.yml
 ```
-运行完这个，其实还是有一些包没有装的，因为现在直接运行`python3 simple_inference.py --config=PlaneRecNet_101_config --trained_model=weights/PlaneRecNet_101_9_125000.pth --image=data/example_nyu.jpg`这个命令还跑不起来。会出现缺包的情况。
+运行完这个，其实还是有一些包没有装的，因为现在直接运行`python3 simple_inference.py --config=PlaneRecNet_101_config --trained_model=weights/PlaneRecNet_101_9_125000.pth --image=data/example_nyu.jpg`这个命令还跑不起来。会出现缺包的情况，主要是缺pytorch。其他缺的一些如cv2等等的百度下就能一条命令解决了。
 
 装pytorch，装pytorch其实就是装pytorch和torchversion
 参照这篇博客即可：https://blog.csdn.net/hhhhhhhhhhwwwwwwwwww/article/details/128031135
@@ -66,7 +66,10 @@ conda env create -f environment.yml
 ![输入图片说明](https://foruda.gitee.com/images/1691734724015928698/5a315470_8668676.png "屏幕截图")
 
 装torchversion，关键是确定好版本，确定什么版本，下什么分支
-然后直接
+torchversion的github主页https://github.com/pytorch/vision有给版本对应。可以看到，我下2.0版本的pytorch对应的torchversion的版本是0.15，但是分支里面0.15的又有很多，我干脆下最新的0.15版本的，也就是v0.15.2分支。
+![输入图片说明](https://foruda.gitee.com/images/1691735294764683170/cf9fa831_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691735384247915578/9a836600_8668676.png "屏幕截图")
+然后直接运行下面命令，最后一个命令可能需要运行较长时间
 
 ```
 git clone --branch  v0.15.2 https://github.com/pytorch/vision torchvision
@@ -82,3 +85,6 @@ https://gitee.com/maxibooksiyi/PlaneRecNet
 运行
 输入文件是data/example_nyu.jpg，会在相同文件夹下输出两个图片，一个深度图，一个平面检测图。
 `python3 simple_inference.py --config=PlaneRecNet_101_config --trained_model=weights/PlaneRecNet_101_9_125000.pth --image=data/example_nyu.jpg`
+
+![输入图片说明](https://foruda.gitee.com/images/1691735419379789309/f30a7e46_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691735436031624244/00dd4974_8668676.png "屏幕截图")
