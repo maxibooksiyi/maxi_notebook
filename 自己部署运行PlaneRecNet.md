@@ -113,3 +113,6 @@ https://blog.csdn.net/DHB1289752316/article/details/117849618
 
 是否这种深度学习网络对图像分辨率都很敏感。
 ![输入图片说明](https://foruda.gitee.com/images/1691728125317760245/bbbd1345_8668676.png "屏幕截图")
+
+
+看来这些基本把环境部署好，权重文件下好，就可以直接运行了，YOLO也是这样。
