@@ -23,3 +23,14 @@ pip install torch-2.0.0+nv23.05-cp38-cp38-linux_aarch64.whl
 ```
 
 ![输入图片说明](https://foruda.gitee.com/images/1691736475500194361/e0052d65_8668676.png "屏幕截图")
+既然说缺numpy我再pip install numpy
+![输入图片说明](https://foruda.gitee.com/images/1691736530028917510/52f05707_8668676.png "屏幕截图")
+
+可能torchvision在这个OrinNX上装过一次了，所以这次在一个新的虚拟环境下装很快就装完了。
+```
+git clone --branch  v0.15.2 https://github.com/pytorch/vision torchvision
+cd torchvision
+python setup.py install --user 
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1691736591020591411/fd4cb3ec_8668676.png "屏幕截图")
