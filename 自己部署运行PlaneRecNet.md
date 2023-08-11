@@ -116,3 +116,23 @@ https://blog.csdn.net/DHB1289752316/article/details/117849618
 
 
 看来这些基本把环境部署好，权重文件下好，就可以直接运行了，YOLO也是这样。借助于conda解决环境冲突的问题。
+
+
+=============================================================================
+PlaneRecNet环境部署运行步骤整理
+
+因为需要CUDA,所以选择在OrinNX上运行
+
+先装anaconda
+
+基于anaconda创建虚拟环境
+
+下PlaneRecNet
+
+装环境
+
+装pytorch torchversion
+
+下权重文件
+
+运行
