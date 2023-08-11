@@ -46,3 +46,6 @@ https://forums.developer.nvidia.com/t/pytorch-for-jetson/72048
 似乎是torch与torchvision都得装，看网上的教程
 https://blog.csdn.net/hhhhhhhhhhwwwwwwwwww/article/details/128031135
 ![输入图片说明](https://foruda.gitee.com/images/1691719982916412738/2b894370_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1691720409154273893/8e9eea24_8668676.png "屏幕截图")
