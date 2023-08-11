@@ -83,3 +83,7 @@ https://blog.csdn.net/hhhhhhhhhhwwwwwwwwww/article/details/127261463
 
 装torchvision的时间挺长的，但还是装完了
 ![输入图片说明](https://foruda.gitee.com/images/1691725990594258192/0f383695_8668676.png "屏幕截图")
+
+
+现在再回来运行PlaneRecNet，不说缺torch，变为缺scipy了
+![输入图片说明](https://foruda.gitee.com/images/1691726075527419658/eb09ab6c_8668676.png "屏幕截图")
