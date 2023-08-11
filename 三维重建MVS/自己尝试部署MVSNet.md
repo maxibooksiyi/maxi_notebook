@@ -7,3 +7,11 @@ https://blog.csdn.net/qq_43307074/article/details/128011842
 
 虽然看到了这个，但是我还是想在OrinNX上试一下
 ![输入图片说明](https://foruda.gitee.com/images/1691736045566932491/7c9ce7eb_8668676.png "屏幕截图")
+
+```
+conda create -n MSVNet python=3.8
+conda activate MVSNet
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1691736189373136780/f49b25e4_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691736198284213715/78b9fd76_8668676.png "屏幕截图")
