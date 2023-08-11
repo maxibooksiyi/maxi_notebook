@@ -52,3 +52,6 @@ https://blog.csdn.net/hhhhhhhhhhwwwwwwwwww/article/details/128031135
 
 安装torchvision可以参考这里，关键是版本要确定好
 ![输入图片说明](https://foruda.gitee.com/images/1691721864026884349/247fb94a_8668676.png "屏幕截图")
+
+其实Github这里有给版本对应关系
+![输入图片说明](https://foruda.gitee.com/images/1691722155947504527/37876f11_8668676.png "屏幕截图")
