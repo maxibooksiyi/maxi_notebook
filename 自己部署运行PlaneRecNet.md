@@ -117,6 +117,19 @@ https://blog.csdn.net/DHB1289752316/article/details/117849618
 
 看来这些基本把环境部署好，权重文件下好，就可以直接运行了，YOLO也是这样。借助于conda解决环境冲突的问题。
 
+我自己又放了一张D435i拍的彩色图片，640*480分辨率的，文件名是image.png
+![输入图片说明](https://foruda.gitee.com/images/1691732933231105441/89222491_8668676.png "屏幕截图")
+运行下面命令之后
+
+```
+python3 simple_inference.py --config=PlaneRecNet_101_config --trained_model=weights/PlaneRecNet_101_9_125000.pth  --image=data/image.png
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1691732979592977542/42bb05ee_8668676.png "屏幕截图")
+对应文件夹里面也新增了这两张图片！！！！一个深度图一个平面分割图。这个深度图的效果还是震撼到我了的！！！！
+![输入图片说明](https://foruda.gitee.com/images/1691733021966785913/66b302dc_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691733050613320960/354a0b7f_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691733072287471259/385d3d20_8668676.png "屏幕截图")
 
 =============================================================================
 PlaneRecNet环境部署运行步骤整理
