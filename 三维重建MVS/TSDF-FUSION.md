@@ -59,3 +59,6 @@ https://gitee.com/maxibooksiyi/MVSNet_pytorch
 PointMVSNet也是最后一步融合深度图，感觉这些MVSNet的变种都步骤差不多。
 https://blog.csdn.net/shenpeizhang/article/details/106248795?spm=1001.2101.3001.6650.14&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-14-106248795-blog-128011842.235%5Ev38%5Epc_relevant_sort_base1&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-14-106248795-blog-128011842.235%5Ev38%5Epc_relevant_sort_base1&utm_relevant_index=18
 ![输入图片说明](https://foruda.gitee.com/images/1691744472120819607/59b42e2d_8668676.png "屏幕截图")
+
+
+而且之前的fusion系列是需要GPU的对吧
