@@ -80,4 +80,5 @@ https://gitee.com/maxibooksiyi/PlaneRecNet
 ![输入图片说明](https://foruda.gitee.com/images/1691734320090541262/9f38d535_8668676.png "屏幕截图")
 
 运行
+输入文件是data/example_nyu.jpg，会在相同文件夹下输出两个图片，一个深度图，一个平面检测图。
 `python3 simple_inference.py --config=PlaneRecNet_101_config --trained_model=weights/PlaneRecNet_101_9_125000.pth --image=data/example_nyu.jpg`
