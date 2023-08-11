@@ -56,3 +56,5 @@ https://blog.csdn.net/hhhhhhhhhhwwwwwwwwww/article/details/128031135
 其实Github这里有给版本对应关系
 https://github.com/pytorch/vision
 ![输入图片说明](https://foruda.gitee.com/images/1691722155947504527/37876f11_8668676.png "屏幕截图")
+
+那这样我的torch可以装v2.0的，torchvision装
