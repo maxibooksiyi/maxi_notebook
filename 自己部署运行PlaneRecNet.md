@@ -107,5 +107,6 @@ https://blog.csdn.net/DHB1289752316/article/details/117849618
 ![输入图片说明](https://foruda.gitee.com/images/1691727885506218262/e0df870f_8668676.png "屏幕截图")
 以及深度图
 ![输入图片说明](https://foruda.gitee.com/images/1691727921501462258/03c3bd4c_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691728030990368682/1ad46446_8668676.png "屏幕截图")
 原来仓库里面是没有深度图和检测结果的！！！！！看来它平面检测是建立在深度图的基础之上的？
 ![输入图片说明](https://foruda.gitee.com/images/1691727904606713730/2b6639c7_8668676.png "屏幕截图")
