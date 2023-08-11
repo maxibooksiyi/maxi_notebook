@@ -90,3 +90,6 @@ https://blog.csdn.net/hhhhhhhhhhwwwwwwwwww/article/details/127261463
 https://blog.csdn.net/DHB1289752316/article/details/117849618
 ![输入图片说明](https://foruda.gitee.com/images/1691726157603217820/78aa32a1_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1691726169603653937/732cf2d6_8668676.png "屏幕截图")
+
+再运行现在说缺权重文件了
+![输入图片说明](https://foruda.gitee.com/images/1691726206931537624/a824a5e7_8668676.png "屏幕截图")
