@@ -38,4 +38,5 @@ ego可能连深度图都没有融合直接叠加了吧？只是注意更新一�
 
 
 之前跑的这个DenseSurfelMapping其关键也还是说怎么实时地融合深度图，估计出深度图不在这里面。估计出深度图有另外的深度学习方案。
+https://gitee.com/maxibooksiyi/DenseSurfelMapping
 ![输入图片说明](https://foruda.gitee.com/images/1691742665441732161/e3c1f9b6_8668676.png "屏幕截图")
