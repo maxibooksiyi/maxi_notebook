@@ -42,3 +42,5 @@ conda create -n PlaneRecNet1 python=3.8
 那正好可以下这两个
 https://forums.developer.nvidia.com/t/pytorch-for-jetson/72048
 ![输入图片说明](https://foruda.gitee.com/images/1691719743807590740/9685255c_8668676.png "屏幕截图")
+
+似乎是torch与torchvision都得装，看网上的教程
