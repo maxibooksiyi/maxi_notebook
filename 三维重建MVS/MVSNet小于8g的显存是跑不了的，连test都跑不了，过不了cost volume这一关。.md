@@ -1,3 +1,6 @@
 MVSNet小于8g的显存是跑不了的，连test都跑不了，过不了cost volume这一关。
 https://blog.csdn.net/zhingzt/article/details/127938505?spm=1001.2101.3001.6650.4&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-4-127938505-blog-128011842.235%5Ev38%5Epc_relevant_sort_base1&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-4-127938505-blog-128011842.235%5Ev38%5Epc_relevant_sort_base1&utm_relevant_index=8
 ![输入图片说明](https://foruda.gitee.com/images/1691639716717308273/3326510e_8668676.png "屏幕截图")
+
+https://blog.csdn.net/Fallenhell/article/details/120623583?spm=1001.2101.3001.6650.1&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-120623583-blog-128011842.235%5Ev38%5Epc_relevant_sort_base1&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-120623583-blog-128011842.235%5Ev38%5Epc_relevant_sort_base1&utm_relevant_index=2
+![输入图片说明](https://foruda.gitee.com/images/1691743702453697966/d19dd4e3_8668676.png "屏幕截图")
