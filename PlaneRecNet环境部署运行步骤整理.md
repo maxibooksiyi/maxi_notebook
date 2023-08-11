@@ -65,7 +65,7 @@ conda env create -f environment.yml
 把对应版本的whl文件下下来，拷贝到OrinNX上，在对应虚拟环境的终端下pip install torch-2.0.0+nv23.05-cp38-cp38-linux_aarch64.whl即可。
 ![输入图片说明](https://foruda.gitee.com/images/1691734724015928698/5a315470_8668676.png "屏幕截图")
 
-装torchversion，关键是确定好版本，
+装torchversion，关键是确定好版本，确定什么版本，下什么分支
 然后直接
 
 ```
