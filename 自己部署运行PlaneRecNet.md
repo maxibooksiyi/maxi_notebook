@@ -29,3 +29,6 @@ conda create -n PlaneRecNet1 python=3.8
 
 ![输入图片说明](https://foruda.gitee.com/images/1691719172570273235/cd3fbf09_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1691719227286816629/8ad4bf9f_8668676.png "屏幕截图")
+
+现在成缺cv2了
+![输入图片说明](https://foruda.gitee.com/images/1691719479533165499/1ea08164_8668676.png "屏幕截图")
