@@ -78,7 +78,7 @@ python setup.py install --user
 ```
 
 
-下权重文件
+下权重文件，PlaneRecNet的github的readme里面有给权重文件的下载地址。
 https://gitee.com/maxibooksiyi/PlaneRecNet
 ![输入图片说明](https://foruda.gitee.com/images/1691734320090541262/9f38d535_8668676.png "屏幕截图")
 
