@@ -93,3 +93,6 @@ https://blog.csdn.net/DHB1289752316/article/details/117849618
 
 再运行现在说缺权重文件了
 ![输入图片说明](https://foruda.gitee.com/images/1691726206931537624/a824a5e7_8668676.png "屏幕截图")
+权重文件好像得专门在这下
+![输入图片说明](https://foruda.gitee.com/images/1691726777946019618/71cfeff5_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691726790305815778/64aa1f29_8668676.png "屏幕截图")
