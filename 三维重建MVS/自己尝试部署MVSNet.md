@@ -15,3 +15,5 @@ conda activate MVSNet
 
 ![输入图片说明](https://foruda.gitee.com/images/1691736189373136780/f49b25e4_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1691736198284213715/78b9fd76_8668676.png "屏幕截图")
+
+装pythorch
