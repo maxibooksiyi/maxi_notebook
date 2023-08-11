@@ -73,8 +73,13 @@ pip install torch-2.0.0+nv23.05-cp38-cp38-linux_aarch64.whl
 干脆先下个最新的0.15版本的
 ```
 git clone --branch  v0.15.2 https://github.com/pytorch/vision torchvision
+cd torchvision
+python setup.py install --user 
 ```
 ![输入图片说明](https://foruda.gitee.com/images/1691724498589503577/273fd5da_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1691724547042975362/f3c32e35_8668676.png "屏幕截图")
 https://blog.csdn.net/hhhhhhhhhhwwwwwwwwww/article/details/127261463
 ![输入图片说明](https://foruda.gitee.com/images/1691724540928095858/dcff709a_8668676.png "屏幕截图")
+
+装torchvision的时间挺长的，但还是装完了
+![输入图片说明](https://foruda.gitee.com/images/1691725990594258192/0f383695_8668676.png "屏幕截图")
