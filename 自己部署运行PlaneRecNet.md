@@ -130,6 +130,8 @@ python3 simple_inference.py --config=PlaneRecNet_101_config --trained_model=weig
 ![输入图片说明](https://foruda.gitee.com/images/1691733021966785913/66b302dc_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1691733050613320960/354a0b7f_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1691733072287471259/385d3d20_8668676.png "屏幕截图")
+我看了下图像分辨率是1280*720的，不是640*480的，有可能是这个影响了它平面的检测效果！！！但似乎不影响深度的检测效果。
+![输入图片说明](https://foruda.gitee.com/images/1691733306494906431/b0969bc4_8668676.png "屏幕截图")
 
 =============================================================================
 PlaneRecNet环境部署运行步骤整理
