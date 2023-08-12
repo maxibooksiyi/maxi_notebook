@@ -20,3 +20,12 @@ https://gitee.com/maxibooksiyi/Real-Time-PL-VIO
 ![输入图片说明](https://foruda.gitee.com/images/1691807340436332594/93ba3fb1_8668676.png "屏幕截图")
 
 估计主要靠点特征跑完的，线特征跟不上应该。
+
+
+bag包改为0.1倍速播放
+![输入图片说明](https://foruda.gitee.com/images/1691817739729941763/7c8c3341_8668676.png "屏幕截图")
+![](https://foruda.gitee.com/images/1691817769589795641/e38f65ca_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691817916617259101/32444dc0_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691817932073822351/e17bd75d_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691818052734752726/f368d3cd_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691818160592936693/723675c2_8668676.png "屏幕截图")
