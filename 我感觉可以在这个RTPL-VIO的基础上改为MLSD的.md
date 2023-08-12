@@ -8,3 +8,8 @@ https://gitee.com/maxibooksiyi/Real-Time-PL-VIO
 今天再跑了下确实是OK的。实时性也OK。
 ![输入图片说明](https://foruda.gitee.com/images/1691804548122221158/da5f3fbd_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1691804608204212379/c1751878_8668676.png "屏幕截图")
+
+把MLSD加上之后播放bag包跑，可能bag包播放太快，但是MLSD速度检测额没有那么快，所以...我看看把bag包播放速度变慢是否好一些？
+![输入图片说明](https://foruda.gitee.com/images/1691806888022670118/54bb14d3_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691806894165808813/0b639bad_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691806875124635374/f0cfcccd_8668676.png "屏幕截图")
