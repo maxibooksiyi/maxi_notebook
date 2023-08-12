@@ -2,4 +2,4 @@
 
 十四讲里的边缘化就和贺一家这里讲的边缘化一样
 https://heyijia.blog.csdn.net/article/details/52822104?spm=1001.2101.3001.6650.3&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-3-52822104-blog-107654541.235%5Ev38%5Epc_relevant_sort_base1&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-3-52822104-blog-107654541.235%5Ev38%5Epc_relevant_sort_base1&utm_relevant_index=6
-![输入图片说明](https://foruda.gitee.com/images/1691828060057175043/d2b2f33f_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691828565996156216/52430d0c_8668676.png "屏幕截图")
