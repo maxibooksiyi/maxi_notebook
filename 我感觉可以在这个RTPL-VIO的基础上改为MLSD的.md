@@ -18,3 +18,5 @@ https://gitee.com/maxibooksiyi/Real-Time-PL-VIO
 太慢了跑不起来，二分之一的速度播放能跑起来，但是这结构也不好，估计还是MLSD延时太大了，怪不得有的选择读取bag包的方式。
 ![输入图片说明](https://foruda.gitee.com/images/1691807353114461431/757e33ac_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1691807340436332594/93ba3fb1_8668676.png "屏幕截图")
+
+估计主要靠点特征跑完的，线特征跟不上应该。
