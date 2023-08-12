@@ -5,5 +5,6 @@ https://gitee.com/maxibooksiyi/Real-Time-PL-VIO
 这个我看我也是跑过的，是OK的。应该是基于eurocbag包跑的，因为里面我还没有加D435i的config文件。
 ![输入图片说明](https://foruda.gitee.com/images/1691802753811716228/440a1519_8668676.png "屏幕截图")
 
-今天再跑了下确实是OK的。
+今天再跑了下确实是OK的。实时性也OK。
 ![输入图片说明](https://foruda.gitee.com/images/1691804548122221158/da5f3fbd_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691804608204212379/c1751878_8668676.png "屏幕截图")
