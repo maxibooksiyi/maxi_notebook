@@ -51,3 +51,8 @@ T_imu_body:
 MSCKF从代码文件上看似乎并不多啊，感觉似乎还是有信心把它看懂的...
 
 ![输入图片说明](https://foruda.gitee.com/images/1691841398164034749/692e63b5_8668676.png "屏幕截图")
+
+高飞他们似乎也有用MSCKF
+https://github.com/ZJU-FAST-Lab/Elastic-Tracker/blob/0a302a2a9cc8b733e74941fdd4af3fb449447bea/src/mapping/launch/run.launch#L14
+![输入图片说明](https://foruda.gitee.com/images/1691844335702774391/f2318830_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691844362830865895/374c52dd_8668676.png "屏幕截图")
