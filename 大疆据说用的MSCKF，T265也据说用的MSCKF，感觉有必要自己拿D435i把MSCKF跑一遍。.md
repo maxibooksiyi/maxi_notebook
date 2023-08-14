@@ -91,3 +91,53 @@ rosbag play V1_02_medium.bag
 
 
 难道是D435i的外参没整对？
+
+改了下外参
+
+```
+# The modifications of the output file from Kalibr:
+# 1. For each matrix (e.g. cam0/T_cam_imu), remove the brackets and minus sign for each line. Use one pair of brackets for each matrix.
+# 2. Add the T_imu_body at the end of the calibration file (usually set to identity).
+cam0:
+  T_cam_imu:
+         [  0.99997853,  0.00370658,  0.00540305, 0.00481163,
+           -0.00379893,  0.99984515,  0.01718268, 0.00131067,
+           -0.00533852, -0.01720283,  0.99983777, -0.02318928,
+            0.        ,  0.        ,  0.        ,  1.        ]
+
+  camera_model: pinhole
+  distortion_coeffs: [0, 0., 0.0, 0]
+  distortion_model: radtan
+  intrinsics: [384.484, 384.484, 316.198, 234.772]
+  resolution: [640, 480]
+  timeshift_cam_imu: 0.0
+  rostopic: /camera/infra1/image_rect_raw
+cam1:
+  T_cam_imu:
+        [  0.99997537,  0.00380842,  0.00589581,  -0.04538906,
+           -0.00390587,  0.99985449,  0.01660556,  0.0015055,
+           -0.00583171, -0.01662818,  0.99984474,  -0.02298521,
+            0.        ,  0.        ,  0.        ,  1.        ]
+
+
+  T_cn_cnm1:
+    [1,   0.0,   0,  -0.0500029,
+     0,     1,   0,   0,
+     0,     0,   1,   0.0,
+     0,     0,   0,   1.000]
+  camera_model: pinhole
+  distortion_coeffs: [0,  0.0, 0.0, 0]
+  distortion_model: radtan
+  intrinsics: [384.484, 384.484, 316.198, 234.772]
+  resolution: [640, 480]
+  timeshift_cam_imu: 0.0
+  rostopic: /camera/infra2/image_rect_raw
+T_imu_body:
+  [1.0000, 0.0000, 0.0000, 0.0000,
+  0.0000, 1.0000, 0.0000, 0.0000,
+  0.0000, 0.0000, 1.0000, 0.0000,
+  0.0000, 0.0000, 0.0000, 1.0000]
+```
+
+还是飘得很厉害
+![输入图片说明](https://foruda.gitee.com/images/1691981893775971021/3d1e68b2_8668676.png "屏幕截图")
