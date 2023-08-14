@@ -286,5 +286,9 @@ T_ci:  (imu0 to cam1):
 
 在rviz开着，而且nomachine远程的情况下的CPU使用率
 ![输入图片说明](https://foruda.gitee.com/images/1692002555728090135/396d6f98_8668676.png "屏幕截图")
-把rviz关了，只留一个终端打印位姿而且nomachine远程情况下的CPU使用率，这样还是可以的。
+把rviz关了，只留一个终端打印位姿而且nomachine远程情况下的CPU使用率，这样还是可以的。比vinsgpu低，同样vinsgpu开着而且Nomachine远程下有百分之四十左右，CPU和GPU都开到最大。
 ![输入图片说明](https://foruda.gitee.com/images/1692002614342494596/4a6add7e_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1692002725276653700/96f61338_8668676.png "屏幕截图")
+输出的位姿频率居然是30hz，这个延时估计会小很多！！！！！
+![输入图片说明](https://foruda.gitee.com/images/1692002760084044320/5629242a_8668676.png "屏幕截图")
