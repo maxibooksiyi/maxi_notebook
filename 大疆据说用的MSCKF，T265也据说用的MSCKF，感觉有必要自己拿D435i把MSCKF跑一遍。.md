@@ -88,3 +88,6 @@ rosbag play V1_02_medium.bag
 拿D435i的bag包跑了下感觉漂移还是挺大的
 ![输入图片说明](https://foruda.gitee.com/images/1691980809442282217/cc4fc2f1_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1691980829961037456/c64a4b80_8668676.png "屏幕截图")
+
+
+难道是D435i的外参没整对？
