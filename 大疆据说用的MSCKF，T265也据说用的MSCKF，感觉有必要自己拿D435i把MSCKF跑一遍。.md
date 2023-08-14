@@ -83,3 +83,8 @@ rosbag play V1_02_medium.bag
 
 这里可以看出订阅的双目和IMU话题
 ![输入图片说明](https://foruda.gitee.com/images/1691979377403536613/256dffc9_8668676.png "屏幕截图")
+
+
+拿D435i的bag包跑了下感觉漂移还是挺大的
+![输入图片说明](https://foruda.gitee.com/images/1691980809442282217/cc4fc2f1_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1691980829961037456/c64a4b80_8668676.png "屏幕截图")
