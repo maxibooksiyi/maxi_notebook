@@ -267,3 +267,11 @@ T_ci:  (imu0 to cam1):
 ![输入图片说明](https://foruda.gitee.com/images/1692000356426368837/8d6089ce_8668676.png "屏幕截图")
 再catkin_make就编译完成了
 ![输入图片说明](https://foruda.gitee.com/images/1692000364372638666/41d94182_8668676.png "屏幕截图")
+
+
+往前移动 x正向变大
+往左移动 y正向变大
+往上移动 z正向变大
+![输入图片说明](https://foruda.gitee.com/images/1692001596826971861/0f343a73_8668676.png "屏幕截图")
+
+也就是基于飞控IMU跑MSCKF，输出的odom符合东北天坐标系
