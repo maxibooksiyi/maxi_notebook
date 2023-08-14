@@ -153,6 +153,7 @@ T_imu_body:
 ![输入图片说明](https://foruda.gitee.com/images/1691983185370788237/08f57c88_8668676.png "屏幕截图")
 
 而且这个拿D435i跑MSCKF的他的config文件里面外参的坐标系和我填的是一样的，说明我的理解没错
+https://blog.csdn.net/xiaoxiaoyikesu/article/details/105684652
 ![输入图片说明](https://foruda.gitee.com/images/1691983431607064524/a0fbd55b_8668676.png "屏幕截图")
 MSCKF里面外参相当于是填标定文件里面这两个矩阵，就是cam_to_imu的外参，而vins填的是imu_to_cam的，这细节注意一下。
 https://gitee.com/maxibooksiyi/vins-fusion-kalibr-file/blob/master/results-imucam-imu_stereo_20220223.txt
