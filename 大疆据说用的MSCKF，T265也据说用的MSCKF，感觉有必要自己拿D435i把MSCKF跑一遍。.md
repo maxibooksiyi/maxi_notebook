@@ -158,3 +158,6 @@ https://blog.csdn.net/xiaoxiaoyikesu/article/details/105684652
 MSCKF里面外参相当于是填标定文件里面这两个矩阵，就是cam_to_imu的外参，而vins填的是imu_to_cam的，这细节注意一下。
 https://gitee.com/maxibooksiyi/vins-fusion-kalibr-file/blob/master/results-imucam-imu_stereo_20220223.txt
 ![输入图片说明](https://foruda.gitee.com/images/1691983484135935466/92944b5e_8668676.png "屏幕截图")
+
+
+不过我想改到无人机上跑可能还得用飞控IMU
