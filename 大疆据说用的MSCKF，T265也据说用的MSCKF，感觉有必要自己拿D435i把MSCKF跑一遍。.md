@@ -1,4 +1,4 @@
-大疆据说用的MSCKF，T265也据说用的MSCKF，感觉有必要自己拿D435i把MSCKF跑一遍。
+大疆据说用的MSCKF魔改版，T265也据说用的MSCKF，感觉有必要自己拿D435i把MSCKF跑一遍。
 
 这里看到一个人写的针对MSCKF的D435i的标定参数文件
 https://github.com/minxuanjun/smsckf/blob/master/config/d435i.yaml
