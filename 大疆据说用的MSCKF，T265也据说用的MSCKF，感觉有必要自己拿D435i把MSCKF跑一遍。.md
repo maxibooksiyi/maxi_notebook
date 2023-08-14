@@ -275,3 +275,7 @@ T_ci:  (imu0 to cam1):
 ![输入图片说明](https://foruda.gitee.com/images/1692001596826971861/0f343a73_8668676.png "屏幕截图")
 
 也就是基于飞控IMU跑MSCKF，输出的odom符合东北天坐标系
+
+基于飞控IMU绕办公室走一圈回来，这个误差也OK。
+![输入图片说明](https://foruda.gitee.com/images/1692001903417904409/e0b3e1e2_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1692001920183371015/854c4617_8668676.png "屏幕截图")
