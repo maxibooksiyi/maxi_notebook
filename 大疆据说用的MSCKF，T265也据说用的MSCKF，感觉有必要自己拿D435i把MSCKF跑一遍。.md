@@ -168,3 +168,5 @@ https://gitee.com/maxibooksiyi/vins-fusion-kalibr-file/blob/master/results-imuca
 
 在ubuntu笔记本上，用真实D435i绕办公桌走一圈，这个误差也是可以的
 ![输入图片说明](https://foruda.gitee.com/images/1691991819443027226/ef6c6642_8668676.png "屏幕截图")
+再走一圈回到起点也OK
+![输入图片说明](https://foruda.gitee.com/images/1691992035404873994/986566a8_8668676.png "屏幕截图")
