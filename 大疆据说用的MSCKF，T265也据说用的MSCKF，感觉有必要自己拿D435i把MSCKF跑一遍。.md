@@ -174,3 +174,5 @@ https://gitee.com/maxibooksiyi/vins-fusion-kalibr-file/blob/master/results-imuca
 用D435i的Imu的时候，往上移动z为正，往右移动x为正，往前移动y为正。
 初始角度四元数是这样的
 ![输入图片说明](https://foruda.gitee.com/images/1691992212460780637/32e46da2_8668676.png "屏幕截图")
+
+要么还是改为飞控imu飞吧，不然自己写个坐标系转换也麻烦。
