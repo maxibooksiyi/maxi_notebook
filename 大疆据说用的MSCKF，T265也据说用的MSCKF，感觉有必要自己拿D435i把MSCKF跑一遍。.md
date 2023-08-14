@@ -230,3 +230,6 @@ Baseline (cam0 to cam1):
 baseline norm:  0.0500376162788 [m]
 
 ```
+
+
+不对，vins参数文件填的就是T_ic,T_ic是cam_to_imu，因为下标确实是倒着读的！！！！！这个注意了
