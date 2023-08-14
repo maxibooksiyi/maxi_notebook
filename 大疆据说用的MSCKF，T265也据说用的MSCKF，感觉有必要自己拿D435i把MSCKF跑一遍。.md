@@ -263,3 +263,7 @@ T_ci:  (imu0 to cam1):
 
 在OrinNX上部署，也是缺这个包，装就行了
 ![输入图片说明](https://foruda.gitee.com/images/1692000093791182998/5f462e6d_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1692000171955344397/f50e29eb_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1692000356426368837/8d6089ce_8668676.png "屏幕截图")
+再catkin_make就编译完成了
+![输入图片说明](https://foruda.gitee.com/images/1692000364372638666/41d94182_8668676.png "屏幕截图")
