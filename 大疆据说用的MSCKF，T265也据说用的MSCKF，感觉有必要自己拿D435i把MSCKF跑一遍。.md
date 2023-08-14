@@ -176,3 +176,9 @@ https://gitee.com/maxibooksiyi/vins-fusion-kalibr-file/blob/master/results-imuca
 ![输入图片说明](https://foruda.gitee.com/images/1691992212460780637/32e46da2_8668676.png "屏幕截图")
 
 要么还是改为飞控imu飞吧，不然自己写个坐标系转换也麻烦。
+
+
+基于飞控IMU，310上当时应该用的这个标定参数。
+![输入图片说明](https://foruda.gitee.com/images/1691994093779709053/e1dda8e0_8668676.png "屏幕截图")
+https://gitee.com/maxibooksiyi/vins-fusion-gpu-speed_opti/blob/droneyee-realtimes6002EV1.2NX-reinstall_opencv3.4.1_cv_bridge/config/maxidroneyee_realsense_d435i_fcu_imu/realsense_stereo_imu_config.yaml
+![输入图片说明](https://foruda.gitee.com/images/1691994119284908465/f3982ca1_8668676.png "屏幕截图")
