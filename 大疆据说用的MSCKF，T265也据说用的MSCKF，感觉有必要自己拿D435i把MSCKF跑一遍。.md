@@ -238,3 +238,5 @@ baseline norm:  0.0500376162788 [m]
 ![输入图片说明](https://foruda.gitee.com/images/1691995353524678480/a4496362_8668676.png "屏幕截图")
 
 估计他们代码里面写变换矩阵T的时候就是这么写的，通过下划线的形式写角标。
+https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/factor/projection_factor.cpp
+![输入图片说明](https://foruda.gitee.com/images/1691996000771537817/877e3c49_8668676.png "屏幕截图")
