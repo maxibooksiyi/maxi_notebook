@@ -66,3 +66,14 @@ https://github.com/ZJU-FAST-Lab/Elastic-Tracker/blob/0a302a2a9cc8b733e74941fdd4a
 ![输入图片说明](https://foruda.gitee.com/images/1691978404761112827/1d532cd9_8668676.png "屏幕截图")
 然后再catkin_make就编译通过了
 ![输入图片说明](https://foruda.gitee.com/images/1691978520569004059/fde9f5a8_8668676.png "屏幕截图")
+
+
+基于euroc数据集跑起来了
+
+```
+roslaunch msckf_vio msckf_vio_euroc.launch
+rviz -d rviz_euroc_config.rviz    //rviz_euroc_config.rviz在功能包的rviz文件夹下
+rosbag play V1_02_medium.bag
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1691978788937629116/9b04ac21_8668676.png "屏幕截图")
