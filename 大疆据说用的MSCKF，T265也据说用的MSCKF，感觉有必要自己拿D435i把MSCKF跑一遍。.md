@@ -280,3 +280,6 @@ T_ci:  (imu0 to cam1):
 基于飞控IMU绕办公室走一圈回来，这个误差也OK。
 ![输入图片说明](https://foruda.gitee.com/images/1692001903417904409/e0b3e1e2_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1692001920183371015/854c4617_8668676.png "屏幕截图")
+
+
+![输入图片说明](https://foruda.gitee.com/images/1692002508238951526/4f9e9de4_8668676.png "屏幕截图")
