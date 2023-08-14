@@ -286,3 +286,5 @@ T_ci:  (imu0 to cam1):
 
 在rviz开着，而且nomachine远程的情况下的CPU使用率
 ![输入图片说明](https://foruda.gitee.com/images/1692002555728090135/396d6f98_8668676.png "屏幕截图")
+把rviz关了，只留一个终端打印位姿而且nomachine远程情况下的CPU使用率，这样还是可以的。
+![输入图片说明](https://foruda.gitee.com/images/1692002614342494596/4a6add7e_8668676.png "屏幕截图")
