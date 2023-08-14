@@ -58,3 +58,11 @@ MSCKF从代码文件上看似乎并不多啊，感觉似乎还是有信心把它
 https://github.com/ZJU-FAST-Lab/Elastic-Tracker/blob/0a302a2a9cc8b733e74941fdd4af3fb449447bea/src/mapping/launch/run.launch#L14
 ![输入图片说明](https://foruda.gitee.com/images/1691844335702774391/f2318830_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1691844362830865895/374c52dd_8668676.png "屏幕截图")
+
+
+我先在我自己ubuntu笔记本电脑上跑下，git clone下来  catkin_make有这个报错，
+![输入图片说明](https://foruda.gitee.com/images/1691978300662224043/79eec80e_8668676.png "屏幕截图")
+我tab了一下是有这个功能包的
+![输入图片说明](https://foruda.gitee.com/images/1691978404761112827/1d532cd9_8668676.png "屏幕截图")
+然后再catkin_make就编译通过了
+![输入图片说明](https://foruda.gitee.com/images/1691978520569004059/fde9f5a8_8668676.png "屏幕截图")
