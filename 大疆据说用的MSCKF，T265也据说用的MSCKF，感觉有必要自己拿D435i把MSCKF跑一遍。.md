@@ -161,3 +161,7 @@ https://gitee.com/maxibooksiyi/vins-fusion-kalibr-file/blob/master/results-imuca
 
 
 不过我想改到无人机上跑可能还得用飞控IMU
+
+其实这两个矩阵，知道其中一个，自己也完全可以写出另一个的，不用做任何运算，就对应数字调换一下位置，所以飞基于飞控IMU的MSCKF，对应的config文件应该也是可以写出来的。
+https://gitee.com/maxibooksiyi/vins-fusion-kalibr-file/blob/master/results-imucam-imu_stereo_20220223.txt
+![输入图片说明](https://foruda.gitee.com/images/1691991147779890135/8b0e8179_8668676.png "屏幕截图")
