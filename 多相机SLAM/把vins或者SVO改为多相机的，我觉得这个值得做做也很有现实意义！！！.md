@@ -20,3 +20,5 @@ https://github.com/Xie-HIT/SVO2.0/blob/719fa6c589de2cbeae0d8d0e31624ca241121b2e/
 
 不光多相机，还可以多IMU
 ![输入图片说明](https://foruda.gitee.com/images/1692064162579985486/2d3bb0f6_8668676.png "屏幕截图")
+
+加个相机朝下，可以解决空旷环境下的问题嘛。
