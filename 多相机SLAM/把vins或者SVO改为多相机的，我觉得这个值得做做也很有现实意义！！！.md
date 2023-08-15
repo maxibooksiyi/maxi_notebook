@@ -22,3 +22,7 @@ https://github.com/Xie-HIT/SVO2.0/blob/719fa6c589de2cbeae0d8d0e31624ca241121b2e/
 ![输入图片说明](https://foruda.gitee.com/images/1692064162579985486/2d3bb0f6_8668676.png "屏幕截图")
 
 加个相机朝下，可以解决空旷环境下的问题嘛。
+
+github也能搜到一些   多相机SLAM再广义一点可以扩展成多机器人协同SLAM对吧。
+![输入图片说明](https://foruda.gitee.com/images/1692066870512112870/0855393c_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1692066880463252290/73baeb59_8668676.png "屏幕截图")
