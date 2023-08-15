@@ -1,3 +1,12 @@
 把vins或者SVO改为多相机的，我觉得这个值得做做也很有现实意义！！！
 
 也是尝试复刻大疆
+
+
+我记得看到一个人说SVO的多相机有Bug，自己给改了。
+
+https://github.com/qpc001/qpc001.github.io/blob/2c1310780b8774f8dae8ba587d64d9a0a00d21c9/2020/02/15/%E6%96%87%E7%8C%AE%E9%98%85%E8%AF%BB/SLAM%E7%BB%BC%E8%BF%B0_2020_Baichuan_Huang/index.html#L821
+![输入图片说明](https://foruda.gitee.com/images/1692061032474768832/12799963_8668676.png "屏幕截图")
+
+https://github.com/Xie-HIT/SVO2.0/blob/719fa6c589de2cbeae0d8d0e31624ca241121b2e/rpg_svo_pro_open/svo_ros/include/svo_ros/svo_factory.h#L44
+![输入图片说明](https://foruda.gitee.com/images/1692061063389801749/abdb42c3_8668676.png "屏幕截图")
