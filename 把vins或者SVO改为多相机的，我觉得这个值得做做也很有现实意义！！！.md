@@ -17,3 +17,6 @@ https://github.com/qpc001/qpc001.github.io/blob/2c1310780b8774f8dae8ba587d64d9a0
 
 https://github.com/Xie-HIT/SVO2.0/blob/719fa6c589de2cbeae0d8d0e31624ca241121b2e/rpg_svo_pro_open/svo_ros/include/svo_ros/svo_factory.h#L44
 ![输入图片说明](https://foruda.gitee.com/images/1692061063389801749/abdb42c3_8668676.png "屏幕截图")
+
+不光多相机，还可以多IMU
+![输入图片说明](https://foruda.gitee.com/images/1692064162579985486/2d3bb0f6_8668676.png "屏幕截图")
