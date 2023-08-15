@@ -11,3 +11,7 @@ https://blog.csdn.net/llllldm/article/details/128470115
 ![输入图片说明](https://foruda.gitee.com/images/1692104325412296027/6b448e59_8668676.png "屏幕截图")
 
 如果对动态光照鲁棒，那岂不是夜晚跑SLAM也有解了，挂个手电筒就好！！！！！
+
+AirVO自己也在黑暗环境下测试了，没有开什么手电筒的
+https://github.com/sair-lab/AirVO/tree/master
+![输入图片说明](https://foruda.gitee.com/images/1692106445155400652/b80c137f_8668676.png "屏幕截图")
