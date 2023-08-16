@@ -33,3 +33,6 @@ CNN-VINS，则是前端特征提取匹配全部python了，也是，vins的这�
 应该是在这里
 https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/blob/master/feature_tracker/src/feature_tracker.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1692165604526169980/7e81a00a_8668676.png "屏幕截图")
+
+是不是可以参考这里面的代码
+https://github.com/sunjiayuanro/VINS-Mask/blob/main/feature_tracker/src/feature_tracker.cpp
