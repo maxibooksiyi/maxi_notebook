@@ -22,3 +22,7 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/featur
 ![输入图片说明](https://foruda.gitee.com/images/1692155833780048175/497b5094_8668676.png "屏幕截图")
 
 估计还得做下类型转换。
+
+vins似乎是在这里存储光流跟踪匹配的点的
+https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/featureTracker/feature_tracker.cpp
+![输入图片说明](https://foruda.gitee.com/images/1692158548850500992/8693d7cc_8668676.png "屏幕截图")
