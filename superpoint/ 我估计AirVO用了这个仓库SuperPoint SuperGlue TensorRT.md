@@ -12,3 +12,6 @@ https://github.com/sair-lab/AirVO
 tensorRT是不是和ncnn是同一个性质的
 https://blog.csdn.net/weixin_41202834/article/details/127777615
 ![输入图片说明](https://foruda.gitee.com/images/1692153550240301055/912bf3d7_8668676.png "屏幕截图")
+
+https://zhuanlan.zhihu.com/p/386298266
+![输入图片说明](https://foruda.gitee.com/images/1692153621218480583/c5b76311_8668676.png "屏幕截图")
