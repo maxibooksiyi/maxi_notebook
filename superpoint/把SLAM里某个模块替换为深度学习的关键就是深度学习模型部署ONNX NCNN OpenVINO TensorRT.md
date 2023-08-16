@@ -1,1 +1,3 @@
 把SLAM里某个模块替换为深度学习的关键就是深度学习模型部署ONNX NCNN OpenVINO TensorRT
+
+因为原始的那些深度学习方法都是python写和实现的。而SLAM基本是C++写的。
