@@ -17,3 +17,5 @@ https://zhuanlan.zhihu.com/p/386298266
 ![输入图片说明](https://foruda.gitee.com/images/1692153621218480583/c5b76311_8668676.png "屏幕截图")
 经常见到的onnx似乎也是的
 ![输入图片说明](https://foruda.gitee.com/images/1692153659742434982/8db0090f_8668676.png "屏幕截图")
+
+libtorch也是pytorch对应的部署工具！！！！
