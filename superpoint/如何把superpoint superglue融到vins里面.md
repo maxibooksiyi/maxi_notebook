@@ -15,3 +15,8 @@ https://gitee.com/maxibooksiyi/SuperPoint-SuperGlue-TensorRT
 
 
 匹配好的结果用这个存储 std::vector<cv::DMatch> superglue_matches;
+
+
+vins里面光流跟踪结果是这么存的
+https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/featureTracker/feature_tracker.cpp
+![输入图片说明](https://foruda.gitee.com/images/1692155833780048175/497b5094_8668676.png "屏幕截图")
