@@ -29,3 +29,7 @@ https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/featur
 
 
 CNN-VINS，则是前端特征提取匹配全部python了，也是，vins的这部分没有pnp那些东西好像，直接就匹配好的发出话题给后端节点了是？
+
+应该是在这里
+https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/blob/master/feature_tracker/src/feature_tracker.cpp
+![输入图片说明](https://foruda.gitee.com/images/1692165604526169980/7e81a00a_8668676.png "屏幕截图")
