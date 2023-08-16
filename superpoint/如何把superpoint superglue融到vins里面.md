@@ -38,3 +38,8 @@ https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/blob/master/feature_tracker/src/
 https://github.com/sunjiayuanro/VINS-Mask/blob/main/feature_tracker/src/feature_tracker.cpp
 
 要不先实现个superpoint的，暂时先不移动superglue，这样改动的一个小一点。
+
+我现在觉得把vins改为提取ORB特征点也一点不难。
+
+https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/blob/master/feature_tracker/src/feature_tracker.cpp
+![输入图片说明](https://foruda.gitee.com/images/1692181445128221705/1e9f1d22_8668676.png "屏幕截图")
