@@ -8,3 +8,7 @@ https://github.com/sair-lab/AirVO
 ![输入图片说明](https://foruda.gitee.com/images/1692111488510758300/08faa7c8_8668676.png "屏幕截图")
 
 好像tensorRT就是C++的，所以仓库SuperPoint SuperGlue TensorRT也是C++的，所以可能用起来就相对好一些。
+
+tensorRT是不是和ncnn是同一个性质的
+https://blog.csdn.net/weixin_41202834/article/details/127777615
+![输入图片说明](https://foruda.gitee.com/images/1692153550240301055/912bf3d7_8668676.png "屏幕截图")
