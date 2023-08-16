@@ -20,3 +20,5 @@ https://gitee.com/maxibooksiyi/SuperPoint-SuperGlue-TensorRT
 vins里面光流跟踪结果是这么存的
 https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/featureTracker/feature_tracker.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1692155833780048175/497b5094_8668676.png "屏幕截图")
+
+估计还得做下类型转换。
