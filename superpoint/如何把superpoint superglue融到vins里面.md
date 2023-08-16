@@ -36,3 +36,5 @@ https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/blob/master/feature_tracker/src/
 
 是不是可以参考这里面的代码
 https://github.com/sunjiayuanro/VINS-Mask/blob/main/feature_tracker/src/feature_tracker.cpp
+
+要不先实现个superpoint的，暂时先不移动superglue，这样改动的一个小一点。
