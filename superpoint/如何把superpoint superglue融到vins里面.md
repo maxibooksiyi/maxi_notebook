@@ -12,3 +12,6 @@ https://gitee.com/maxibooksiyi/SuperPoint-SuperGlue-TensorRT
 ![输入图片说明](https://foruda.gitee.com/images/1692154900819660128/1d37708a_8668676.png "屏幕截图")
 
 那现在这么看，我把它加到vins里面也没有那么难。
+
+
+匹配好的结果用这个存储 std::vector<cv::DMatch> superglue_matches;
