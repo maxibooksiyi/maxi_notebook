@@ -6,3 +6,7 @@
 
 https://gitee.com/maxibooksiyi/VINS-Fusion/blob/master/vins_estimator/src/featureTracker/feature_tracker.cpp
 ![输入图片说明](https://foruda.gitee.com/images/1692095907745837888/9c65b184_8668676.png "屏幕截图")
+
+这个通过tensorRT部署的superpoint和superglue使用起来我看也挺简单的，就像之前ncnn部署的MLSD一样。
+https://gitee.com/maxibooksiyi/SuperPoint-SuperGlue-TensorRT
+![输入图片说明](https://foruda.gitee.com/images/1692154900819660128/1d37708a_8668676.png "屏幕截图")
