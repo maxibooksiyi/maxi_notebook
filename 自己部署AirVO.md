@@ -22,3 +22,7 @@ sudo make install
 ![](https://foruda.gitee.com/images/1692260444957322402/4065d268_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1692260600689742780/fe58c633_8668676.png "屏幕截图")
+
+
+然后我准备开始catkin_make AirVO
+![输入图片说明](https://foruda.gitee.com/images/1692260860709937520/dd16c091_8668676.png "屏幕截图")
