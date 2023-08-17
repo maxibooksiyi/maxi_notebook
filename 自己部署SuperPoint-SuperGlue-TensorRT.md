@@ -14,3 +14,5 @@
 找到了CUDA11.4和opencv4
 ![输入图片说明](https://foruda.gitee.com/images/1692252838679839223/4719a450_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1692252930553285358/9b49b010_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1692253213081143122/a9754ac9_8668676.png "屏幕截图")
