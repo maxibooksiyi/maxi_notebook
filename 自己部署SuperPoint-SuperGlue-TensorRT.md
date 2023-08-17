@@ -2,3 +2,6 @@
 
 这是他们的版本要求
 ![输入图片说明](https://foruda.gitee.com/images/1692252045398394758/1d96a33a_8668676.png "屏幕截图")
+
+目前OrinNX上是有CUDA和tensorrt的，就是版本不是完全对应
+![输入图片说明](https://foruda.gitee.com/images/1692252079811246638/cc34990b_8668676.png "屏幕截图")
