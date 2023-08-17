@@ -36,3 +36,7 @@ pip install empty
 
 ![输入图片说明](https://foruda.gitee.com/images/1692261271982760223/f4d9dabe_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1692261370123046676/04554fd9_8668676.png "屏幕截图")
+
+原来是python版本的问题
+https://blog.csdn.net/weixin_41639378/article/details/126411448
+![输入图片说明](https://foruda.gitee.com/images/1692262172996029538/147a6243_8668676.png "屏幕截图")
