@@ -68,4 +68,7 @@ https://github.com/sair-lab/AirVO/issues/50
 ![输入图片说明](https://foruda.gitee.com/images/1692267506158118636/5b4c82f7_8668676.png "屏幕截图")
 我先把g2o卸载了，我发现sudo make uninstall还不行
 ![输入图片说明](https://foruda.gitee.com/images/1692267539307825742/f923c9b9_8668676.png "屏幕截图")
+https://betheme.net/xiaochengxu/2268.html?action=onClick
 ![输入图片说明](https://foruda.gitee.com/images/1692267461231005303/ccd74bfc_8668676.png "屏幕截图")
+http://t.zoukankan.com/long5683-p-12283517.html
+![输入图片说明](https://foruda.gitee.com/images/1692267727537579920/35398de3_8668676.png "屏幕截图")
