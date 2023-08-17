@@ -48,3 +48,5 @@ https://gitee.com/maxibooksiyi/SuperPoint-SuperGlue-TensorRT/tree/feature/test/i
 
 最后运行```./superpointglue_multithread```命令显示这个，似乎是多线程运行的superpointglue？
 ![](https://foruda.gitee.com/images/1692256539103367016/ed8fcf66_8668676.png "屏幕截图")
+
+不过第一个命令还是把我吓到了，运行了那么长的时间
