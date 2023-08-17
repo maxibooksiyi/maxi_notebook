@@ -5,3 +5,5 @@
 
 目前OrinNX上是有CUDA和tensorrt的，就是版本不是完全对应
 ![输入图片说明](https://foruda.gitee.com/images/1692252079811246638/cc34990b_8668676.png "屏幕截图")
+
+要不自己试着编译一下，反正一些基础环境已经有了
