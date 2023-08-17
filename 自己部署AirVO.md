@@ -74,4 +74,9 @@ http://t.zoukankan.com/long5683-p-12283517.html
 ![输入图片说明](https://foruda.gitee.com/images/1692267727537579920/35398de3_8668676.png "屏幕截图")
 
 装了那些之后我再make，中途出现报错
+
+搜了下似乎是因为anaconda的问题
 ![输入图片说明](https://foruda.gitee.com/images/1692268466406328841/4ee7f496_8668676.png "屏幕截图")
+https://blog.csdn.net/qq_42946643/article/details/129060321
+![输入图片说明](https://foruda.gitee.com/images/1692268683285006709/e866b9b6_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1692268659950218925/110e51c5_8668676.png "屏幕截图")
