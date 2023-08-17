@@ -61,6 +61,9 @@ conda activate AirVO
 https://github.com/sair-lab/AirVO/issues/50
 ![输入图片说明](https://foruda.gitee.com/images/1692265022477053133/b7b7d287_8668676.png "屏幕截图")
 
+
+![输入图片说明](https://foruda.gitee.com/images/1692267691109955351/3c4cdf17_8668676.png "屏幕截图")
+
 我发现我装g2o一些依赖项没有先装，虽然最后编译没有问题
 ![输入图片说明](https://foruda.gitee.com/images/1692267506158118636/5b4c82f7_8668676.png "屏幕截图")
 我先把g2o卸载了，我发现sudo make uninstall还不行
