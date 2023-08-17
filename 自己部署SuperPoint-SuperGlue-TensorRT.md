@@ -16,3 +16,12 @@
 ![输入图片说明](https://foruda.gitee.com/images/1692252930553285358/9b49b010_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1692253213081143122/a9754ac9_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1692254798117522660/c149bb6b_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1692254809502517752/dccdc268_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1692256091861059917/4c28cb62_8668676.png "屏幕截图")
+
+终于运行完了，在build文件夹下生成了一张图片
+![](https://foruda.gitee.com/images/1692256104203931711/344ff69b_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1692256174990900285/b5c69696_8668676.png "屏幕截图")
