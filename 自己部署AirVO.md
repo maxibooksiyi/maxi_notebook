@@ -30,3 +30,6 @@ sudo make install
 pip install empty
 ![输入图片说明](https://foruda.gitee.com/images/1692261006573458805/6cdc6b51_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1692260999481997374/941c2ece_8668676.png "屏幕截图")
+
+再catkin_make
+![输入图片说明](https://foruda.gitee.com/images/1692261081947382243/8c57ccc7_8668676.png "屏幕截图")
