@@ -25,3 +25,20 @@
 终于运行完了，在build文件夹下生成了一张图片
 ![](https://foruda.gitee.com/images/1692256104203931711/344ff69b_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1692256174990900285/b5c69696_8668676.png "屏幕截图")
+
+也就是下面这个命令运行了将近50分钟....
+```
+./superpointglue_image  ../config/config.yaml ../weights/ ${PWD}/../image/image0.png ${PWD}/../image/image1.png
+```
+
+我再运行下
+
+```
+./superpointglue_sequence  ../config/config.yaml ../weights/ ${PWD}/../image/freiburg_sequence/ ${PWD}/../image/freiburg_sequence/match_images/
+```
+
+![输入图片说明](https://foruda.gitee.com/images/1692256282690785569/b8daf9dc_8668676.png "屏幕截图")
+这回很快就运行完了，不到一分钟似乎
+![输入图片说明](https://foruda.gitee.com/images/1692256320604876145/dce30592_8668676.png "屏幕截图")
+输出的图片存放在这里
+![输入图片说明](https://foruda.gitee.com/images/1692256389387582880/2b7cff4a_8668676.png "屏幕截图")
