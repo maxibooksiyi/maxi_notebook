@@ -40,3 +40,12 @@ pip install empty
 原来是python版本的问题
 https://blog.csdn.net/weixin_41639378/article/details/126411448
 ![输入图片说明](https://foruda.gitee.com/images/1692262172996029538/147a6243_8668676.png "屏幕截图")
+
+那我干脆用anaconda专门建个python3.8的吧
+
+```
+conda create -n AirVO python=3.8
+conda activate AirVO
+```
+![输入图片说明](https://foruda.gitee.com/images/1692262440391676640/772364f9_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1692262494125910204/817344e5_8668676.png "屏幕截图")
