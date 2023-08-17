@@ -11,5 +11,6 @@
 编译和普通C++工程编译一样
 ![输入图片说明](https://foruda.gitee.com/images/1692252244718106455/fdfc1f87_8668676.png "屏幕截图")
 
-
+找到了CUDA11.4和opencv4
 ![输入图片说明](https://foruda.gitee.com/images/1692252838679839223/4719a450_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1692252930553285358/9b49b010_8668676.png "屏幕截图")
