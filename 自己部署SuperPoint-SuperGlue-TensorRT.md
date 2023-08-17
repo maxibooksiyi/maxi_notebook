@@ -46,5 +46,5 @@
 https://gitee.com/maxibooksiyi/SuperPoint-SuperGlue-TensorRT/tree/feature/test/image/freiburg_sequence
 ![输入图片说明](https://foruda.gitee.com/images/1692256478123223852/5ae8bd2c_8668676.png "屏幕截图")
 
-最后运行```./superpointglue_multithread```命令显示这个
+最后运行```./superpointglue_multithread```命令显示这个，似乎是多线程运行的superpointglue？
 ![](https://foruda.gitee.com/images/1692256539103367016/ed8fcf66_8668676.png "屏幕截图")
