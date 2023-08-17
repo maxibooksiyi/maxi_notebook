@@ -72,3 +72,6 @@ https://betheme.net/xiaochengxu/2268.html?action=onClick
 ![输入图片说明](https://foruda.gitee.com/images/1692267461231005303/ccd74bfc_8668676.png "屏幕截图")
 http://t.zoukankan.com/long5683-p-12283517.html
 ![输入图片说明](https://foruda.gitee.com/images/1692267727537579920/35398de3_8668676.png "屏幕截图")
+
+装了那些之后我再make，中途出现报错
+![输入图片说明](https://foruda.gitee.com/images/1692268466406328841/4ee7f496_8668676.png "屏幕截图")
