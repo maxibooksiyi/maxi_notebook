@@ -26,3 +26,7 @@ sudo make install
 
 然后我准备开始catkin_make AirVO
 ![输入图片说明](https://foruda.gitee.com/images/1692260860709937520/dd16c091_8668676.png "屏幕截图")
+
+pip install empty
+![输入图片说明](https://foruda.gitee.com/images/1692261006573458805/6cdc6b51_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1692260999481997374/941c2ece_8668676.png "屏幕截图")
