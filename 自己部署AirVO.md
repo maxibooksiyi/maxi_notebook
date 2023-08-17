@@ -7,3 +7,5 @@
 
 感觉应该是普通的C++工程的部署命令
 ![](https://foruda.gitee.com/images/1692257028230508501/7341c605_8668676.png "屏幕截图")
+
+git clone -b 20230223_git https://gitee.com/maxibooksiyi/g2o.git
