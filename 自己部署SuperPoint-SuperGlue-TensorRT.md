@@ -42,3 +42,9 @@
 ![输入图片说明](https://foruda.gitee.com/images/1692256320604876145/dce30592_8668676.png "屏幕截图")
 输出的图片存放在这里
 ![输入图片说明](https://foruda.gitee.com/images/1692256389387582880/2b7cff4a_8668676.png "屏幕截图")
+原本是没有这个文件夹的
+https://gitee.com/maxibooksiyi/SuperPoint-SuperGlue-TensorRT/tree/feature/test/image/freiburg_sequence
+![输入图片说明](https://foruda.gitee.com/images/1692256478123223852/5ae8bd2c_8668676.png "屏幕截图")
+
+最后运行```./superpointglue_multithread```命令显示这个
+![](https://foruda.gitee.com/images/1692256539103367016/ed8fcf66_8668676.png "屏幕截图")
