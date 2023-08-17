@@ -1,0 +1,3 @@
+自己部署AirVO
+
+刚才在OrinNX上部署了SuperPoint-SuperGlue-TensorRT，现在想把AirVO也部署一下
