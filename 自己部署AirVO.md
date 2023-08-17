@@ -16,6 +16,9 @@ mkdir build
 cd build
 cmake ..
 make
+sudo make install
 ```
 在OrinNX上g2o编译了差不多一个小时，跟ceres一个个性...
 ![](https://foruda.gitee.com/images/1692260444957322402/4065d268_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1692260600689742780/fe58c633_8668676.png "屏幕截图")
