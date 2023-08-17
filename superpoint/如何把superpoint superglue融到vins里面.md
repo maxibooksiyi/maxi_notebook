@@ -51,3 +51,28 @@ https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/blob/master/feature_tracker/src/
 std::vector<cv::KeyPoint> keyPnt;  这个类型
 
 也就是你需要把Eigen::Matrix<double, 259, Eigen::Dynamic>类型转为std::vector<cv::KeyPoint>类型
+
+![输入图片说明](https://foruda.gitee.com/images/1692241699796278512/aef0de6e_8668676.png "屏幕截图")
+
+```
+#include <Eigen/Core>
+#include <opencv2/core.hpp>
+#include <vector>
+
+std::vector<cv::KeyPoint> eigenMatrixToKeyPoints(const Eigen::Matrix<double, 259, Eigen::Dynamic>& eigenMatrix) {
+    std::vector<cv::KeyPoint> keypoints;
+    
+    for (int col = 0; col < eigenMatrix.cols(); ++col) {
+        double x = eigenMatrix(0, col);  // 获取 x 坐标
+        double y = eigenMatrix(1, col);  // 获取 y 坐标
+        
+        // 创建 cv::KeyPoint 对象，并设置属性值
+        cv::KeyPoint keypoint(x, y, 1.0);  // 设置尺度为 1.0，得分和方向使用默认值
+        
+        keypoints.push_back(keypoint);  // 添加到关键点列表
+    }
+    
+    return keypoints;
+}
+
+```
