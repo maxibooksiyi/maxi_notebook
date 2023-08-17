@@ -49,3 +49,5 @@ https://gitee.com/maxibooksiyi/Real-Time-PL-VIO/blob/master/feature_tracker/src/
 ![输入图片说明](https://foruda.gitee.com/images/1692241521260665876/4f3869c7_8668676.png "屏幕截图")
 
 std::vector<cv::KeyPoint> keyPnt;  这个类型
+
+也就是你需要把Eigen::Matrix<double, 259, Eigen::Dynamic>类型转为std::vector<cv::KeyPoint>类型
