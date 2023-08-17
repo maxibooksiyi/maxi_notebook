@@ -49,3 +49,10 @@ conda activate AirVO
 ```
 ![输入图片说明](https://foruda.gitee.com/images/1692262440391676640/772364f9_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1692262494125910204/817344e5_8668676.png "屏幕截图")
+
+然后再catkin_make
+![输入图片说明](https://foruda.gitee.com/images/1692262620485800803/43f1e19d_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1692262638226981364/414fe574_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1692262673358115445/82f9eb40_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1692262704932033670/d2d1362d_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1692262773766306237/c638e5ba_8668676.png "屏幕截图")
