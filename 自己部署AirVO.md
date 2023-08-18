@@ -102,3 +102,5 @@ https://blog.csdn.net/WingEternal/article/details/121898571
 ![输入图片说明](https://foruda.gitee.com/images/1692327375851660133/81855ff5_8668676.png "屏幕截图")
 会不会是ceres的版本和g2o的版本不匹配，对，应该是的，我ceres应该是装的1.14的。
 ![输入图片说明](https://foruda.gitee.com/images/1692327725518205811/6c6c917c_8668676.png "屏幕截图")
+我用sudo make uninstall把之前的ceres给卸载了
+![输入图片说明](https://foruda.gitee.com/images/1692327786216199525/99b811d8_8668676.png "屏幕截图")
