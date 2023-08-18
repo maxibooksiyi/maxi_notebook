@@ -130,3 +130,7 @@ https://github.com/sair-lab/AirVO/issues/43
 https://blog.csdn.net/qq_39779233/article/details/128335576
 ![输入图片说明](https://foruda.gitee.com/images/1692331500920255018/69c26f81_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1692331491405171808/8716c56a_8668676.png "屏幕截图")
+
+怪不得之前看到有的g2o的安装教程里面有这个sudo ldconfig命令
+https://blog.csdn.net/weixin_66001915/article/details/131127507
+![输入图片说明](https://foruda.gitee.com/images/1692331577975326225/9245438b_8668676.png "屏幕截图")
