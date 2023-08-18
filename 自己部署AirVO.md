@@ -134,3 +134,7 @@ https://blog.csdn.net/qq_39779233/article/details/128335576
 怪不得之前看到有的g2o的安装教程里面有这个sudo ldconfig命令
 https://blog.csdn.net/weixin_66001915/article/details/131127507
 ![输入图片说明](https://foruda.gitee.com/images/1692331577975326225/9245438b_8668676.png "屏幕截图")
+
+
+它这似乎不是订阅的ros话题？
+![输入图片说明](https://foruda.gitee.com/images/1692331651639593537/ac31f855_8668676.png "屏幕截图")
