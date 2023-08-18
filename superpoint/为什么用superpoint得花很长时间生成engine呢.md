@@ -17,3 +17,6 @@ https://zhuanlan.zhihu.com/p/548442570
 ![输入图片说明](https://foruda.gitee.com/images/1692345432823808878/8f0efb4e_8668676.png "屏幕截图")
 不对，我看原始的weight文件夹下就有这些文件了
 ![输入图片说明](https://foruda.gitee.com/images/1692345476248337587/5cf17dbe_8668676.png "屏幕截图")
+
+使用代码里面就有生成engine这一步，所以你加到vins里面估计可能也是有这一步的。
+![输入图片说明](https://foruda.gitee.com/images/1692345685485526973/4caca787_8668676.png "屏幕截图")
