@@ -112,3 +112,7 @@ https://blog.csdn.net/WingEternal/article/details/121898571
 再catkin_make AirVO
 编译进度到百分之七十多了，出现了这个报错
 ![输入图片说明](https://foruda.gitee.com/images/1692329682487231277/89a96239_8668676.png "屏幕截图")
+
+看到别人也有这方面的报错
+https://github.com/sair-lab/AirVO/issues/43
+![输入图片说明](https://foruda.gitee.com/images/1692329853122500486/626a7346_8668676.png "屏幕截图")
