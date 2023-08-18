@@ -157,3 +157,7 @@ https://github.com/sair-lab/AirVO/issues/67
 
 我把opencv3.4.1卸载掉，就build文件夹下sudo make uninstall
 ![](https://foruda.gitee.com/images/1692337440710274762/250efd76_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1692337601698675357/8333b823_8668676.png "屏幕截图")
+再起还是这么挂了
+![输入图片说明](https://foruda.gitee.com/images/1692337577570396817/786b086a_8668676.png "屏幕截图")
+是不是我opencv4不是CUDA版本的？
