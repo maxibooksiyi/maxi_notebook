@@ -168,3 +168,6 @@ https://github.com/sair-lab/AirVO/issues/67
 感觉可能不是opencv的原因，我挂的位置和那个人的不太一样。会不会是NX算力太弱了？
 我如果起euroc_ros.launch，那报错位置就是一样的
 ![输入图片说明](https://foruda.gitee.com/images/1692339978346780407/28cbf087_8668676.png "屏幕截图")
+
+https://github.com/sair-lab/AirVO/issues/63
+![输入图片说明](https://foruda.gitee.com/images/1692340264744820692/75e0372e_8668676.png "屏幕截图")
