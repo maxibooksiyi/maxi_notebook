@@ -12,3 +12,8 @@ https://zhuanlan.zhihu.com/p/548442570
 
 有点像模型文件？可以移动？那我生成一次就行了，后面直接拷贝了是不是，在OrinNX上
 ![输入图片说明](https://foruda.gitee.com/images/1692345258842821760/daa84b12_8668676.png "屏幕截图")
+
+我弄SuperPoint-SuperGlue-TensorRT生成的engine文件是在weight文件夹下
+![输入图片说明](https://foruda.gitee.com/images/1692345432823808878/8f0efb4e_8668676.png "屏幕截图")
+不对，我看原始的weight文件夹下就有这些文件了
+![输入图片说明](https://foruda.gitee.com/images/1692345476248337587/5cf17dbe_8668676.png "屏幕截图")
