@@ -76,3 +76,11 @@ std::vector<cv::KeyPoint> eigenMatrixToKeyPoints(const Eigen::Matrix<double, 259
 }
 
 ```
+
+
+
+那么把superpoint移植到vins里面是不是就可以参考superpoint
+徐浩的D2SLAM也有superpoint
+![输入图片说明](https://foruda.gitee.com/images/1692170258208961249/6413e052_8668676.png "屏幕截图")
+这是实锤了，D2SLAM就是用的superpoint+光流
+![输入图片说明](https://foruda.gitee.com/images/1692371758893591401/540d75a2_8668676.png "屏幕截图")
