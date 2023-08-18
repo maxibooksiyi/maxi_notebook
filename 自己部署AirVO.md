@@ -147,3 +147,6 @@ https://blog.csdn.net/weixin_66001915/article/details/131127507
 
 我先用直接读取图片的方式跑一下吧，这里路径需要改为对应的数据集的图片路径
 ![](https://foruda.gitee.com/images/1692332359736931781/9c52a726_8668676.png "屏幕截图")
+
+这回找到数据集图片了了，但是起euroc.launch报红挂掉了还是
+![输入图片说明](https://foruda.gitee.com/images/1692332449549052662/64393819_8668676.png "屏幕截图")
