@@ -171,3 +171,8 @@ https://github.com/sair-lab/AirVO/issues/67
 
 https://github.com/sair-lab/AirVO/issues/63
 ![输入图片说明](https://foruda.gitee.com/images/1692340264744820692/75e0372e_8668676.png "屏幕截图")
+
+按照上面说的把这个改了再起也没有报错提示
+![输入图片说明](https://foruda.gitee.com/images/1692340446565442322/ddbda02f_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1692340457386708438/1d2792e9_8668676.png "屏幕截图")
