@@ -82,3 +82,6 @@ https://blog.csdn.net/qq_42946643/article/details/129060321
 ![输入图片说明](https://foruda.gitee.com/images/1692268659950218925/110e51c5_8668676.png "屏幕截图")
 https://blog.51cto.com/u_9453611/5568517
 ![输入图片说明](https://foruda.gitee.com/images/1692269426566768804/8d03757d_8668676.png "屏幕截图")
+
+20230818 今天重新在没装anaconda的OrinNX上弄弄下面这是g2o的cmake ..后的终端
+![输入图片说明](https://foruda.gitee.com/images/1692325998813720116/97a08c04_8668676.png "屏幕截图")
