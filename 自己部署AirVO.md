@@ -116,3 +116,5 @@ https://blog.csdn.net/WingEternal/article/details/121898571
 看到别人也有这方面的报错
 https://github.com/sair-lab/AirVO/issues/43
 ![输入图片说明](https://foruda.gitee.com/images/1692329853122500486/626a7346_8668676.png "屏幕截图")
+
+有没有可能是opencv3的原因，虽然我看它找到了opencv4但是我的cv_bridge链接的opencv3....
