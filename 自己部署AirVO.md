@@ -153,3 +153,7 @@ https://blog.csdn.net/weixin_66001915/article/details/131127507
 这里说是cv_bridge的问题
 https://github.com/sair-lab/AirVO/issues/67
 ![输入图片说明](https://foruda.gitee.com/images/1692332594287124822/13c83d98_8668676.png "屏幕截图")
+
+
+我把opencv3.4.1卸载掉，就build文件夹下sudo make uninstall
+![](https://foruda.gitee.com/images/1692337440710274762/250efd76_8668676.png "屏幕截图")
