@@ -104,3 +104,7 @@ https://blog.csdn.net/WingEternal/article/details/121898571
 ![输入图片说明](https://foruda.gitee.com/images/1692327725518205811/6c6c917c_8668676.png "屏幕截图")
 我用sudo make uninstall把之前的ceres给卸载了
 ![输入图片说明](https://foruda.gitee.com/images/1692327786216199525/99b811d8_8668676.png "屏幕截图")
+
+再装ceres2.0.0
+![输入图片说明](https://foruda.gitee.com/images/1692329477107617092/66caff5e_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1692329514730832493/9bef6cb4_8668676.png "屏幕截图")
