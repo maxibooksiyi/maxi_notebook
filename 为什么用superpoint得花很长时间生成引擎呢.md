@@ -1,1 +1,3 @@
 为什么用superpoint得花很长时间生成引擎呢
+
+我自己把superpoint加入到vins里面是否也是需要这样呢
