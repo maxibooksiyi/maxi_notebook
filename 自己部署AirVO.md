@@ -164,3 +164,5 @@ https://github.com/sair-lab/AirVO/issues/67
 
 如果不报错的话下一步应该是这个，难道是这一步报错了？不过这个Building确实需要花比较长的时间
 ![输入图片说明](https://foruda.gitee.com/images/1692338047830013315/60527c9f_8668676.png "屏幕截图")
+
+感觉可能不是opencv的原因，我挂的位置和那个人的不太一样。会不会是NX算力太弱了？
