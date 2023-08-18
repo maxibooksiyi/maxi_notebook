@@ -12,3 +12,6 @@ https://github.com/sair-lab/AirVO/issues/42
 ![输入图片说明](https://foruda.gitee.com/images/1692337914024478292/b313d362_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1692337921185059130/46b9e06c_8668676.png "屏幕截图")
 ![输入图片说明](https://foruda.gitee.com/images/1692337927734569441/95caf9e3_8668676.png "屏幕截图")
+
+不过从这看它耗时似乎是比vinsfusion低的呀
+![输入图片说明](https://foruda.gitee.com/images/1692340806264564288/257073f7_8668676.png "屏幕截图")
