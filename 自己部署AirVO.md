@@ -150,3 +150,6 @@ https://blog.csdn.net/weixin_66001915/article/details/131127507
 
 这回找到数据集图片了了，但是起euroc.launch报红挂掉了还是
 ![输入图片说明](https://foruda.gitee.com/images/1692332449549052662/64393819_8668676.png "屏幕截图")
+这里说是cv_bridge的问题
+https://github.com/sair-lab/AirVO/issues/67
+![输入图片说明](https://foruda.gitee.com/images/1692332594287124822/13c83d98_8668676.png "屏幕截图")
