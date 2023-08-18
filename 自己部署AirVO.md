@@ -144,3 +144,6 @@ https://blog.csdn.net/weixin_66001915/article/details/131127507
 
 我发现有euroc_ros.launch 起这个有报红
 ![输入图片说明](https://foruda.gitee.com/images/1692331847880473320/d3469406_8668676.png "屏幕截图")
+
+我先用直接读取图片的方式跑一下吧，这里路径需要改为对应的数据集的图片路径
+![](https://foruda.gitee.com/images/1692332359736931781/9c52a726_8668676.png "屏幕截图")
