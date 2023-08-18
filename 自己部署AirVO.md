@@ -176,3 +176,7 @@ https://github.com/sair-lab/AirVO/issues/63
 ![输入图片说明](https://foruda.gitee.com/images/1692340446565442322/ddbda02f_8668676.png "屏幕截图")
 
 ![输入图片说明](https://foruda.gitee.com/images/1692340457386708438/1d2792e9_8668676.png "屏幕截图")
+
+我去提交issue了，看看大佬能不能来解答一下
+https://github.com/sair-lab/AirVO/issues/79
+![输入图片说明](https://foruda.gitee.com/images/1692343624774002997/e27829c8_8668676.png "屏幕截图")
