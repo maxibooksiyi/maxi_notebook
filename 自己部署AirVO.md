@@ -161,3 +161,6 @@ https://github.com/sair-lab/AirVO/issues/67
 再起还是这么挂了
 ![输入图片说明](https://foruda.gitee.com/images/1692337577570396817/786b086a_8668676.png "屏幕截图")
 是不是我opencv4不是CUDA版本的？
+
+如果不报错的话下一步应该是这个，难道是这一步报错了？不过这个Building确实需要花比较长的时间
+![输入图片说明](https://foruda.gitee.com/images/1692338047830013315/60527c9f_8668676.png "屏幕截图")
