@@ -95,3 +95,6 @@ g2o的依赖都二进制安装的情况下，在没装anaconda的OrinNX上make�
 
 然后catkin_make，这回没有出现python缺包的情况，看来之前出现python缺包可能是anaconda的原因？
 ![输入图片说明](https://foruda.gitee.com/images/1692327231731931940/e88eb4cc_8668676.png "屏幕截图")
+弄来弄去还是g2o的问题
+https://blog.csdn.net/p942005405/article/details/124601503
+![输入图片说明](https://foruda.gitee.com/images/1692327331395697188/be5286ca_8668676.png "屏幕截图")
