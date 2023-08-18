@@ -118,3 +118,6 @@ https://github.com/sair-lab/AirVO/issues/43
 ![输入图片说明](https://foruda.gitee.com/images/1692329853122500486/626a7346_8668676.png "屏幕截图")
 
 有没有可能是opencv3的原因，虽然我看它找到了opencv4但是我的cv_bridge链接的opencv3....
+
+我把源码编译安装的cv_bridge的devel文件夹删掉了，现在roscd找到的是二进制安装的cv_bridge，我再重新编译AirVO看看
+![输入图片说明](https://foruda.gitee.com/images/1692330789043550939/7f10c0c0_8668676.png "屏幕截图")
