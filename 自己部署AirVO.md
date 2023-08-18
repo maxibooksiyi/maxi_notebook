@@ -123,3 +123,6 @@ https://github.com/sair-lab/AirVO/issues/43
 ![输入图片说明](https://foruda.gitee.com/images/1692330789043550939/7f10c0c0_8668676.png "屏幕截图")
 这样AirVO就catkin_make完了！！！！！
 ![输入图片说明](https://foruda.gitee.com/images/1692331075740818075/86883c6f_8668676.png "屏幕截图")
+
+我运行了下 roslaunch air_vo euroc.launch 有报错
+![输入图片说明](https://foruda.gitee.com/images/1692331375179998912/d2bb5aa5_8668676.png "屏幕截图")
