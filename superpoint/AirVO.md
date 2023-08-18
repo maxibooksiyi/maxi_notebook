@@ -15,3 +15,7 @@ https://github.com/sair-lab/AirVO/issues/42
 
 不过从这看它耗时似乎是比vinsfusion低的呀
 ![输入图片说明](https://foruda.gitee.com/images/1692340806264564288/257073f7_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1692340968328072416/c0d2440d_8668676.png "屏幕截图")
+OrinNX比Jetson AGX Xavier算力要高，那看来还是有希望的呀
+![输入图片说明](https://foruda.gitee.com/images/1692341037726175990/00f4e564_8668676.png "屏幕截图")
