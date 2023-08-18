@@ -141,3 +141,6 @@ https://blog.csdn.net/weixin_66001915/article/details/131127507
 
 这个感觉和运行SuperPoint-SuperGlue-TensorRT时一样
 ![输入图片说明](https://foruda.gitee.com/images/1692331721427759517/73759f08_8668676.png "屏幕截图")
+
+我发现有euroc_ros.launch 起这个有报红
+![输入图片说明](https://foruda.gitee.com/images/1692331847880473320/d3469406_8668676.png "屏幕截图")
