@@ -138,3 +138,6 @@ https://blog.csdn.net/weixin_66001915/article/details/131127507
 
 它这似乎不是订阅的ros话题？
 ![输入图片说明](https://foruda.gitee.com/images/1692331651639593537/ac31f855_8668676.png "屏幕截图")
+
+这个感觉和运行SuperPoint-SuperGlue-TensorRT时一样
+![输入图片说明](https://foruda.gitee.com/images/1692331721427759517/73759f08_8668676.png "屏幕截图")
