@@ -126,3 +126,7 @@ https://github.com/sair-lab/AirVO/issues/43
 
 我运行了下 roslaunch air_vo euroc.launch 有报错
 ![输入图片说明](https://foruda.gitee.com/images/1692331375179998912/d2bb5aa5_8668676.png "屏幕截图")
+
+https://blog.csdn.net/qq_39779233/article/details/128335576
+![输入图片说明](https://foruda.gitee.com/images/1692331500920255018/69c26f81_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1692331491405171808/8716c56a_8668676.png "屏幕截图")
