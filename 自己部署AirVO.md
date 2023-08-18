@@ -85,3 +85,9 @@ https://blog.51cto.com/u_9453611/5568517
 
 20230818 今天重新在没装anaconda的OrinNX上弄弄下面这是g2o的cmake ..后的终端
 ![输入图片说明](https://foruda.gitee.com/images/1692325998813720116/97a08c04_8668676.png "屏幕截图")
+
+g2o的依赖都二进制安装的情况下，在没装anaconda的OrinNX上make完没有报错
+![输入图片说明](https://foruda.gitee.com/images/1692326973128180753/64e6c999_8668676.png "屏幕截图")
+
+![输入图片说明](https://foruda.gitee.com/images/1692327049134821887/bf0ee9dc_8668676.png "屏幕截图")
+![输入图片说明](https://foruda.gitee.com/images/1692327063372410566/50df4daf_8668676.png "屏幕截图")
