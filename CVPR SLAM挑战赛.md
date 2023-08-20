@@ -11,3 +11,7 @@ https://mp.weixin.qq.com/s/uddK9doGlCFF__rHdub5wg
 华科也是某个领域什么比赛冠军嘛。
 
 这种打比赛我觉得还是不错的。
+
+真正实打实地解决问题，
+
+有能力就上，对不对。
