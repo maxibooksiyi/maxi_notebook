@@ -93,6 +93,10 @@ sudo make install
 没想到sudo make install也很慢！！！
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/3118eda4-7f50-43cd-84a7-a89ceabe18bc)
 
+这sudo make install的速度感觉比make还慢！！！！不等了，放着让它自己运行，我先回家了。
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/740d1f16-850e-4aaa-8cec-b234618010b3)
+
+
 
 
 
