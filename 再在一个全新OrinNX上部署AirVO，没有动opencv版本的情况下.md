@@ -22,5 +22,11 @@
 接着再装ceres2.0.0 g2o 20230223  是的，应该主要是这两个了
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/67f656be-c3f0-4bf8-80a5-d8c9c10782a5)
 
+我先把jtop看下，方便看一些软件版本
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/f6026d59-5621-4223-870d-93d480a9d598)
+
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/fa7bfed3-825f-4f73-8c16-e8176b44ecb7)
+
+
 
 
