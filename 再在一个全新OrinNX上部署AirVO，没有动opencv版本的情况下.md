@@ -27,6 +27,19 @@
 
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/fa7bfed3-825f-4f73-8c16-e8176b44ecb7)
 
+```
+sudo apt-get install liblapack-dev libsuitesparse-dev libcxsparse3 libgflags-dev libgoogle-glog-dev libeigen3-dev libgtest-dev
+
+git clone -b 2.0.0 https://github.com/ceres-solver/ceres-solver.git
+cd ceres-solver/
+mkdir build
+cd build
+cmake ..
+make
+sudo make install
+
+```
+
 
 
 
