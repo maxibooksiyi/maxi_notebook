@@ -22,6 +22,12 @@ https://blog.csdn.net/qq_42286607/article/details/124433957?utm_medium=distribut
 https://blog.csdn.net/qq_34761779/article/details/129465690
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/a6876f52-6bdc-4517-8f9b-7bfecaad1c54)
 
+按照上面的改了下launch文件，再启动就有了
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/2736c5d1-ff19-4f3b-99ae-cadd5a448ddb)
+
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/cfcf5b1e-fe12-4680-bab1-6878408ef284)
+
+
 
 
 
