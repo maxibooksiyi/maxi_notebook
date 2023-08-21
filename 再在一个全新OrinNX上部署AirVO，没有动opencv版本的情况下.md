@@ -19,6 +19,8 @@
 那现在ROS装好了
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/255380d9-3359-43ef-9eb2-daa3371996ea)
 
+接着再装ceres2.0.0 g2o 20230223  是的，应该主要是这两个了
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/67f656be-c3f0-4bf8-80a5-d8c9c10782a5)
 
 
 
