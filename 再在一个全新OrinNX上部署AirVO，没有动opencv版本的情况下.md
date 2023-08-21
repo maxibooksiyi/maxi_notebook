@@ -76,6 +76,6 @@ sudo make install
 
 现在怎么弄呢，原始的板子带有opencv4了，我现在如何继续装opencv_contrib呢。
 
-我发现这个模块之前弄AirVO_ws的也报错过，好像是把opencv3卸载就解决了？现在看来估计那时这个模块还是用的opencv3的！！！
+我发现这个ximgproc模块之前弄AirVO_ws的也报错过，好像是把opencv3卸载就解决了？现在看来估计那时这个ximgproc模块还是用的opencv3的！！！
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/a12ec50e-79de-4690-9e8a-6bc93015436a)
 
