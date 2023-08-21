@@ -1,0 +1,3 @@
+再在一个全新OrinNX上部署AirVO，没有动opencv版本的情况下
+
+从ros装起,再编译运行还挂掉那应该不是opencv版本的问题。
