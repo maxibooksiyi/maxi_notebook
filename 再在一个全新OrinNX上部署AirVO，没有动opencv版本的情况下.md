@@ -84,4 +84,11 @@ sudo make install
 
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/25d7f633-9437-4082-aa12-eed834f60552)
 
+在OrinNX上，没有把CPU调到最大,make -j4 ，2个小时左右编译完了，没有报错，可能这个系统原本的opencv就是4.5.4的
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/f5ec1e05-b1ec-4f7b-96dd-9e6106f1a3b8)
+
+我还没有sudo make install时候的jtop是这样
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/eef428cd-33ba-433e-a7f1-32efad43ab99)
+
+
 
