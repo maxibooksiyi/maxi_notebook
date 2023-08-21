@@ -44,6 +44,19 @@ sudo make install
 
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/d3beed26-a6b3-40b8-aaa0-102542c6e954)
 
+装g2o，先安装几个依赖项
+```
+sudo apt-get install libeigen3-dev
+sudo apt-get install libspdlog-dev
+sudo apt-get install libsuitesparse-dev
+sudo apt-get install qtdeclarative5-dev
+sudo apt-get install qt5-qmake
+sudo apt-get install libqglviewer-dev-qt5
+```
+https://github.com/RainerKuemmerle/g2o
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/034c0ace-d922-450a-b27e-830e5edc0164)
+
+
 
 
 
