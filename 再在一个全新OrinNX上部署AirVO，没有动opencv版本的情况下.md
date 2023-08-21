@@ -97,6 +97,4 @@ sudo make install
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/740d1f16-850e-4aaa-8cec-b234618010b3)
 
 
-
-
-
+对，这个OrinNX的功耗我还没有开到最大。
