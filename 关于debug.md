@@ -38,6 +38,20 @@ catkin_make -DCMAKE_BUILD_TYPE=Debug
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/9edc58de-7af6-4b2d-9db0-9e8a82c6ea63)
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/465e1099-f072-41de-8988-1cbb6b11bffb)
 
+```
+distortRectifyMap(cv::_InputArray const&, cv::_InputArray const&, cv::_InputArray const&, cv::_InputArray const&, cv::Size_<int>, int, cv::_OutputArray const&, cv::_OutputArray const&) ()
+   from /lib/aarch64-linux-gnu/libopencv_calib3d.so.4.2
+#1  0x0000fffff7b35004 in Camera::Camera (this=0xaaaaab754260, 
+    camera_file="/home/nvidia/AirVO_ws/src/AirVO/configs/euroc.yaml")
+    at /home/nvidia/AirVO_ws/src/AirVO/src/camera.cc:53
+#2  0x0000fffff7c5f710 in MapBuilder::MapBuilder (this=0xffffffffe160, 
+    configs=...) at /home/nvidia/AirVO_ws/src/AirVO/src/map_builder.cc:23
+#3  0x0000aaaaaaab53f0 in main (argc=1, argv=0xffffffffe968)
+    at /home/nvidia/AirVO_ws/src/AirVO/main.cpp:25
+(gdb) 
+```
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/1daaec40-37ab-4a98-baca-030137776379)
+
 
 
 
