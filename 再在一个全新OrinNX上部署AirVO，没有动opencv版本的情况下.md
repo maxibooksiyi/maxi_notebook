@@ -7,3 +7,18 @@
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/cb3c7b4e-ab40-4481-88d8-fba67097065e)
 
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/b341743d-a0c5-42c4-ae25-08642acf848a)
+
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/31e6ce10-8460-4100-9ea4-34326c66b065)
+
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/7a61cefb-7126-481f-9f58-ddfa4e33878e)
+
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/326c7699-7eec-45bf-942c-90ccefac948a)
+
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/511d8ca8-eda8-42da-99eb-fe9709af5113)
+
+那现在ROS装好了
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/255380d9-3359-43ef-9eb2-daa3371996ea)
+
+
+
+
