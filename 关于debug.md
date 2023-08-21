@@ -63,6 +63,9 @@ nputArray const&, cv::_InputArray const&, cv::_InputArray const&, cv::Size_<int>
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/1daaec40-37ab-4a98-baca-030137776379)
 
 
+我叫chatgpt帮我分析一下这个gdb打印信息
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/b52d962e-33ef-4dc2-a161-eb5620ac0436)
+
 
 
 
