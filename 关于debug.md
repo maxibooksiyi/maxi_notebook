@@ -34,6 +34,12 @@ catkin_make -DCMAKE_BUILD_TYPE=Debug
 
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/c638b729-4404-4d4d-8846-5a2df93689e1)
 
+起euros_ros_gbd.launch时
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/9edc58de-7af6-4b2d-9db0-9e8a82c6ea63)
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/465e1099-f072-41de-8988-1cbb6b11bffb)
+
+
+
 
 
 
