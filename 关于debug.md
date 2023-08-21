@@ -13,4 +13,8 @@ https://zhuanlan.zhihu.com/p/524708138?utm_id=0
 改为debug后重新编译AirVO,再运行roslaunch air_vo euroc.launch ，似乎还是一样，没有多显示什么，是不是还要改下launch文件？
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/fb513506-10b7-4cb4-8ee9-b7347378d247)
 
+https://blog.csdn.net/qq_42286607/article/details/124433957?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_baidulandingword~default-4-124433957-blog-127882433.235^v38^pc_relevant_sort_base1&spm=1001.2101.3001.4242.3&utm_relevant_index=7
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/ed7a9140-b391-44b5-b4ac-9ed6023c59ab)
+
+
 
