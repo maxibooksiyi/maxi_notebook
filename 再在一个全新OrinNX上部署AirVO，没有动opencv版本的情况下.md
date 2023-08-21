@@ -79,7 +79,7 @@ sudo make install
 我发现这个ximgproc模块之前弄AirVO_ws的也报错过，好像是把opencv3卸载就解决了？现在看来估计那时这个ximgproc模块还是用的opencv3的！！！
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/a12ec50e-79de-4690-9e8a-6bc93015436a)
 
-我把opencv4.5.4和opencv_contrib4.5.4都下下来编译一下
+我把opencv4.5.4和opencv_contrib4.5.4都下下来编译一下，然后安装，我是觉得这样不管它是找到哪个opencv，版本都是一样的，这样不至于出问题吧？
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/1e8cd061-a7a0-4846-a642-6ff4146a0b41)
 
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/25d7f633-9437-4082-aa12-eed834f60552)
