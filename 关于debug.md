@@ -39,7 +39,17 @@ catkin_make -DCMAKE_BUILD_TYPE=Debug
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/465e1099-f072-41de-8988-1cbb6b11bffb)
 
 ```
-distortRectifyMap(cv::_InputArray const&, cv::_InputArray const&, cv::_InputArray const&, cv::_InputArray const&, cv::Size_<int>, int, cv::_OutputArray const&, cv::_OutputArray const&) ()
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/aarch64-linux-gnu/libthread_db.so.1".
+config_file = /home/nvidia/AirVO_ws/src/AirVO/configs/configs_euroc.yaml
+path = /home/nvidia/MH_01_easy/mav0/cam0/data
+
+Program received signal SIGSEGV, Segmentation fault.
+0x0000fffff6ef9d14 in cv::initUndistortRectifyMap(cv::_InputArray const&, cv::_I--Type <RET> for more, q to quit, c to continue without paging--
+nputArray const&, cv::_InputArray const&, cv::_InputArray const&, cv::Size_<int>, int, cv::_OutputArray const&, cv::_OutputArray const&) ()
+   from /lib/aarch64-linux-gnu/libopencv_calib3d.so.4.2
+(gdb) where
+#0  0x0000fffff6ef9d14 in cv::initUndistortRectifyMap(cv::_InputArray const&, cv::_InputArray const&, cv::_InputArray const&, cv::_InputArray const&, cv::Size_<int>, int, cv::_OutputArray const&, cv::_OutputArray const&) ()
    from /lib/aarch64-linux-gnu/libopencv_calib3d.so.4.2
 #1  0x0000fffff7b35004 in Camera::Camera (this=0xaaaaab754260, 
     camera_file="/home/nvidia/AirVO_ws/src/AirVO/configs/euroc.yaml")
@@ -48,7 +58,7 @@ distortRectifyMap(cv::_InputArray const&, cv::_InputArray const&, cv::_InputArra
     configs=...) at /home/nvidia/AirVO_ws/src/AirVO/src/map_builder.cc:23
 #3  0x0000aaaaaaab53f0 in main (argc=1, argv=0xffffffffe968)
     at /home/nvidia/AirVO_ws/src/AirVO/main.cpp:25
-(gdb) 
+(gdb)
 ```
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/1daaec40-37ab-4a98-baca-030137776379)
 
