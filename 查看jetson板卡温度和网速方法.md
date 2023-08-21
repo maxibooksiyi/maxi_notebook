@@ -34,12 +34,14 @@ reboot
 jtop
 ```
 
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/ab51b15c-6964-416b-838a-878a9740945c)
 
 
-![image-20230821112017685](C:\Users\maxi\AppData\Roaming\Typora\typora-user-images\image-20230821112017685.png)
 
 ## 查看板卡网速方法
 
 终端输入```gnome-system-monitor```命令，下图红框内即可查看实时网速。
 
-![image-20230821112158683](C:\Users\maxi\AppData\Roaming\Typora\typora-user-images\image-20230821112158683.png)
+
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/7a6f34e4-10aa-445d-9082-6cb6a1e0e181)
+
