@@ -74,4 +74,6 @@ sudo make install
 看来这是要装下opencv+contrib啊
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/6cef2fd1-363c-414f-a573-c4a551ad7e80)
 
+现在怎么弄呢，原始的板子带有opencv4了，我现在如何继续装opencv_contrib呢。
+
 
