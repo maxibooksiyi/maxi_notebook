@@ -66,7 +66,8 @@ nputArray const&, cv::_InputArray const&, cv::_InputArray const&, cv::Size_<int>
 我叫chatgpt帮我分析一下这个gdb打印信息
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/b52d962e-33ef-4dc2-a161-eb5620ac0436)
 
-
+AirVO作者认为可能是这里导致的报错，难道是我的dataroot不对？
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/d4aee416-9a09-4e74-86d2-f4c501d4af97)
 
 
 
