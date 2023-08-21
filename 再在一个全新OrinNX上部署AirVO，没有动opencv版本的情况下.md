@@ -42,5 +42,8 @@ sudo make install
 
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/37c6a5f0-0d73-4600-9acd-7dbcec9b0233)
 
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/d3beed26-a6b3-40b8-aaa0-102542c6e954)
+
+
 
 
