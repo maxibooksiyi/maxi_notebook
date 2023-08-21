@@ -90,5 +90,9 @@ sudo make install
 我还没有sudo make install时候的jtop是这样
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/eef428cd-33ba-433e-a7f1-32efad43ab99)
 
+没想到sudo make install也很慢！！！
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/3118eda4-7f50-43cd-84a7-a89ceabe18bc)
+
+
 
 
