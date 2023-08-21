@@ -65,6 +65,13 @@ cmake ..
 make -j4
 sudo make install
 ```
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/883bee14-a311-475f-9379-2dda8b554e5c)
 
+
+然后准备装AirVO了
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/4a3b536e-ca0a-4210-8b5c-a3057086f32f)
+
+看来这是要装下opencv+contrib啊
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/6cef2fd1-363c-414f-a573-c4a551ad7e80)
 
 
