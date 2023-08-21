@@ -56,7 +56,15 @@ sudo apt-get install libqglviewer-dev-qt5
 https://github.com/RainerKuemmerle/g2o
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/034c0ace-d922-450a-b27e-830e5edc0164)
 
-
+```
+git clone -b 20230223_git https://gitee.com/maxibooksiyi/g2o.git
+cd g2o
+mkdir build
+cd build
+cmake ..
+make -j4
+sudo make install
+```
 
 
 
