@@ -71,9 +71,11 @@ sudo make install
 然后准备装AirVO了
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/4a3b536e-ca0a-4210-8b5c-a3057086f32f)
 
-看来这是要装下opencv+contrib啊
+看来这是要装下opencv_contrib啊
 ![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/6cef2fd1-363c-414f-a573-c4a551ad7e80)
 
 现在怎么弄呢，原始的板子带有opencv4了，我现在如何继续装opencv_contrib呢。
 
+我发现这个模块之前弄AirVO_ws的也报错过，好像是把opencv3卸载就解决了？现在看来估计那时这个模块还是用的opencv3的！！！
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/a12ec50e-79de-4690-9e8a-6bc93015436a)
 
