@@ -98,3 +98,11 @@ sudo make install
 
 
 对，这个OrinNX的功耗我还没有开到最大。
+
+sudo make install到百分之百居然开始报错，挺无语的
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/f8ab5829-04ca-4d0c-b1fe-7806c73af73c)
+
+看来需要重新cmake
+https://blog.csdn.net/Thinkin9/article/details/123312109
+![图片](https://github.com/maxibooksiyi/maxi_notebook/assets/26154520/f3d3d6f3-8a13-4a56-b239-e61450e2cd2b)
+
